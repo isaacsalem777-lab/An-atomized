@@ -1,0 +1,74 @@
+.kilo-muscular-lesson-list .lesson-grid-copy {
+  max-width: 720px;
+}
+
+.kilo-muscular-unavailable {
+  margin: 2rem auto;
+  max-width: 560px;
+  padding: 1.25rem;
+  border: 1px solid rgba(120, 220, 255, 0.28);
+  background: rgba(8, 20, 30, 0.72);
+  text-align: center;
+}
+
+.kilo-muscular-learn-sections {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.kilo-muscular-objectives,
+.kilo-muscular-concept,
+.kilo-muscular-diagrams,
+.kilo-muscular-sources {
+  padding: 0.75rem 0.9rem;
+  border-left: 2px solid rgba(120, 220, 255, 0.5);
+  background: rgba(10, 24, 34, 0.66);
+}
+
+.kilo-muscular-objectives h3,
+.kilo-muscular-concept h3,
+.kilo-muscular-diagrams h3,
+.kilo-muscular-sources h3 {
+  margin: 0 0 0.5rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.kilo-muscular-objectives ul,
+.kilo-muscular-concept p {
+  margin: 0.35rem 0;
+  line-height: 1.55;
+}
+
+.kilo-muscular-diagram {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.65rem;
+}
+
+.kilo-muscular-diagram img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border: 1px solid rgba(120, 220, 255, 0.18);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.kilo-muscular-diagram span {
+  font-size: 0.72rem;
+  opacity: 0.7;
+}
+
+.kilo-muscular-source {
+  display: block;
+  margin: 0.3rem 0;
+  color: inherit;
+  line-height: 1.4;
+}
+
+.kilo-muscular-source small {
+  display: block;
+  opacity: 0.7;
+}

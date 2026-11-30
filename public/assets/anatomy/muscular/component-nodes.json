@@ -1,0 +1,228 @@
+{
+  "z-anatomy:muscular:pectoralis-major:left": {
+    "structureId": "anatomy:muscle:pectoralis-major:left",
+    "nodePath": "pectoralis-major-left",
+    "sourceNodes": [
+      "Clavicular_head_of_pectoralis_major_musclel",
+      "Sternocostal_head_of_pectoralis_major_musclel",
+      "(Abdominal_part_of_pectoralis_major_muscle)l"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:pectoralis-major:right": {
+    "structureId": "anatomy:muscle:pectoralis-major:right",
+    "nodePath": "pectoralis-major-right",
+    "sourceNodes": [
+      "Clavicular_head_of_pectoralis_major_muscler",
+      "Sternocostal_head_of_pectoralis_major_muscler",
+      "(Abdominal_part_of_pectoralis_major_muscle)r"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:latissimus-dorsi:left": {
+    "structureId": "anatomy:muscle:latissimus-dorsi:left",
+    "nodePath": "latissimus-dorsi-left",
+    "sourceNodes": [
+      "Latissimus_dorsi_musclel"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:latissimus-dorsi:right": {
+    "structureId": "anatomy:muscle:latissimus-dorsi:right",
+    "nodePath": "latissimus-dorsi-right",
+    "sourceNodes": [
+      "Latissimus_dorsi_muscler"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:deltoid:left": {
+    "structureId": "anatomy:muscle:deltoid:left",
+    "nodePath": "deltoid-left",
+    "sourceNodes": [
+      "Acromial_part_of_deltoid_musclel",
+      "Clavicular_part_of_deltoid_musclel",
+      "Scapular_spinal_part_of_deltoid_musclel"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:deltoid:right": {
+    "structureId": "anatomy:muscle:deltoid:right",
+    "nodePath": "deltoid-right",
+    "sourceNodes": [
+      "Acromial_part_of_deltoid_muscler",
+      "Clavicular_part_of_deltoid_muscler",
+      "Scapular_spinal_part_of_deltoid_muscler"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:trapezius:left": {
+    "structureId": "anatomy:muscle:trapezius:left",
+    "nodePath": "trapezius-left",
+    "sourceNodes": [
+      "Ascending_part_of_trapezius_musclel",
+      "Descending_part_of_trapezius_musclel",
+      "Transverse_part_of_trapezius_musclel"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:trapezius:right": {
+    "structureId": "anatomy:muscle:trapezius:right",
+    "nodePath": "trapezius-right",
+    "sourceNodes": [
+      "Ascending_part_of_trapezius_muscler",
+      "Descending_part_of_trapezius_muscler",
+      "Transverse_part_of_trapezius_muscler"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:supraspinatus:left": {
+    "structureId": "anatomy:muscle:supraspinatus:left",
+    "nodePath": "supraspinatus-left",
+    "sourceNodes": [
+      "Supraspinatus_musclel"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:supraspinatus:right": {
+    "structureId": "anatomy:muscle:supraspinatus:right",
+    "nodePath": "supraspinatus-right",
+    "sourceNodes": [
+      "Supraspinatus_muscler"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:infraspinatus:left": {
+    "structureId": "anatomy:muscle:infraspinatus:left",
+    "nodePath": "infraspinatus-left",
+    "sourceNodes": [
+      "Infraspinatus_musclel"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:infraspinatus:right": {
+    "structureId": "anatomy:muscle:infraspinatus:right",
+    "nodePath": "infraspinatus-right",
+    "sourceNodes": [
+      "Infraspinatus_muscler"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:teres-minor:left": {
+    "structureId": "anatomy:muscle:teres-minor:left",
+    "nodePath": "teres-minor-left",
+    "sourceNodes": [
+      "Teres_minor_musclel"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:teres-minor:right": {
+    "structureId": "anatomy:muscle:teres-minor:right",
+    "nodePath": "teres-minor-right",
+    "sourceNodes": [
+      "Teres_minor_muscler"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:subscapularis:left": {
+    "structureId": "anatomy:muscle:subscapularis:left",
+    "nodePath": "subscapularis-left",
+    "sourceNodes": [
+      "Subscapularis_musclel"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:subscapularis:right": {
+    "structureId": "anatomy:muscle:subscapularis:right",
+    "nodePath": "subscapularis-right",
+    "sourceNodes": [
+      "Subscapularis_muscler"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:serratus-anterior:left": {
+    "structureId": "anatomy:muscle:serratus-anterior:left",
+    "nodePath": "serratus-anterior-left",
+    "sourceNodes": [
+      "Serratus_anterior_musclel"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:serratus-anterior:right": {
+    "structureId": "anatomy:muscle:serratus-anterior:right",
+    "nodePath": "serratus-anterior-right",
+    "sourceNodes": [
+      "Serratus_anterior_muscler"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:biceps-brachii:left": {
+    "structureId": "anatomy:muscle:biceps-brachii:left",
+    "nodePath": "biceps-brachii-left",
+    "sourceNodes": [
+      "Long_head_of_biceps_brachiil",
+      "Short_head_of_biceps_brachiil"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:biceps-brachii:right": {
+    "structureId": "anatomy:muscle:biceps-brachii:right",
+    "nodePath": "biceps-brachii-right",
+    "sourceNodes": [
+      "Long_head_of_biceps_brachiir",
+      "Short_head_of_biceps_brachiir"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:triceps-brachii:left": {
+    "structureId": "anatomy:muscle:triceps-brachii:left",
+    "nodePath": "triceps-brachii-left",
+    "sourceNodes": [
+      "Long_head_of_triceps_brachiil",
+      "Medial_head_of_triceps_brachiil",
+      "Lateral_head_of_triceps_brachiil"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:triceps-brachii:right": {
+    "structureId": "anatomy:muscle:triceps-brachii:right",
+    "nodePath": "triceps-brachii-right",
+    "sourceNodes": [
+      "Long_head_of_triceps_brachiir",
+      "Medial_head_of_triceps_brachiir",
+      "Lateral_head_of_triceps_brachiir"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:rectus-abdominis:left": {
+    "structureId": "anatomy:muscle:rectus-abdominis:left",
+    "nodePath": "rectus-abdominis-left",
+    "sourceNodes": [
+      "Rectus_abdominis_musclel"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:rectus-abdominis:right": {
+    "structureId": "anatomy:muscle:rectus-abdominis:right",
+    "nodePath": "rectus-abdominis-right",
+    "sourceNodes": [
+      "Rectus_abdominis_muscler"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:external-oblique:left": {
+    "structureId": "anatomy:muscle:external-oblique:left",
+    "nodePath": "external-oblique-left",
+    "sourceNodes": [
+      "External_abdominal_oblique_musclel"
+    ],
+    "selectableSubdivision": false
+  },
+  "z-anatomy:muscular:external-oblique:right": {
+    "structureId": "anatomy:muscle:external-oblique:right",
+    "nodePath": "external-oblique-right",
+    "sourceNodes": [
+      "External_abdominal_oblique_muscler"
+    ],
+    "selectableSubdivision": false
+  }
+}

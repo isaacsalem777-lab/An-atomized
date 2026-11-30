@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="24" viewBox="0 0 640 24" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5">
+  <title id="asset-title">Curriculum progression track</title>
+  <desc id="asset-desc">Original five-stage progression track: locked, available, active, complete, and mastered.</desc>
+  <g style="color:#D8DCD5">
+    <path d="M4 12h632" stroke="#1E3850" stroke-width="2"/>
+    <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square">
+      <path d="M8 6h96v12H8Z" stroke="#1E3850"/>
+      <path d="M136 6h96v12h-96Z" stroke="#8CA7BE"/>
+      <path d="M264 6h96v12h-96Z" stroke="#456EFF"/>
+      <path d="M392 6h96v12h-96Z" stroke="#4ED7E5"/>
+      <path d="M520 6h96v12h-96Z" stroke="#F2A33C"/>
+    </g>
+    <g stroke="#08111C" stroke-width="2">
+      <path d="M56 2 64 6 56 10 48 6Z" fill="#1E3850"/>
+      <path d="M184 2 192 6 184 10 176 6Z" fill="#8CA7BE"/>
+      <path d="M312 2 320 6 312 10 304 6Z" fill="#456EFF"/>
+      <path d="M440 2 448 6 440 10 432 6Z" fill="#4ED7E5"/>
+      <path d="M568 2 576 6 568 10 560 6Z" fill="#F2A33C"/>
+    </g>
+    <path d="M8 20h16m40 0h16m64 0h16m40 0h16m64 0h16m40 0h16m64 0h16m40 0h16" stroke="#1E3850" stroke-width="1"/>
+  </g>
+</svg>

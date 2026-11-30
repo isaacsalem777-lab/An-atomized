@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="ja-title ja-desc">
+  <title id="ja-title">Shoulder and elbow joint actions</title>
+  <desc id="ja-desc">Four schematic joint-action panels: shoulder abduction by middle deltoid and supraspinatus with scapular upward rotation; shoulder extension by posterior deltoid, latissimus dorsi and triceps long head; elbow flexion by biceps brachii with triceps antagonist; elbow extension by triceps brachii with biceps antagonist.</desc>
+  <rect width="960" height="620" fill="#060A10"/>
+  <g opacity=".24" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960M0 560h960M0 600h960"/>
+    <path d="M80 0v620M160 0v620M240 0v620M320 0v620M400 0v620M480 0v620M560 0v620M640 0v620M720 0v620M800 0v620M880 0v620"/>
+  </g>
+  <path d="M40 34h880" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="70" font-family="Space Grotesk, Manrope, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#D8DCD5">JOINT ACTIONS · SHOULDER + ELBOW</text>
+  <text x="920" y="66" text-anchor="end" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#8CA7BE">AN-ATOMIZED / MUSCULAR SYSTEM</text>
+  <text x="40" y="101" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#4ED7E5">AGONIST / ANTAGONIST PAIRS · SIMPLIFIED BONE GEOMETRY · ARROWS SHOW INTENDED MOVEMENT</text>
+
+  <!-- panel 1: abduction -->
+  <path d="M40 122h420v204H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="56" y="150" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#F2A33C">01 SHOULDER ABDUCTION</text>
+  <path d="M92 270 178 250 196 204 148 190 106 222Z" fill="#101D2D" stroke="#8CA7BE" stroke-width="1.4"/>
+  <circle cx="196" cy="222" r="14" fill="#101D2D" stroke="#D8DCD5" stroke-width="1.5"/>
+  <path d="M210 222 316 166" stroke="#D8DCD5" stroke-width="7"/>
+  <path d="M196 222q-20-84 94-78" fill="none" stroke="#F2A33C" stroke-width="1.8"/>
+  <path d="M282 142l10 4-6 9" fill="none" stroke="#F2A33C" stroke-width="1.8"/>
+  <path d="M140 246q18-20 44-12" fill="none" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="56" y="292" font-family="Manrope, system-ui, sans-serif" font-size="10" fill="#D8DCD5">Middle deltoid lifts; supraspinatus assists and stabilizes.</text>
+  <text x="56" y="312" font-family="Manrope, system-ui, sans-serif" font-size="10" fill="#8CA7BE">Trapezius / serratus anterior upwardly rotate scapula.</text>
+
+  <!-- panel 2: extension -->
+  <path d="M500 122h420v204H500Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="516" y="150" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#F2A33C">02 SHOULDER EXTENSION</text>
+  <path d="M552 270 638 250 656 204 608 190 566 222Z" fill="#101D2D" stroke="#8CA7BE" stroke-width="1.4"/>
+  <circle cx="656" cy="222" r="14" fill="#101D2D" stroke="#D8DCD5" stroke-width="1.5"/>
+  <path d="M670 222 776 286" stroke="#D8DCD5" stroke-width="7"/>
+  <path d="M756 284l10 10-13 3" fill="none" stroke="#F2A33C" stroke-width="1.8"/>
+  <path d="M660 204q52-54 116 52" fill="none" stroke="#F2A33C" stroke-width="1.8"/>
+  <path d="M606 246q18 20 44 12" fill="none" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="516" y="292" font-family="Manrope, system-ui, sans-serif" font-size="10" fill="#D8DCD5">Posterior deltoid, latissimus dorsi, triceps long head.</text>
+  <text x="516" y="312" font-family="Manrope, system-ui, sans-serif" font-size="10" fill="#8CA7BE">Anterior deltoid and pectoralis major are antagonists.</text>
+
+  <!-- panel 3: elbow flexion -->
+  <path d="M40 352h420v204H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="56" y="380" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#F2A33C">03 ELBOW FLEXION</text>
+  <path d="M120 420h142" stroke="#D8DCD5" stroke-width="7"/>
+  <circle cx="262" cy="420" r="12" fill="#101D2D" stroke="#D8DCD5" stroke-width="1.5"/>
+  <path d="M274 420 344 356" stroke="#D8DCD5" stroke-width="7"/>
+  <path d="M158 396q92-56 152-24" fill="none" stroke="#F2A33C" stroke-width="2.4"/>
+  <path d="M330 362q14-16 22-10" fill="none" stroke="#F2A33C" stroke-width="1.8"/>
+  <path d="M156 438q84 46 142 12" fill="none" stroke="#456EFF" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <text x="56" y="518" font-family="Manrope, system-ui, sans-serif" font-size="10" fill="#D8DCD5">Biceps brachii is the prime mover; it also supinates.</text>
+  <text x="56" y="538" font-family="Manrope, system-ui, sans-serif" font-size="10" fill="#8CA7BE">Triceps lengthens under control; brachialis and brachioradialis assist.</text>
+
+  <!-- panel 4: elbow extension -->
+  <path d="M500 352h420v204H500Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="516" y="380" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#F2A33C">04 ELBOW EXTENSION</text>
+  <path d="M580 420h142" stroke="#D8DCD5" stroke-width="7"/>
+  <circle cx="722" cy="420" r="12" fill="#101D2D" stroke="#D8DCD5" stroke-width="1.5"/>
+  <path d="M734 420 804 484" stroke="#D8DCD5" stroke-width="7"/>
+  <path d="M620 444q92 56 152 24" fill="none" stroke="#F2A33C" stroke-width="2.4"/>
+  <path d="M802 472q14 16 22 10" fill="none" stroke="#F2A33C" stroke-width="1.8"/>
+  <path d="M618 402q84-46 142-12" fill="none" stroke="#456EFF" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <text x="516" y="518" font-family="Manrope, system-ui, sans-serif" font-size="10" fill="#D8DCD5">Triceps brachii inserts on the olecranon and extends.</text>
+  <text x="516" y="538" font-family="Manrope, system-ui, sans-serif" font-size="10" fill="#8CA7BE">Biceps is the antagonist and helps steady the movement.</text>
+
+  <text x="40" y="580" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.2" fill="#4ED7E5">ACTION VOCABULARY: ABDUCTION · ADDUCTION · FLEXION · EXTENSION · MEDIAL / LATERAL ROTATION · SCAPULAR UPWARD ROTATION</text>
+  <text x="40" y="604" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.1" fill="#8CA7BE">SOURCES: S2, S4, S15–S21 · Original AN-ATOMIZED educational artwork · Not for clinical use</text>
+</svg>

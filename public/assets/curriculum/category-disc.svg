@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Intervertebral disc category icon</title>
+  <desc id="asset-desc">Original AN-ATOMIZED intervertebral disc category icon.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 10 50 20v24L32 54 14 44V20Z"/>
+  <path d="M32 18 43 25v14L32 46 21 39V25Z" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M28 28h8v8h-8Z" fill="#F2A33C" stroke="none"/>
+</g>
+  </g>
+</svg>

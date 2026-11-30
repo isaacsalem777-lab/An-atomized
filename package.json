@@ -7,6 +7,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "typecheck": "tsc -b --pretty false",
+    "build:muscular-assets": "node scripts/build-muscular-assets.mjs",
+    "validate:muscular-assets": "node scripts/validate-muscular-assets.mjs",
     "test:e2e": "playwright test",
     "preview": "vite preview"
   },

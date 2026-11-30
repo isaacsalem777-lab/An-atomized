@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Mastered progression element</title>
+  <desc id="asset-desc">Original AN-ATOMIZED mastered progression element.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 6 54 19v26L32 58 10 45V19Z" stroke="#4ED7E5"/>
+  <path d="M32 14 47 23v18L32 50 17 41V23Z"/>
+  <path d="M32 22 36 29 44 30 38 36 40 44 32 40 24 44 26 36 20 30 28 29Z" fill="#F2A33C" stroke="none"/>
+</g>
+  </g>
+</svg>

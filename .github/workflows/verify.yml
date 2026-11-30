@@ -1,0 +1,53 @@
+name: Verify AN-ATOMIZED
+
+on:
+  push:
+    branches:
+      - codex/cloud-verification
+
+permissions:
+  contents: read
+
+concurrency:
+  group: an-atomized-verification
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.repository == 'isaacsalem777-lab/An-atomized' && toJSON(github.event.repository.private) == 'false'
+    runs-on: windows-2025
+    timeout-minutes: 45
+    env:
+      CI: 'true'
+    steps:
+      - name: Check out the authorized branch
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24.x'
+          package-manager-cache: false
+      - name: Install dependencies
+        id: install
+        run: npm.cmd ci --no-audit --no-fund
+      - name: Typecheck
+        if: '!cancelled() && steps.install.outcome == ''success'''
+        run: npm.cmd run typecheck
+      - name: Build
+        id: build
+        if: '!cancelled() && steps.install.outcome == ''success'''
+        run: npm.cmd run build
+      - name: Verify muscular assets
+        if: '!cancelled() && steps.install.outcome == ''success'''
+        run: npm.cmd run validate:muscular-assets
+      - name: Install Playwright Chromium
+        id: chromium
+        if: '!cancelled() && steps.build.outcome == ''success'''
+        run: npx.cmd --no-install playwright install chromium
+      - name: Run project verification with one Playwright worker
+        if: '!cancelled() && steps.chromium.outcome == ''success'''
+        env:
+          ANATOMIZED_TEST_PREVIEW: '1'
+        run: npm.cmd run test:e2e -- --workers=1

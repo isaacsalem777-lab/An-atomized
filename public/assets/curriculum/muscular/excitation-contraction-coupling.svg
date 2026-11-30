@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="ecc-title ecc-desc">
+  <title id="ecc-title">Excitation-contraction coupling in skeletal muscle</title>
+  <desc id="ecc-desc">Schematic sequence from motor neuron action potential and acetylcholine release at the motor end plate, through sarcolemmal and T-tubule depolarization, DHPR/Cav1.1 activation of RyR1 on the sarcoplasmic reticulum, calcium release, troponin binding, crossbridge cycling, and termination by acetylcholinesterase and SERCA calcium reuptake. A triad inset shows one T-tubule between two SR terminal cisternae.</desc>
+  <rect width="960" height="620" fill="#060A10"/>
+  <g opacity=".24" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960M0 560h960M0 600h960"/>
+    <path d="M80 0v620M160 0v620M240 0v620M320 0v620M400 0v620M480 0v620M560 0v620M640 0v620M720 0v620M800 0v620M880 0v620"/>
+  </g>
+  <path d="M40 34h880" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="70" font-family="Space Grotesk, Manrope, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#D8DCD5">EXCITATION → CONTRACTION</text>
+  <text x="920" y="66" text-anchor="end" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#8CA7BE">AN-ATOMIZED / MUSCULAR SYSTEM</text>
+  <text x="40" y="101" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#4ED7E5">SKELETAL MUSCLE · DHPR/Cav1.1–RyR1 MECHANICAL COUPLING · SCHEMATIC, NOT TO SCALE</text>
+
+  <!-- left: NMJ -->
+  <path d="M40 122h250v248H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="56" y="150" font-family="DM Mono, monospace" font-size="11" letter-spacing="1.4" fill="#4ED7E5">01 · NEUROMUSCULAR JUNCTION</text>
+  <path d="M58 196h88l38 34h42" fill="none" stroke="#D8DCD5" stroke-width="4"/>
+  <path d="M226 230h38l10 18-12 26h-50l-18-22Z" fill="#101D2D" stroke="#4ED7E5" stroke-width="1.6"/>
+  <g fill="#F2A33C">
+    <circle cx="236" cy="244" r="4"/><circle cx="252" cy="242" r="4"/><circle cx="246" cy="258" r="4"/>
+  </g>
+  <path d="M62 292h216v44H62Z" fill="#101D2D" stroke="#D8DCD5" stroke-width="1.6"/>
+  <path d="M148 292v12l14 10-14 10 14 10-14 10h60v-10l-14-10 14-10-14-10 14-10v-12" fill="none" stroke="#4ED7E5" stroke-width="1.4"/>
+  <g fill="#F2A33C">
+    <circle cx="170" cy="282" r="2.6"/><circle cx="186" cy="286" r="2.6"/><circle cx="202" cy="280" r="2.6"/><circle cx="216" cy="286" r="2.6"/>
+  </g>
+  <text x="58" y="356" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">AP → Ca²⁺ in terminal → ACh release</text>
+  <text x="58" y="372" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#8CA7BE">ACh opens muscle-type nAChR; Na⁺ influx starts fiber AP.</text>
+
+  <!-- center: surface + T-tubule -->
+  <path d="M310 122h340v248H310Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="326" y="150" font-family="DM Mono, monospace" font-size="11" letter-spacing="1.4" fill="#4ED7E5">02 · SARCOLEMMA + T-TUBULE</text>
+  <path d="M330 194h300v30H330Z" fill="#101D2D" stroke="#D8DCD5" stroke-width="1.6"/>
+  <g fill="none" stroke="#F2A33C" stroke-width="1.6">
+    <path d="M356 194v-16m56 16v-16m56 16v-16m56 16v-16m56 16v-16m56 16v-16"/>
+    <path d="M350 178h12m44-16h12m44 16h12m44-16h12m44 16h12m44-16h12"/>
+  </g>
+  <path d="M472 224v88" stroke="#456EFF" stroke-width="12"/>
+  <path d="M472 224v88" stroke="#D8DCD5" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="326" y="246" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1" fill="#8CA7BE">SURFACE AP SPREADS</text>
+  <text x="492" y="266" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1" fill="#456EFF">T-TUBULE</text>
+  <path d="M404 312h136m-10-6 10 6-10 6" fill="none" stroke="#F2A33C" stroke-width="1.6"/>
+  <text x="326" y="356" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">T-tubule depolarization activates voltage-sensing DHPR/Cav1.1.</text>
+
+  <!-- right: SR release and triad -->
+  <path d="M670 122h250v248H670Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="686" y="150" font-family="DM Mono, monospace" font-size="11" letter-spacing="1.4" fill="#4ED7E5">03 · SR Ca²⁺ RELEASE</text>
+  <path d="M704 190h182v24H704Zm0 92h182v24H704Z" fill="#101D2D" stroke="#456EFF" stroke-width="1.8"/>
+  <path d="M786 214v68" stroke="#456EFF" stroke-width="12"/>
+  <path d="M786 214v68" stroke="#D8DCD5" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <g fill="#F2A33C">
+    <circle cx="744" cy="182" r="4"/><circle cx="768" cy="178" r="4"/><circle cx="804" cy="180" r="4"/><circle cx="832" cy="184" r="4"/>
+    <circle cx="750" cy="298" r="4"/><circle cx="780" cy="302" r="4"/><circle cx="814" cy="296" r="4"/><circle cx="842" cy="300" r="4"/>
+  </g>
+  <path d="M744 188v22m24-28v28m36-26v24m28-22v24M750 294v-20m30 24v-24m34 22v-20m28 20v-22" fill="none" stroke="#F2A33C" stroke-width="1.4"/>
+  <text x="686" y="338" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1" fill="#456EFF">DHPR/Cav1.1 → RyR1 OPENS</text>
+  <text x="686" y="356" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">SR Ca²⁺ enters cytosol and binds troponin.</text>
+
+  <!-- triad inset -->
+  <path d="M40 390h880" stroke="#1E3850" stroke-width="1"/>
+  <path d="M40 404h250v116H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="56" y="430" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.4" fill="#4ED7E5">TRIAD</text>
+  <path d="M66 462h198v22H66Zm0 42h198v22H66Z" fill="#101D2D" stroke="#456EFF" stroke-width="1.6"/>
+  <path d="M148 484v42" stroke="#D8DCD5" stroke-width="12"/>
+  <path d="M148 484v42" stroke="#4ED7E5" stroke-width="1.6" stroke-dasharray="4 4"/>
+  <text x="56" y="548" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">One T-tubule + two SR terminal cisternae.</text>
+  <text x="56" y="564" font-family="Manrope, system-ui, sans-serif" font-size="10" fill="#8CA7BE">DHPR/Cav1.1 in T-tubule; RyR1 in SR membrane.</text>
+
+  <!-- contraction outcome -->
+  <path d="M310 404h300v116H310Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="326" y="430" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.4" fill="#4ED7E5">04 · CONTRACTION</text>
+  <path d="M330 472v36m260-36v36" stroke="#F2A33C" stroke-width="3"/>
+  <path d="M356 480h72m16 0h72m16 0h72" stroke="#D8DCD5" stroke-width="3"/>
+  <path d="M356 500h112m16 0h112" stroke="#4ED7E5" stroke-width="3"/>
+  <path d="M416 478v-8m48 20v8" stroke="#F2A33C" stroke-width="1.4"/>
+  <text x="326" y="548" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">Ca²⁺ binds troponin → tropomyosin shifts → cycling.</text>
+  <text x="326" y="564" font-family="Manrope, system-ui, sans-serif" font-size="10" fill="#8CA7BE">Z discs approach; A band stays constant.</text>
+
+  <!-- termination -->
+  <path d="M630 404h290v116H630Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="646" y="430" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.4" fill="#4ED7E5">05 · TERMINATION</text>
+  <text x="646" y="462" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">AChE clears ACh from the cleft.</text>
+  <text x="646" y="484" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">Membrane repolarizes; DHPR/Cav1.1 and RyR1 close.</text>
+  <text x="646" y="506" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">SERCA uses ATP to pump Ca²⁺ into SR.</text>
+  <text x="646" y="528" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">Ca²⁺ leaves troponin → relaxation.</text>
+  <text x="646" y="556" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1" fill="#8CA7BE">SIGNAL STOPS WHEN Ca²⁺ IS REMOVED</text>
+
+  <text x="40" y="596" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.1" fill="#8CA7BE">SOURCES: S1, S3, S5, S6, S8, S13, S27–S29 · Original AN-ATOMIZED educational artwork · Not for clinical use</text>
+  <text x="920" y="596" text-anchor="end" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.1" fill="#8CA7BE">SCHEMATIC · MOLECULAR GEOMETRY SIMPLIFIED</text>
+</svg>

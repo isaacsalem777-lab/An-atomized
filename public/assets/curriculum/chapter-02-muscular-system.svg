@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Chapter 02 Muscular System emblem</title>
+  <desc id="asset-desc">Original angular curriculum emblem for Muscular System.</desc>
+  <g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M14 20 32 31 50 20M14 44 32 33 50 44"/>
+  <path d="M20 16 32 27 44 16M20 48 32 37 44 48" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M32 24 38 32 32 40 26 32Z" fill="#F2A33C" stroke="none"/>
+  <path d="M12 32h8m24 0h8" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">02</text>
+  </g>
+</svg>

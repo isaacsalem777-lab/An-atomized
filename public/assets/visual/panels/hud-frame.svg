@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8FE3F1" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#5A86D8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#DCECF7" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <path d="M36 24H420l34 34h710v664l-34 34H36l-12-12V36z" fill="url(#fill)" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M52 44H410l24 24h694v632l-24 24H52z" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+  <g stroke="url(#edge)" stroke-width="3" stroke-linecap="square">
+    <path d="M36 90V24h66M1134 24h30v66M1164 690v66h-66M66 756H36v-66"/>
+  </g>
+  <g fill="#8FE3F1" fill-opacity="0.8">
+    <rect x="52" y="86" width="96" height="2"/>
+    <rect x="1052" y="86" width="96" height="2"/>
+    <rect x="52" y="712" width="96" height="2"/>
+    <rect x="1052" y="712" width="96" height="2"/>
+  </g>
+</svg>

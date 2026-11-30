@@ -1,0 +1,121 @@
+.structure-feedback {
+  margin-top: 12px;
+  padding: 14px 14px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  color: inherit;
+  text-align: left;
+}
+
+.structure-feedback.is-correct {
+  border-color: rgba(74, 222, 128, 0.35);
+  background: rgba(74, 222, 128, 0.08);
+}
+
+.structure-feedback.is-incorrect {
+  border-color: rgba(251, 146, 146, 0.35);
+  background: rgba(251, 146, 146, 0.06);
+}
+
+.structure-feedback-header {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.structure-feedback-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  flex: 0 0 auto;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.structure-feedback.is-correct .structure-feedback-icon { color: #4ade80; }
+.structure-feedback.is-incorrect .structure-feedback-icon { color: #fb9292; }
+
+.structure-feedback-status {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.structure-feedback.is-correct .structure-feedback-status { color: #4ade80; }
+.structure-feedback.is-incorrect .structure-feedback-status { color: #fb9292; }
+
+.structure-feedback-name {
+  margin: 2px 0 0;
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.structure-feedback-name strong { font-weight: 700; }
+
+.structure-feedback-answer {
+  margin: 0 0 10px;
+  font-size: 0.82rem;
+  opacity: 0.85;
+}
+
+.structure-feedback-answer span {
+  font-weight: 600;
+}
+
+.structure-feedback-section {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.structure-feedback-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 4px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.structure-feedback-text {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  opacity: 0.92;
+}
+
+.structure-feedback-text + .structure-feedback-text {
+  margin-top: 4px;
+}
+
+.structure-feedback-dismiss {
+  margin-top: 12px;
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.structure-feedback-dismiss:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.structure-feedback-dismiss:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}

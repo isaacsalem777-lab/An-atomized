@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Bone category icon</title>
+  <desc id="asset-desc">Original AN-ATOMIZED bone category icon.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 20 24 15h16l8 5-4 8-6-3h-12l-6 3Z"/>
+  <path d="M20 28 24 44h16l4-16" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M26 34h12M28 40h8" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </g>
+</svg>

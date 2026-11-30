@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="mu-title mu-desc">
+  <title id="mu-title">Motor unit organization</title>
+  <desc id="mu-desc">Schematic of one alpha motor neuron and the muscle fibers it innervates through branching axons; each fiber has a neuromuscular junction, all fibers in a unit activate together, small motor units give fine control and large units give gross force, and force is graded by recruitment and firing rate.</desc>
+  <rect width="960" height="560" fill="#060A10"/>
+  <g opacity=".24" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960M0 540h960"/>
+    <path d="M80 0v560M160 0v560M240 0v560M320 0v560M400 0v560M480 0v560M560 0v560M640 0v560M720 0v560M800 0v560M880 0v560"/>
+  </g>
+  <path d="M40 34h880" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="70" font-family="Space Grotesk, Manrope, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#D8DCD5">MOTOR UNIT ORGANIZATION</text>
+  <text x="920" y="66" text-anchor="end" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#8CA7BE">AN-ATOMIZED / MUSCULAR SYSTEM</text>
+  <text x="40" y="101" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#4ED7E5">ONE ALPHA MOTOR NEURON + EVERY FIBER IT INNERVATES = ONE MOTOR UNIT</text>
+
+  <!-- left: neuron and fibers -->
+  <path d="M40 122h540v328H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="56" y="150" font-family="DM Mono, monospace" font-size="11" letter-spacing="1.4" fill="#4ED7E5">UNIT MAP · SCHEMATIC</text>
+
+  <!-- soma -->
+  <path d="M64 196h92v64H64Z" fill="#101D2D" stroke="#D8DCD5" stroke-width="1.6"/>
+  <path d="M64 212H46m0 32h18M156 212h18m-18 32h18" fill="none" stroke="#8CA7BE" stroke-width="1.4"/>
+  <circle cx="110" cy="228" r="9" fill="#F2A33C"/>
+  <text x="110" y="278" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" letter-spacing="1" fill="#8CA7BE">ALPHA MOTOR NEURON SOMA</text>
+
+  <!-- axon branches -->
+  <g fill="none" stroke="#4ED7E5" stroke-width="2.4" stroke-linecap="square">
+    <path d="M156 228h70v-50h130"/>
+    <path d="M226 228h90v-6h120"/>
+    <path d="M226 228h70v56h140"/>
+    <path d="M226 228h50v102h160"/>
+  </g>
+  <g fill="#F2A33C">
+    <circle cx="356" cy="178" r="3.4"/><circle cx="436" cy="222" r="3.4"/><circle cx="436" cy="284" r="3.4"/><circle cx="436" cy="330" r="3.4"/>
+  </g>
+
+  <!-- muscle fiber bundle -->
+  <path d="M360 158h180v194H360Z" fill="#101D2D" stroke="#8CA7BE" stroke-width="1.4"/>
+  <g fill="#101D2D" stroke="#D8DCD5" stroke-width="1.5">
+    <rect x="372" y="168" width="156" height="26"/>
+    <rect x="372" y="210" width="156" height="26"/>
+    <rect x="372" y="272" width="156" height="26"/>
+    <rect x="372" y="318" width="156" height="26"/>
+  </g>
+  <g stroke="#4ED7E5" stroke-width="1" opacity=".65">
+    <path d="M372 181h156M372 223h156M372 285h156M372 331h156"/>
+  </g>
+  <g font-family="DM Mono, monospace" font-size="9" letter-spacing="1" fill="#8CA7BE">
+    <text x="382" y="187">FIBER A</text>
+    <text x="382" y="229">FIBER B</text>
+    <text x="382" y="291">FIBER C</text>
+    <text x="382" y="337">FIBER D</text>
+  </g>
+  <path d="M364 400h172m-8-6 8 6-8 6" fill="none" stroke="#F2A33C" stroke-width="1.6"/>
+  <text x="56" y="422" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">All highlighted fibers are activated together when this neuron fires.</text>
+  <text x="56" y="444" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#8CA7BE">A single muscle contains many motor units; one unit does not innervate the whole muscle.</text>
+
+  <!-- right comparison -->
+  <path d="M600 122h320v196H600Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <path d="M600 334h320v116H600Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+
+  <text x="616" y="150" font-family="DM Mono, monospace" font-size="11" letter-spacing="1.4" fill="#4ED7E5">SMALL VS LARGE UNITS</text>
+  <path d="M616 182h128v104H616Z" fill="#101D2D" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M772 182h128v104H772Z" fill="#101D2D" stroke="#F2A33C" stroke-width="1.5"/>
+  <g font-family="DM Mono, monospace" font-size="10" letter-spacing="1" fill="#4ED7E5">
+    <text x="680" y="202" text-anchor="middle">SMALL</text>
+    <text x="836" y="202" text-anchor="middle">LARGE</text>
+  </g>
+  <g fill="#D8DCD5" stroke="none">
+    <circle cx="646" cy="226" r="4"/><circle cx="674" cy="226" r="4"/><circle cx="702" cy="226" r="4"/>
+    <circle cx="790" cy="226" r="4"/><circle cx="812" cy="226" r="4"/><circle cx="834" cy="226" r="4"/><circle cx="856" cy="226" r="4"/><circle cx="878" cy="226" r="4"/>
+  </g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="10" fill="#8CA7BE">
+    <text x="680" y="254" text-anchor="middle">few fibers</text>
+    <text x="680" y="272" text-anchor="middle">fine control</text>
+    <text x="836" y="254" text-anchor="middle">many fibers</text>
+    <text x="836" y="272" text-anchor="middle">gross force</text>
+  </g>
+
+  <text x="616" y="362" font-family="DM Mono, monospace" font-size="11" letter-spacing="1.4" fill="#4ED7E5">FORCE GRADING</text>
+  <text x="616" y="390" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">Recruitment: activate more motor units.</text>
+  <text x="616" y="412" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">Rate coding: increase firing frequency.</text>
+  <text x="616" y="438" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#8CA7BE">Typically one neuromuscular junction per muscle fiber.</text>
+
+  <text x="40" y="484" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.2" fill="#4ED7E5">ACTIVATION: AP IN MOTOR AXON → ACh AT NMJ → FIBER AP → ALL FIBERS OF THAT UNIT CONTRACT</text>
+  <text x="40" y="522" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.1" fill="#8CA7BE">SOURCES: S1, S3, S8, S13, S30–S33 · Original AN-ATOMIZED educational artwork · Not for clinical use</text>
+  <text x="920" y="546" text-anchor="end" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.1" fill="#8CA7BE">SCHEMATIC · FIBER COUNT IS ILLUSTRATIVE</text>
+</svg>

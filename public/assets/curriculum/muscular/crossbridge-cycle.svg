@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="cb-title cb-desc">
+  <title id="cb-title">Crossbridge cycle</title>
+  <desc id="cb-desc">Schematic six-step crossbridge cycle: calcium binds troponin and moves tropomyosin, myosin-ADP-Pi attaches to actin, phosphate release powers the stroke toward the M line, ADP leaves, ATP binding detaches myosin, ATP hydrolysis re-cocks the head, and absence of ATP produces rigor.</desc>
+  <rect width="960" height="600" fill="#060A10"/>
+  <g opacity=".24" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960M0 560h960"/>
+    <path d="M80 0v600M160 0v600M240 0v600M320 0v600M400 0v600M480 0v600M560 0v600M640 0v600M720 0v600M800 0v600M880 0v600"/>
+  </g>
+  <path d="M40 34h880" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="70" font-family="Space Grotesk, Manrope, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#D8DCD5">CROSSBRIDGE CYCLE</text>
+  <text x="920" y="66" text-anchor="end" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#8CA7BE">AN-ATOMIZED / MUSCULAR SYSTEM</text>
+  <text x="40" y="100" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#4ED7E5">SCHEMATIC · MOLECULAR SCALE NOT TO SCALE · Ca²⁺ IS THE TRIGGER · ATP IS FUEL AND RELEASE SIGNAL</text>
+
+  <!-- row 1 -->
+  <g>
+    <path d="M40 120h280v156H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M340 120h280v156H340Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M640 120h280v156H640Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <g font-family="DM Mono, monospace" font-size="11" letter-spacing="1.2" fill="#F2A33C">
+      <text x="56" y="146">01 EXPOSE SITE</text>
+      <text x="356" y="146">02 ATTACH</text>
+      <text x="656" y="146">03 POWER STROKE</text>
+    </g>
+    <g font-family="DM Mono, monospace" font-size="9" letter-spacing="1" fill="#8CA7BE">
+      <text x="304" y="146">01</text><text x="604" y="146">02</text><text x="904" y="146">03</text>
+    </g>
+
+    <!-- step 1 schematic: shielded vs exposed binding site -->
+    <path d="M64 202h232" stroke="#D8DCD5" stroke-width="2"/>
+    <g fill="#D8DCD5">
+      <circle cx="72" cy="202" r="4"/><circle cx="96" cy="202" r="4"/><circle cx="120" cy="202" r="4"/><circle cx="144" cy="202" r="4"/>
+      <circle cx="168" cy="202" r="4"/><circle cx="192" cy="202" r="4"/><circle cx="216" cy="202" r="4"/><circle cx="240" cy="202" r="4"/><circle cx="264" cy="202" r="4"/><circle cx="288" cy="202" r="4"/>
+    </g>
+    <path d="M68 214q26-10 52 0t52 0 52 0 52 0 52 0" fill="none" stroke="#4ED7E5" stroke-width="2"/>
+    <rect x="164" y="196" width="24" height="12" fill="#F2A33C"/>
+    <text x="176" y="190" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#F2A33C">Ca²⁺</text>
+    <path d="M236 240h48m-8-6 8 6-8 6" fill="none" stroke="#4ED7E5" stroke-width="1.5"/>
+    <text x="56" y="262" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">Ca²⁺ binds troponin; tropomyosin shifts away from actin sites.</text>
+
+    <!-- step 2 schematic: attached head -->
+    <path d="M364 202h232" stroke="#D8DCD5" stroke-width="2"/>
+    <g fill="#D8DCD5">
+      <circle cx="372" cy="202" r="4"/><circle cx="396" cy="202" r="4"/><circle cx="420" cy="202" r="4"/><circle cx="444" cy="202" r="4"/>
+      <circle cx="468" cy="202" r="4"/><circle cx="492" cy="202" r="4"/><circle cx="516" cy="202" r="4"/><circle cx="540" cy="202" r="4"/><circle cx="564" cy="202" r="4"/><circle cx="588" cy="202" r="4"/>
+    </g>
+    <path d="M468 246v-30l-18-14" fill="none" stroke="#4ED7E5" stroke-width="4" stroke-linecap="square"/>
+    <rect x="442" y="188" width="16" height="12" fill="#F2A33C"/>
+    <text x="450" y="182" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#F2A33C">ADP·Pi</text>
+    <text x="356" y="262" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">Myosin–ADP·Pi binds an exposed actin site.</text>
+
+    <!-- step 3 schematic: stroke arrow toward M line -->
+    <path d="M664 202h232" stroke="#D8DCD5" stroke-width="2"/>
+    <g fill="#D8DCD5">
+      <circle cx="672" cy="202" r="4"/><circle cx="696" cy="202" r="4"/><circle cx="720" cy="202" r="4"/><circle cx="744" cy="202" r="4"/>
+      <circle cx="768" cy="202" r="4"/><circle cx="792" cy="202" r="4"/><circle cx="816" cy="202" r="4"/><circle cx="840" cy="202" r="4"/><circle cx="864" cy="202" r="4"/><circle cx="888" cy="202" r="4"/>
+    </g>
+    <path d="M792 246v-30l18-14" fill="none" stroke="#4ED7E5" stroke-width="4" stroke-linecap="square"/>
+    <path d="M716 180h52m-8-6 8 6-8 6" fill="none" stroke="#F2A33C" stroke-width="1.6"/>
+    <text x="716" y="172" font-family="DM Mono, monospace" font-size="9" fill="#F2A33C">Pi RELEASE</text>
+    <text x="656" y="262" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">Pi release drives the stroke toward the M line; ADP leaves.</text>
+    <g fill="none" stroke="#F2A33C" stroke-width="1.4">
+      <path d="M322 198h16m-6-5 6 5-6 5M622 198h16m-6-5 6 5-6 5"/>
+    </g>
+  </g>
+
+  <!-- row 2 -->
+  <g>
+    <path d="M40 322h280v156H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M340 322h280v156H340Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M640 322h280v156H640Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <g font-family="DM Mono, monospace" font-size="11" letter-spacing="1.2" fill="#F2A33C">
+      <text x="56" y="348">04 DETACH</text>
+      <text x="356" y="348">05 RE-COCK</text>
+      <text x="656" y="348">06 WITHOUT ATP · RIGOR</text>
+    </g>
+
+    <!-- step 4 -->
+    <path d="M64 404h232" stroke="#D8DCD5" stroke-width="2"/>
+    <g fill="#D8DCD5">
+      <circle cx="72" cy="404" r="4"/><circle cx="96" cy="404" r="4"/><circle cx="120" cy="404" r="4"/><circle cx="144" cy="404" r="4"/>
+      <circle cx="168" cy="404" r="4"/><circle cx="192" cy="404" r="4"/><circle cx="216" cy="404" r="4"/><circle cx="240" cy="404" r="4"/><circle cx="264" cy="404" r="4"/><circle cx="288" cy="404" r="4"/>
+    </g>
+    <path d="M180 448v-30l-18-14" fill="none" stroke="#4ED7E5" stroke-width="4" stroke-linecap="square" opacity=".55"/>
+    <rect x="194" y="396" width="42" height="16" fill="#456EFF"/>
+    <text x="215" y="408" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#D8DCD5">ATP</text>
+    <text x="56" y="464" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">ATP binding lowers myosin affinity; the head releases actin.</text>
+
+    <!-- step 5 -->
+    <path d="M364 404h232" stroke="#D8DCD5" stroke-width="2"/>
+    <g fill="#D8DCD5">
+      <circle cx="372" cy="404" r="4"/><circle cx="396" cy="404" r="4"/><circle cx="420" cy="404" r="4"/><circle cx="444" cy="404" r="4"/>
+      <circle cx="468" cy="404" r="4"/><circle cx="492" cy="404" r="4"/><circle cx="516" cy="404" r="4"/><circle cx="540" cy="404" r="4"/><circle cx="564" cy="404" r="4"/><circle cx="588" cy="404" r="4"/>
+    </g>
+    <path d="M480 448v-30l18-14" fill="none" stroke="#4ED7E5" stroke-width="4" stroke-linecap="square"/>
+    <rect x="492" y="390" width="42" height="16" fill="#456EFF"/>
+    <text x="513" y="402" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#D8DCD5">ATP</text>
+    <path d="M548 426a22 22 0 1 0 0-34" fill="none" stroke="#F2A33C" stroke-width="1.5"/>
+    <path d="M544 386l8 6-8 6" fill="none" stroke="#F2A33C" stroke-width="1.5"/>
+    <text x="356" y="464" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">ATP hydrolysis to ADP·Pi re-cocks the energized head.</text>
+
+    <!-- step 6 -->
+    <path d="M664 404h232" stroke="#D8DCD5" stroke-width="2"/>
+    <g fill="#D8DCD5">
+      <circle cx="672" cy="404" r="4"/><circle cx="696" cy="404" r="4"/><circle cx="720" cy="404" r="4"/><circle cx="744" cy="404" r="4"/>
+      <circle cx="768" cy="404" r="4"/><circle cx="792" cy="404" r="4"/><circle cx="816" cy="404" r="4"/><circle cx="840" cy="404" r="4"/><circle cx="864" cy="404" r="4"/><circle cx="888" cy="404" r="4"/>
+    </g>
+    <path d="M792 448v-30l-18-14" fill="none" stroke="#F2A33C" stroke-width="4" stroke-linecap="square"/>
+    <path d="M856 396h28m-8-6 8 6-8 6" fill="none" stroke="#EF6672" stroke-width="1.6"/>
+    <text x="856" y="388" text-anchor="end" font-family="DM Mono, monospace" font-size="9" fill="#EF6672">NO ATP</text>
+    <text x="656" y="464" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">Without ATP, myosin stays bound to actin: rigor.</text>
+    <g fill="none" stroke="#F2A33C" stroke-width="1.4">
+      <path d="M322 400h16m-6-5 6 5-6 5M622 400h16m-6-5 6 5-6 5"/>
+    </g>
+  </g>
+
+  <path d="M40 500h880" stroke="#1E3850" stroke-width="1"/>
+  <text x="40" y="526" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#4ED7E5">REPEAT: 02 → 03 → 04 → 05 WHILE Ca²⁺ REMAINS BOUND TO TROPONIN AND ATP IS AVAILABLE</text>
+  <text x="40" y="550" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#8CA7BE">Relaxation is a separate step: Ca²⁺ must be removed from cytosol; it is not produced by the power stroke.</text>
+  <text x="40" y="576" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.1" fill="#8CA7BE">SOURCES: S1, S3, S5, S10–S12 · Original AN-ATOMIZED educational artwork · Not for clinical use</text>
+</svg>
