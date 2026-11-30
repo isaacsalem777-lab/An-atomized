@@ -81,6 +81,52 @@ async function loadProgress(raw?: string) {
   return { mod, store }
 }
 
+function pilotAttempt(correct: number, completedAt: number) {
+  return {
+    startedAt: completedAt - 400,
+    completedAt,
+    durationMs: 400,
+    total: 4,
+    correct,
+    incorrect: 4 - correct,
+    accuracy: correct / 4,
+    averageTimePerAnswer: 100,
+    structureMastery: new Map(),
+  }
+}
+
+test('pilot: unavailable storage keeps completion usable within the session', async () => {
+  const { mod, store } = await loadProgress()
+  const observed: number[] = []
+  mod.subscribe(() => observed.push(mod.getLessonProgress(1, 'skull')?.attemptCount ?? 0))
+  store.setItem = () => { throw new DOMException('Storage disabled', 'SecurityError') }
+
+  expect(() => mod.recordAttempt(1, 'skull', pilotAttempt(4, 1400))).not.toThrow()
+  expect(mod.getLessonProgress(1, 'skull')?.status).toBe('mastered')
+  expect(observed).toEqual([1])
+  expect(store.getItem(STORAGE_KEY)).toBeNull()
+
+  store.setItem = () => { throw new DOMException('Quota exceeded', 'QuotaExceededError') }
+  expect(() => mod.recordAttempt(1, 'skull', pilotAttempt(4, 2000))).not.toThrow()
+  expect(observed).toEqual([1, 2])
+})
+
+test('pilot: a lower-scoring retry preserves earned lesson mastery', async () => {
+  const { mod, store } = await loadProgress()
+  mod.recordAttempt(1, 'skull', pilotAttempt(4, 1400))
+  mod.recordAttempt(1, 'skull', pilotAttempt(1, 2000))
+  mod.recordAttempt(1, 'femur', pilotAttempt(1, 2000))
+  mod.recordAttempt(1, 'femur', pilotAttempt(3, 2500))
+
+  expect(mod.getLessonProgress(1, 'skull')?.status).toBe('mastered')
+  expect(mod.getLessonProgress(1, 'skull')?.completedAt).toBe(1400)
+  expect(mod.getLessonProgress(1, 'skull')?.attemptCount).toBe(2)
+  expect(mod.getLessonProgress(1, 'femur')?.status).toBe('practiced')
+  const reloaded = await loadProgress(store.getItem(STORAGE_KEY)!)
+  expect(reloaded.mod.getLessonProgress(1, 'skull')?.status).toBe('mastered')
+  expect(reloaded.mod.getLessonProgress(1, 'skull')?.bestAttempt?.accuracy).toBe(1)
+})
+
 test('F1: valid persisted 0-1 accuracy is preserved without silent rewrite', async () => {
   const raw = storedState(storedAttempt(0.75, 3, 4))
   const { mod, store } = await loadProgress(raw)

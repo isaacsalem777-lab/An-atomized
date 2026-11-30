@@ -1,0 +1,26 @@
+name: AN-ATOMIZED Linux Ollama pilot
+
+on:
+  push:
+    branches:
+      - codex/cloud-ollama-pilot
+
+permissions:
+  contents: read
+
+concurrency:
+  group: an-atomized-linux-ollama-pilot
+  cancel-in-progress: false
+
+jobs:
+  storage:
+    if: github.repository == 'isaacsalem777-lab/An-atomized' && toJSON(github.event.repository.private) == 'false'
+    uses: ./.github/workflows/ollama-pilot-job.yml
+    with:
+      task: storage
+  mastery:
+    needs: storage
+    uses: ./.github/workflows/ollama-pilot-job.yml
+    with:
+      task: mastery
+      prior-receipt: ${{ needs.storage.outputs.receipt }}

@@ -1,0 +1,103 @@
+name: Isolated AN-ATOMIZED inference job
+
+on:
+  workflow_call:
+    inputs:
+      task:
+        required: true
+        type: string
+      prior-receipt:
+        required: false
+        type: string
+    outputs:
+      receipt:
+        value: ${{ jobs.benchmark.outputs.receipt }}
+
+permissions:
+  contents: read
+
+jobs:
+  benchmark:
+    if: github.repository == 'isaacsalem777-lab/An-atomized' && toJSON(github.event.repository.private) == 'false'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    outputs:
+      receipt: ${{ steps.run.outputs.receipt }}
+    env:
+      CI: 'true'
+      OLLAMA_HOST: 127.0.0.1:11434
+      OLLAMA_NO_CLOUD: '1'
+      OLLAMA_NUM_PARALLEL: '1'
+      OLLAMA_MAX_LOADED_MODELS: '1'
+    steps:
+      - name: Check out the authorized pilot
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '24.x'
+          package-manager-cache: false
+      - name: Verify the predecessor receipt
+        env:
+          TASK: ${{ inputs.task }}
+          PRIOR_RECEIPT: ${{ inputs.prior-receipt }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          task = os.environ["TASK"]
+          assert task in {"storage", "mastery"}
+          if task == "mastery":
+              previous = json.loads(os.environ["PRIOR_RECEIPT"])
+              assert previous["task"] == "storage"
+              assert len(previous["comparisons"]) == 2
+              assert {item["author"] for item in previous["comparisons"]} == {
+                  "qwen2.5-coder:1.5b", "qwen2.5-coder:7b",
+              }
+              print("Fresh runner received the verified predecessor benchmark receipt")
+          PY
+      - name: Install protected test dependencies and sandbox
+        run: |
+          npm ci --no-audit --no-fund
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends bubblewrap zstd
+      - name: Run both coding models with local inference only
+        id: run
+        env:
+          TASK: ${{ inputs.task }}
+          OLLAMA_MODELS: ${{ runner.temp }}/ollama-models
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/ollama-pilot.tar.zst"
+          installation="$RUNNER_TEMP/ollama-pilot"
+          mkdir -p "$installation" "$OLLAMA_MODELS"
+          available=$(df --output=avail -B1 "$RUNNER_TEMP" | tail -1)
+          test "$available" -ge 12884901888
+          curl --fail --silent --show-error --location --retry 2 --max-time 360 \
+            https://github.com/ollama/ollama/releases/download/v0.40.19/ollama-linux-amd64.tar.zst \
+            --output "$archive"
+          printf '8eb99f9dd91c82f4c51a2c891415bfbdf07bd43f627d82514c47dfd613d2070f  %s\n' "$archive" | sha256sum -c -
+          tar --zstd -xf "$archive" -C "$installation"
+          rm -- "$archive"
+          ollama="$installation/bin/ollama"
+          "$ollama" serve > "$RUNNER_TEMP/ollama-server.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid" 2>/dev/null || true' EXIT
+          for attempt in {1..30}; do
+            if curl --noproxy '*' -fsS http://127.0.0.1:11434/api/version >/dev/null 2>&1; then break; fi
+            sleep 1
+          done
+          curl --noproxy '*' -fsS http://127.0.0.1:11434/api/version
+          grep -q 'Ollama cloud disabled: true' "$RUNNER_TEMP/ollama-server.log"
+          for tag in qwen2.5-coder:1.5b qwen2.5-coder:7b; do
+            time "$ollama" pull "$tag" >/dev/null 2>&1
+          done
+          printf 'Ollama installation and model storage (bytes)\n'
+          du -sb "$installation" "$OLLAMA_MODELS"
+          printf 'Runner CPU count\n'
+          nproc
+          grep '^MemTotal:' /proc/meminfo
+          python3 scripts/benchmark-ollama.py --task "$TASK" --output "$RUNNER_TEMP/ollama-receipt"
+          printf 'receipt=%s\n' "$(cat "$RUNNER_TEMP/ollama-receipt/receipt.json")" >> "$GITHUB_OUTPUT"
