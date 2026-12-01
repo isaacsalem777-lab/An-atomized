@@ -118,19 +118,20 @@ def schema(**properties):
 
 
 def sandbox_node(root, args):
-    node = Path(shutil.which("node")).resolve()
-    # Only the trusted toolchain and checkout are readable in the sandbox.
-    # Candidate code gets no network, repository credentials, or writable checkout.
+    image = os.environ["PILOT_NODE_IMAGE"]
+    paths = ("node_modules", "package.json", "playwright.progress-module.config.ts",
+             "public", "src", "tests", "tsconfig.app.json")
+    # Only test inputs are mounted. Git configuration, runner tokens, and
+    # the Ollama server are outside the container.
     command = [
-        "sudo", "-n", "/usr/bin/bwrap", "--unshare-all", "--die-with-parent", "--new-session",
-        "--clearenv", "--ro-bind", "/usr", "/usr",
-        "--symlink", "usr/bin", "/bin", "--symlink", "usr/lib", "/lib",
-        "--symlink", "usr/lib64", "/lib64", "--proc", "/proc", "--dev", "/dev", "--tmpfs", "/tmp",
-        "--dir", "/home/pilot", "--setenv", "HOME", "/home/pilot", "--setenv", "CI", "true",
-        "--ro-bind", str(root), "/work", "--chdir", "/work",
-        "--ro-bind", str(node.parent.parent), "/runtime", "--setenv", "PATH", "/runtime/bin:/usr/bin",
-        "/runtime/bin/node", *args,
+        "docker", "run", "--rm", "--pull", "never", "--network", "none", "--read-only",
+        "--cap-drop", "ALL", "--security-opt", "no-new-privileges", "--user", "65534:65534",
+        "--pids-limit", "128", "--memory", "2g", "--tmpfs", "/tmp:rw,nosuid,nodev,size=256m,mode=1777",
+        "--env", "HOME=/tmp", "--env", "CI=true", "--workdir", "/work", "--entrypoint", "node",
     ]
+    for path in paths:
+        command += ["--mount", f"type=bind,source={root / path},target=/work/{path},readonly"]
+    command += [image, *args]
     return subprocess.run(command, capture_output=True, text=True, timeout=100, check=False)
 
 
@@ -143,7 +144,7 @@ def run_tests(root, test_phrase, selector):
         report = json.loads(result.stdout)
         stats = report["stats"]
     except (json.JSONDecodeError, KeyError) as error:
-        raise RuntimeError("Isolated Playwright did not return a test report") from error
+        raise RuntimeError(f"Isolated Playwright did not return a report (exit {result.returncode})") from error
     if report.get("errors"):
         raise RuntimeError("Isolated Playwright reported a runner error")
     return result.returncode, {key: stats[key] for key in ("expected", "unexpected", "skipped", "flaky")}
@@ -231,7 +232,7 @@ def main():
     required = authors if args.propose_only else MODELS
     if any(model not in present for model in required):
         raise SystemExit("A required Ollama model is unavailable on loopback")
-    if not args.propose_only and (os.name != "posix" or not Path("/usr/bin/bwrap").is_file()):
+    if not args.propose_only and (os.name != "posix" or not shutil.which("docker")):
         raise SystemExit("Candidate testing requires the Linux isolation sandbox")
     args.output.mkdir(parents=True, exist_ok=True)
     report = {
