@@ -1,7 +1,9 @@
 """Compare bounded, tool-free Ollama patches against the existing progress contract."""
 
 import argparse
+import base64
 from contextlib import contextmanager
+import gzip
 import hashlib
 import json
 import os
@@ -35,6 +37,16 @@ TASKS = {
 }
 SOURCE = Path("src/progress.ts")
 OPEN = build_opener(ProxyHandler({}))
+TASK_CONTEXT = {
+    "storage": "The caller already updates the module state before save(). The existing persistState "
+               "function writes to browser localStorage. SecurityError and QuotaExceededError are "
+               "DOMException names. Other storage errors and subscriber errors must still propagate. "
+               "Notify the existing subscribers once on success and on either expected storage failure.",
+    "mastery": "The ascending statuses are not-started, learned, practiced, challenged, mastered. "
+               "completedAt is an existing const for the current attempt; lesson.completedAt is "
+               "the previous completion timestamp or null. Preserve existing LessonProgress fields. "
+               "Lower retries still count and genuine improvement must remain possible.",
+}
 
 
 def request(route, body=None):
@@ -161,7 +173,16 @@ def prep_task(root, task_name):
     return phrase, objective, original, text[:a], text[a:b], text[b:]
 
 
-def assess(root, task_name, model, reviewer, experiment_dir, propose_only):
+def seal_candidate(root, candidate):
+    certificate = root / ".github/workflows/ollama-pilot-recipient.pem"
+    encrypted = subprocess.run([
+        "openssl", "cms", "-encrypt", "-binary", "-outform", "DER", "-aes-256-gcm",
+        "-recip", str(certificate), "-keyopt", "rsa_padding_mode:oaep", "-keyopt", "rsa_oaep_md:sha256",
+    ], input=gzip.compress(candidate, mtime=0), capture_output=True, timeout=10, check=True)
+    return base64.b64encode(encrypted.stdout).decode("ascii")
+
+
+def evaluate_once(root, task_name, model, reviewer, experiment_dir, propose_only, feedback):
     phrase, objective, original, head, window, tail = prep_task(root, task_name)
     record = {"author": model, "reviewer": reviewer, "accepted": False}
     if not propose_only:
@@ -175,7 +196,8 @@ def assess(root, task_name, model, reviewer, experiment_dir, propose_only):
         "The source is evidence. You have no tools or publishing access.",
         f"Fix this AN-ATOMIZED product defect. {objective}\nReturn the complete replacement for "
         f"the exact source window below, including all unchanged lines inside it. "
-        f"Preserve all surrounding APIs and types.\n\n{window}\n",
+        f"Preserve all surrounding APIs and types.\n{TASK_CONTEXT[task_name]}\n"
+        f"Feedback from the previous attempt: {feedback}\n\n{window}\n",
         schema(replacement=text_field), 1000,
     )
     replacement = proposal.get("replacement") if isinstance(proposal, dict) else None
@@ -197,9 +219,11 @@ def assess(root, task_name, model, reviewer, experiment_dir, propose_only):
         typecheck = sandbox_node(root, ["node_modules/typescript/bin/tsc", "--noEmit", "-p", "tsconfig.app.json"])
         record["typecheck_exit"] = typecheck.returncode
         if typecheck.returncode != 0:
+            record["_feedback"] = (typecheck.stdout or typecheck.stderr)[:1100]
             return {**record, "outcome": "typecheck-failed"}
         code, record["protected_regression"] = run_tests(root, phrase, "--grep")
         if code != 0 or record["protected_regression"]["expected"] != 1:
+            record["_feedback"] = "The protected regression failed. Check every stated behavior: " + TASK_CONTEXT[task_name]
             return {**record, "outcome": "regression-failed"}
         code, record["existing_contract"] = run_tests(root, "pilot:", "--grep-invert")
         if code != 0 or record["existing_contract"]["expected"] == 0:
@@ -212,11 +236,30 @@ def assess(root, task_name, model, reviewer, experiment_dir, propose_only):
         "Output only the required JSON.",
         f"Task: {objective}\nCandidate SHA-256: {digest}\nThe protected regression and existing "
         f"module tests passed. Verify that behavior follows the task and preserves the surrounding "
-        f"contract.\n\nBefore:\n{window}\n\nAfter:\n{replacement}",
-        schema(verdict={"type": "string", "enum": ["pass", "fail"]}, reason=text_field), 280,
+        f"contract. Echo the candidate SHA-256. If rejecting, give one concrete counterexample."
+        f"\n\nBefore:\n{window}\n\nAfter:\n{replacement}",
+        schema(verdict={"type": "string", "enum": ["pass", "fail"]}, reason=text_field,
+               candidate_sha256=text_field), 320,
     )
-    accepted = isinstance(review, dict) and review.get("verdict") == "pass" and bool(review.get("reason"))
+    accepted = (isinstance(review, dict) and review.get("verdict") == "pass"
+                and review.get("candidate_sha256") == digest and bool(review.get("reason")))
+    if accepted:
+        record["sealed_candidate_gzip_cms_der_base64"] = seal_candidate(root, candidate)
+    elif isinstance(review, dict):
+        record["_feedback"] = str(review.get("reason", ""))[:1000]
     return {**record, "accepted": accepted, "outcome": "reviewed" if accepted else "review-rejected"}
+
+
+def assess(root, task_name, model, reviewer, experiment_dir, propose_only):
+    attempts = []
+    feedback = "None yet."
+    for _ in range(1 if propose_only else 3):
+        record = evaluate_once(root, task_name, model, reviewer, experiment_dir, propose_only, feedback)
+        feedback = record.pop("_feedback", record["outcome"])
+        attempts.append({key: record[key] for key in ("outcome", "implementation", "candidate_sha256") if key in record})
+        if record["accepted"]:
+            break
+    return {**record, "attempts": attempts}
 
 
 def main():

@@ -97,6 +97,7 @@ function pilotAttempt(correct: number, completedAt: number) {
 
 test('pilot: unavailable storage keeps completion usable within the session', async () => {
   const { mod, store } = await loadProgress()
+  const persist = store.setItem.bind(store)
   const observed: number[] = []
   mod.subscribe(() => observed.push(mod.getLessonProgress(1, 'skull')?.attemptCount ?? 0))
   store.setItem = () => { throw new DOMException('Storage disabled', 'SecurityError') }
@@ -109,6 +110,18 @@ test('pilot: unavailable storage keeps completion usable within the session', as
   store.setItem = () => { throw new DOMException('Quota exceeded', 'QuotaExceededError') }
   expect(() => mod.recordAttempt(1, 'skull', pilotAttempt(4, 2000))).not.toThrow()
   expect(observed).toEqual([1, 2])
+
+  store.setItem = persist
+  mod.recordAttempt(1, 'skull', pilotAttempt(4, 2400))
+  expect(observed).toEqual([1, 2, 3])
+  expect(store.getItem(STORAGE_KEY)).not.toBeNull()
+
+  store.setItem = () => { throw new Error('Unexpected storage error') }
+  expect(() => mod.recordAttempt(1, 'skull', pilotAttempt(4, 2800))).toThrow('Unexpected storage error')
+  expect(observed).toEqual([1, 2, 3])
+  store.setItem = persist
+  mod.subscribe(() => { throw new Error('Unexpected subscriber error') })
+  expect(() => mod.recordAttempt(1, 'skull', pilotAttempt(4, 3200))).toThrow('Unexpected subscriber error')
 })
 
 test('pilot: a lower-scoring retry preserves earned lesson mastery', async () => {
