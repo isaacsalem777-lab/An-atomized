@@ -1,0 +1,232 @@
+{
+  "generatedBy": "scripts/validate-head-neck-batch8.mjs",
+  "generatedAt": "2026-11-27T19:00:40.890Z",
+  "assetId": "m3-head-neck-batch8",
+  "glbSha256": "0b0aeaebffb3f64b74a1479c81ba8e06b2015805fabeec7ef2e3d86f9767065f",
+  "pass": true,
+  "checks": [
+    {
+      "name": "glb bytes",
+      "pass": true,
+      "detail": "6384 vs 6384"
+    },
+    {
+      "name": "glb sha256",
+      "pass": true,
+      "detail": "0b0aeaebffb3f64b74a1479c81ba8e06b2015805fabeec7ef2e3d86f9767065f"
+    },
+    {
+      "name": "source glb bytes",
+      "pass": true,
+      "detail": "3951324 vs 3951324"
+    },
+    {
+      "name": "source glb sha256",
+      "pass": true,
+      "detail": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981"
+    },
+    {
+      "name": "source index sha256",
+      "pass": true,
+      "detail": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19"
+    },
+    {
+      "name": "source credits sha256",
+      "pass": true,
+      "detail": "eae07727e53559ff4584bb10aa1955af78ebf11b8530edaaca21c28178a3116a"
+    },
+    {
+      "name": "source license sha256",
+      "pass": true,
+      "detail": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69"
+    },
+    {
+      "name": "source license declaration",
+      "pass": true,
+      "detail": "CC BY-SA 4.0"
+    },
+    {
+      "name": "license file",
+      "pass": true,
+      "detail": "LUCGRN3-LICENSE.txt"
+    },
+    {
+      "name": "credits file",
+      "pass": true,
+      "detail": "LUCGRN3-BATCH8-CREDITS.md"
+    },
+    {
+      "name": "source mapping sha256 in manifest",
+      "pass": true,
+      "detail": "46675b5fcce8f9a7c2f679f3a8f0d46abf49631c4d0bed2631741f022571509a"
+    },
+    {
+      "name": "coverage sha256 in manifest",
+      "pass": true,
+      "detail": "9b4ff718374f70829f488238d4657d6d2670714548f73a8b7a0cd57a288a644c"
+    },
+    {
+      "name": "license file sha256 in manifest",
+      "pass": true,
+      "detail": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69"
+    },
+    {
+      "name": "credits file sha256 in manifest",
+      "pass": true,
+      "detail": "26ffeda13775ac2f40339f0765ccd1d086531f8ebd738cfc8a3ef3d8059fef8f"
+    },
+    {
+      "name": "classification evidence fields",
+      "pass": true,
+      "detail": "anatomy:muscle:transversus-menti:unpaired / ee6b70c2892c34428d71a43f3941d2b173ac93e8"
+    },
+    {
+      "name": "canonical ID is not in current coverage",
+      "pass": true,
+      "detail": "anatomy:muscle:transversus-menti:unpaired"
+    },
+    {
+      "name": "retired IDs remain current incomplete targets",
+      "pass": true,
+      "detail": "anatomy:muscle:transversus-menti:left, anatomy:muscle:transversus-menti:right"
+    },
+    {
+      "name": "denominator effect recorded",
+      "pass": true,
+      "detail": "{\"before\":219,\"after\":218,\"delta\":-1,\"integratedBefore\":176,\"integratedAfterInventoryCorrectionOnly\":176,\"openBefore\":43,\"openAfterInventoryCorrectionOnly\":42}"
+    },
+    {
+      "name": "conditional integration order present",
+      "pass": true,
+      "detail": "docs\\m3\\M3-BOT2-TRANSVERSUS-MENTI-INTEGRATION-ORDER.md"
+    },
+    {
+      "name": "no accepted M2 source overlap",
+      "pass": true,
+      "detail": "0 overlaps"
+    },
+    {
+      "name": "no duplicate delivered structure IDs",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "source GLB node triangles",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "source geometry hashes",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "exported mesh count",
+      "pass": true,
+      "detail": "1 vs 1"
+    },
+    {
+      "name": "transform documentation",
+      "pass": true,
+      "detail": "scale/translation/axes verified"
+    },
+    {
+      "name": "triangle total",
+      "pass": true,
+      "detail": "300 vs 300"
+    },
+    {
+      "name": "triangle counts per mesh",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "finite positions",
+      "pass": true,
+      "detail": "0 meshes"
+    },
+    {
+      "name": "runtime geometry hashes",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "skeleton bounds containment",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "continuous unpaired midline node",
+      "pass": true,
+      "detail": "midline span and center verified"
+    },
+    {
+      "name": "required-target source provenance",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "registered continuity landmarks",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "technical inspection handoff declared",
+      "pass": true,
+      "detail": "pending-owner-inventory-reconciliation"
+    },
+    {
+      "name": "manifest overlap field",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "manifest source declarations",
+      "pass": true,
+      "detail": "syntheticSubstitute=false, authoredWholeNodeSource=true, arbitraryPartition=false, mirroredSubstitute=false"
+    },
+    {
+      "name": "manifest source node count",
+      "pass": true,
+      "detail": "1 vs 1"
+    }
+  ],
+  "landmarks": {
+    "anatomy:muscle:transversus-menti:unpaired": {
+      "method": "mean of vertices within 15% of the mesh X range; lower X = left depressor anguli oris side, upper X = right depressor anguli oris side",
+      "fraction": 0.15,
+      "axis": "X",
+      "xRange": [
+        -0.03671586140990257,
+        0.038714442402124405
+      ],
+      "cuts": [
+        -0.02540131583809853,
+        0.02739989683032036
+      ],
+      "crossesMidline": true,
+      "leftVertexCount": 27,
+      "rightVertexCount": 27,
+      "left": [
+        -0.03185431976561193,
+        1.5450894170337253,
+        0.17753246923287708
+      ],
+      "right": [
+        0.033419345884963314,
+        1.546912316922788,
+        0.1788334725079713
+      ]
+    }
+  },
+  "totals": {
+    "meshes": 1,
+    "triangles": 300,
+    "failedChecks": 0
+  },
+  "nonClaims": [
+    "This validates geometry extraction, licensing evidence, provenance, registered endpoint reproducibility, midline continuity, and deduplication only.",
+    "It does not register transversus menti as a completed runtime identity, approve lesson registration, change coverage, or perform Bot10 inventory reconciliation.",
+    "The anatomical classification is inherited from CYBERPSYCO ACOLYTE with AXIOM coordination; Bot2 did not re-adjudicate it from the mesh."
+  ]
+}

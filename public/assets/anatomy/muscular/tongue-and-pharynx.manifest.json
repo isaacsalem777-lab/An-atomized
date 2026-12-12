@@ -1,0 +1,127 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed; M3 tongue-and-pharynx bundle 1.0.0",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original tongue or pharyngeal muscle separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+  "readiness": "runtime-ready",
+  "coverage": {
+    "required": 6,
+    "available": 6,
+    "planned": 0
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "bytes": 2113916,
+    "sha256": "1e885875bc50bab179b819c43b67e56a39ec5b57ded6fd7de9104c9edc7cd8fb"
+  },
+  "meshes": [
+    {
+      "assetId": "m3-muscular:genioglossus:left",
+      "structureId": "anatomy:muscle:genioglossus:left",
+      "sourceMeshId": "z-anatomy:muscular:genioglossus:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_tongueg/Genioglossus_musclel",
+      "nodePath": "genioglossus-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+      "laterality": "left",
+      "triangles": 3746,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "1e885875bc50bab179b819c43b67e56a39ec5b57ded6fd7de9104c9edc7cd8fb",
+      "sourceNode": "Genioglossus_musclel"
+    },
+    {
+      "assetId": "m3-muscular:genioglossus:right",
+      "structureId": "anatomy:muscle:genioglossus:right",
+      "sourceMeshId": "z-anatomy:muscular:genioglossus:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_tongueg/Genioglossus_muscler",
+      "nodePath": "genioglossus-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+      "laterality": "right",
+      "triangles": 3746,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "1e885875bc50bab179b819c43b67e56a39ec5b57ded6fd7de9104c9edc7cd8fb",
+      "sourceNode": "Genioglossus_muscler"
+    },
+    {
+      "assetId": "m3-muscular:hyoglossus:left",
+      "structureId": "anatomy:muscle:hyoglossus:left",
+      "sourceMeshId": "z-anatomy:muscular:hyoglossus:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_tongueg/Hyoglossus_musclel",
+      "nodePath": "hyoglossus-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+      "laterality": "left",
+      "triangles": 1424,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "1e885875bc50bab179b819c43b67e56a39ec5b57ded6fd7de9104c9edc7cd8fb",
+      "sourceNode": "Hyoglossus_musclel"
+    },
+    {
+      "assetId": "m3-muscular:hyoglossus:right",
+      "structureId": "anatomy:muscle:hyoglossus:right",
+      "sourceMeshId": "z-anatomy:muscular:hyoglossus:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_tongueg/Hyoglossus_muscler",
+      "nodePath": "hyoglossus-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+      "laterality": "right",
+      "triangles": 1424,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "1e885875bc50bab179b819c43b67e56a39ec5b57ded6fd7de9104c9edc7cd8fb",
+      "sourceNode": "Hyoglossus_muscler"
+    },
+    {
+      "assetId": "m3-muscular:stylopharyngeus:left",
+      "structureId": "anatomy:muscle:stylopharyngeus:left",
+      "sourceMeshId": "z-anatomy:muscular:stylopharyngeus:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Pharyngeal_musclesg/Stylopharyngeus_musclel",
+      "nodePath": "stylopharyngeus-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+      "laterality": "left",
+      "triangles": 9478,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "1e885875bc50bab179b819c43b67e56a39ec5b57ded6fd7de9104c9edc7cd8fb",
+      "sourceNode": "Stylopharyngeus_musclel"
+    },
+    {
+      "assetId": "m3-muscular:stylopharyngeus:right",
+      "structureId": "anatomy:muscle:stylopharyngeus:right",
+      "sourceMeshId": "z-anatomy:muscular:stylopharyngeus:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Pharyngeal_musclesg/Stylopharyngeus_muscler",
+      "nodePath": "stylopharyngeus-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+      "laterality": "right",
+      "triangles": 9478,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "1e885875bc50bab179b819c43b67e56a39ec5b57ded6fd7de9104c9edc7cd8fb",
+      "sourceNode": "Stylopharyngeus_muscler"
+    }
+  ]
+}

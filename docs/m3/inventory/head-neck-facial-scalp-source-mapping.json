@@ -1,0 +1,105 @@
+{
+  "generatedBy": "manual review of scripts/zanatomy-fbx-inventory.json and docs/m3/M3-BOT2-HEAD-NECK-GEOMETRY-INDEX.md",
+  "purpose": "Bot2 absorbed Bot1 facial/scalp scope: source-backed mappings that Kilo's availability index did not carry. Not an approval of anatomy, runtime registration, or curriculum coverage.",
+  "source": {
+    "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseId": "z-anatomy-cc-by-sa-4.0"
+  },
+  "targets": [
+    {
+      "id": "anatomy:muscle:occipitofrontalis:left",
+      "laterality": "left",
+      "classification": "whole-muscle-from-true-named-parts",
+      "anatomyBasis": "TA2 2055 occipitofrontalis is composed of the frontal belly (TA2 2056) and occipital belly (TA2 2057); galea aponeurotica/epicranial aponeurosis (TA2 2059) is a separate aponeurosis under epicranius (TA2 2054), not a muscle belly of occipitofrontalis. Batch 3 therefore merges only Frontalis and Occipitalis. Temporoparietalis (TA2 2058) is a sibling under epicranius and is excluded. References: FIPAT TA2 Viewer entries 2054-2059; IFAA TA98 A04.1.03.003/.004/.005.",
+      "sourceNodes": [
+        {
+          "name": "Frontalis_musclel",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_musclel",
+          "role": "frontal belly",
+          "triangles": 5874
+        },
+        {
+          "name": "Occipitalis_musclel",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_musclel",
+          "role": "occipital belly",
+          "triangles": 2602
+        }
+      ],
+      "excludedSourceNodes": [
+        {
+          "name": "Epicranial_aponeurosisl",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Epicranial_aponeurosisl",
+          "reason": "TA2 2059 galea aponeurotica is an epicranius aponeurosis, not a belly of TA2 2055 occipitofrontalis."
+        },
+        {
+          "name": "Temporoparietalis_musclel",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Temporoparietalis_musclel",
+          "reason": "TA2 2058 temporoparietalis is a sibling of occipitofrontalis under epicranius."
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:right",
+      "laterality": "right",
+      "classification": "whole-muscle-from-true-named-parts",
+      "anatomyBasis": "TA2 2055 occipitofrontalis is composed of the frontal belly (TA2 2056) and occipital belly (TA2 2057); galea aponeurotica/epicranial aponeurosis (TA2 2059) is a separate aponeurosis under epicranius (TA2 2054), not a muscle belly of occipitofrontalis. Batch 3 therefore merges only Frontalis and Occipitalis. Temporoparietalis (TA2 2058) is a sibling under epicranius and is excluded. References: FIPAT TA2 Viewer entries 2054-2059; IFAA TA98 A04.1.03.003/.004/.005.",
+      "sourceNodes": [
+        {
+          "name": "Frontalis_muscler",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_muscler",
+          "role": "frontal belly",
+          "triangles": 5874
+        },
+        {
+          "name": "Occipitalis_muscler",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_muscler",
+          "role": "occipital belly",
+          "triangles": 2602
+        }
+      ],
+      "excludedSourceNodes": [
+        {
+          "name": "Epicranial_aponeurosisr",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Epicranial_aponeurosisr",
+          "reason": "TA2 2059 galea aponeurotica is an epicranius aponeurosis, not a belly of TA2 2055 occipitofrontalis."
+        },
+        {
+          "name": "Temporoparietalis_muscler",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Temporoparietalis_muscler",
+          "reason": "TA2 2058 temporoparietalis is a sibling of occipitofrontalis under epicranius."
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:left",
+      "laterality": "left",
+      "classification": "terminology-alias",
+      "anatomyBasis": "TA2 2082 preferred term is levator nasolabialis; accepted synonyms include levator labii superioris alaeque nasi. IFAA TA98 A04.1.03.032 English equivalent is levator labii superioris alaeque nasi and the entity is bilateral (FMA:46802). This is a verified terminology alias, not a literal label match. References: FIPAT TA2 Viewer 2082; IFAA TA98 A04.1.03.032.",
+      "sourceNodes": [
+        {
+          "name": "Levator_nasolabialisl",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisl",
+          "role": "whole muscle (source synonym)",
+          "triangles": 172
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:right",
+      "laterality": "right",
+      "classification": "terminology-alias",
+      "anatomyBasis": "TA2 2082 preferred term is levator nasolabialis; accepted synonyms include levator labii superioris alaeque nasi. IFAA TA98 A04.1.03.032 English equivalent is levator labii superioris alaeque nasi and the entity is bilateral (FMA:46802). This is a verified terminology alias, not a literal label match. References: FIPAT TA2 Viewer 2082; IFAA TA98 A04.1.03.032.",
+      "sourceNodes": [
+        {
+          "name": "Levator_nasolabialisr",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisr",
+          "role": "whole muscle (source synonym)",
+          "triangles": 172
+        }
+      ]
+    }
+  ]
+}

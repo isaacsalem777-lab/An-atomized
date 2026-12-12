@@ -1,0 +1,184 @@
+{
+  "generated": "2026-11-27T20:16:49.240Z",
+  "skeleton": "research-inputs/worktrees/m3-head-neck-integration/public/assets/anatomy/bodyparts3d/skeleton-3.0/skeleton.glb",
+  "mapping": "research-inputs/worktrees/m3-hn-bot2-new-sources/docs/m3/inventory/biceps-femoris-heads-batch1-source-mapping.json",
+  "count": 4,
+  "results": [
+    {
+      "id": "anatomy:muscle:biceps-femoris:long:left",
+      "slug": "biceps-femoris",
+      "laterality": "left",
+      "evidenceType": "source-fbx-bounds-proxy",
+      "bounds": {
+        "min": [
+          0.12080283079056704,
+          -1.1157549816399441,
+          -0.1925017268643734
+        ],
+        "max": [
+          0.3096510486976447,
+          -0.08901634035962853,
+          -0.05776047232927945
+        ],
+        "size": [
+          0.18884821790707768,
+          1.0267386412803157,
+          0.13474125453509395
+        ],
+        "center": [
+          0.21522693974410587,
+          -0.6023856609997863,
+          -0.12513109959682642
+        ]
+      },
+      "centroid": [
+        0.21522693974410587,
+        -0.6023856609997863,
+        -0.12513109959682642
+      ],
+      "lateralityOk": true,
+      "crossesMidline": false,
+      "nearest": [],
+      "expectedBones": {
+        "present": [],
+        "missing": []
+      },
+      "holds": [
+        "No surface mesh evidence: AABB/proxy only; no true surface contact or penetration proof."
+      ],
+      "recommendation": "hold"
+    },
+    {
+      "id": "anatomy:muscle:biceps-femoris:short:left",
+      "slug": "biceps-femoris",
+      "laterality": "left",
+      "evidenceType": "source-fbx-bounds-proxy",
+      "bounds": {
+        "min": [
+          0.20919427157797718,
+          -1.0954015146885685,
+          -0.14296361359780338
+        ],
+        "max": [
+          0.29812634756011136,
+          -0.3680830563862865,
+          -0.04188414058421258
+        ],
+        "size": [
+          0.08893207598213418,
+          0.727318458302282,
+          0.1010794730135908
+        ],
+        "center": [
+          0.2536603095690443,
+          -0.7317422855374275,
+          -0.09242387709100798
+        ]
+      },
+      "centroid": [
+        0.2536603095690443,
+        -0.7317422855374275,
+        -0.09242387709100798
+      ],
+      "lateralityOk": true,
+      "crossesMidline": false,
+      "nearest": [],
+      "expectedBones": {
+        "present": [],
+        "missing": []
+      },
+      "holds": [
+        "No surface mesh evidence: AABB/proxy only; no true surface contact or penetration proof."
+      ],
+      "recommendation": "hold"
+    },
+    {
+      "id": "anatomy:muscle:biceps-femoris:long:right",
+      "slug": "biceps-femoris",
+      "laterality": "right",
+      "evidenceType": "source-fbx-bounds-proxy",
+      "bounds": {
+        "min": [
+          -0.3096513939587383,
+          -1.1157549816399441,
+          -0.1925017268643734
+        ],
+        "max": [
+          -0.12080317605166063,
+          -0.08901634035962853,
+          -0.05776047232927945
+        ],
+        "size": [
+          0.18884821790707768,
+          1.0267386412803157,
+          0.13474125453509395
+        ],
+        "center": [
+          -0.21522728500519947,
+          -0.6023856609997863,
+          -0.12513109959682642
+        ]
+      },
+      "centroid": [
+        -0.21522728500519947,
+        -0.6023856609997863,
+        -0.12513109959682642
+      ],
+      "lateralityOk": true,
+      "crossesMidline": false,
+      "nearest": [],
+      "expectedBones": {
+        "present": [],
+        "missing": []
+      },
+      "holds": [
+        "No surface mesh evidence: AABB/proxy only; no true surface contact or penetration proof."
+      ],
+      "recommendation": "hold"
+    },
+    {
+      "id": "anatomy:muscle:biceps-femoris:short:right",
+      "slug": "biceps-femoris",
+      "laterality": "right",
+      "evidenceType": "source-fbx-bounds-proxy",
+      "bounds": {
+        "min": [
+          -0.29812669282120496,
+          -1.0954015146885685,
+          -0.14296361359780338
+        ],
+        "max": [
+          -0.20919461683907076,
+          -0.3680830563862865,
+          -0.04188414058421258
+        ],
+        "size": [
+          0.0889320759821342,
+          0.727318458302282,
+          0.1010794730135908
+        ],
+        "center": [
+          -0.2536606548301379,
+          -0.7317422855374275,
+          -0.09242387709100798
+        ]
+      },
+      "centroid": [
+        -0.2536606548301379,
+        -0.7317422855374275,
+        -0.09242387709100798
+      ],
+      "lateralityOk": true,
+      "crossesMidline": false,
+      "nearest": [],
+      "expectedBones": {
+        "present": [],
+        "missing": []
+      },
+      "holds": [
+        "No surface mesh evidence: AABB/proxy only; no true surface contact or penetration proof."
+      ],
+      "recommendation": "hold"
+    }
+  ]
+}

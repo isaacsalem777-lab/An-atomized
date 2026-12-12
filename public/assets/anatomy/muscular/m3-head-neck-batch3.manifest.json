@@ -1,0 +1,260 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "assetId": "m3-head-neck-batch3",
+  "version": "1.0.0",
+  "generatedBy": "scripts/build-head-neck-batch3.mjs",
+  "purpose": "Bot2 absorbed Bot1 facial/scalp geometry candidates for Bot10 review; not an approved runtime manifest.",
+  "readiness": "geometry-candidate-batch-3",
+  "retrieved": "2026-11-26",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "licenseId": "z-anatomy-cc-by-sa-4.0",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the exact Frontalis and Occipitalis bellies and the levator nasolabialis source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, mirrored substitute, arbitrary partition, proprietary asset, or runtime implementation is included.",
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/license.txt"
+  },
+  "evidence": {
+    "sourceMappingSha256": "8b17a16b640614e615bf4dff032a128561b7778c73b5bbf5a15c6abc6379d695",
+    "availabilitySha256": "c3d0efa12f3e08de1b0e86a26fec030bce3ec7177839290252eb9a20a1cdea79",
+    "inventorySha256": "43afce5d5ffee7f220e3ffecf139c5713412741410577157055a9738f029bc1d",
+    "coverageSha256": "76b6dbad63cd207ed00bf0654db0cd05904d42c8818cc83d1729057a06e10f90"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "url": "/assets/anatomy/muscular/m3-head-neck-batch3.glb",
+    "bytes": 1248588,
+    "sha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3"
+  },
+  "validation": {
+    "expectedMeshes": 4,
+    "expectedTriangles": 17296,
+    "acceptedM2SourceOverlap": [],
+    "nonFinitePositions": 0,
+    "syntheticGeometry": false,
+    "arbitraryPartition": false,
+    "truePartMerge": "frontalis + occipitalis = whole occipitofrontalis muscle bellies",
+    "excludedParts": "epicranial aponeurosis (TA2 2059, epicranius aponeurosis) and temporoparietalis (TA2 2058, epicranius sibling) excluded from the occipitofrontalis target",
+    "terminologyAlias": "levator nasolabialis -> levator labii superioris alaeque nasi",
+    "duplicateDeliveredIds": []
+  },
+  "meshes": [
+    {
+      "structureId": "anatomy:muscle:occipitofrontalis:left",
+      "assetId": "m3-head-neck:occipitofrontalis--left",
+      "nodeName": "occipitofrontalis--left",
+      "sourceNodeNames": [
+        "Frontalis_musclel",
+        "Occipitalis_musclel"
+      ],
+      "sourceNodePaths": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_musclel",
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_musclel"
+      ],
+      "sourceNodeRoles": [
+        "frontal belly",
+        "occipital belly"
+      ],
+      "sourcePartTriangles": [
+        5874,
+        2602
+      ],
+      "classification": "whole-muscle-from-true-named-parts",
+      "anatomyBasis": "TA2 2055 occipitofrontalis is composed of the frontal belly (TA2 2056) and occipital belly (TA2 2057); galea aponeurotica/epicranial aponeurosis (TA2 2059) is a separate aponeurosis under epicranius (TA2 2054), not a muscle belly of occipitofrontalis. Batch 3 therefore merges only Frontalis and Occipitalis. Temporoparietalis (TA2 2058) is a sibling under epicranius and is excluded. References: FIPAT TA2 Viewer entries 2054-2059; IFAA TA98 A04.1.03.003/.004/.005.",
+      "laterality": "left",
+      "triangles": 8476,
+      "vertices": 25428,
+      "geometrySha256": "db51b77387dcf5531f85ceb5f07920d5c52fd8221e126c0f2cbc011e6dd199f9",
+      "boundsMin": [
+        0.00010105995897902176,
+        1.7572993040084839,
+        -0.2602902948856354
+      ],
+      "boundsMax": [
+        0.1482788473367691,
+        1.972559928894043,
+        0.20846205949783325
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "db51b77387dcf5531f85ceb5f07920d5c52fd8221e126c0f2cbc011e6dd199f9",
+      "runtimeTriangles": 8476,
+      "runtimeBoundsMin": [
+        0.00010105995897902176,
+        1.7572993040084839,
+        -0.2602902948856354
+      ],
+      "runtimeBoundsMax": [
+        0.1482788473367691,
+        1.972559928894043,
+        0.20846205949783325
+      ],
+      "runtimeSignedCenterX": 0.07418995364787406
+    },
+    {
+      "structureId": "anatomy:muscle:occipitofrontalis:right",
+      "assetId": "m3-head-neck:occipitofrontalis--right",
+      "nodeName": "occipitofrontalis--right",
+      "sourceNodeNames": [
+        "Frontalis_muscler",
+        "Occipitalis_muscler"
+      ],
+      "sourceNodePaths": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_muscler",
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_muscler"
+      ],
+      "sourceNodeRoles": [
+        "frontal belly",
+        "occipital belly"
+      ],
+      "sourcePartTriangles": [
+        5874,
+        2602
+      ],
+      "classification": "whole-muscle-from-true-named-parts",
+      "anatomyBasis": "TA2 2055 occipitofrontalis is composed of the frontal belly (TA2 2056) and occipital belly (TA2 2057); galea aponeurotica/epicranial aponeurosis (TA2 2059) is a separate aponeurosis under epicranius (TA2 2054), not a muscle belly of occipitofrontalis. Batch 3 therefore merges only Frontalis and Occipitalis. Temporoparietalis (TA2 2058) is a sibling under epicranius and is excluded. References: FIPAT TA2 Viewer entries 2054-2059; IFAA TA98 A04.1.03.003/.004/.005.",
+      "laterality": "right",
+      "triangles": 8476,
+      "vertices": 25428,
+      "geometrySha256": "20dec2954f64cc812bd9f48d00263fb6c0079fcf9860ebbd4bf6ff626ce8f260",
+      "boundsMin": [
+        -0.14827917516231537,
+        1.7572993040084839,
+        -0.2602902948856354
+      ],
+      "boundsMax": [
+        -0.0001013793662423268,
+        1.972559928894043,
+        0.20846205949783325
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "20dec2954f64cc812bd9f48d00263fb6c0079fcf9860ebbd4bf6ff626ce8f260",
+      "runtimeTriangles": 8476,
+      "runtimeBoundsMin": [
+        -0.14827917516231537,
+        1.7572993040084839,
+        -0.2602902948856354
+      ],
+      "runtimeBoundsMax": [
+        -0.0001013793662423268,
+        1.972559928894043,
+        0.20846205949783325
+      ],
+      "runtimeSignedCenterX": 0.07419027726427885
+    },
+    {
+      "structureId": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:left",
+      "assetId": "m3-head-neck:levator-labii-superioris-alaeque-nasi--left",
+      "nodeName": "levator-labii-superioris-alaeque-nasi--left",
+      "sourceNodeNames": [
+        "Levator_nasolabialisl"
+      ],
+      "sourceNodePaths": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisl"
+      ],
+      "sourceNodeRoles": [
+        "whole muscle (source synonym)"
+      ],
+      "sourcePartTriangles": [
+        172
+      ],
+      "classification": "terminology-alias",
+      "anatomyBasis": "TA2 2082 preferred term is levator nasolabialis; accepted synonyms include levator labii superioris alaeque nasi. IFAA TA98 A04.1.03.032 English equivalent is levator labii superioris alaeque nasi and the entity is bilateral (FMA:46802). This is a verified terminology alias, not a literal label match. References: FIPAT TA2 Viewer 2082; IFAA TA98 A04.1.03.032.",
+      "laterality": "left",
+      "triangles": 172,
+      "vertices": 516,
+      "geometrySha256": "b2dec7394467d39cc5b1c27213fe7171c7a147f41b0eeb4d19b17a68572e0285",
+      "boundsMin": [
+        0.025672998279333115,
+        1.6906983852386475,
+        0.17862817645072937
+      ],
+      "boundsMax": [
+        0.038830820471048355,
+        1.7609467506408691,
+        0.19607305526733398
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "b2dec7394467d39cc5b1c27213fe7171c7a147f41b0eeb4d19b17a68572e0285",
+      "runtimeTriangles": 172,
+      "runtimeBoundsMin": [
+        0.025672998279333115,
+        1.6906983852386475,
+        0.17862817645072937
+      ],
+      "runtimeBoundsMax": [
+        0.038830820471048355,
+        1.7609467506408691,
+        0.19607305526733398
+      ],
+      "runtimeSignedCenterX": 0.032251909375190735
+    },
+    {
+      "structureId": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:right",
+      "assetId": "m3-head-neck:levator-labii-superioris-alaeque-nasi--right",
+      "nodeName": "levator-labii-superioris-alaeque-nasi--right",
+      "sourceNodeNames": [
+        "Levator_nasolabialisr"
+      ],
+      "sourceNodePaths": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisr"
+      ],
+      "sourceNodeRoles": [
+        "whole muscle (source synonym)"
+      ],
+      "sourcePartTriangles": [
+        172
+      ],
+      "classification": "terminology-alias",
+      "anatomyBasis": "TA2 2082 preferred term is levator nasolabialis; accepted synonyms include levator labii superioris alaeque nasi. IFAA TA98 A04.1.03.032 English equivalent is levator labii superioris alaeque nasi and the entity is bilateral (FMA:46802). This is a verified terminology alias, not a literal label match. References: FIPAT TA2 Viewer 2082; IFAA TA98 A04.1.03.032.",
+      "laterality": "right",
+      "triangles": 172,
+      "vertices": 516,
+      "geometrySha256": "6fb5ab4cc86abeb2440af43a91d1a15cbb72c533c4f1b9a6b7cae0b82ff81432",
+      "boundsMin": [
+        -0.03883126378059387,
+        1.6906983852386475,
+        0.17862817645072937
+      ],
+      "boundsMax": [
+        -0.02567344158887863,
+        1.7609467506408691,
+        0.19607305526733398
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "6fb5ab4cc86abeb2440af43a91d1a15cbb72c533c4f1b9a6b7cae0b82ff81432",
+      "runtimeTriangles": 172,
+      "runtimeBoundsMin": [
+        -0.03883126378059387,
+        1.6906983852386475,
+        0.17862817645072937
+      ],
+      "runtimeBoundsMax": [
+        -0.02567344158887863,
+        1.7609467506408691,
+        0.19607305526733398
+      ],
+      "runtimeSignedCenterX": 0.03225235268473625
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "run": 1,
+  "measuredAt": "2026-11-25T20:16:21.751Z",
+  "repository": {
+    "headSha": "d3a38005551237a913acb52160f0a87d053c6f08",
+    "expectedSha": "d3a38005551237a913acb52160f0a87d053c6f08",
+    "shaMatches": true,
+    "trackedGitStatus": "",
+    "checkout": "research-inputs/worktrees/foundation-bot9-integration-d3a3800"
+  },
+  "harness": {
+    "file": "scripts/measure-performance.mjs",
+    "sha256": "f6f6635822633f9da6da1059a30573e3972474fd7ff53773d0d674edd2dbc0c9",
+    "label": "candidate-d3a3800",
+    "configuredPort": 4188,
+    "port": 4188,
+    "actualPort": 4188,
+    "runsRequired": 5,
+    "method": {
+      "titleJs": "CDP Network.loadingFinished encodedDataLength summed for JavaScript responses from cold title load",
+      "threeEntry": "Runtime token scan of the built entry chunk referenced by dist/index.html",
+      "ready": "MutationObserver precedence: [data-muscular-ready=\"true\"] -> [data-model-ready=\"true\"] -> .challenge-main-canvas[data-structure-count]; chapter 2 waits for the muscular marker, then falls back to null after timeout",
+      "muscularAssets": "Playwright response events whose URL path ends /assets/anatomy/muscular/muscular.glb",
+      "frames": "requestAnimationFrame deltas, 120 frames after ready",
+      "heap": "CDP Performance.getMetrics JSHeapUsedSize before and after three remount cycles",
+      "longTasks": "PerformanceObserver longtask entries installed identically for every tree; diagnostic only"
+    }
+  },
+  "bundle": {
+    "entryChunk": "index-2Klai02-.js",
+    "entryBytes": 300398,
+    "threeInEntry": false,
+    "tokensFound": [],
+    "tokensChecked": [
+      "WebGLRenderer",
+      "GLTFLoader",
+      "BufferGeometry",
+      "createCanvasElement",
+      "THREE.REVISION"
+    ],
+    "method": "Runtime token scan of the built entry chunk referenced by dist/index.html"
+  },
+  "title": {
+    "cold": {
+      "transferredJsBytes": 300608,
+      "resourceCount": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4188/assets/index-2Klai02-.js",
+          "encodedDataLength": 300608
+        }
+      ],
+      "method": "CDP Network.loadingFinished encodedDataLength summed for JavaScript responses from cold title load"
+    },
+    "warm": {
+      "transferredJsBytes": 0,
+      "resourceCount": 1,
+      "resources": [
+        {
+          "url": "http://127.0.0.1:4188/assets/index-2Klai02-.js",
+          "encodedDataLength": 0
+        }
+      ],
+      "method": "CDP Network.loadingFinished encodedDataLength summed for JavaScript responses from cold title load"
+    }
+  },
+  "navigation": {
+    "path": {
+      "titleStart": "Start",
+      "chapter": "Open Muscular System",
+      "chapterNumber": 2,
+      "lessonListHeading": "lesson-grid-heading",
+      "lesson": "Open Muscular Intro lesson"
+    },
+    "warmPath": {
+      "titleStart": "Start",
+      "chapter": "Open Muscular System",
+      "chapterNumber": 2,
+      "lessonListHeading": "lesson-grid-heading",
+      "lesson": "Open Muscular Intro lesson"
+    }
+  },
+  "firstViewerEntry": {
+    "phaseId": "first-viewer",
+    "waitStatus": "measured",
+    "ready": {
+      "kind": "muscular",
+      "status": "measured",
+      "time": {
+        "value": 465.90000000596046,
+        "status": "measured"
+      },
+      "marker": "[data-muscular-ready=\"true\"]"
+    },
+    "muscularReadyMs": {
+      "value": 465.90000000596046,
+      "status": "measured"
+    },
+    "modelReadyMs": {
+      "value": 381.90000000596046,
+      "status": "measured"
+    },
+    "skeletalChallengeReadyMs": {
+      "value": null,
+      "status": "unavailable"
+    },
+    "muscularAssetResponses": {
+      "value": 1,
+      "status": "measured",
+      "rawCount": 1,
+      "urls": [
+        "http://127.0.0.1:4188/assets/anatomy/muscular/muscular.glb"
+      ],
+      "statuses": [
+        200
+      ]
+    },
+    "longTasks": {
+      "status": "measured",
+      "method": "PerformanceObserver longtask entries installed identically for every tree; diagnostic only",
+      "count": 0,
+      "totalMs": 0,
+      "tasks": []
+    },
+    "consoleErrors": []
+  },
+  "frameSample": {
+    "sampleCount": 120,
+    "p50Ms": 16.699999999999818,
+    "p95Ms": 16.700000000000728,
+    "framesOver32Ms": 0,
+    "method": "requestAnimationFrame deltas, 120 frames after ready"
+  },
+  "heap": {
+    "method": "CDP Performance.getMetrics JSHeapUsedSize before and after three remount cycles",
+    "beforeBytes": 16046132,
+    "afterBytes": 95085908,
+    "growthBytes": 79039776,
+    "samples": [
+      {
+        "cycle": 1,
+        "beforeBytes": 16046132,
+        "afterBytes": 22727240,
+        "growthBytes": 6681108
+      },
+      {
+        "cycle": 2,
+        "beforeBytes": 22711540,
+        "afterBytes": 27624624,
+        "growthBytes": 4913084
+      },
+      {
+        "cycle": 3,
+        "beforeBytes": 27681668,
+        "afterBytes": 94893808,
+        "growthBytes": 67212140
+      }
+    ],
+    "status": "measured"
+  },
+  "remountCycles": [
+    {
+      "phaseId": "remount-1",
+      "waitStatus": "measured",
+      "ready": {
+        "kind": "muscular",
+        "status": "measured",
+        "time": {
+          "value": 172.5,
+          "status": "measured"
+        },
+        "marker": "[data-muscular-ready=\"true\"]"
+      },
+      "muscularReadyMs": {
+        "value": 172.5,
+        "status": "measured"
+      },
+      "modelReadyMs": {
+        "value": null,
+        "status": "unavailable"
+      },
+      "skeletalChallengeReadyMs": {
+        "value": null,
+        "status": "unavailable"
+      },
+      "muscularAssetResponses": {
+        "value": 0,
+        "status": "measured",
+        "rawCount": 0,
+        "urls": [],
+        "statuses": []
+      },
+      "longTasks": {
+        "status": "measured",
+        "method": "PerformanceObserver longtask entries installed identically for every tree; diagnostic only",
+        "count": 0,
+        "totalMs": 0,
+        "tasks": []
+      },
+      "consoleErrors": []
+    },
+    {
+      "phaseId": "remount-2",
+      "waitStatus": "measured",
+      "ready": {
+        "kind": "muscular",
+        "status": "measured",
+        "time": {
+          "value": 203.09999999403954,
+          "status": "measured"
+        },
+        "marker": "[data-muscular-ready=\"true\"]"
+      },
+      "muscularReadyMs": {
+        "value": 203.09999999403954,
+        "status": "measured"
+      },
+      "modelReadyMs": {
+        "value": null,
+        "status": "unavailable"
+      },
+      "skeletalChallengeReadyMs": {
+        "value": null,
+        "status": "unavailable"
+      },
+      "muscularAssetResponses": {
+        "value": 0,
+        "status": "measured",
+        "rawCount": 0,
+        "urls": [],
+        "statuses": []
+      },
+      "longTasks": {
+        "status": "measured",
+        "method": "PerformanceObserver longtask entries installed identically for every tree; diagnostic only",
+        "count": 0,
+        "totalMs": 0,
+        "tasks": []
+      },
+      "consoleErrors": []
+    },
+    {
+      "phaseId": "remount-3",
+      "waitStatus": "measured",
+      "ready": {
+        "kind": "muscular",
+        "status": "measured",
+        "time": {
+          "value": 191.19999998807907,
+          "status": "measured"
+        },
+        "marker": "[data-muscular-ready=\"true\"]"
+      },
+      "muscularReadyMs": {
+        "value": 191.19999998807907,
+        "status": "measured"
+      },
+      "modelReadyMs": {
+        "value": null,
+        "status": "unavailable"
+      },
+      "skeletalChallengeReadyMs": {
+        "value": null,
+        "status": "unavailable"
+      },
+      "muscularAssetResponses": {
+        "value": 0,
+        "status": "measured",
+        "rawCount": 0,
+        "urls": [],
+        "statuses": []
+      },
+      "longTasks": {
+        "status": "measured",
+        "method": "PerformanceObserver longtask entries installed identically for every tree; diagnostic only",
+        "count": 1,
+        "totalMs": 53,
+        "tasks": [
+          {
+            "startTime": 27332.90000000596,
+            "duration": 53
+          }
+        ]
+      },
+      "consoleErrors": []
+    }
+  ],
+  "warmReload": {
+    "navigation": {
+      "titleStart": "Start",
+      "chapter": "Open Muscular System",
+      "chapterNumber": 2,
+      "lessonListHeading": "lesson-grid-heading",
+      "lesson": "Open Muscular Intro lesson"
+    },
+    "phaseId": "warm-reload-viewer",
+    "waitStatus": "measured",
+    "ready": {
+      "kind": "muscular",
+      "status": "measured",
+      "time": {
+        "value": 291.2999999821186,
+        "status": "measured"
+      },
+      "marker": "[data-muscular-ready=\"true\"]"
+    },
+    "muscularReadyMs": {
+      "value": 291.2999999821186,
+      "status": "measured"
+    },
+    "modelReadyMs": {
+      "value": 212.09999999403954,
+      "status": "measured"
+    },
+    "skeletalChallengeReadyMs": {
+      "value": null,
+      "status": "unavailable"
+    },
+    "muscularAssetResponses": {
+      "value": 1,
+      "status": "measured",
+      "rawCount": 1,
+      "urls": [
+        "http://127.0.0.1:4188/assets/anatomy/muscular/muscular.glb"
+      ],
+      "statuses": [
+        200
+      ]
+    },
+    "longTasks": {
+      "status": "measured",
+      "method": "PerformanceObserver longtask entries installed identically for every tree; diagnostic only",
+      "count": 0,
+      "totalMs": 0,
+      "tasks": []
+    },
+    "consoleErrors": []
+  },
+  "muscularAssetSummary": {
+    "firstViewerEntryResponses": {
+      "value": 1,
+      "status": "measured"
+    },
+    "remountCycleResponses": [
+      {
+        "value": 0,
+        "status": "measured"
+      },
+      {
+        "value": 0,
+        "status": "measured"
+      },
+      {
+        "value": 0,
+        "status": "measured"
+      }
+    ],
+    "duplicateResponsesAfterWarmCacheInSpaRemounts": {
+      "value": 0,
+      "status": "measured"
+    },
+    "duplicateResponsesAfterWarmReload": {
+      "value": 1,
+      "status": "measured"
+    },
+    "method": "Playwright response events whose URL path ends /assets/anatomy/muscular/muscular.glb"
+  },
+  "consoleErrors": [],
+  "notes": [
+    "Frame timing, long-task counts, and JS heap deltas are environment-sensitive; sample counts are recorded and no cross-tree claim is made from these counters alone.",
+    "Null values mean the required marker or asset was absent and are never converted to zero."
+  ]
+}

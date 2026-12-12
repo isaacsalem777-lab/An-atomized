@@ -1,0 +1,361 @@
+{
+  "status": "provisional-source-reconciliation",
+  "foundation": "c6ac3ee8b9570d6302bc9fa6c7e2cbf88a1adff7",
+  "sources": {
+    "ta2": {
+      "release": "2.07",
+      "url": "https://ta2viewer.openanatomy.org/"
+    },
+    "fma": {
+      "url": "https://www.ebi.ac.uk/ols4/ontologies/fma"
+    },
+    "crosswalk": {
+      "commit": "ccb37ba",
+      "file": "docs/integration/M3-BOT1-TA2-FMA-RECONCILIATION.md",
+      "sections": [
+        "2",
+        "3"
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "anatomy:muscle:biceps-brachii:long:left",
+      "parentId": "anatomy:muscle:biceps-brachii:left",
+      "name": "Long head of biceps brachii",
+      "kind": "head",
+      "side": "left",
+      "ta2Id": 2465,
+      "fmaTermId": "FMA:37683",
+      "fmaInstanceId": "FMA:37687",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:biceps-brachii:long:right",
+      "parentId": "anatomy:muscle:biceps-brachii:right",
+      "name": "Long head of biceps brachii",
+      "kind": "head",
+      "side": "right",
+      "ta2Id": 2465,
+      "fmaTermId": "FMA:37683",
+      "fmaInstanceId": "FMA:37686",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:biceps-brachii:short:left",
+      "parentId": "anatomy:muscle:biceps-brachii:left",
+      "name": "Short head of biceps brachii",
+      "kind": "head",
+      "side": "left",
+      "ta2Id": 2466,
+      "fmaTermId": "FMA:37682",
+      "fmaInstanceId": "FMA:37685",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:biceps-brachii:short:right",
+      "parentId": "anatomy:muscle:biceps-brachii:right",
+      "name": "Short head of biceps brachii",
+      "kind": "head",
+      "side": "right",
+      "ta2Id": 2466,
+      "fmaTermId": "FMA:37682",
+      "fmaInstanceId": "FMA:37684",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:triceps-brachii:long:left",
+      "parentId": "anatomy:muscle:triceps-brachii:left",
+      "name": "Long head of triceps brachii",
+      "kind": "head",
+      "side": "left",
+      "ta2Id": 2472,
+      "fmaTermId": "FMA:37692",
+      "fmaInstanceId": "FMA:37700",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:triceps-brachii:long:right",
+      "parentId": "anatomy:muscle:triceps-brachii:right",
+      "name": "Long head of triceps brachii",
+      "kind": "head",
+      "side": "right",
+      "ta2Id": 2472,
+      "fmaTermId": "FMA:37692",
+      "fmaInstanceId": "FMA:37699",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:triceps-brachii:lateral:left",
+      "parentId": "anatomy:muscle:triceps-brachii:left",
+      "name": "Lateral head of triceps brachii",
+      "kind": "head",
+      "side": "left",
+      "ta2Id": 2473,
+      "fmaTermId": "FMA:37694",
+      "fmaInstanceId": "FMA:37698",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:triceps-brachii:lateral:right",
+      "parentId": "anatomy:muscle:triceps-brachii:right",
+      "name": "Lateral head of triceps brachii",
+      "kind": "head",
+      "side": "right",
+      "ta2Id": 2473,
+      "fmaTermId": "FMA:37694",
+      "fmaInstanceId": "FMA:37697",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:triceps-brachii:medial:left",
+      "parentId": "anatomy:muscle:triceps-brachii:left",
+      "name": "Medial head of triceps brachii",
+      "kind": "head",
+      "side": "left",
+      "ta2Id": 2474,
+      "fmaTermId": "FMA:37693",
+      "fmaInstanceId": "FMA:37696",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:triceps-brachii:medial:right",
+      "parentId": "anatomy:muscle:triceps-brachii:right",
+      "name": "Medial head of triceps brachii",
+      "kind": "head",
+      "side": "right",
+      "ta2Id": 2474,
+      "fmaTermId": "FMA:37693",
+      "fmaInstanceId": "FMA:37695",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:pectoralis-major:clavicular:left",
+      "parentId": "anatomy:muscle:pectoralis-major:left",
+      "name": "Clavicular part of pectoralis major",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2302,
+      "fmaTermId": "FMA:34687",
+      "fmaInstanceId": "FMA:34691",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:pectoralis-major:clavicular:right",
+      "parentId": "anatomy:muscle:pectoralis-major:right",
+      "name": "Clavicular part of pectoralis major",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2302,
+      "fmaTermId": "FMA:34687",
+      "fmaInstanceId": "FMA:34690",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:pectoralis-major:sternocostal:left",
+      "parentId": "anatomy:muscle:pectoralis-major:left",
+      "name": "Sternocostal part of pectoralis major",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2303,
+      "fmaTermId": "FMA:34696",
+      "fmaInstanceId": "FMA:79980",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:pectoralis-major:sternocostal:right",
+      "parentId": "anatomy:muscle:pectoralis-major:right",
+      "name": "Sternocostal part of pectoralis major",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2303,
+      "fmaTermId": "FMA:34696",
+      "fmaInstanceId": "FMA:79979",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:pectoralis-major:abdominal:left",
+      "parentId": "anatomy:muscle:pectoralis-major:left",
+      "name": "Abdominal part of pectoralis major",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2304,
+      "fmaTermId": "FMA:34699",
+      "fmaInstanceId": "FMA:45875",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified",
+      "variation": "variable; release denominator treatment pending"
+    },
+    {
+      "id": "anatomy:muscle:pectoralis-major:abdominal:right",
+      "parentId": "anatomy:muscle:pectoralis-major:right",
+      "name": "Abdominal part of pectoralis major",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2304,
+      "fmaTermId": "FMA:34699",
+      "fmaInstanceId": "FMA:45874",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified",
+      "variation": "variable; release denominator treatment pending"
+    },
+    {
+      "id": "anatomy:muscle:deltoid:clavicular:left",
+      "parentId": "anatomy:muscle:deltoid:left",
+      "name": "Clavicular part of deltoid",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2453,
+      "fmaTermId": "FMA:34677",
+      "fmaInstanceId": null,
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:deltoid:clavicular:right",
+      "parentId": "anatomy:muscle:deltoid:right",
+      "name": "Clavicular part of deltoid",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2453,
+      "fmaTermId": "FMA:34677",
+      "fmaInstanceId": null,
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:deltoid:acromial:left",
+      "parentId": "anatomy:muscle:deltoid:left",
+      "name": "Acromial part of deltoid",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2454,
+      "fmaTermId": "FMA:34678",
+      "fmaInstanceId": null,
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:deltoid:acromial:right",
+      "parentId": "anatomy:muscle:deltoid:right",
+      "name": "Acromial part of deltoid",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2454,
+      "fmaTermId": "FMA:34678",
+      "fmaInstanceId": null,
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:deltoid:scapular-spinal:left",
+      "parentId": "anatomy:muscle:deltoid:left",
+      "name": "Scapular spinal part of deltoid",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2455,
+      "fmaTermId": "FMA:34679",
+      "fmaInstanceId": null,
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:deltoid:scapular-spinal:right",
+      "parentId": "anatomy:muscle:deltoid:right",
+      "name": "Scapular spinal part of deltoid",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2455,
+      "fmaTermId": "FMA:34679",
+      "fmaInstanceId": null,
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:trapezius:descending:left",
+      "parentId": "anatomy:muscle:trapezius:left",
+      "name": "Descending part of trapezius",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2227,
+      "fmaTermId": "FMA:32557",
+      "fmaInstanceId": "FMA:33587",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:trapezius:descending:right",
+      "parentId": "anatomy:muscle:trapezius:right",
+      "name": "Descending part of trapezius",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2227,
+      "fmaTermId": "FMA:32557",
+      "fmaInstanceId": "FMA:33586",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:trapezius:transverse:left",
+      "parentId": "anatomy:muscle:trapezius:left",
+      "name": "Transverse part of trapezius",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2228,
+      "fmaTermId": "FMA:32556",
+      "fmaInstanceId": "FMA:33585",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:trapezius:transverse:right",
+      "parentId": "anatomy:muscle:trapezius:right",
+      "name": "Transverse part of trapezius",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2228,
+      "fmaTermId": "FMA:32556",
+      "fmaInstanceId": "FMA:33584",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:trapezius:ascending:left",
+      "parentId": "anatomy:muscle:trapezius:left",
+      "name": "Ascending part of trapezius",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2229,
+      "fmaTermId": "FMA:32555",
+      "fmaInstanceId": "FMA:33583",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    },
+    {
+      "id": "anatomy:muscle:trapezius:ascending:right",
+      "parentId": "anatomy:muscle:trapezius:right",
+      "name": "Ascending part of trapezius",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2229,
+      "fmaTermId": "FMA:32555",
+      "fmaInstanceId": "FMA:33581",
+      "geometryStatus": "unverified",
+      "factStatus": "unverified"
+    }
+  ]
+}

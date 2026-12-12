@@ -1,0 +1,152 @@
+{
+  "muscular-arm": {
+    "ids": [
+      "anatomy:muscle:serratus-anterior:right",
+      "anatomy:muscle:biceps-brachii:right",
+      "anatomy:muscle:triceps-brachii:right"
+    ],
+    "revision": "f1ac86b3"
+  },
+  "elbow-flexion-and-extension-heads": {
+    "ids": [
+      "anatomy:muscle:biceps-brachii:long:right",
+      "anatomy:muscle:biceps-brachii:short:right",
+      "anatomy:muscle:triceps-brachii:long:right",
+      "anatomy:muscle:triceps-brachii:lateral:right",
+      "anatomy:muscle:triceps-brachii:medial:right"
+    ],
+    "revision": "11a36aec"
+  },
+  "shoulder-adduction-pectoral-parts": {
+    "ids": [
+      "anatomy:muscle:pectoralis-major:clavicular:right",
+      "anatomy:muscle:pectoralis-major:sternocostal:right"
+    ],
+    "revision": "aebbbf91"
+  },
+  "shoulder-movement-deltoid-parts": {
+    "ids": [
+      "anatomy:muscle:deltoid:acromial:right",
+      "anatomy:muscle:deltoid:clavicular:right",
+      "anatomy:muscle:deltoid:scapular-spinal:right"
+    ],
+    "revision": "c7132f19"
+  },
+  "scapular-movement-trapezius-parts": {
+    "ids": [
+      "anatomy:muscle:trapezius:ascending:right",
+      "anatomy:muscle:trapezius:descending:right",
+      "anatomy:muscle:trapezius:transverse:right"
+    ],
+    "revision": "405128f4"
+  },
+  "ankle-plantarflexion-gastrocnemius": {
+    "ids": [
+      "anatomy:muscle:gastrocnemius:right",
+      "anatomy:muscle:gastrocnemius:medial:right",
+      "anatomy:muscle:gastrocnemius:lateral:right"
+    ],
+    "revision": "e06dfe59"
+  },
+  "ankle-plantarflexion-and-dorsiflexion": {
+    "ids": [
+      "anatomy:muscle:soleus:right",
+      "anatomy:muscle:tibialis-anterior:right"
+    ],
+    "revision": "229c4159"
+  },
+  "muscular-upper-torso": {
+    "ids": [
+      "anatomy:muscle:pectoralis-major:right",
+      "anatomy:muscle:latissimus-dorsi:right",
+      "anatomy:muscle:deltoid:right",
+      "anatomy:muscle:trapezius:right"
+    ],
+    "revision": "374ccb91"
+  },
+  "muscular-rotator-cuff": {
+    "ids": [
+      "anatomy:muscle:supraspinatus:right",
+      "anatomy:muscle:infraspinatus:right",
+      "anatomy:muscle:teres-minor:right",
+      "anatomy:muscle:subscapularis:right"
+    ],
+    "revision": "3a0c2da0"
+  },
+  "muscular-abdominal-wall": {
+    "ids": [
+      "anatomy:muscle:rectus-abdominis:right",
+      "anatomy:muscle:external-oblique:right"
+    ],
+    "revision": "2b700748"
+  },
+  "mastication-jaw-elevation": {
+    "ids": [
+      "anatomy:muscle:temporalis:right",
+      "anatomy:muscle:medial-pterygoid:right"
+    ],
+    "revision": "b848b23a"
+  },
+  "mastication-jaw-movement-and-subdivisions": {
+    "ids": [
+      "anatomy:muscle:masseter:right",
+      "anatomy:muscle:masseter:superficial:right",
+      "anatomy:muscle:masseter:deep:right",
+      "anatomy:muscle:lateral-pterygoid:right",
+      "anatomy:muscle:lateral-pterygoid:superior:right",
+      "anatomy:muscle:lateral-pterygoid:inferior:right"
+    ],
+    "revision": "abb2bde9"
+  },
+  "facial-expression-smile-and-cheek": {
+    "ids": [
+      "anatomy:muscle:zygomaticus-major:right",
+      "anatomy:muscle:zygomaticus-minor:right",
+      "anatomy:muscle:buccinator:right"
+    ],
+    "revision": "99772"
+  },
+  "facial-expression-eyelid-closure": {
+    "ids": [
+      "anatomy:muscle:orbicularis-oculi:right",
+      "anatomy:muscle:orbicularis-oculi:orbital:right",
+      "anatomy:muscle:orbicularis-oculi:palpebral:right"
+    ],
+    "revision": "d5231220"
+  },
+  "facial-expression-lip-closure": {
+    "ids": [
+      "anatomy:muscle:orbicularis-oris:unpaired"
+    ],
+    "revision": "e66eb149"
+  },
+  "extraocular-eye-movement": {
+    "ids": [
+      "anatomy:muscle:superior-rectus:right",
+      "anatomy:muscle:inferior-rectus:right",
+      "anatomy:muscle:medial-rectus:right",
+      "anatomy:muscle:lateral-rectus:right",
+      "anatomy:muscle:superior-oblique:right",
+      "anatomy:muscle:inferior-oblique:right"
+    ],
+    "revision": "b875a318"
+  },
+  "upper-eyelid-elevation": {
+    "ids": [
+      "anatomy:muscle:levator-palpebrae-superioris:right"
+    ],
+    "revision": "d03f10ac"
+  },
+  "respiration-diaphragm": {
+    "ids": [
+      "anatomy:muscle:diaphragm:unpaired"
+    ],
+    "revision": "74a0326d"
+  },
+  "respiration-deep-chest-wall": {
+    "ids": [
+      "anatomy:muscle:transversus-thoracis:right"
+    ],
+    "revision": "392edbc5"
+  }
+}

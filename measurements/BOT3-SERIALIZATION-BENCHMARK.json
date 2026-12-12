@@ -1,0 +1,10 @@
+{
+  "targets": 600,
+  "creditedResults": 200,
+  "iterations": 10000,
+  "bytesPerWrite": 49200,
+  "naiveMs": 275.33,
+  "cachedMs": 2.71,
+  "speedup": 101.49,
+  "exactRestore": true
+}

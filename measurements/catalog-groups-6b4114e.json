@@ -1,0 +1,450 @@
+{
+  "records": 255,
+  "groups": [
+    {
+      "key": "/assets/anatomy/muscular/breathing-muscles.glb#a571a84267354daba4a339246aa88484217a1fde326778d9fd0526b3631063ad",
+      "url": "/assets/anatomy/muscular/breathing-muscles.glb",
+      "count": 1,
+      "regions": [
+        "Thorax"
+      ],
+      "hashes": [
+        "a571a84267354daba4a339246aa88484217a1fde326778d9fd0526b3631063ad"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/deep-chest-wall.glb#e560ceebdf4e4c7716e8a569ef7cd24df600282fd56fa32ac0b63ea3a7a53bce",
+      "url": "/assets/anatomy/muscular/deep-chest-wall.glb",
+      "count": 2,
+      "regions": [
+        "Thorax"
+      ],
+      "hashes": [
+        "e560ceebdf4e4c7716e8a569ef7cd24df600282fd56fa32ac0b63ea3a7a53bce"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/deep-neck-flexors.glb#6b118cb4e20f81d7708a191e6998073cfa9ae19e1b677338a08a95c4e3828ff3",
+      "url": "/assets/anatomy/muscular/deep-neck-flexors.glb",
+      "count": 4,
+      "regions": [
+        "Neck"
+      ],
+      "hashes": [
+        "6b118cb4e20f81d7708a191e6998073cfa9ae19e1b677338a08a95c4e3828ff3"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/eye-movement.glb#2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "count": 12,
+      "regions": [
+        "Head"
+      ],
+      "hashes": [
+        "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/eyelid-muscles.glb#e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786",
+      "url": "/assets/anatomy/muscular/eyelid-muscles.glb",
+      "count": 8,
+      "regions": [
+        "Head"
+      ],
+      "hashes": [
+        "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/face-and-posterior-neck.glb#a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "count": 12,
+      "regions": [
+        "Head",
+        "Neck"
+      ],
+      "hashes": [
+        "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/facial-expression.glb#c7e1db17cd4ffb997c0edc3f800277e9427125a5169dfdb2edb6006f0fbbd6f3",
+      "url": "/assets/anatomy/muscular/facial-expression.glb",
+      "count": 6,
+      "regions": [
+        "Head"
+      ],
+      "hashes": [
+        "c7e1db17cd4ffb997c0edc3f800277e9427125a5169dfdb2edb6006f0fbbd6f3"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/gastrocnemius.glb#8185c4bf29d64fbc786d3dabed7ba133d7b8f267acdf62c4481c3857048154d7",
+      "url": "/assets/anatomy/muscular/gastrocnemius.glb",
+      "count": 8,
+      "regions": [
+        "Leg"
+      ],
+      "hashes": [
+        "8185c4bf29d64fbc786d3dabed7ba133d7b8f267acdf62c4481c3857048154d7"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/gluteal-muscles.glb#76a2f9211f5e0316f6f1c52ee538a5ccb601dceaccd3ffe5b310efcc101bfe6c",
+      "url": "/assets/anatomy/muscular/gluteal-muscles.glb",
+      "count": 6,
+      "regions": [
+        "Hip"
+      ],
+      "hashes": [
+        "76a2f9211f5e0316f6f1c52ee538a5ccb601dceaccd3ffe5b310efcc101bfe6c"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/hyoid-muscles.glb#661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "count": 12,
+      "regions": [
+        "Neck"
+      ],
+      "hashes": [
+        "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/jaw-muscles.glb#e67fd5524204ad3c8059a8cb43d66a5156b768f9bcd92ba173c91eef26e31fb4",
+      "url": "/assets/anatomy/muscular/jaw-muscles.glb",
+      "count": 20,
+      "regions": [
+        "Head"
+      ],
+      "hashes": [
+        "e67fd5524204ad3c8059a8cb43d66a5156b768f9bcd92ba173c91eef26e31fb4"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/lateral-neck-muscles.glb#2adbc1849f8b09c669c165de91bfefc9be53746552ee01d63f867dc648f92234",
+      "url": "/assets/anatomy/muscular/lateral-neck-muscles.glb",
+      "count": 8,
+      "regions": [
+        "Neck"
+      ],
+      "hashes": [
+        "2adbc1849f8b09c669c165de91bfefc9be53746552ee01d63f867dc648f92234"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/lip-closure.glb#257cb078719ecd27b114381c050a62343af43ef95cebb44dcf764f7e3f1a3987",
+      "url": "/assets/anatomy/muscular/lip-closure.glb",
+      "count": 1,
+      "regions": [
+        "Head"
+      ],
+      "hashes": [
+        "257cb078719ecd27b114381c050a62343af43ef95cebb44dcf764f7e3f1a3987"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/lower-face-expression.glb#1f0b84be4a8e655bb74f3723e42bcba5ff3058e69bb88b6f676bfc1d91440b39",
+      "url": "/assets/anatomy/muscular/lower-face-expression.glb",
+      "count": 6,
+      "regions": [
+        "Head"
+      ],
+      "hashes": [
+        "1f0b84be4a8e655bb74f3723e42bcba5ff3058e69bb88b6f676bfc1d91440b39"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/lower-leg-muscles.glb#62d2f440c593ae446b36beb2a2b11a775ae331edac555542a713d2e603ec8d28",
+      "url": "/assets/anatomy/muscular/lower-leg-muscles.glb",
+      "count": 4,
+      "regions": [
+        "Leg"
+      ],
+      "hashes": [
+        "62d2f440c593ae446b36beb2a2b11a775ae331edac555542a713d2e603ec8d28"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/m3-head-neck-batch1.glb#95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+      "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+      "count": 22,
+      "regions": [
+        "Head",
+        "Neck"
+      ],
+      "hashes": [
+        "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/m3-head-neck-batch2.glb#cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7",
+      "url": "/assets/anatomy/muscular/m3-head-neck-batch2.glb",
+      "count": 2,
+      "regions": [
+        "Neck"
+      ],
+      "hashes": [
+        "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/m3-head-neck-batch3.glb#bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+      "url": "/assets/anatomy/muscular/m3-head-neck-batch3.glb",
+      "count": 4,
+      "regions": [
+        "Head"
+      ],
+      "hashes": [
+        "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/m3-head-neck-batch4.glb#24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+      "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+      "count": 6,
+      "regions": [
+        "Head"
+      ],
+      "hashes": [
+        "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/m3-head-neck-batch5.glb#898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+      "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb",
+      "count": 18,
+      "regions": [
+        "Head",
+        "Neck"
+      ],
+      "hashes": [
+        "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/m3-head-neck-batch6.glb#77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+      "url": "/assets/anatomy/muscular/m3-head-neck-batch6.glb",
+      "count": 4,
+      "regions": [
+        "Neck"
+      ],
+      "hashes": [
+        "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/muscular.glb#41a1fc31c14101c5ffb03a7927c9fdc021686208b681bddb64c84ca72c305f10",
+      "url": "/assets/anatomy/muscular/muscular.glb",
+      "count": 26,
+      "regions": [
+        "Abdomen",
+        "Back",
+        "Shoulder",
+        "Thorax",
+        "Upper limb"
+      ],
+      "hashes": [
+        "41a1fc31c14101c5ffb03a7927c9fdc021686208b681bddb64c84ca72c305f10"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/pectoralis-parts.glb#a98c563a8c62df3dda15fdce30ac481b5409dc5748c01a62b0771515a298b463",
+      "url": "/assets/anatomy/muscular/pectoralis-parts.glb",
+      "count": 4,
+      "regions": [
+        "Thorax"
+      ],
+      "hashes": [
+        "a98c563a8c62df3dda15fdce30ac481b5409dc5748c01a62b0771515a298b463"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/shoulder-back-parts.glb#b35d105e188ef4041826a7fe3bd102f0e6cd812e53126ca0c2da0180c1a640c5",
+      "url": "/assets/anatomy/muscular/shoulder-back-parts.glb",
+      "count": 12,
+      "regions": [
+        "Back",
+        "Shoulder"
+      ],
+      "hashes": [
+        "b35d105e188ef4041826a7fe3bd102f0e6cd812e53126ca0c2da0180c1a640c5"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb#49f244d12c73a770c3e3e678ebcfb6376d9e6be2b8374f70f4d2781777801d62",
+      "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+      "count": 12,
+      "regions": [
+        "Neck"
+      ],
+      "hashes": [
+        "49f244d12c73a770c3e3e678ebcfb6376d9e6be2b8374f70f4d2781777801d62"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/superficial-face-and-neck.glb#3600f8f55e01034bcd22614b0714c457c41cb7174e354306a0680cc0761bf3fa",
+      "url": "/assets/anatomy/muscular/superficial-face-and-neck.glb",
+      "count": 6,
+      "regions": [
+        "Head",
+        "Neck"
+      ],
+      "hashes": [
+        "3600f8f55e01034bcd22614b0714c457c41cb7174e354306a0680cc0761bf3fa"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/swallowing-muscles.glb#50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df",
+      "url": "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "count": 10,
+      "regions": [
+        "Neck"
+      ],
+      "hashes": [
+        "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/tongue-and-pharynx.glb#1e885875bc50bab179b819c43b67e56a39ec5b57ded6fd7de9104c9edc7cd8fb",
+      "url": "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+      "count": 6,
+      "regions": [
+        "Head",
+        "Neck"
+      ],
+      "hashes": [
+        "1e885875bc50bab179b819c43b67e56a39ec5b57ded6fd7de9104c9edc7cd8fb"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/transverse-arytenoid.glb#e657313e26c4925da7dfaae385671a1b2abc9bbae8e12704d9959c1c619519c3",
+      "url": "/assets/anatomy/muscular/transverse-arytenoid.glb",
+      "count": 1,
+      "regions": [
+        "Neck"
+      ],
+      "hashes": [
+        "e657313e26c4925da7dfaae385671a1b2abc9bbae8e12704d9959c1c619519c3"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/upper-arm-heads.glb#8556c81f49b9d93280c73a523903ae81456b980a5cb362be515888d0c0533929",
+      "url": "/assets/anatomy/muscular/upper-arm-heads.glb",
+      "count": 10,
+      "regions": [
+        "Arm"
+      ],
+      "hashes": [
+        "8556c81f49b9d93280c73a523903ae81456b980a5cb362be515888d0c0533929"
+      ]
+    },
+    {
+      "key": "/assets/anatomy/muscular/upper-eyelid-elevation.glb#f854d9a9aa41657dd70492742c7d35330839daf10709491fbfb3d6290f084cd9",
+      "url": "/assets/anatomy/muscular/upper-eyelid-elevation.glb",
+      "count": 2,
+      "regions": [
+        "Head"
+      ],
+      "hashes": [
+        "f854d9a9aa41657dd70492742c7d35330839daf10709491fbfb3d6290f084cd9"
+      ]
+    }
+  ],
+  "byRegion": [
+    {
+      "region": "Abdomen",
+      "urls": [
+        "/assets/anatomy/muscular/muscular.glb"
+      ]
+    },
+    {
+      "region": "Arm",
+      "urls": [
+        "/assets/anatomy/muscular/upper-arm-heads.glb"
+      ]
+    },
+    {
+      "region": "Back",
+      "urls": [
+        "/assets/anatomy/muscular/muscular.glb",
+        "/assets/anatomy/muscular/shoulder-back-parts.glb"
+      ]
+    },
+    {
+      "region": "Head",
+      "urls": [
+        "/assets/anatomy/muscular/eye-movement.glb",
+        "/assets/anatomy/muscular/eyelid-muscles.glb",
+        "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+        "/assets/anatomy/muscular/facial-expression.glb",
+        "/assets/anatomy/muscular/jaw-muscles.glb",
+        "/assets/anatomy/muscular/lip-closure.glb",
+        "/assets/anatomy/muscular/lower-face-expression.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch3.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch5.glb",
+        "/assets/anatomy/muscular/superficial-face-and-neck.glb",
+        "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+        "/assets/anatomy/muscular/upper-eyelid-elevation.glb"
+      ]
+    },
+    {
+      "region": "Hip",
+      "urls": [
+        "/assets/anatomy/muscular/gluteal-muscles.glb"
+      ]
+    },
+    {
+      "region": "Leg",
+      "urls": [
+        "/assets/anatomy/muscular/gastrocnemius.glb",
+        "/assets/anatomy/muscular/lower-leg-muscles.glb"
+      ]
+    },
+    {
+      "region": "Neck",
+      "urls": [
+        "/assets/anatomy/muscular/deep-neck-flexors.glb",
+        "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+        "/assets/anatomy/muscular/hyoid-muscles.glb",
+        "/assets/anatomy/muscular/lateral-neck-muscles.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch2.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch5.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch6.glb",
+        "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+        "/assets/anatomy/muscular/superficial-face-and-neck.glb",
+        "/assets/anatomy/muscular/swallowing-muscles.glb",
+        "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+        "/assets/anatomy/muscular/transverse-arytenoid.glb"
+      ]
+    },
+    {
+      "region": "Shoulder",
+      "urls": [
+        "/assets/anatomy/muscular/muscular.glb",
+        "/assets/anatomy/muscular/shoulder-back-parts.glb"
+      ]
+    },
+    {
+      "region": "Thorax",
+      "urls": [
+        "/assets/anatomy/muscular/breathing-muscles.glb",
+        "/assets/anatomy/muscular/deep-chest-wall.glb",
+        "/assets/anatomy/muscular/muscular.glb",
+        "/assets/anatomy/muscular/pectoralis-parts.glb"
+      ]
+    },
+    {
+      "region": "Upper limb",
+      "urls": [
+        "/assets/anatomy/muscular/muscular.glb"
+      ]
+    }
+  ]
+}
+

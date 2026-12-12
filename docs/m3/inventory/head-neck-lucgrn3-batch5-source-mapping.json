@@ -1,0 +1,163 @@
+{
+  "generatedBy": "manual review of docs/m3/head-neck-lucgrn3-candidate-geometry.json, lucgrn3/anatomy-models index.json, credits.json, LICENSE, LICENSE-slicer.txt and the current coverage matrix",
+  "purpose": "Bot2 licensed external geometry crosswalk for additional required head/neck muscles that are absent from the pinned Z-Anatomy FBX. Not an approval of lesson registration or curriculum coverage.",
+  "source": {
+    "dataset": "lucgrn3/anatomy-models muscles.glb",
+    "url": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/muscles.glb",
+    "sha256": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981",
+    "bytes": 3951324,
+    "indexUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/index.json",
+    "indexSha256": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19",
+    "creditsUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/credits.json",
+    "creditsSha256": "eae07727e53559ff4584bb10aa1955af78ebf11b8530edaaca21c28178a3116a",
+    "licenseUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/LICENSE",
+    "licenseSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69",
+    "slicerLicenseUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/LICENSE-slicer.txt",
+    "slicerLicenseSha256": "03fc5cd907e5c2004ce199d66318d32a08fa2de2b5b28bee184edda6307d0b86",
+    "licenseIds": [
+      "lucgrn3-cc-by-sa-4.0",
+      "bodyparts3d-cc-by-sa-2.1-jp",
+      "openanatomy-3d-slicer-license"
+    ],
+    "frame": {
+      "up": "+Y",
+      "anterior": "+Z",
+      "units": "m"
+    }
+  },
+  "selectionRules": [
+    "Only exact whole-muscle nodes whose TA2 identifier matches the current coverage matrix or its documented FMA-to-TA2 crosswalk are accepted.",
+    "Node laterality is verified after alignment by signed centroid X against the established runtime convention (left positive, right negative).",
+    "Per-node upstream source, licence and modification note are retained verbatim; the bundle-level CC BY-SA 4.0 notice does not erase earlier licences.",
+    "No group node, label-only structure, arbitrary partition or mirrored substitute is included.",
+    "The Open Anatomy Slicer Part B text is retained because ta2-2102 and ta2-2103 are credited to the Open Anatomy inner-ear atlas."
+  ],
+  "targets": [
+    {
+      "id": "anatomy:muscle:styloglossus:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies styloglossus with FMA46692; the licensed dataset exposes exact TA2 2121 whole-muscle node ta2-2121.l, credited as a modelled styloglossus strap.",
+      "sourceNode": { "indexName": "ta2-2121.l", "loaderName": "ta2-2121l", "triangles": 5490, "creditSource": "ours", "creditLicence": "CC BY-SA 4.0", "creditModified": "modelled strap, styloid tip -> lateral tongue" }
+    },
+    {
+      "id": "anatomy:muscle:styloglossus:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies styloglossus with FMA46692; the licensed dataset exposes exact TA2 2121 whole-muscle node ta2-2121.r, credited as a modelled styloglossus strap.",
+      "sourceNode": { "indexName": "ta2-2121.r", "loaderName": "ta2-2121r", "triangles": 5490, "creditSource": "ours", "creditLicence": "CC BY-SA 4.0", "creditModified": "modelled strap, styloid tip -> lateral tongue" }
+    },
+    {
+      "id": "anatomy:muscle:palatoglossus:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies palatoglossus with FMA46697; the licensed dataset exposes exact TA2 2131 whole-muscle node ta2-2131.l, credited as a palatoglossal-arch model.",
+      "sourceNode": { "indexName": "ta2-2131.l", "loaderName": "ta2-2131l", "triangles": 300, "creditSource": "ours", "creditLicence": "CC BY-SA 4.0", "creditModified": "modelled: in the palatoglossal arch: soft palate -> side of the tongue; sculpt pass (voxel remesh 0.5 mm, smoothed)" }
+    },
+    {
+      "id": "anatomy:muscle:palatoglossus:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies palatoglossus with FMA46697; the licensed dataset exposes exact TA2 2131 whole-muscle node ta2-2131.r, credited as a palatoglossal-arch model.",
+      "sourceNode": { "indexName": "ta2-2131.r", "loaderName": "ta2-2131r", "triangles": 300, "creditSource": "ours", "creditLicence": "CC BY-SA 4.0", "creditModified": "modelled: in the palatoglossal arch: soft palate -> side of the tongue; sculpt pass (voxel remesh 0.5 mm, smoothed)" }
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-capitis:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies semispinalis capitis with FMA22830; the licensed dataset exposes exact TA2 2283 whole-muscle node ta2-2283.l from BodyParts3D v3.",
+      "sourceNode": { "indexName": "ta2-2283.l", "loaderName": "ta2-2283l", "triangles": 7476, "creditSource": "bp3d", "creditLicence": "CC BY-SA 2.1 JP", "creditModified": "BodyParts3D v3, exact frame" }
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-capitis:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies semispinalis capitis with FMA22830; the licensed dataset exposes exact TA2 2283 whole-muscle node ta2-2283.r from BodyParts3D v3.",
+      "sourceNode": { "indexName": "ta2-2283.r", "loaderName": "ta2-2283r", "triangles": 7476, "creditSource": "bp3d", "creditLicence": "CC BY-SA 2.1 JP", "creditModified": "BodyParts3D v3, exact frame" }
+    },
+    {
+      "id": "anatomy:muscle:tensor-tympani:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2102 tensor tympani; the licensed dataset exposes exact whole-muscle node ta2-2102.l from the Open Anatomy inner-ear atlas.",
+      "sourceNode": { "indexName": "ta2-2102.l", "loaderName": "ta2-2102l", "triangles": 968, "creditSource": "openanatomy", "creditLicence": "3D Slicer License (BSD-style); notice retained", "creditModified": "Open Anatomy inner-ear atlas, scaled + placed on the ossicle chain" }
+    },
+    {
+      "id": "anatomy:muscle:tensor-tympani:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2102 tensor tympani; the licensed dataset exposes exact whole-muscle node ta2-2102.r from the Open Anatomy inner-ear atlas.",
+      "sourceNode": { "indexName": "ta2-2102.r", "loaderName": "ta2-2102r", "triangles": 968, "creditSource": "openanatomy", "creditLicence": "3D Slicer License (BSD-style); notice retained", "creditModified": "Open Anatomy inner-ear atlas, scaled + placed on the ossicle chain" }
+    },
+    {
+      "id": "anatomy:muscle:stapedius:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2103 stapedius; the licensed dataset exposes exact whole-muscle node ta2-2103.l from the Open Anatomy inner-ear atlas.",
+      "sourceNode": { "indexName": "ta2-2103.l", "loaderName": "ta2-2103l", "triangles": 464, "creditSource": "openanatomy", "creditLicence": "3D Slicer License (BSD-style); notice retained", "creditModified": "Open Anatomy inner-ear atlas, scaled + placed on the ossicle chain" }
+    },
+    {
+      "id": "anatomy:muscle:stapedius:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2103 stapedius; the licensed dataset exposes exact whole-muscle node ta2-2103.r from the Open Anatomy inner-ear atlas.",
+      "sourceNode": { "indexName": "ta2-2103.r", "loaderName": "ta2-2103r", "triangles": 464, "creditSource": "openanatomy", "creditLicence": "3D Slicer License (BSD-style); notice retained", "creditModified": "Open Anatomy inner-ear atlas, scaled + placed on the ossicle chain" }
+    },
+    {
+      "id": "anatomy:muscle:levator-veli-palatini:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2128 levator veli palatini; the licensed dataset exposes exact whole-muscle node ta2-2128.l from BodyParts3D v4.",
+      "sourceNode": { "indexName": "ta2-2128.l", "loaderName": "ta2-2128l", "triangles": 3140, "creditSource": "bp3d", "creditLicence": "CC BY-SA 2.1 JP", "creditModified": "BodyParts3D v4, rigid local fit (palate/pharynx group)" }
+    },
+    {
+      "id": "anatomy:muscle:levator-veli-palatini:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2128 levator veli palatini; the licensed dataset exposes exact whole-muscle node ta2-2128.r from BodyParts3D v4.",
+      "sourceNode": { "indexName": "ta2-2128.r", "loaderName": "ta2-2128r", "triangles": 3140, "creditSource": "bp3d", "creditLicence": "CC BY-SA 2.1 JP", "creditModified": "BodyParts3D v4, rigid local fit (palate/pharynx group)" }
+    },
+    {
+      "id": "anatomy:muscle:tensor-veli-palatini:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2129 tensor veli palatini; the licensed dataset exposes exact whole-muscle node ta2-2129.l from BodyParts3D v4.",
+      "sourceNode": { "indexName": "ta2-2129.l", "loaderName": "ta2-2129l", "triangles": 3604, "creditSource": "bp3d", "creditLicence": "CC BY-SA 2.1 JP", "creditModified": "BodyParts3D v4, rigid local fit (palate/pharynx group)" }
+    },
+    {
+      "id": "anatomy:muscle:tensor-veli-palatini:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2129 tensor veli palatini; the licensed dataset exposes exact whole-muscle node ta2-2129.r from BodyParts3D v4.",
+      "sourceNode": { "indexName": "ta2-2129.r", "loaderName": "ta2-2129r", "triangles": 3604, "creditSource": "bp3d", "creditLicence": "CC BY-SA 2.1 JP", "creditModified": "BodyParts3D v4, rigid local fit (palate/pharynx group)" }
+    },
+    {
+      "id": "anatomy:muscle:uvular-muscle:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2130 musculus uvulae; the licensed dataset exposes exact whole-muscle node ta2-2130.l from BodyParts3D v4.",
+      "sourceNode": { "indexName": "ta2-2130.l", "loaderName": "ta2-2130l", "triangles": 440, "creditSource": "bp3d", "creditLicence": "CC BY-SA 2.1 JP", "creditModified": "BodyParts3D v4, rigid local fit (palate/pharynx group)" }
+    },
+    {
+      "id": "anatomy:muscle:uvular-muscle:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2130 musculus uvulae; the licensed dataset exposes exact whole-muscle node ta2-2130.r from BodyParts3D v4.",
+      "sourceNode": { "indexName": "ta2-2130.r", "loaderName": "ta2-2130r", "triangles": 440, "creditSource": "bp3d", "creditLicence": "CC BY-SA 2.1 JP", "creditModified": "BodyParts3D v4, rigid local fit (palate/pharynx group)" }
+    },
+    {
+      "id": "anatomy:muscle:salpingopharyngeus:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2191 salpingopharyngeus; the licensed dataset exposes exact whole-muscle node ta2-2191.l from BodyParts3D v4.",
+      "sourceNode": { "indexName": "ta2-2191.l", "loaderName": "ta2-2191l", "triangles": 1412, "creditSource": "bp3d", "creditLicence": "CC BY-SA 2.1 JP", "creditModified": "BodyParts3D v4, rigid local fit (palate/pharynx group)" }
+    },
+    {
+      "id": "anatomy:muscle:salpingopharyngeus:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2191 salpingopharyngeus; the licensed dataset exposes exact whole-muscle node ta2-2191.r from BodyParts3D v4.",
+      "sourceNode": { "indexName": "ta2-2191.r", "loaderName": "ta2-2191r", "triangles": 1412, "creditSource": "bp3d", "creditLicence": "CC BY-SA 2.1 JP", "creditModified": "BodyParts3D v4, rigid local fit (palate/pharynx group)" }
+    }
+  ]
+}

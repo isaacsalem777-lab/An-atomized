@@ -1,0 +1,123 @@
+{
+  "generatedBy": "scripts/validate-head-neck-batch2.mjs",
+  "generatedAt": "2026-11-27T04:19:59.710Z",
+  "assetId": "m3-head-neck-batch2",
+  "glbSha256": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7",
+  "pass": true,
+  "checks": [
+    {
+      "name": "glb bytes",
+      "pass": true,
+      "detail": "468400 vs 468400"
+    },
+    {
+      "name": "glb sha256",
+      "pass": true,
+      "detail": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7"
+    },
+    {
+      "name": "source fbx bytes",
+      "pass": true,
+      "detail": "37343180 vs 37343180"
+    },
+    {
+      "name": "source fbx sha256",
+      "pass": true,
+      "detail": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279"
+    },
+    {
+      "name": "license file",
+      "pass": true,
+      "detail": "public\\assets\\anatomy\\muscular\\UPSTREAM-LICENSE.txt"
+    },
+    {
+      "name": "availability sha256 in manifest",
+      "pass": true,
+      "detail": "5e916ee293b052457554ff2dd11f8a1afbc3b273f15aebc5524247dca4672bd8"
+    },
+    {
+      "name": "inventory sha256 in manifest",
+      "pass": true,
+      "detail": "6fbd079b0e36c0dc051d33e8d11c4dc5561b941380005e16bd1bbd48fdbf1f7c"
+    },
+    {
+      "name": "coverage sha256 in manifest",
+      "pass": true,
+      "detail": "2d042cb8004e065134dfc576c4b19e8657d9ac2b8dadce912c3eb35733aa4eb8"
+    },
+    {
+      "name": "no accepted M2 source overlap",
+      "pass": true,
+      "detail": "0 overlaps"
+    },
+    {
+      "name": "no duplicate delivered structure IDs",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "exported mesh count",
+      "pass": true,
+      "detail": "2 vs 2"
+    },
+    {
+      "name": "triangle total",
+      "pass": true,
+      "detail": "6480 vs 6480"
+    },
+    {
+      "name": "triangle counts per mesh",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "finite positions",
+      "pass": true,
+      "detail": "0 meshes"
+    },
+    {
+      "name": "runtime geometry hashes",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "skeleton bounds containment",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "laterality by aligned centroid",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "required-target source provenance",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "manifest overlap field",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "manifest synthetic declaration",
+      "pass": true,
+      "detail": "false/false"
+    },
+    {
+      "name": "declared true-part merge",
+      "pass": true,
+      "detail": "oblique part + straight part = whole cricothyroid, per TA/FMA"
+    }
+  ],
+  "totals": {
+    "meshes": 2,
+    "triangles": 6480,
+    "failedChecks": 0
+  },
+  "nonClaims": [
+    "This validates geometry extraction, provenance, and deduplication only.",
+    "It does not approve anatomy, lesson registration, runtime integration, or curriculum coverage."
+  ]
+}

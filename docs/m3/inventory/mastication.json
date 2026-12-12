@@ -1,0 +1,559 @@
+{
+  "status": "provisional-source-reconciliation",
+  "scope": "Core muscles of mastication and their TA2-recognized standard subdivisions",
+  "foundation": "c6ac3ee8b9570d6302bc9fa6c7e2cbf88a1adff7",
+  "sources": {
+    "ta2": {
+      "release": "2.07",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+      "pages": [
+        76,
+        77
+      ],
+      "masticatoryGroupTerm": 2104
+    },
+    "fma": {
+      "exactPreferredLabelSearchUrl": "https://www.ebi.ac.uk/ols4/api/search?ontology=fma&exact=true",
+      "iriPrefix": "http://purl.org/sig/ont/fma/fma",
+      "note": "Exact preferred-label crosswalk as served by EMBL-EBI OLS4. Null means no exact match verified; this does not establish ontology absence."
+    },
+    "meshInventory": {
+      "commit": "10db7d3",
+      "file": "scripts/zanatomy-fbx-inventory.json",
+      "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+      "fbxSha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+      "fbxBytes": 37343180,
+      "license": "CC BY-SA 4.0; upstream BodyParts3D attribution applies",
+      "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed"
+    }
+  },
+  "records": [
+    {
+      "id": "anatomy:muscle:masseter:left",
+      "parentId": null,
+      "name": "Masseter",
+      "kind": "whole",
+      "side": "left",
+      "ta2Id": 2105,
+      "fmaTermId": "FMA:48996",
+      "fmaInstanceId": "FMA:48998",
+      "aliases": [
+        "Masseter muscle"
+      ],
+      "geometryStatus": "source-aggregate-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Superficial_part_of_masseterl",
+          "triangles": 1404,
+          "sourceXBounds": [
+            3.6126,
+            6.2701
+          ]
+        },
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Deep_part_of_masseterl",
+          "triangles": 994,
+          "sourceXBounds": [
+            3.4775,
+            6.181
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:masseter:right",
+      "parentId": null,
+      "name": "Masseter",
+      "kind": "whole",
+      "side": "right",
+      "ta2Id": 2105,
+      "fmaTermId": "FMA:48996",
+      "fmaInstanceId": "FMA:48997",
+      "aliases": [
+        "Masseter muscle"
+      ],
+      "geometryStatus": "source-aggregate-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Superficial_part_of_masseterr",
+          "triangles": 1404,
+          "sourceXBounds": [
+            -6.2701,
+            -3.6126
+          ]
+        },
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Deep_part_of_masseterr",
+          "triangles": 994,
+          "sourceXBounds": [
+            -6.181,
+            -3.4775
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:masseter:superficial:left",
+      "parentId": "anatomy:muscle:masseter:left",
+      "name": "Superficial part of masseter",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2106,
+      "fmaTermId": "FMA:49000",
+      "fmaInstanceId": "FMA:49002",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Superficial_part_of_masseterl",
+          "triangles": 1404,
+          "sourceXBounds": [
+            3.6126,
+            6.2701
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:masseter:superficial:right",
+      "parentId": "anatomy:muscle:masseter:right",
+      "name": "Superficial part of masseter",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2106,
+      "fmaTermId": "FMA:49000",
+      "fmaInstanceId": "FMA:49001",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Superficial_part_of_masseterr",
+          "triangles": 1404,
+          "sourceXBounds": [
+            -6.2701,
+            -3.6126
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:masseter:deep:left",
+      "parentId": "anatomy:muscle:masseter:left",
+      "name": "Deep part of masseter",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2107,
+      "fmaTermId": "FMA:49003",
+      "fmaInstanceId": "FMA:49005",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Deep_part_of_masseterl",
+          "triangles": 994,
+          "sourceXBounds": [
+            3.4775,
+            6.181
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:masseter:deep:right",
+      "parentId": "anatomy:muscle:masseter:right",
+      "name": "Deep part of masseter",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2107,
+      "fmaTermId": "FMA:49003",
+      "fmaInstanceId": "FMA:49004",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Deep_part_of_masseterr",
+          "triangles": 994,
+          "sourceXBounds": [
+            -6.181,
+            -3.4775
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:temporalis:left",
+      "parentId": null,
+      "name": "Temporalis",
+      "kind": "whole",
+      "side": "left",
+      "ta2Id": 2108,
+      "fmaTermId": "FMA:49006",
+      "fmaInstanceId": "FMA:49008",
+      "aliases": [
+        "Temporalis muscle",
+        "Temporal muscle"
+      ],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Temporalis_musclel",
+          "triangles": 10260,
+          "sourceXBounds": [
+            3.7761,
+            7.6833
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:temporalis:right",
+      "parentId": null,
+      "name": "Temporalis",
+      "kind": "whole",
+      "side": "right",
+      "ta2Id": 2108,
+      "fmaTermId": "FMA:49006",
+      "fmaInstanceId": "FMA:49007",
+      "aliases": [
+        "Temporalis muscle",
+        "Temporal muscle"
+      ],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Temporalis_muscler",
+          "triangles": 10260,
+          "sourceXBounds": [
+            -7.6833,
+            -3.776
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:lateral-pterygoid:left",
+      "parentId": null,
+      "name": "Lateral pterygoid",
+      "kind": "whole",
+      "side": "left",
+      "ta2Id": 2109,
+      "fmaTermId": "FMA:49015",
+      "fmaInstanceId": "FMA:49017",
+      "aliases": [
+        "Lateral pterygoid muscle"
+      ],
+      "geometryStatus": "source-aggregate-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Superior_head_of_lateral_pterygoid_musclel",
+          "triangles": 226,
+          "sourceXBounds": [
+            2.1715,
+            4.2951
+          ]
+        },
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Inferior_head_of_lateral_pterygoid_musclel",
+          "triangles": 326,
+          "sourceXBounds": [
+            2.5448,
+            4.3101
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:lateral-pterygoid:right",
+      "parentId": null,
+      "name": "Lateral pterygoid",
+      "kind": "whole",
+      "side": "right",
+      "ta2Id": 2109,
+      "fmaTermId": "FMA:49015",
+      "fmaInstanceId": "FMA:49016",
+      "aliases": [
+        "Lateral pterygoid muscle"
+      ],
+      "geometryStatus": "source-aggregate-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Superior_head_of_lateral_pterygoid_muscler",
+          "triangles": 226,
+          "sourceXBounds": [
+            -4.2951,
+            -2.1715
+          ]
+        },
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Inferior_head_of_lateral_pterygoid_muscler",
+          "triangles": 326,
+          "sourceXBounds": [
+            -4.3101,
+            -2.5448
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:lateral-pterygoid:superior:left",
+      "parentId": "anatomy:muscle:lateral-pterygoid:left",
+      "name": "Superior head of lateral pterygoid",
+      "kind": "head",
+      "side": "left",
+      "ta2Id": 2110,
+      "fmaTermId": "FMA:49020",
+      "fmaInstanceId": "FMA:49025",
+      "aliases": [
+        "Upper head of lateral pterygoid"
+      ],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Superior_head_of_lateral_pterygoid_musclel",
+          "triangles": 226,
+          "sourceXBounds": [
+            2.1715,
+            4.2951
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:lateral-pterygoid:superior:right",
+      "parentId": "anatomy:muscle:lateral-pterygoid:right",
+      "name": "Superior head of lateral pterygoid",
+      "kind": "head",
+      "side": "right",
+      "ta2Id": 2110,
+      "fmaTermId": "FMA:49020",
+      "fmaInstanceId": "FMA:49024",
+      "aliases": [
+        "Upper head of lateral pterygoid"
+      ],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Superior_head_of_lateral_pterygoid_muscler",
+          "triangles": 226,
+          "sourceXBounds": [
+            -4.2951,
+            -2.1715
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:lateral-pterygoid:inferior:left",
+      "parentId": "anatomy:muscle:lateral-pterygoid:left",
+      "name": "Inferior head of lateral pterygoid",
+      "kind": "head",
+      "side": "left",
+      "ta2Id": 2111,
+      "fmaTermId": "FMA:49021",
+      "fmaInstanceId": "FMA:49023",
+      "aliases": [
+        "Lower head of lateral pterygoid"
+      ],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Inferior_head_of_lateral_pterygoid_musclel",
+          "triangles": 326,
+          "sourceXBounds": [
+            2.5448,
+            4.3101
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:lateral-pterygoid:inferior:right",
+      "parentId": "anatomy:muscle:lateral-pterygoid:right",
+      "name": "Inferior head of lateral pterygoid",
+      "kind": "head",
+      "side": "right",
+      "ta2Id": 2111,
+      "fmaTermId": "FMA:49021",
+      "fmaInstanceId": "FMA:49022",
+      "aliases": [
+        "Lower head of lateral pterygoid"
+      ],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Inferior_head_of_lateral_pterygoid_muscler",
+          "triangles": 326,
+          "sourceXBounds": [
+            -4.3101,
+            -2.5448
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:left",
+      "parentId": null,
+      "name": "Medial pterygoid",
+      "kind": "whole",
+      "side": "left",
+      "ta2Id": 2113,
+      "fmaTermId": "FMA:49011",
+      "fmaInstanceId": "FMA:49013",
+      "aliases": [
+        "Medial pterygoid muscle"
+      ],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_musclel",
+          "triangles": 496,
+          "sourceXBounds": [
+            1.4518,
+            3.7
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:right",
+      "parentId": null,
+      "name": "Medial pterygoid",
+      "kind": "whole",
+      "side": "right",
+      "ta2Id": 2113,
+      "fmaTermId": "FMA:49011",
+      "fmaInstanceId": "FMA:49012",
+      "aliases": [
+        "Medial pterygoid muscle"
+      ],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_muscler",
+          "triangles": 496,
+          "sourceXBounds": [
+            -3.7,
+            -1.4517
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:deep:left",
+      "parentId": "anatomy:muscle:medial-pterygoid:left",
+      "name": "Deep head of medial pterygoid",
+      "kind": "head",
+      "side": "left",
+      "ta2Id": 2114,
+      "fmaTermId": null,
+      "fmaInstanceId": null,
+      "aliases": [],
+      "geometryStatus": "missing-independent-source-node",
+      "sourceNodes": [],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:deep:right",
+      "parentId": "anatomy:muscle:medial-pterygoid:right",
+      "name": "Deep head of medial pterygoid",
+      "kind": "head",
+      "side": "right",
+      "ta2Id": 2114,
+      "fmaTermId": null,
+      "fmaInstanceId": null,
+      "aliases": [],
+      "geometryStatus": "missing-independent-source-node",
+      "sourceNodes": [],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:superficial:left",
+      "parentId": "anatomy:muscle:medial-pterygoid:left",
+      "name": "Superficial head of medial pterygoid",
+      "kind": "head",
+      "side": "left",
+      "ta2Id": 2115,
+      "fmaTermId": null,
+      "fmaInstanceId": null,
+      "aliases": [],
+      "geometryStatus": "missing-independent-source-node",
+      "sourceNodes": [],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:superficial:right",
+      "parentId": "anatomy:muscle:medial-pterygoid:right",
+      "name": "Superficial head of medial pterygoid",
+      "kind": "head",
+      "side": "right",
+      "ta2Id": 2115,
+      "fmaTermId": null,
+      "fmaInstanceId": null,
+      "aliases": [],
+      "geometryStatus": "missing-independent-source-node",
+      "sourceNodes": [],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    }
+  ],
+  "unresolved": [
+    {
+      "term": "Pterygoideus proprius",
+      "ta2Id": 2112,
+      "kind": "documented-anatomical-variant",
+      "standardScope": "pending-scope-review",
+      "geometryStatus": "no-distinct-name-in-source-inventory",
+      "references": [
+        "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+        "https://digital.library.adelaide.edu.au/items/17e48f1e-98e3-4756-a1b0-cde330e1c19e",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11676357/"
+      ]
+    },
+    {
+      "term": "Coronoid part of masseter",
+      "ta2Id": null,
+      "kind": "documented-subdivision-under-review",
+      "standardScope": "pending-review-against-TA2-deep-part",
+      "geometryStatus": "no-distinct-name-in-source-inventory",
+      "references": [
+        "https://edoc.unibas.ch/entities/publication/007113eb-0906-4616-8be0-92b4f1b700fe",
+        "https://pubmed.ncbi.nlm.nih.gov/41685828/"
+      ]
+    }
+  ]
+}

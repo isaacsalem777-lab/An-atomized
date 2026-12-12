@@ -1,0 +1,285 @@
+{
+  "schemaVersion": "1.0",
+  "set": "AN-ATOMIZED muscular-system curriculum graphics",
+  "assetRoot": "public/assets/curriculum",
+  "boundary": "Presentation assets only. No application UI, lesson data, navigation, anatomy records, or viewer files are owned by this manifest.",
+  "lessonSequenceNote": "Recommended graphic-placement crosswalk only. Not application lesson data, lesson IDs, or lesson order; Bot3 owns the curriculum sequence and Kilo wires assets by lessonId.",
+  "visualSystem": {
+    "palette": {
+      "cyan": "#4ED7E5",
+      "electric": "#456EFF",
+      "amber": "#F2A33C",
+      "bone": "#D8DCD5",
+      "muted": "#8CA7BE",
+      "dark": "#060A10",
+      "error": "#EF6672"
+    },
+    "fonts": [
+      "Space Grotesk, Manrope, sans-serif",
+      "DM Mono, monospace",
+      "Manrope, system-ui, sans-serif"
+    ],
+    "rules": [
+      "Square linecaps and miter joins",
+      "No gradients and no rounded corners",
+      "Cyan marks structure, blue marks specialized zones, amber marks active or target structures, bone marks tissue",
+      "All diagrams are schematic teaching figures, not realistic anatomy or clinical guidance"
+    ]
+  },
+  "responsiveUsage": {
+    "directImage": "<img src=\"/assets/curriculum/muscular/sarcomere-organization.svg\" alt=\"Sarcomere organization\" style=\"max-width:100%;height:auto\">",
+    "sprite": "<svg width=\"32\" height=\"32\" aria-hidden=\"true\"><use href=\"/assets/curriculum/curriculum-icons.svg#muscle-sarcomere\"></use></svg>",
+    "notes": [
+      "Keep the native viewBox aspect ratio.",
+      "Use full-width lesson art at desktop and mobile; switch to sprite symbols at card sizes below roughly 160px.",
+      "External sprite references require same-origin HTTP(S) serving.",
+      "Decorative sprite uses should be aria-hidden; meaningful diagrams should supply alt text from the alt field."
+    ]
+  },
+  "sources": {
+    "S1": "OpenStax Anatomy and Physiology 10.2 Skeletal Muscle — https://openstax.org/books/anatomy-and-physiology/pages/10-2-skeletal-muscle",
+    "S2": "OpenStax Anatomy and Physiology 11.1 Interactions of Skeletal Muscles — https://openstax.org/books/anatomy-and-physiology/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems",
+    "S3": "OpenStax Anatomy and Physiology 10.3 Muscle Fiber Contraction and Relaxation — https://openstax.org/books/anatomy-and-physiology/pages/10-3-muscle-fiber-contraction-and-relaxation",
+    "S4": "OpenStax Anatomy and Physiology 11.5 Muscles of the Pectoral Girdle and Upper Limbs — https://openstax.org/books/anatomy-and-physiology/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+    "S5": "Kenhub Sarcomere — https://www.kenhub.com/en/library/anatomy/sarcomere",
+    "S6": "Kenhub H zone — https://www.kenhub.com/en/library/anatomy/h-zone",
+    "S7": "Kenhub Skeletal muscle tissue: Histology — https://www.kenhub.com/en/library/anatomy/histology-of-skeletal-muscle",
+    "S8": "Kenhub Neuromuscular junction — https://www.kenhub.com/en/library/anatomy/the-neuromuscular-junction-structure-and-function",
+    "S9": "Kenhub Actin — https://www.kenhub.com/en/library/anatomy/actin",
+    "S10": "Vitriol et al., G-actin in cytoskeletal regulation — https://pmc.ncbi.nlm.nih.gov/articles/PMC5818056/",
+    "S11": "Cytochalasans and actin filament remodeling — https://pmc.ncbi.nlm.nih.gov/articles/PMC10452583/",
+    "S12": "Pertici et al., myosin II nanomachine, Nature Communications — https://pubmed.ncbi.nlm.nih.gov/30166542/",
+    "S13": "Albuquerque et al., Mammalian Nicotinic Acetylcholine Receptors — https://pmc.ncbi.nlm.nih.gov/articles/PMC2713585/",
+    "S14": "Kenhub Pectoralis major — https://www.kenhub.com/en/library/anatomy/major-pectoralis-muscle",
+    "S15": "Kenhub Deltoid — https://www.kenhub.com/en/library/anatomy/the-deltoid-muscle",
+    "S16": "Kenhub Latissimus dorsi — https://www.kenhub.com/en/library/anatomy/latissimus-dorsi-muscle",
+    "S17": "Kenhub Trapezius — https://www.kenhub.com/en/library/anatomy/trapezius-muscle",
+    "S18": "Kenhub Serratus anterior — https://www.kenhub.com/en/library/anatomy/serratus-anterior-muscle",
+    "S19": "Kenhub Supraspinatus — https://www.kenhub.com/en/library/anatomy/supraspinatus-muscle",
+    "S20": "Kenhub Biceps brachii — https://www.kenhub.com/en/library/anatomy/biceps-brachii-muscle",
+    "S21": "Kenhub Triceps brachii — https://www.kenhub.com/en/library/anatomy/triceps-brachii-muscle",
+    "S22": "Kenhub Tendon — https://www.kenhub.com/en/library/anatomy/tendon",
+    "S23": "Kenhub Rotator cuff muscles — https://www.kenhub.com/en/library/anatomy/the-rotator-cuff",
+    "S24": "Kenhub Infraspinatus — https://www.kenhub.com/en/library/anatomy/infraspinatus-muscle",
+    "S25": "Kenhub Teres minor — https://www.kenhub.com/en/library/anatomy/teres-minor-muscle",
+    "S26": "Kenhub Subscapularis — https://www.kenhub.com/en/library/anatomy/subscapularis-muscle",
+    "S27": "Excitation–contraction coupling in skeletal muscle: recent progress and unanswered questions — https://pmc.ncbi.nlm.nih.gov/articles/PMC7040155/",
+    "S28": "Voltage sensing mechanism in skeletal muscle excitation–contraction coupling — https://pmc.ncbi.nlm.nih.gov/articles/PMC6053751/",
+    "S29": "Role of SERCA Pump in Muscle Thermogenesis and Metabolism — https://pubmed.ncbi.nlm.nih.gov/28640447/",
+    "S30": "Enoka and Duchateau, Rate Coding and the Control of Muscle Force — https://pmc.ncbi.nlm.nih.gov/articles/PMC5629984/",
+    "S31": "A geometric approach to quantifying individual motor unit discharge patterns — https://pmc.ncbi.nlm.nih.gov/articles/PMC9885522/",
+    "S32": "Connectomic evidence that ordered activity drives neuromuscular network formation — https://pmc.ncbi.nlm.nih.gov/articles/PMC13433312/",
+    "S33": "Regional Heterogeneity in the EMG Activity of Extrinsic Tongue Muscles — https://pmc.ncbi.nlm.nih.gov/articles/PMC12690473/"
+  },
+  "lessonSequence": [
+    { "order": 1, "lesson": "Muscle Architecture", "primary": "muscular/muscle-hierarchy.svg" },
+    { "order": 2, "lesson": "Sarcomere Map", "primary": "muscular/sarcomere-organization.svg" },
+    { "order": 3, "lesson": "Actin, Myosin and Regulation", "primary": "muscular/actin-myosin.svg" },
+    { "order": 4, "lesson": "Crossbridge Cycle and ATP", "primary": "muscular/crossbridge-cycle.svg", "support": ["muscular/atp-in-contraction.svg"] },
+    { "order": 5, "lesson": "Sliding-Filament Contraction", "primary": "muscular/muscle-contraction.svg" },
+    { "order": 6, "lesson": "Neuromuscular Junction", "primary": "muscular/neuromuscular-junction.svg" },
+    { "order": 7, "lesson": "Excitation–Contraction Coupling", "primary": "muscular/excitation-contraction-coupling.svg" },
+    { "order": 8, "lesson": "Motor Unit and Recruitment", "primary": "muscular/motor-unit-organization.svg" },
+    { "order": 9, "lesson": "Attachments", "primary": "muscular/attachment-diagram.svg", "support": ["muscular/origins-insertions.svg"] },
+    { "order": 10, "lesson": "Joint Actions and Movement", "primary": "muscular/joint-actions.svg", "support": ["muscular/movement-diagram.svg"] },
+    { "order": 11, "lesson": "Anterior and Posterior Anatomy", "primary": "muscular/shoulder-anterior.svg", "support": ["muscular/shoulder-posterior.svg"] },
+    { "order": 12, "lesson": "Rotator Cuff and Stabilizers", "primary": "muscular/rotator-cuff-anatomy.svg", "support": ["muscular/shoulder-posterior.svg"] }
+  ],
+  "diagrams": [
+    {
+      "file": "muscular/muscle-hierarchy.svg",
+      "nativeSize": "960x620",
+      "sprite": "muscle-hierarchy",
+      "title": "Muscle organization hierarchy",
+      "alt": "Whole muscle, fascicle, muscle fiber, myofibril and sarcomere with epimysium, perimysium, endomysium, sarcolemma and tendon pull.",
+      "lessonOrder": 1,
+      "sources": ["S1", "S7", "S22"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/sarcomere-organization.svg",
+      "nativeSize": "960x520",
+      "sprite": "muscle-sarcomere",
+      "title": "Sarcomere organization",
+      "alt": "Sarcomere bounded by Z discs with M line, A band, I band, H zone, thick filaments, thin filaments and central bare zone.",
+      "lessonOrder": 2,
+      "sources": ["S1", "S5", "S6", "S7"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/actin-myosin.svg",
+      "nativeSize": "960x520",
+      "sprite": "muscle-actin-myosin",
+      "title": "Actin and myosin filaments",
+      "alt": "Thin filament with F-actin, tropomyosin and troponin beside a thick myosin II filament, with a short crossbridge cycle strip.",
+      "lessonOrder": 3,
+      "sources": ["S1", "S3", "S5", "S10", "S11", "S12"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/crossbridge-cycle.svg",
+      "nativeSize": "960x600",
+      "sprite": "muscle-crossbridge",
+      "title": "Crossbridge cycle",
+      "alt": "Six-step schematic: troponin exposure, myosin-ADP-Pi attachment, phosphate-release power stroke toward the M line, ADP release, ATP detachment, ATP hydrolysis re-cocking, and rigor without ATP.",
+      "lessonOrder": 4,
+      "sources": ["S1", "S3", "S5", "S10", "S11", "S12"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/atp-in-contraction.svg",
+      "nativeSize": "960x560",
+      "sprite": "muscle-atp",
+      "title": "ATP roles in contraction and relaxation",
+      "alt": "Three ATP roles: ATP binding detaches myosin, ATP hydrolysis re-cocks the head, and ATP powers SERCA calcium reuptake for relaxation; calcium is the trigger rather than the energy source.",
+      "lessonOrder": 4,
+      "sources": ["S1", "S3", "S5", "S12", "S29"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/neuromuscular-junction.svg",
+      "nativeSize": "960x560",
+      "sprite": "muscle-nmj",
+      "title": "Neuromuscular junction",
+      "alt": "Alpha motor axon terminal releasing acetylcholine into a synaptic cleft with acetylcholinesterase, motor end plate junctional folds, muscle-type nAChR and T-tubule/SR triad note.",
+      "lessonOrder": 6,
+      "sources": ["S3", "S8", "S13"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/excitation-contraction-coupling.svg",
+      "nativeSize": "960x620",
+      "sprite": "muscle-ec-coupling",
+      "title": "Excitation–contraction coupling",
+      "alt": "Motor end plate action potential spreads across sarcolemma and T-tubules; DHPR/Cav1.1 activates RyR1 on SR terminal cisternae, calcium binds troponin, crossbridges cycle, and AChE plus SERCA terminate the signal.",
+      "lessonOrder": 7,
+      "sources": ["S1", "S3", "S5", "S6", "S8", "S13", "S27", "S28", "S29"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/motor-unit-organization.svg",
+      "nativeSize": "960x560",
+      "sprite": "muscle-motor-unit",
+      "title": "Motor unit organization",
+      "alt": "One alpha motor neuron branches to several muscle fibers; small and large units are compared, with force grading by recruitment and rate coding.",
+      "lessonOrder": 8,
+      "sources": ["S1", "S3", "S8", "S13", "S30", "S31", "S32", "S33"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/muscle-contraction.svg",
+      "nativeSize": "960x560",
+      "sprite": "muscle-contraction",
+      "title": "Sliding-filament contraction",
+      "alt": "Relaxed and contracted sarcomeres showing Z discs approaching, I band and H zone narrowing, and the A band staying constant.",
+      "lessonOrder": 5,
+      "sources": ["S1", "S3", "S5", "S6"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/attachment-diagram.svg",
+      "nativeSize": "960x520",
+      "sprite": "muscle-attachment",
+      "title": "Biceps attachment diagram",
+      "alt": "Biceps long head at supraglenoid tubercle, short head at coracoid process, tendon, belly, radial tuberosity insertion and bicipital aponeurosis.",
+      "lessonOrder": 9,
+      "sources": ["S4", "S20", "S22"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/origins-insertions.svg",
+      "nativeSize": "960x720",
+      "sprite": "muscle-origins",
+      "title": "Upper-limb origins and insertions",
+      "alt": "Reference table of origins, insertions and actions for deltoid, pectoralis major, latissimus dorsi, trapezius, serratus anterior, biceps brachii, triceps brachii and supraspinatus.",
+      "lessonOrder": 9,
+      "sources": ["S4", "S14", "S15", "S16", "S17", "S18", "S19", "S20", "S21", "S22", "S23", "S24", "S25", "S26"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/joint-actions.svg",
+      "nativeSize": "960x620",
+      "sprite": "muscle-joint-actions",
+      "title": "Shoulder and elbow joint actions",
+      "alt": "Four movement panels for shoulder abduction, shoulder extension, elbow flexion and elbow extension with agonists, antagonists and scapular upward rotation.",
+      "lessonOrder": 10,
+      "sources": ["S2", "S4", "S15", "S16", "S17", "S18", "S19", "S20", "S21"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/shoulder-anterior.svg",
+      "nativeSize": "720x820",
+      "sprite": "muscle-shoulder",
+      "title": "Anterior shoulder and upper body",
+      "alt": "Anterior superficial plate with deltoid, pectoralis major, biceps brachii, upper trapezius, serratus slips and trunk muscles.",
+      "lessonOrder": 11,
+      "sources": ["S4", "S14", "S15", "S16", "S17", "S18"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/shoulder-posterior.svg",
+      "nativeSize": "720x820",
+      "sprite": "muscle-shoulder",
+      "title": "Posterior shoulder and upper body",
+      "alt": "Posterior plate with trapezius, latissimus dorsi, posterior deltoid and triceps, with deep rotator cuff, rhomboid and erector spinae layers indicated.",
+      "lessonOrder": 11,
+      "sources": ["S4", "S16", "S17", "S19", "S21", "S23", "S24", "S25", "S26"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/movement-diagram.svg",
+      "nativeSize": "960x520",
+      "sprite": "muscle-movement",
+      "title": "Agonist and antagonist movement",
+      "alt": "Elbow flexion with biceps agonist and triceps antagonist, plus shoulder abduction with deltoid and supraspinatus and scapular upward rotation.",
+      "lessonOrder": 10,
+      "sources": ["S2", "S4", "S15", "S19", "S20", "S21"],
+      "schematic": true
+    },
+    {
+      "file": "muscular/rotator-cuff-anatomy.svg",
+      "nativeSize": "960x620",
+      "sprite": "muscle-rotator-cuff",
+      "title": "Rotator cuff anatomy",
+      "alt": "Schematic SITS plate with supraspinatus, infraspinatus, teres minor and subscapularis origins, insertions, actions and stabilization roles; deltoid and biceps long head tendon are excluded.",
+      "lessonOrder": 12,
+      "sources": ["S4", "S14", "S15", "S16", "S17", "S18", "S19", "S20", "S21", "S23", "S24", "S25", "S26"],
+      "schematic": true
+    }
+  ],
+  "sprite": {
+    "path": "curriculum-icons.svg",
+    "muscleSymbols": [
+      "muscle-hierarchy",
+      "muscle-sarcomere",
+      "muscle-actin-myosin",
+      "muscle-crossbridge",
+      "muscle-atp",
+      "muscle-ec-coupling",
+      "muscle-motor-unit",
+      "muscle-nmj",
+      "muscle-contraction",
+      "muscle-attachment",
+      "muscle-origins",
+      "muscle-joint-actions",
+      "muscle-movement",
+      "muscle-shoulder",
+      "muscle-rotator-cuff"
+    ]
+  },
+  "previews": [
+    { "file": "preview-muscular.svg", "png": "preview-muscular.png", "size": "1800x1720", "purpose": "Desktop contact sheet" },
+    { "file": "preview-muscular-mobile.svg", "png": "preview-muscular-mobile.png", "size": "390x1520", "purpose": "Mobile-width rendering check" }
+  ],
+  "provenance": "All SVG artwork is original AN-ATOMIZED educational artwork. Anatomical sources informed labels and teaching sequence only; no third-party figure was traced or embedded. The 3D model/catalog has separate BodyParts3D and OrganUI attribution.",
+  "reviewCaveats": [
+    "Kenhub general sarcomere and actin pages contain imprecise wording; prefer S6/S7 and S10/S11 where those details matter.",
+    "The rotator cuff contains exactly four muscles; do not add deltoid, teres major or the biceps long head tendon.",
+    "Supraspinatus assists abduction and stabilizes the humeral head; sources vary on how to describe its exact role.",
+    "DHPR/Cav1.1 is the skeletal-muscle voltage sensor mechanically coupled to RyR1; do not present DHPR Ca²⁺ influx as the required trigger.",
+    "Mature muscle fibers are typically singly innervated; use 'typically' rather than 'always' for one neuromuscular junction per fiber.",
+    "Trapezius inserts on clavicle and scapula, not the humerus.",
+    "Descriptive fiber regions and muscle heads are not independently selectable anatomy records.",
+    "Progress-state naming in this asset pack is state-name-agnostic; do not encode application status values in the artwork."
+  ]
+}

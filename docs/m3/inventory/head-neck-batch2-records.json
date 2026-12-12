@@ -1,0 +1,314 @@
+{
+  "bundle": "m3-head-neck-batch2",
+  "generatedBy": "scripts/build-head-neck-batch2-records.mjs",
+  "count": 2,
+  "geometrySha256": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7",
+  "records": [
+    {
+      "id": "anatomy:muscle:cricothyroid:left",
+      "name": "Cricothyroid left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "whole-muscle-from-true-named-parts",
+      "identifiers": {
+        "ta2": "2193",
+        "fma": "46417",
+        "ta98": "A06.2.08.001",
+        "latin": "musculus cricothyroideus",
+        "aliases": [
+          "cricothyroid",
+          "musculus cricothyroideus"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Fan-shaped muscle on the anterolateral surface of the larynx."
+          ],
+          "references": [
+            {
+              "id": "human-cricothyroid-bellies",
+              "title": "The Human Cricothyroid Muscle: Three Muscle Bellies and Their Innervation Patterns",
+              "publisher": "Journal of Voice",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0892199707001087",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Anterolateral surface of the cricoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "loyola-cricothyroid",
+              "title": "Cricothyroid dissection and anatomy",
+              "publisher": "Loyola University Chicago Stritch School of Medicine",
+              "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/cry.htm",
+              "supports": [
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Lower border and inferior horn of the thyroid cartilage."
+          ],
+          "references": [
+            {
+              "id": "loyola-cricothyroid",
+              "title": "Cricothyroid dissection and anatomy",
+              "publisher": "Loyola University Chicago Stritch School of Medicine",
+              "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/cry.htm",
+              "supports": [
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Tenses and elongates the vocal folds",
+            "Raises phonation pitch by tilting the thyroid cartilage forward"
+          ],
+          "references": [
+            {
+              "id": "human-cricothyroid-bellies",
+              "title": "The Human Cricothyroid Muscle: Three Muscle Bellies and Their Innervation Patterns",
+              "publisher": "Journal of Voice",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0892199707001087",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "External branch of the superior laryngeal nerve, a branch of the vagus nerve (CN X)."
+          ],
+          "references": [
+            {
+              "id": "human-cricothyroid-bellies",
+              "title": "The Human Cricothyroid Muscle: Three Muscle Bellies and Their Innervation Patterns",
+              "publisher": "Journal of Voice",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0892199707001087",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "subdivisions": [
+        {
+          "name": "Oblique part of cricothyroid",
+          "ta2": "2194",
+          "sourceNode": "Oblique_part_of_cricothyroid_musclel"
+        },
+        {
+          "name": "Straight part of cricothyroid",
+          "ta2": "2195",
+          "sourceNode": "Straight_part_of_cricothyroid_musclel"
+        }
+      ],
+      "subdivisionNote": "The source exposes two true named parts, not separate muscles. They are merged into the whole cricothyroid identity for this required target.",
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch2.glb",
+          "node": "cricothyroid--left",
+          "sha256": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "Oblique_part_of_cricothyroid_musclel",
+            "Straight_part_of_cricothyroid_musclel"
+          ],
+          "sourceNodePaths": [
+            "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_musclel",
+            "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_musclel"
+          ],
+          "triangles": 3240
+        }
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the named oblique and straight parts of cricothyroid, merged each true part pair into its whole bilateral muscle identity, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:cricothyroid:right",
+      "name": "Cricothyroid right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "whole-muscle-from-true-named-parts",
+      "identifiers": {
+        "ta2": "2193",
+        "fma": "46417",
+        "ta98": "A06.2.08.001",
+        "latin": "musculus cricothyroideus",
+        "aliases": [
+          "cricothyroid",
+          "musculus cricothyroideus"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Fan-shaped muscle on the anterolateral surface of the larynx."
+          ],
+          "references": [
+            {
+              "id": "human-cricothyroid-bellies",
+              "title": "The Human Cricothyroid Muscle: Three Muscle Bellies and Their Innervation Patterns",
+              "publisher": "Journal of Voice",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0892199707001087",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Anterolateral surface of the cricoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "loyola-cricothyroid",
+              "title": "Cricothyroid dissection and anatomy",
+              "publisher": "Loyola University Chicago Stritch School of Medicine",
+              "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/cry.htm",
+              "supports": [
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Lower border and inferior horn of the thyroid cartilage."
+          ],
+          "references": [
+            {
+              "id": "loyola-cricothyroid",
+              "title": "Cricothyroid dissection and anatomy",
+              "publisher": "Loyola University Chicago Stritch School of Medicine",
+              "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/cry.htm",
+              "supports": [
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Tenses and elongates the vocal folds",
+            "Raises phonation pitch by tilting the thyroid cartilage forward"
+          ],
+          "references": [
+            {
+              "id": "human-cricothyroid-bellies",
+              "title": "The Human Cricothyroid Muscle: Three Muscle Bellies and Their Innervation Patterns",
+              "publisher": "Journal of Voice",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0892199707001087",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "External branch of the superior laryngeal nerve, a branch of the vagus nerve (CN X)."
+          ],
+          "references": [
+            {
+              "id": "human-cricothyroid-bellies",
+              "title": "The Human Cricothyroid Muscle: Three Muscle Bellies and Their Innervation Patterns",
+              "publisher": "Journal of Voice",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0892199707001087",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "subdivisions": [
+        {
+          "name": "Oblique part of cricothyroid",
+          "ta2": "2194",
+          "sourceNode": "Oblique_part_of_cricothyroid_muscler"
+        },
+        {
+          "name": "Straight part of cricothyroid",
+          "ta2": "2195",
+          "sourceNode": "Straight_part_of_cricothyroid_muscler"
+        }
+      ],
+      "subdivisionNote": "The source exposes two true named parts, not separate muscles. They are merged into the whole cricothyroid identity for this required target.",
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch2.glb",
+          "node": "cricothyroid--right",
+          "sha256": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "Oblique_part_of_cricothyroid_muscler",
+            "Straight_part_of_cricothyroid_muscler"
+          ],
+          "sourceNodePaths": [
+            "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_muscler",
+            "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_muscler"
+          ],
+          "triangles": 3240
+        }
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the named oblique and straight parts of cricothyroid, merged each true part pair into its whole bilateral muscle identity, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    }
+  ]
+}

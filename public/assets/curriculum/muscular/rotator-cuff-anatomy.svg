@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="rc-title rc-desc">
+  <title id="rc-title">Rotator cuff anatomy</title>
+  <desc id="rc-desc">Schematic rotator cuff plate showing exactly four muscles: supraspinatus, infraspinatus, teres minor, and subscapularis. Origins, insertions and primary actions are listed, with subscapularis shown as an anterior deep layer and a note that the long head of biceps tendon is not part of the cuff.</desc>
+  <rect width="960" height="620" fill="#060A10"/>
+  <g opacity=".24" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960M0 560h960M0 600h960"/>
+    <path d="M80 0v620M160 0v620M240 0v620M320 0v620M400 0v620M480 0v620M560 0v620M640 0v620M720 0v620M800 0v620M880 0v620"/>
+  </g>
+  <path d="M40 34h880" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="70" font-family="Space Grotesk, Manrope, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#D8DCD5">ROTATOR CUFF · SITS</text>
+  <text x="920" y="66" text-anchor="end" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#8CA7BE">AN-ATOMIZED / MUSCULAR SYSTEM</text>
+  <text x="40" y="101" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#F2A33C">EXACTLY FOUR MUSCLES · DEEP TO DELTOID · SCHEMATIC POSTERIOR VIEW WITH ANTERIOR LAYER DASHED</text>
+
+  <!-- left structural plate -->
+  <path d="M40 122h380v420H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="56" y="150" font-family="DM Mono, monospace" font-size="11" letter-spacing="1.4" fill="#4ED7E5">GLENOHUMERAL RELATIONSHIP</text>
+
+  <!-- scapula and humerus schematic -->
+  <path d="M96 202 228 174 264 246 306 292 246 470 126 432 160 306Z" fill="#101D2D" stroke="#8CA7BE" stroke-width="1.6"/>
+  <path d="M100 246 236 270m-136-24-18-18m154 42 32-32" fill="none" stroke="#8CA7BE" stroke-width="1.4"/>
+  <path d="M228 174 258 148 292 166 268 194Z" fill="#101D2D" stroke="#D8DCD5" stroke-width="1.4"/>
+  <path d="M306 292a30 30 0 1 1-60 0 30 30 0 0 1 60 0Z" fill="#101D2D" stroke="#D8DCD5" stroke-width="1.6"/>
+  <path d="M276 292 350 402 334 478 292 494 268 322Z" fill="#101D2D" stroke="#8CA7BE" stroke-width="1.4"/>
+  <path d="M276 262 318 262" stroke="#4ED7E5" stroke-width="1.4"/>
+  <text x="236" y="254" font-family="DM Mono, monospace" font-size="9" letter-spacing="1" fill="#8CA7BE">GLENOID</text>
+
+  <!-- cuff tendon paths -->
+  <path d="M132 218q60-44 128-16" fill="none" stroke="#F2A33C" stroke-width="4" stroke-linecap="square"/>
+  <path d="M146 296q66-8 106-22" fill="none" stroke="#4ED7E5" stroke-width="4" stroke-linecap="square"/>
+  <path d="M172 388q56-34 100-76" fill="none" stroke="#456EFF" stroke-width="4" stroke-linecap="square"/>
+  <path d="M140 246q72 26 122 34" fill="none" stroke="#8CA7BE" stroke-width="3" stroke-dasharray="7 5"/>
+  <g fill="#F2A33C">
+    <circle cx="260" cy="202" r="4"/><circle cx="252" cy="274" r="4"/>
+  </g>
+  <g fill="#4ED7E5"><circle cx="270" cy="284" r="4"/></g>
+  <g fill="#456EFF"><circle cx="272" cy="312" r="4"/></g>
+  <g fill="#8CA7BE"><circle cx="262" cy="280" r="3.4"/></g>
+
+  <g font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1" fill="#D8DCD5">
+    <text x="56" y="206" fill="#F2A33C">SUPRASPINATUS</text>
+    <text x="56" y="322" fill="#4ED7E5">INFRASPINATUS</text>
+    <text x="56" y="404" fill="#456EFF">TERES MINOR</text>
+    <text x="56" y="458" fill="#8CA7BE">SUBSCAPULARIS · ANTERIOR, DASHED</text>
+  </g>
+  <text x="56" y="516" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#8CA7BE">Tendons blend with the joint capsule and stabilize the humeral head.</text>
+
+  <!-- right table -->
+  <path d="M440 122h480v420H440Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="456" y="150" font-family="DM Mono, monospace" font-size="11" letter-spacing="1.4" fill="#4ED7E5">ORIGIN → INSERTION · PRIMARY ACTION</text>
+
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1" fill="#F2A33C">
+    <text x="456" y="184">01 SUPRASPINATUS</text>
+    <text x="456" y="278">02 INFRASPINATUS</text>
+    <text x="456" y="372">03 TERES MINOR</text>
+    <text x="456" y="466">04 SUBSCAPULARIS</text>
+  </g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">
+    <text x="456" y="208">Supraspinous fossa → greater tubercle, superior facet</text>
+    <text x="456" y="228">Assists abduction; stabilizes the humeral head.</text>
+    <text x="456" y="302">Infraspinous fossa → greater tubercle, middle facet</text>
+    <text x="456" y="322">Laterally rotates the humerus; posterior stabilizer.</text>
+    <text x="456" y="396">Upper lateral border of scapula → greater tubercle, inferior facet</text>
+    <text x="456" y="416">Laterally rotates, adducts, and stabilizes the joint.</text>
+    <text x="456" y="490">Subscapular fossa → lesser tubercle</text>
+    <text x="456" y="510">Medially rotates the humerus; anterior stabilizer.</text>
+  </g>
+  <g stroke="#1E3850" stroke-width="1">
+    <path d="M456 244h448M456 338h448M456 432h448"/>
+  </g>
+  <text x="456" y="536" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1" fill="#F2A33C">DELTOID IS NOT CUFF · LONG HEAD OF BICEPS TENDON IS NOT CUFF</text>
+
+  <text x="40" y="578" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#8CA7BE">The cuff is a functional group, not a single muscle or a set of independently selectable structures.</text>
+  <text x="40" y="600" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.1" fill="#8CA7BE">SOURCES: S4, S14–S21, S23–S26 · Original AN-ATOMIZED educational artwork · Not for clinical use</text>
+</svg>

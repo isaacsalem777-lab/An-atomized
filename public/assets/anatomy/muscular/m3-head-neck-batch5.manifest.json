@@ -1,0 +1,845 @@
+{
+  "dataset": "lucgrn3/anatomy-models",
+  "assetId": "m3-head-neck-batch5",
+  "version": "1.0.0",
+  "generatedBy": "scripts/build-head-neck-batch5.mjs",
+  "purpose": "Bot2 licensed external head/neck geometry contribution for Bot10 review; not an approved runtime manifest.",
+  "readiness": "geometry-candidate-batch-5",
+  "retrieved": "2026-11-26",
+  "license": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "licenseFiles": {
+    "bundle": "LUCGRN3-LICENSE.txt",
+    "slicerPartB": "LUCGRN3-LICENSE-SLICER.txt",
+    "credits": "LUCGRN3-CREDITS.md"
+  },
+  "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included.",
+  "upstreamProject": "https://github.com/lucgrn3/anatomy-models",
+  "source": {
+    "url": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/muscles.glb",
+    "sha256": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981",
+    "bytes": 3951324,
+    "indexUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/index.json",
+    "indexSha256": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19",
+    "creditsUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/credits.json",
+    "creditsSha256": "eae07727e53559ff4584bb10aa1955af78ebf11b8530edaaca21c28178a3116a",
+    "licenseUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/LICENSE",
+    "licenseSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69",
+    "slicerLicenseUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/LICENSE-slicer.txt",
+    "slicerLicenseSha256": "03fc5cd907e5c2004ce199d66318d32a08fa2de2b5b28bee184edda6307d0b86"
+  },
+  "evidence": {
+    "sourceMappingSha256": "060c83aceb963e05f538cb8aa785b2151f80b6b65ca542261c9f70367c6fa9d2",
+    "coverageSha256": "76b6dbad63cd207ed00bf0654db0cd05904d42c8818cc83d1729057a06e10f90",
+    "licenseFileSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69",
+    "slicerLicenseFileSha256": "03fc5cd907e5c2004ce199d66318d32a08fa2de2b5b28bee184edda6307d0b86",
+    "creditsFileSha256": "db86d776fcfb525967e822a4e4ef22ad72129893cd7319b44ebb8e33f5510bf6"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full muscles.glb mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 2.4143591570303786,
+    "sourceCenter": [
+      0,
+      0.85724162993,
+      -0.0007934570000000113
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb",
+    "bytes": 764804,
+    "sha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91"
+  },
+  "validation": {
+    "expectedMeshes": 18,
+    "expectedTriangles": 46588,
+    "acceptedM2SourceOverlap": [],
+    "nonFinitePositions": 0,
+    "syntheticSubstitute": false,
+    "arbitraryPartition": false,
+    "mirroredSubstitute": false,
+    "duplicateDeliveredIds": [],
+    "sourceNodeCount": 18
+  },
+  "meshes": [
+    {
+      "structureId": "anatomy:muscle:styloglossus:left",
+      "assetId": "m3-head-neck:styloglossus--left",
+      "nodeName": "styloglossus--left",
+      "sourceNodeName": "ta2-2121.l",
+      "sourceLoaderNodeName": "ta2-2121l",
+      "sourceTa2": "2121",
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled strap, styloid tip -> lateral tongue"
+      },
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies styloglossus with FMA46692; the licensed dataset exposes exact TA2 2121 whole-muscle node ta2-2121.l, credited as a modelled styloglossus strap.",
+      "laterality": "left",
+      "triangles": 5490,
+      "vertices": 2747,
+      "geometrySha256": "058a5102b2de62b2dd553139b29d9c6593e2b0a28d6c215da5bf49f486651149",
+      "boundsMin": [
+        0.03529290854930878,
+        1.5759042501449585,
+        0.0011716225417330861
+      ],
+      "boundsMax": [
+        0.09335306286811829,
+        1.6778779029846191,
+        0.161979079246521
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "058a5102b2de62b2dd553139b29d9c6593e2b0a28d6c215da5bf49f486651149",
+      "runtimeTriangles": 5490,
+      "runtimeBoundsMin": [
+        0.03529290854930878,
+        1.5759042501449585,
+        0.0011716225417330861
+      ],
+      "runtimeBoundsMax": [
+        0.09335306286811829,
+        1.6778779029846191,
+        0.161979079246521
+      ],
+      "runtimeSignedCenterX": 0.06432298570871353
+    },
+    {
+      "structureId": "anatomy:muscle:styloglossus:right",
+      "assetId": "m3-head-neck:styloglossus--right",
+      "nodeName": "styloglossus--right",
+      "sourceNodeName": "ta2-2121.r",
+      "sourceLoaderNodeName": "ta2-2121r",
+      "sourceTa2": "2121",
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled strap, styloid tip -> lateral tongue"
+      },
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies styloglossus with FMA46692; the licensed dataset exposes exact TA2 2121 whole-muscle node ta2-2121.r, credited as a modelled styloglossus strap.",
+      "laterality": "right",
+      "triangles": 5490,
+      "vertices": 2747,
+      "geometrySha256": "20f526f263791fa1fa92e3bf88e558aa68caed1b40eb3c080b9c6ee9864271b3",
+      "boundsMin": [
+        -0.09335306286811829,
+        1.5759042501449585,
+        0.0011716225417330861
+      ],
+      "boundsMax": [
+        -0.03529290854930878,
+        1.6778779029846191,
+        0.161979079246521
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "20f526f263791fa1fa92e3bf88e558aa68caed1b40eb3c080b9c6ee9864271b3",
+      "runtimeTriangles": 5490,
+      "runtimeBoundsMin": [
+        -0.09335306286811829,
+        1.5759042501449585,
+        0.0011716225417330861
+      ],
+      "runtimeBoundsMax": [
+        -0.03529290854930878,
+        1.6778779029846191,
+        0.161979079246521
+      ],
+      "runtimeSignedCenterX": 0.06432298570871353
+    },
+    {
+      "structureId": "anatomy:muscle:palatoglossus:left",
+      "assetId": "m3-head-neck:palatoglossus--left",
+      "nodeName": "palatoglossus--left",
+      "sourceNodeName": "ta2-2131.l",
+      "sourceLoaderNodeName": "ta2-2131l",
+      "sourceTa2": "2131",
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled: in the palatoglossal arch: soft palate -> side of the tongue; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      },
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies palatoglossus with FMA46697; the licensed dataset exposes exact TA2 2131 whole-muscle node ta2-2131.l, credited as a palatoglossal-arch model.",
+      "laterality": "left",
+      "triangles": 300,
+      "vertices": 152,
+      "geometrySha256": "8f7cfa8d177fb8647c942c07a06f38e8f2b359fcbcb831b3e50b01742ac9c933",
+      "boundsMin": [
+        0.025258559733629227,
+        1.6077340841293335,
+        0.08147404342889786
+      ],
+      "boundsMax": [
+        0.06564462929964066,
+        1.6923192739486694,
+        0.10847790539264679
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "8f7cfa8d177fb8647c942c07a06f38e8f2b359fcbcb831b3e50b01742ac9c933",
+      "runtimeTriangles": 300,
+      "runtimeBoundsMin": [
+        0.025258559733629227,
+        1.6077340841293335,
+        0.08147404342889786
+      ],
+      "runtimeBoundsMax": [
+        0.06564462929964066,
+        1.6923192739486694,
+        0.10847790539264679
+      ],
+      "runtimeSignedCenterX": 0.04545159451663494
+    },
+    {
+      "structureId": "anatomy:muscle:palatoglossus:right",
+      "assetId": "m3-head-neck:palatoglossus--right",
+      "nodeName": "palatoglossus--right",
+      "sourceNodeName": "ta2-2131.r",
+      "sourceLoaderNodeName": "ta2-2131r",
+      "sourceTa2": "2131",
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled: in the palatoglossal arch: soft palate -> side of the tongue; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      },
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies palatoglossus with FMA46697; the licensed dataset exposes exact TA2 2131 whole-muscle node ta2-2131.r, credited as a palatoglossal-arch model.",
+      "laterality": "right",
+      "triangles": 300,
+      "vertices": 152,
+      "geometrySha256": "86ab4d9346da7c90aa02d35774a8761eed0727f903b8ff9af5cfae20e698da1b",
+      "boundsMin": [
+        -0.06564462929964066,
+        1.6077340841293335,
+        0.08147404342889786
+      ],
+      "boundsMax": [
+        -0.025258559733629227,
+        1.6923192739486694,
+        0.10847790539264679
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "86ab4d9346da7c90aa02d35774a8761eed0727f903b8ff9af5cfae20e698da1b",
+      "runtimeTriangles": 300,
+      "runtimeBoundsMin": [
+        -0.06564462929964066,
+        1.6077340841293335,
+        0.08147404342889786
+      ],
+      "runtimeBoundsMax": [
+        -0.025258559733629227,
+        1.6923192739486694,
+        0.10847790539264679
+      ],
+      "runtimeSignedCenterX": 0.04545159451663494
+    },
+    {
+      "structureId": "anatomy:muscle:semispinalis-capitis:left",
+      "assetId": "m3-head-neck:semispinalis-capitis--left",
+      "nodeName": "semispinalis-capitis--left",
+      "sourceNodeName": "ta2-2283.l",
+      "sourceLoaderNodeName": "ta2-2283l",
+      "sourceTa2": "2283",
+      "sourceCredit": {
+        "source": "bp3d",
+        "licence": "CC BY-SA 2.1 JP",
+        "modified": "BodyParts3D v3, exact frame"
+      },
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies semispinalis capitis with FMA22830; the licensed dataset exposes exact TA2 2283 whole-muscle node ta2-2283.l from BodyParts3D v3.",
+      "laterality": "left",
+      "triangles": 7476,
+      "vertices": 3738,
+      "geometrySha256": "30212de543d0a57404d4937165d7344f5bb9f453f32f317bd52d84c7319350f0",
+      "boundsMin": [
+        0.006575975101441145,
+        1.4294276237487793,
+        -0.18901589512825012
+      ],
+      "boundsMax": [
+        0.10623791813850403,
+        1.7270963191986084,
+        -0.05850949510931969
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "30212de543d0a57404d4937165d7344f5bb9f453f32f317bd52d84c7319350f0",
+      "runtimeTriangles": 7476,
+      "runtimeBoundsMin": [
+        0.006575975101441145,
+        1.4294276237487793,
+        -0.18901589512825012
+      ],
+      "runtimeBoundsMax": [
+        0.10623791813850403,
+        1.7270963191986084,
+        -0.05850949510931969
+      ],
+      "runtimeSignedCenterX": 0.05640694661997259
+    },
+    {
+      "structureId": "anatomy:muscle:semispinalis-capitis:right",
+      "assetId": "m3-head-neck:semispinalis-capitis--right",
+      "nodeName": "semispinalis-capitis--right",
+      "sourceNodeName": "ta2-2283.r",
+      "sourceLoaderNodeName": "ta2-2283r",
+      "sourceTa2": "2283",
+      "sourceCredit": {
+        "source": "bp3d",
+        "licence": "CC BY-SA 2.1 JP",
+        "modified": "BodyParts3D v3, exact frame"
+      },
+      "classification": "whole-muscle-node-crosswalk",
+      "anatomyBasis": "Current coverage matrix identifies semispinalis capitis with FMA22830; the licensed dataset exposes exact TA2 2283 whole-muscle node ta2-2283.r from BodyParts3D v3.",
+      "laterality": "right",
+      "triangles": 7476,
+      "vertices": 3738,
+      "geometrySha256": "d9e409ee6413fa415ac62c2eeb2c47dd9d8e403835e58c3e9746a04ccb911e7b",
+      "boundsMin": [
+        -0.10623791813850403,
+        1.4294276237487793,
+        -0.18901589512825012
+      ],
+      "boundsMax": [
+        -0.006575975101441145,
+        1.7270963191986084,
+        -0.05850949510931969
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "d9e409ee6413fa415ac62c2eeb2c47dd9d8e403835e58c3e9746a04ccb911e7b",
+      "runtimeTriangles": 7476,
+      "runtimeBoundsMin": [
+        -0.10623791813850403,
+        1.4294276237487793,
+        -0.18901589512825012
+      ],
+      "runtimeBoundsMax": [
+        -0.006575975101441145,
+        1.7270963191986084,
+        -0.05850949510931969
+      ],
+      "runtimeSignedCenterX": 0.05640694661997259
+    },
+    {
+      "structureId": "anatomy:muscle:tensor-tympani:left",
+      "assetId": "m3-head-neck:tensor-tympani--left",
+      "nodeName": "tensor-tympani--left",
+      "sourceNodeName": "ta2-2102.l",
+      "sourceLoaderNodeName": "ta2-2102l",
+      "sourceTa2": "2102",
+      "sourceCredit": {
+        "source": "openanatomy",
+        "licence": "3D Slicer License (BSD-style); notice retained",
+        "modified": "Open Anatomy inner-ear atlas, scaled + placed on the ossicle chain"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2102 tensor tympani; the licensed dataset exposes exact whole-muscle node ta2-2102.l from the Open Anatomy inner-ear atlas.",
+      "laterality": "left",
+      "triangles": 968,
+      "vertices": 486,
+      "geometrySha256": "416989081fc118575be8e71b53ef32be4ee8d5dd813ea05336754ad63cee5ad8",
+      "boundsMin": [
+        0.11262048035860062,
+        1.7185494899749756,
+        -0.014297806657850742
+      ],
+      "boundsMax": [
+        0.12131477147340775,
+        1.7450743913650513,
+        -0.007473160047084093
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "416989081fc118575be8e71b53ef32be4ee8d5dd813ea05336754ad63cee5ad8",
+      "runtimeTriangles": 968,
+      "runtimeBoundsMin": [
+        0.11262048035860062,
+        1.7185494899749756,
+        -0.014297806657850742
+      ],
+      "runtimeBoundsMax": [
+        0.12131477147340775,
+        1.7450743913650513,
+        -0.007473160047084093
+      ],
+      "runtimeSignedCenterX": 0.11696762591600418
+    },
+    {
+      "structureId": "anatomy:muscle:tensor-tympani:right",
+      "assetId": "m3-head-neck:tensor-tympani--right",
+      "nodeName": "tensor-tympani--right",
+      "sourceNodeName": "ta2-2102.r",
+      "sourceLoaderNodeName": "ta2-2102r",
+      "sourceTa2": "2102",
+      "sourceCredit": {
+        "source": "openanatomy",
+        "licence": "3D Slicer License (BSD-style); notice retained",
+        "modified": "Open Anatomy inner-ear atlas, scaled + placed on the ossicle chain"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2102 tensor tympani; the licensed dataset exposes exact whole-muscle node ta2-2102.r from the Open Anatomy inner-ear atlas.",
+      "laterality": "right",
+      "triangles": 968,
+      "vertices": 486,
+      "geometrySha256": "cdbdf4ccd7566f88b4a655994e58400174208c11a6ee61957e993f411f3ecb77",
+      "boundsMin": [
+        -0.12131477147340775,
+        1.7185494899749756,
+        -0.014297806657850742
+      ],
+      "boundsMax": [
+        -0.11262048035860062,
+        1.7450743913650513,
+        -0.007473160047084093
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "cdbdf4ccd7566f88b4a655994e58400174208c11a6ee61957e993f411f3ecb77",
+      "runtimeTriangles": 968,
+      "runtimeBoundsMin": [
+        -0.12131477147340775,
+        1.7185494899749756,
+        -0.014297806657850742
+      ],
+      "runtimeBoundsMax": [
+        -0.11262048035860062,
+        1.7450743913650513,
+        -0.007473160047084093
+      ],
+      "runtimeSignedCenterX": 0.11696762591600418
+    },
+    {
+      "structureId": "anatomy:muscle:stapedius:left",
+      "assetId": "m3-head-neck:stapedius--left",
+      "nodeName": "stapedius--left",
+      "sourceNodeName": "ta2-2103.l",
+      "sourceLoaderNodeName": "ta2-2103l",
+      "sourceTa2": "2103",
+      "sourceCredit": {
+        "source": "openanatomy",
+        "licence": "3D Slicer License (BSD-style); notice retained",
+        "modified": "Open Anatomy inner-ear atlas, scaled + placed on the ossicle chain"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2103 stapedius; the licensed dataset exposes exact whole-muscle node ta2-2103.l from the Open Anatomy inner-ear atlas.",
+      "laterality": "left",
+      "triangles": 464,
+      "vertices": 235,
+      "geometrySha256": "0059b3bb90d3e27987fce23c464565c96dfd52a1eba974e7aaeca49f74b4a6ce",
+      "boundsMin": [
+        0.0986027866601944,
+        1.7477269172668457,
+        -0.009238035418093204
+      ],
+      "boundsMax": [
+        0.10691945999860764,
+        1.7539160251617432,
+        -0.002788698533549905
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "0059b3bb90d3e27987fce23c464565c96dfd52a1eba974e7aaeca49f74b4a6ce",
+      "runtimeTriangles": 464,
+      "runtimeBoundsMin": [
+        0.0986027866601944,
+        1.7477269172668457,
+        -0.009238035418093204
+      ],
+      "runtimeBoundsMax": [
+        0.10691945999860764,
+        1.7539160251617432,
+        -0.002788698533549905
+      ],
+      "runtimeSignedCenterX": 0.10276112332940102
+    },
+    {
+      "structureId": "anatomy:muscle:stapedius:right",
+      "assetId": "m3-head-neck:stapedius--right",
+      "nodeName": "stapedius--right",
+      "sourceNodeName": "ta2-2103.r",
+      "sourceLoaderNodeName": "ta2-2103r",
+      "sourceTa2": "2103",
+      "sourceCredit": {
+        "source": "openanatomy",
+        "licence": "3D Slicer License (BSD-style); notice retained",
+        "modified": "Open Anatomy inner-ear atlas, scaled + placed on the ossicle chain"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2103 stapedius; the licensed dataset exposes exact whole-muscle node ta2-2103.r from the Open Anatomy inner-ear atlas.",
+      "laterality": "right",
+      "triangles": 464,
+      "vertices": 235,
+      "geometrySha256": "b1ecb0736e0922a45a930a7190cc0066cb7ca2c57e132043d5460b7b132d2029",
+      "boundsMin": [
+        -0.10691945999860764,
+        1.7477269172668457,
+        -0.009238035418093204
+      ],
+      "boundsMax": [
+        -0.0986027866601944,
+        1.7539160251617432,
+        -0.0027794884517788887
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "b1ecb0736e0922a45a930a7190cc0066cb7ca2c57e132043d5460b7b132d2029",
+      "runtimeTriangles": 464,
+      "runtimeBoundsMin": [
+        -0.10691945999860764,
+        1.7477269172668457,
+        -0.009238035418093204
+      ],
+      "runtimeBoundsMax": [
+        -0.0986027866601944,
+        1.7539160251617432,
+        -0.0027794884517788887
+      ],
+      "runtimeSignedCenterX": 0.10276112332940102
+    },
+    {
+      "structureId": "anatomy:muscle:levator-veli-palatini:left",
+      "assetId": "m3-head-neck:levator-veli-palatini--left",
+      "nodeName": "levator-veli-palatini--left",
+      "sourceNodeName": "ta2-2128.l",
+      "sourceLoaderNodeName": "ta2-2128l",
+      "sourceTa2": "2128",
+      "sourceCredit": {
+        "source": "bp3d",
+        "licence": "CC BY-SA 2.1 JP",
+        "modified": "BodyParts3D v4, rigid local fit (palate/pharynx group)"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2128 levator veli palatini; the licensed dataset exposes exact whole-muscle node ta2-2128.l from BodyParts3D v4.",
+      "laterality": "left",
+      "triangles": 3140,
+      "vertices": 1572,
+      "geometrySha256": "92bd376d52364385e8fee3fb361e9e07e98d64a75d2ad40b4a843776a47b0240",
+      "boundsMin": [
+        0.027648568153381348,
+        1.6469321250915527,
+        0.01194277498871088
+      ],
+      "boundsMax": [
+        0.11004167050123215,
+        1.7244439125061035,
+        0.06296645104885101
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "92bd376d52364385e8fee3fb361e9e07e98d64a75d2ad40b4a843776a47b0240",
+      "runtimeTriangles": 3140,
+      "runtimeBoundsMin": [
+        0.027648568153381348,
+        1.6469321250915527,
+        0.01194277498871088
+      ],
+      "runtimeBoundsMax": [
+        0.11004167050123215,
+        1.7244439125061035,
+        0.06296645104885101
+      ],
+      "runtimeSignedCenterX": 0.06884511932730675
+    },
+    {
+      "structureId": "anatomy:muscle:levator-veli-palatini:right",
+      "assetId": "m3-head-neck:levator-veli-palatini--right",
+      "nodeName": "levator-veli-palatini--right",
+      "sourceNodeName": "ta2-2128.r",
+      "sourceLoaderNodeName": "ta2-2128r",
+      "sourceTa2": "2128",
+      "sourceCredit": {
+        "source": "bp3d",
+        "licence": "CC BY-SA 2.1 JP",
+        "modified": "BodyParts3D v4, rigid local fit (palate/pharynx group)"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2128 levator veli palatini; the licensed dataset exposes exact whole-muscle node ta2-2128.r from BodyParts3D v4.",
+      "laterality": "right",
+      "triangles": 3140,
+      "vertices": 1572,
+      "geometrySha256": "b3e7719a410b37ec4a474726edbf92a8450dcdf0ee90138e240a1119dd11c30b",
+      "boundsMin": [
+        -0.11004167050123215,
+        1.6469321250915527,
+        0.01194277498871088
+      ],
+      "boundsMax": [
+        -0.027648568153381348,
+        1.7244439125061035,
+        0.06296645104885101
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "b3e7719a410b37ec4a474726edbf92a8450dcdf0ee90138e240a1119dd11c30b",
+      "runtimeTriangles": 3140,
+      "runtimeBoundsMin": [
+        -0.11004167050123215,
+        1.6469321250915527,
+        0.01194277498871088
+      ],
+      "runtimeBoundsMax": [
+        -0.027648568153381348,
+        1.7244439125061035,
+        0.06296645104885101
+      ],
+      "runtimeSignedCenterX": 0.06884511932730675
+    },
+    {
+      "structureId": "anatomy:muscle:tensor-veli-palatini:left",
+      "assetId": "m3-head-neck:tensor-veli-palatini--left",
+      "nodeName": "tensor-veli-palatini--left",
+      "sourceNodeName": "ta2-2129.l",
+      "sourceLoaderNodeName": "ta2-2129l",
+      "sourceTa2": "2129",
+      "sourceCredit": {
+        "source": "bp3d",
+        "licence": "CC BY-SA 2.1 JP",
+        "modified": "BodyParts3D v4, rigid local fit (palate/pharynx group)"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2129 tensor veli palatini; the licensed dataset exposes exact whole-muscle node ta2-2129.l from BodyParts3D v4.",
+      "laterality": "left",
+      "triangles": 3604,
+      "vertices": 1804,
+      "geometrySha256": "3ed70ba5882b4f0244fd3be9287c7589f9305f33fde4fad264c9babad9573558",
+      "boundsMin": [
+        0.02620258927345276,
+        1.6407428979873657,
+        0.032891031354665756
+      ],
+      "boundsMax": [
+        0.07011149823665619,
+        1.7415376901626587,
+        0.08700928092002869
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "3ed70ba5882b4f0244fd3be9287c7589f9305f33fde4fad264c9babad9573558",
+      "runtimeTriangles": 3604,
+      "runtimeBoundsMin": [
+        0.02620258927345276,
+        1.6407428979873657,
+        0.032891031354665756
+      ],
+      "runtimeBoundsMax": [
+        0.07011149823665619,
+        1.7415376901626587,
+        0.08700928092002869
+      ],
+      "runtimeSignedCenterX": 0.048157043755054474
+    },
+    {
+      "structureId": "anatomy:muscle:tensor-veli-palatini:right",
+      "assetId": "m3-head-neck:tensor-veli-palatini--right",
+      "nodeName": "tensor-veli-palatini--right",
+      "sourceNodeName": "ta2-2129.r",
+      "sourceLoaderNodeName": "ta2-2129r",
+      "sourceTa2": "2129",
+      "sourceCredit": {
+        "source": "bp3d",
+        "licence": "CC BY-SA 2.1 JP",
+        "modified": "BodyParts3D v4, rigid local fit (palate/pharynx group)"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2129 tensor veli palatini; the licensed dataset exposes exact whole-muscle node ta2-2129.r from BodyParts3D v4.",
+      "laterality": "right",
+      "triangles": 3604,
+      "vertices": 1804,
+      "geometrySha256": "fdadf740da5c7a596e4e9d8547bf4f1dab00f4a19ff531566929108ac41881db",
+      "boundsMin": [
+        -0.07011149823665619,
+        1.6407428979873657,
+        0.032891031354665756
+      ],
+      "boundsMax": [
+        -0.02620258927345276,
+        1.7415376901626587,
+        0.08700928092002869
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "fdadf740da5c7a596e4e9d8547bf4f1dab00f4a19ff531566929108ac41881db",
+      "runtimeTriangles": 3604,
+      "runtimeBoundsMin": [
+        -0.07011149823665619,
+        1.6407428979873657,
+        0.032891031354665756
+      ],
+      "runtimeBoundsMax": [
+        -0.02620258927345276,
+        1.7415376901626587,
+        0.08700928092002869
+      ],
+      "runtimeSignedCenterX": 0.048157043755054474
+    },
+    {
+      "structureId": "anatomy:muscle:uvular-muscle:left",
+      "assetId": "m3-head-neck:uvular-muscle--left",
+      "nodeName": "uvular-muscle--left",
+      "sourceNodeName": "ta2-2130.l",
+      "sourceLoaderNodeName": "ta2-2130l",
+      "sourceTa2": "2130",
+      "sourceCredit": {
+        "source": "bp3d",
+        "licence": "CC BY-SA 2.1 JP",
+        "modified": "BodyParts3D v4, rigid local fit (palate/pharynx group)"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2130 musculus uvulae; the licensed dataset exposes exact whole-muscle node ta2-2130.l from BodyParts3D v4.",
+      "laterality": "left",
+      "triangles": 440,
+      "vertices": 222,
+      "geometrySha256": "5bb445b3413c12961538b0696a7a3378f3dec733e124396de1bc54d1199bdea7",
+      "boundsMin": [
+        0.016396190971136093,
+        1.661078691482544,
+        0.026621291413903236
+      ],
+      "boundsMax": [
+        0.029409989714622498,
+        1.683772325515747,
+        0.03776545077562332
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "5bb445b3413c12961538b0696a7a3378f3dec733e124396de1bc54d1199bdea7",
+      "runtimeTriangles": 440,
+      "runtimeBoundsMin": [
+        0.016396190971136093,
+        1.661078691482544,
+        0.026621291413903236
+      ],
+      "runtimeBoundsMax": [
+        0.029409989714622498,
+        1.683772325515747,
+        0.03776545077562332
+      ],
+      "runtimeSignedCenterX": 0.022903090342879295
+    },
+    {
+      "structureId": "anatomy:muscle:uvular-muscle:right",
+      "assetId": "m3-head-neck:uvular-muscle--right",
+      "nodeName": "uvular-muscle--right",
+      "sourceNodeName": "ta2-2130.r",
+      "sourceLoaderNodeName": "ta2-2130r",
+      "sourceTa2": "2130",
+      "sourceCredit": {
+        "source": "bp3d",
+        "licence": "CC BY-SA 2.1 JP",
+        "modified": "BodyParts3D v4, rigid local fit (palate/pharynx group)"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2130 musculus uvulae; the licensed dataset exposes exact whole-muscle node ta2-2130.r from BodyParts3D v4.",
+      "laterality": "right",
+      "triangles": 440,
+      "vertices": 222,
+      "geometrySha256": "f7aa4b699bbbacdb2ed868e05e041e19604793a7720ef17d62083dbed140641e",
+      "boundsMin": [
+        -0.029409989714622498,
+        1.661078691482544,
+        0.026621291413903236
+      ],
+      "boundsMax": [
+        -0.016396190971136093,
+        1.683772325515747,
+        0.03776545077562332
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "f7aa4b699bbbacdb2ed868e05e041e19604793a7720ef17d62083dbed140641e",
+      "runtimeTriangles": 440,
+      "runtimeBoundsMin": [
+        -0.029409989714622498,
+        1.661078691482544,
+        0.026621291413903236
+      ],
+      "runtimeBoundsMax": [
+        -0.016396190971136093,
+        1.683772325515747,
+        0.03776545077562332
+      ],
+      "runtimeSignedCenterX": 0.022903090342879295
+    },
+    {
+      "structureId": "anatomy:muscle:salpingopharyngeus:left",
+      "assetId": "m3-head-neck:salpingopharyngeus--left",
+      "nodeName": "salpingopharyngeus--left",
+      "sourceNodeName": "ta2-2191.l",
+      "sourceLoaderNodeName": "ta2-2191l",
+      "sourceTa2": "2191",
+      "sourceCredit": {
+        "source": "bp3d",
+        "licence": "CC BY-SA 2.1 JP",
+        "modified": "BodyParts3D v4, rigid local fit (palate/pharynx group)"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2191 salpingopharyngeus; the licensed dataset exposes exact whole-muscle node ta2-2191.l from BodyParts3D v4.",
+      "laterality": "left",
+      "triangles": 1412,
+      "vertices": 708,
+      "geometrySha256": "9a9a0d000bcea05996c0ccf0fdd7cad105b6cceb691421bb04eaf5f363abaf1d",
+      "boundsMin": [
+        0.03964926302433014,
+        1.6313118934631348,
+        0.0059976885095238686
+      ],
+      "boundsMax": [
+        0.08580081909894943,
+        1.730633020401001,
+        0.051486123353242874
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "9a9a0d000bcea05996c0ccf0fdd7cad105b6cceb691421bb04eaf5f363abaf1d",
+      "runtimeTriangles": 1412,
+      "runtimeBoundsMin": [
+        0.03964926302433014,
+        1.6313118934631348,
+        0.0059976885095238686
+      ],
+      "runtimeBoundsMax": [
+        0.08580081909894943,
+        1.730633020401001,
+        0.051486123353242874
+      ],
+      "runtimeSignedCenterX": 0.06272504106163979
+    },
+    {
+      "structureId": "anatomy:muscle:salpingopharyngeus:right",
+      "assetId": "m3-head-neck:salpingopharyngeus--right",
+      "nodeName": "salpingopharyngeus--right",
+      "sourceNodeName": "ta2-2191.r",
+      "sourceLoaderNodeName": "ta2-2191r",
+      "sourceTa2": "2191",
+      "sourceCredit": {
+        "source": "bp3d",
+        "licence": "CC BY-SA 2.1 JP",
+        "modified": "BodyParts3D v4, rigid local fit (palate/pharynx group)"
+      },
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix records DR-031 TA2 2191 salpingopharyngeus; the licensed dataset exposes exact whole-muscle node ta2-2191.r from BodyParts3D v4.",
+      "laterality": "right",
+      "triangles": 1412,
+      "vertices": 708,
+      "geometrySha256": "f59095803ccfebf79c54f6ea1fe135e039cc184f50483462fbe2284ac47492e5",
+      "boundsMin": [
+        -0.08580081909894943,
+        1.6313118934631348,
+        0.0059976885095238686
+      ],
+      "boundsMax": [
+        -0.03964926302433014,
+        1.730633020401001,
+        0.051486123353242874
+      ],
+      "overlapsAcceptedM2Source": false,
+      "runtimeGeometrySha256": "f59095803ccfebf79c54f6ea1fe135e039cc184f50483462fbe2284ac47492e5",
+      "runtimeTriangles": 1412,
+      "runtimeBoundsMin": [
+        -0.08580081909894943,
+        1.6313118934631348,
+        0.0059976885095238686
+      ],
+      "runtimeBoundsMax": [
+        -0.03964926302433014,
+        1.730633020401001,
+        0.051486123353242874
+      ],
+      "runtimeSignedCenterX": 0.06272504106163979
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "dataset": "lucgrn3/anatomy-models",
+  "assetId": "m3-head-neck-batch7",
+  "version": "1.0.0",
+  "generatedBy": "scripts/build-head-neck-batch7.mjs",
+  "purpose": "Bot2 licensed external depressor supercilii geometry contribution for Bot10 review; not an approved runtime manifest.",
+  "readiness": "geometry-candidate-batch-7",
+  "retrieved": "2026-11-26",
+  "license": "CC-BY-SA-4.0",
+  "licenseId": "lucgrn3-cc-by-sa-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "licenseFile": "LUCGRN3-LICENSE.txt",
+  "creditsFile": "LUCGRN3-BATCH7-CREDITS.md",
+  "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 7 extracts the exact independently named licensed whole-slip nodes ta2-2072.l and ta2-2072.r, bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. The upstream per-node record credits these slips as authored models from the medial orbital margin to the medial eyebrow; that notice is retained verbatim in LUCGRN3-BATCH7-CREDITS.md. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH7-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+  "upstreamProject": "https://github.com/lucgrn3/anatomy-models",
+  "source": {
+    "url": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/muscles.glb",
+    "sha256": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981",
+    "bytes": 3951324,
+    "indexUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/index.json",
+    "indexSha256": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19",
+    "creditsUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/credits.json",
+    "creditsSha256": "eae07727e53559ff4584bb10aa1955af78ebf11b8530edaaca21c28178a3116a",
+    "licenseUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/LICENSE",
+    "licenseSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69"
+  },
+  "evidence": {
+    "sourceMappingSha256": "f1e3e07f8e1c8b9eeaa0391311f258b52b134162c932936fd304b3165abdaf4f",
+    "coverageSha256": "76b6dbad63cd207ed00bf0654db0cd05904d42c8818cc83d1729057a06e10f90",
+    "licenseFileSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69",
+    "creditsFileSha256": "4ea26589bace191edcff13c5a1ccfc0c6c8728df2db4a18fed1052a2ef356c35"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full muscles.glb mesh bounds to BodyParts3D skeleton bounds",
+    "orientation": "source +Y up/+Z anterior maps to target +Y up/+Z anterior; no axis swap or rotation",
+    "sourceAxes": [
+      "+Y up",
+      "+Z anterior",
+      "metres"
+    ],
+    "targetAxes": [
+      "+Y up",
+      "+Z anterior",
+      "BodyParts3D skeleton metres"
+    ],
+    "scale": 2.4143591570303786,
+    "sourceCenter": [
+      0,
+      0.85724162993,
+      -0.0007934570000000113
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "translation": [
+      0,
+      -2.0698017125784784,
+      0.0019636868138652635
+    ],
+    "matrixRowMajor": [
+      [
+        2.4143591570303786,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2.4143591570303786,
+        0,
+        -2.0698017125784784
+      ],
+      [
+        0,
+        0,
+        2.4143591570303786,
+        0.0019636868138652635
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "attachmentReview": {
+    "owner": "SIX-SIDED-PRISM",
+    "status": "pending-independent-review",
+    "method": "mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow",
+    "note": "Lower-Y and upper-Y endpoint means are geometry measurements. Independent anatomical confirmation of the medial orbital rim and medial eyebrow attachments remains with SIX-SIDED-PRISM."
+  },
+  "runtime": {
+    "url": "/assets/anatomy/muscular/m3-head-neck-batch7.glb",
+    "bytes": 12212,
+    "sha256": "395defe784c539e5d601f7939c07270972e544f5fa43259ff3a6decf43e7f014"
+  },
+  "validation": {
+    "expectedMeshes": 2,
+    "expectedTriangles": 600,
+    "acceptedM2SourceOverlap": [],
+    "nonFinitePositions": 0,
+    "syntheticSubstitute": false,
+    "modelledWholeMuscleSource": true,
+    "authoredWholeSlipSource": true,
+    "arbitraryPartition": false,
+    "mirroredSubstitute": false,
+    "duplicateDeliveredIds": [],
+    "sourceNodeCount": 2
+  },
+  "meshes": [
+    {
+      "structureId": "anatomy:muscle:depressor-supercilii:left",
+      "assetId": "m3-head-neck:depressor-supercilii--left",
+      "nodeName": "depressor-supercilii--left",
+      "sourceNodeName": "ta2-2072.l",
+      "sourceLoaderNodeName": "ta2-2072l",
+      "sourceTa2": "2072",
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled: slip from the medial orbital margin to the medial eyebrow; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      },
+      "classification": "authored-whole-slip-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix DR-031 TA2 2072 identifies depressor supercilii. The licensed dataset exposes one independently named whole-slip node ta2-2072.l for the left side, with an upstream credit describing a slip from the medial orbital margin to the medial eyebrow.",
+      "laterality": "left",
+      "triangles": 300,
+      "vertices": 152,
+      "sourceGeometrySha256": "d8d6f9a4d406d7d898d612cf5e7d5b04f581761c12444d2c993d39138532b096",
+      "geometrySha256": "bbfbff34a63943a7d3a9f4f21c62dadbf896f130792d99ede9857e02693bba79",
+      "boundsMin": [
+        0.02034730091691017,
+        1.7907562255859375,
+        0.1925932914018631
+      ],
+      "boundsMax": [
+        0.0348692461848259,
+        1.8355538845062256,
+        0.21825248003005981
+      ],
+      "sourceAttachmentLandmarks": {
+        "method": "mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow",
+        "fraction": 0.15,
+        "axis": "Y",
+        "yRange": [
+          1.5989990234375,
+          1.6175537109375
+        ],
+        "cuts": [
+          1.6017822265625,
+          1.6147705078125
+        ],
+        "rimVertexCount": 28,
+        "browVertexCount": 27,
+        "rim": [
+          0.01065261023385184,
+          1.6000279017857142,
+          0.07985551016671316
+        ],
+        "brow": [
+          0.012204028941966868,
+          1.6165455005787037,
+          0.08881717258029513
+        ]
+      },
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "lucgrn3-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "bbfbff34a63943a7d3a9f4f21c62dadbf896f130792d99ede9857e02693bba79",
+      "runtimeTriangles": 300,
+      "runtimeBoundsMin": [
+        0.02034730091691017,
+        1.7907562255859375,
+        0.1925932914018631
+      ],
+      "runtimeBoundsMax": [
+        0.0348692461848259,
+        1.8355538845062256,
+        0.21825248003005981
+      ],
+      "runtimeSignedCenterX": 0.027608273550868034,
+      "runtimeAttachmentLandmarks": {
+        "method": "mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow",
+        "fraction": 0.15,
+        "axis": "Y",
+        "yRange": [
+          1.7907562255859375,
+          1.8355538845062256
+        ],
+        "cuts": [
+          1.7974758744239807,
+          1.8288342356681824
+        ],
+        "rimVertexCount": 28,
+        "browVertexCount": 27,
+        "rim": [
+          0.025719227136245793,
+          1.7932403002466473,
+          0.19476356942738804
+        ],
+        "brow": [
+          0.02946490897900528,
+          1.833119719116776,
+          0.21640024085839588
+        ]
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:depressor-supercilii:right",
+      "assetId": "m3-head-neck:depressor-supercilii--right",
+      "nodeName": "depressor-supercilii--right",
+      "sourceNodeName": "ta2-2072.r",
+      "sourceLoaderNodeName": "ta2-2072r",
+      "sourceTa2": "2072",
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled: slip from the medial orbital margin to the medial eyebrow; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      },
+      "classification": "authored-whole-slip-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix DR-031 TA2 2072 identifies depressor supercilii. The licensed dataset exposes one independently named whole-slip node ta2-2072.r for the right side, with an upstream credit describing a slip from the medial orbital margin to the medial eyebrow.",
+      "laterality": "right",
+      "triangles": 300,
+      "vertices": 152,
+      "sourceGeometrySha256": "423a1d2b8d38777d4e28d25462a509f678f046c0ae551f5be4dda2ebb4ae3aca",
+      "geometrySha256": "bf3d6528823f12b36de5e802d7f5a679c960d3509e5d3c58d8d81f9c7c9b1c9f",
+      "boundsMin": [
+        -0.0348692461848259,
+        1.7907562255859375,
+        0.1925932914018631
+      ],
+      "boundsMax": [
+        -0.02034730091691017,
+        1.8355538845062256,
+        0.21825248003005981
+      ],
+      "sourceAttachmentLandmarks": {
+        "method": "mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow",
+        "fraction": 0.15,
+        "axis": "Y",
+        "yRange": [
+          1.5989990234375,
+          1.6175537109375
+        ],
+        "cuts": [
+          1.6017822265625,
+          1.6147705078125
+        ],
+        "rimVertexCount": 28,
+        "browVertexCount": 27,
+        "rim": [
+          -0.010650805064610072,
+          1.600032261439732,
+          0.0798560551234654
+        ],
+        "brow": [
+          -0.012204064263237847,
+          1.6165455005787037,
+          0.08881717258029513
+        ]
+      },
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "lucgrn3-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "bf3d6528823f12b36de5e802d7f5a679c960d3509e5d3c58d8d81f9c7c9b1c9f",
+      "runtimeTriangles": 300,
+      "runtimeBoundsMin": [
+        -0.0348692461848259,
+        1.7907562255859375,
+        0.1925932914018631
+      ],
+      "runtimeBoundsMax": [
+        -0.02034730091691017,
+        1.8355538845062256,
+        0.21825248003005981
+      ],
+      "runtimeSignedCenterX": 0.027608273550868034,
+      "runtimeAttachmentLandmarks": {
+        "method": "mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow",
+        "fraction": 0.15,
+        "axis": "Y",
+        "yRange": [
+          1.7907562255859375,
+          1.8355538845062256
+        ],
+        "cuts": [
+          1.7974758744239807,
+          1.8288342356681824
+        ],
+        "rimVertexCount": 28,
+        "browVertexCount": 27,
+        "rim": [
+          -0.02571486881268876,
+          1.7932508247239247,
+          0.19476488551923204
+        ],
+        "brow": [
+          -0.029464994246761002,
+          1.833119719116776,
+          0.21640024085839588
+        ]
+      }
+    }
+  ]
+}

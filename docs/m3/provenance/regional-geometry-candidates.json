@@ -1,0 +1,549 @@
+{
+  "sourceCommit": "e7024bcb8ddf3f1089b2b3d7d8d73d997d8ce3c4",
+  "status": "Historical candidate GLBs verified against recorded hashes before this public snapshot. Anatomy, placement, and selection decisions remain pending.",
+  "batches": [
+    {
+      "batch": "arm-batch1",
+      "manifest": "public/assets/anatomy/muscular/m3-arm-batch1.manifest.json",
+      "asset": "/assets/anatomy/muscular/m3-arm-batch1.glb",
+      "bytes": 1094384,
+      "sha256": "27a30c8405aef47b520a8ad3a95758abc95500af21b30bfd3e6c559892cb5e8f",
+      "meshes": [
+        {
+          "structureId": "anatomy:muscle:teres-major:left",
+          "nodeName": "teres-major--left",
+          "name": "Teres major",
+          "region": "arm"
+        },
+        {
+          "structureId": "anatomy:muscle:teres-major:right",
+          "nodeName": "teres-major--right",
+          "name": "Teres major",
+          "region": "arm"
+        },
+        {
+          "structureId": "anatomy:muscle:pronator-teres:left",
+          "nodeName": "pronator-teres--left",
+          "name": "Pronator teres",
+          "region": "arm"
+        },
+        {
+          "structureId": "anatomy:muscle:pronator-teres:right",
+          "nodeName": "pronator-teres--right",
+          "name": "Pronator teres",
+          "region": "arm"
+        },
+        {
+          "structureId": "anatomy:muscle:supinator:left",
+          "nodeName": "supinator--left",
+          "name": "Supinator",
+          "region": "arm"
+        },
+        {
+          "structureId": "anatomy:muscle:supinator:right",
+          "nodeName": "supinator--right",
+          "name": "Supinator",
+          "region": "arm"
+        }
+      ]
+    },
+    {
+      "batch": "biceps-femoris-heads-batch1",
+      "manifest": "public/assets/anatomy/muscular/m3-biceps-femoris-heads-batch1.manifest.json",
+      "asset": "/assets/anatomy/muscular/m3-biceps-femoris-heads-batch1.glb",
+      "bytes": 1404988,
+      "sha256": "a56bdf81f474b9ebafdaecb4040bfdf2a4b9041d1a25097340291d3759455fbd",
+      "meshes": [
+        {
+          "structureId": "anatomy:muscle:biceps-femoris:long:left",
+          "nodeName": "biceps-femoris--long--left",
+          "name": "Long head of biceps femoris",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:biceps-femoris:short:left",
+          "nodeName": "biceps-femoris--short--left",
+          "name": "Short head of biceps femoris",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:biceps-femoris:long:right",
+          "nodeName": "biceps-femoris--long--right",
+          "name": "Long head of biceps femoris",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:biceps-femoris:short:right",
+          "nodeName": "biceps-femoris--short--right",
+          "name": "Short head of biceps femoris",
+          "region": "leg"
+        }
+      ]
+    },
+    {
+      "batch": "feet-batch1",
+      "manifest": "public/assets/anatomy/muscular/m3-feet-batch1.manifest.json",
+      "asset": "/assets/anatomy/muscular/m3-feet-batch1.glb",
+      "bytes": 639676,
+      "sha256": "881e79b966e5bb64d83329051185ae445bf4248f1ea1a58860d0d6ced0a28c57",
+      "meshes": [
+        {
+          "structureId": "anatomy:muscle:abductor-digiti-minimi-of-foot:left",
+          "nodeName": "abductor-digiti-minimi-of-foot--left",
+          "name": "Abductor digiti minimi of foot",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:abductor-digiti-minimi-of-foot:right",
+          "nodeName": "abductor-digiti-minimi-of-foot--right",
+          "name": "Abductor digiti minimi of foot",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:flexor-accessorius:left",
+          "nodeName": "flexor-accessorius--left",
+          "name": "Flexor accessorius",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:flexor-accessorius:right",
+          "nodeName": "flexor-accessorius--right",
+          "name": "Flexor accessorius",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:flexor-hallucis-brevis:left",
+          "nodeName": "flexor-hallucis-brevis--left",
+          "name": "Flexor hallucis brevis",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:flexor-hallucis-brevis:right",
+          "nodeName": "flexor-hallucis-brevis--right",
+          "name": "Flexor hallucis brevis",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:flexor-digiti-minimi-brevis-of-foot:left",
+          "nodeName": "flexor-digiti-minimi-brevis-of-foot--left",
+          "name": "Flexor digiti minimi brevis of foot",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:flexor-digiti-minimi-brevis-of-foot:right",
+          "nodeName": "flexor-digiti-minimi-brevis-of-foot--right",
+          "name": "Flexor digiti minimi brevis of foot",
+          "region": "feet"
+        }
+      ]
+    },
+    {
+      "batch": "feet-batch2",
+      "manifest": "public/assets/anatomy/muscular/m3-feet-batch2.manifest.json",
+      "asset": "/assets/anatomy/muscular/m3-feet-batch2.glb",
+      "bytes": 523920,
+      "sha256": "9ec91829143b4973de3babc9ce347983bbba0767aa3fc7fc2d1db8d84c7df56f",
+      "meshes": [
+        {
+          "structureId": "anatomy:muscle:lumbrical-of-foot:left",
+          "nodeName": "lumbrical-of-foot--left",
+          "name": "Lumbrical of foot",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:lumbrical-of-foot:right",
+          "nodeName": "lumbrical-of-foot--right",
+          "name": "Lumbrical of foot",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:plantar-interosseous-of-foot:left",
+          "nodeName": "plantar-interosseous-of-foot--left",
+          "name": "Plantar interosseous of foot",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:plantar-interosseous-of-foot:right",
+          "nodeName": "plantar-interosseous-of-foot--right",
+          "name": "Plantar interosseous of foot",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:dorsal-interosseous-of-foot:left",
+          "nodeName": "dorsal-interosseous-of-foot--left",
+          "name": "Dorsal interosseous of foot",
+          "region": "feet"
+        },
+        {
+          "structureId": "anatomy:muscle:dorsal-interosseous-of-foot:right",
+          "nodeName": "dorsal-interosseous-of-foot--right",
+          "name": "Dorsal interosseous of foot",
+          "region": "feet"
+        }
+      ]
+    },
+    {
+      "batch": "hands-batch1",
+      "manifest": "public/assets/anatomy/muscular/m3-hands-batch1.manifest.json",
+      "asset": "/assets/anatomy/muscular/m3-hands-batch1.glb",
+      "bytes": 616848,
+      "sha256": "1eeab16cd9e4fe1b4ea2185a68a22fbf6c1afadffefd628ce787847d212ce96d",
+      "meshes": [
+        {
+          "structureId": "anatomy:muscle:abductor-pollicis-brevis:left",
+          "nodeName": "abductor-pollicis-brevis--left",
+          "name": "Abductor pollicis brevis",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:abductor-pollicis-brevis:right",
+          "nodeName": "abductor-pollicis-brevis--right",
+          "name": "Abductor pollicis brevis",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:opponens-pollicis:left",
+          "nodeName": "opponens-pollicis--left",
+          "name": "Opponens pollicis",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:opponens-pollicis:right",
+          "nodeName": "opponens-pollicis--right",
+          "name": "Opponens pollicis",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:flexor-pollicis-brevis:left",
+          "nodeName": "flexor-pollicis-brevis--left",
+          "name": "Flexor pollicis brevis",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:flexor-pollicis-brevis:right",
+          "nodeName": "flexor-pollicis-brevis--right",
+          "name": "Flexor pollicis brevis",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:adductor-pollicis:left",
+          "nodeName": "adductor-pollicis--left",
+          "name": "Adductor pollicis",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:adductor-pollicis:right",
+          "nodeName": "adductor-pollicis--right",
+          "name": "Adductor pollicis",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:flexor-digiti-minimi-brevis-of-hand:left",
+          "nodeName": "flexor-digiti-minimi-brevis-of-hand--left",
+          "name": "Flexor digiti minimi brevis of hand",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:flexor-digiti-minimi-brevis-of-hand:right",
+          "nodeName": "flexor-digiti-minimi-brevis-of-hand--right",
+          "name": "Flexor digiti minimi brevis of hand",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:opponens-digiti-minimi-of-hand:left",
+          "nodeName": "opponens-digiti-minimi-of-hand--left",
+          "name": "Opponens digiti minimi of hand",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:opponens-digiti-minimi-of-hand:right",
+          "nodeName": "opponens-digiti-minimi-of-hand--right",
+          "name": "Opponens digiti minimi of hand",
+          "region": "hands"
+        }
+      ]
+    },
+    {
+      "batch": "hands-batch2",
+      "manifest": "public/assets/anatomy/muscular/m3-hands-batch2.manifest.json",
+      "asset": "/assets/anatomy/muscular/m3-hands-batch2.glb",
+      "bytes": 423112,
+      "sha256": "00387447d8e1515c0591bd881bcf973770d8aaab9f4ffe6992f3c0fe7a770058",
+      "meshes": [
+        {
+          "structureId": "anatomy:muscle:lumbrical-of-hand:left",
+          "nodeName": "lumbrical-of-hand--left",
+          "name": "Lumbrical of hand",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:lumbrical-of-hand:right",
+          "nodeName": "lumbrical-of-hand--right",
+          "name": "Lumbrical of hand",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:palmar-interosseous-of-hand:left",
+          "nodeName": "palmar-interosseous-of-hand--left",
+          "name": "Palmar interosseous of hand",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:palmar-interosseous-of-hand:right",
+          "nodeName": "palmar-interosseous-of-hand--right",
+          "name": "Palmar interosseous of hand",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:dorsal-interosseous-of-hand:left",
+          "nodeName": "dorsal-interosseous-of-hand--left",
+          "name": "Dorsal interosseous of hand",
+          "region": "hands"
+        },
+        {
+          "structureId": "anatomy:muscle:dorsal-interosseous-of-hand:right",
+          "nodeName": "dorsal-interosseous-of-hand--right",
+          "name": "Dorsal interosseous of hand",
+          "region": "hands"
+        }
+      ]
+    },
+    {
+      "batch": "leg-batch1",
+      "manifest": "public/assets/anatomy/muscular/m3-leg-batch1.manifest.json",
+      "asset": "/assets/anatomy/muscular/m3-leg-batch1.glb",
+      "bytes": 6678260,
+      "sha256": "611fb5a4ba867e8d1a9832991ef9991ca52406563e581c517e1026f3327d2e9c",
+      "meshes": [
+        {
+          "structureId": "anatomy:muscle:obturator-internus:left",
+          "nodeName": "obturator-internus--left",
+          "name": "Obturator internus",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:obturator-internus:right",
+          "nodeName": "obturator-internus--right",
+          "name": "Obturator internus",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:obturator-externus:left",
+          "nodeName": "obturator-externus--left",
+          "name": "Obturator externus",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:obturator-externus:right",
+          "nodeName": "obturator-externus--right",
+          "name": "Obturator externus",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:gemellus-superior:left",
+          "nodeName": "gemellus-superior--left",
+          "name": "Gemellus superior",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:gemellus-superior:right",
+          "nodeName": "gemellus-superior--right",
+          "name": "Gemellus superior",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:gemellus-inferior:left",
+          "nodeName": "gemellus-inferior--left",
+          "name": "Gemellus inferior",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:gemellus-inferior:right",
+          "nodeName": "gemellus-inferior--right",
+          "name": "Gemellus inferior",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:rectus-femoris:left",
+          "nodeName": "rectus-femoris--left",
+          "name": "Rectus femoris",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:rectus-femoris:right",
+          "nodeName": "rectus-femoris--right",
+          "name": "Rectus femoris",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:vastus-lateralis:left",
+          "nodeName": "vastus-lateralis--left",
+          "name": "Vastus lateralis",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:vastus-lateralis:right",
+          "nodeName": "vastus-lateralis--right",
+          "name": "Vastus lateralis",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:vastus-medialis:left",
+          "nodeName": "vastus-medialis--left",
+          "name": "Vastus medialis",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:vastus-medialis:right",
+          "nodeName": "vastus-medialis--right",
+          "name": "Vastus medialis",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:vastus-intermedius:left",
+          "nodeName": "vastus-intermedius--left",
+          "name": "Vastus intermedius",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:vastus-intermedius:right",
+          "nodeName": "vastus-intermedius--right",
+          "name": "Vastus intermedius",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:biceps-femoris:left",
+          "nodeName": "biceps-femoris--left",
+          "name": "Biceps femoris",
+          "region": "leg"
+        },
+        {
+          "structureId": "anatomy:muscle:biceps-femoris:right",
+          "nodeName": "biceps-femoris--right",
+          "name": "Biceps femoris",
+          "region": "leg"
+        }
+      ]
+    },
+    {
+      "batch": "levator-ani-batch1",
+      "manifest": "public/assets/anatomy/muscular/m3-levator-ani-batch1.manifest.json",
+      "asset": "/assets/anatomy/muscular/m3-levator-ani-batch1.glb",
+      "bytes": 853488,
+      "sha256": "2d9f66f2adc7504b640ff0a964d155c0e1c964c4c037da9caba7208daf08a2af",
+      "meshes": [
+        {
+          "structureId": "anatomy:muscle:levator-ani:left",
+          "nodeName": "levator-ani--left",
+          "name": "Levator ani",
+          "region": "torso"
+        },
+        {
+          "structureId": "anatomy:muscle:levator-ani:right",
+          "nodeName": "levator-ani--right",
+          "name": "Levator ani",
+          "region": "torso"
+        }
+      ]
+    },
+    {
+      "batch": "pyramidalis-batch1",
+      "manifest": "public/assets/anatomy/muscular/m3-pyramidalis-batch1.manifest.json",
+      "asset": "/assets/anatomy/muscular/m3-pyramidalis-batch1.glb",
+      "bytes": 161980,
+      "sha256": "31b491577fc2d576c19ba5d3d70daafbe7d135231f01a51e35c82b25a633bc19",
+      "meshes": [
+        {
+          "structureId": "anatomy:muscle:pyramidalis:left",
+          "nodeName": "pyramidalis--left",
+          "name": "Pyramidalis",
+          "region": "torso"
+        },
+        {
+          "structureId": "anatomy:muscle:pyramidalis:right",
+          "nodeName": "pyramidalis--right",
+          "name": "Pyramidalis",
+          "region": "torso"
+        }
+      ]
+    },
+    {
+      "batch": "torso-batch2",
+      "manifest": "public/assets/anatomy/muscular/m3-torso-batch2.manifest.json",
+      "asset": "/assets/anatomy/muscular/m3-torso-batch2.glb",
+      "bytes": 30952,
+      "sha256": "8a8838a8e37a33b23ff09de408765af260114dca145f41f6c3258893b0f8868d",
+      "meshes": [
+        {
+          "structureId": "anatomy:muscle:external-anal-sphincter:left",
+          "nodeName": "external-anal-sphincter--left",
+          "name": "External anal sphincter",
+          "region": "torso"
+        },
+        {
+          "structureId": "anatomy:muscle:external-anal-sphincter:right",
+          "nodeName": "external-anal-sphincter--right",
+          "name": "External anal sphincter",
+          "region": "torso"
+        }
+      ]
+    },
+    {
+      "batch": "torso-batch4",
+      "manifest": "public/assets/anatomy/muscular/m3-torso-batch4.manifest.json",
+      "asset": "/assets/anatomy/muscular/m3-torso-batch4.glb",
+      "bytes": 18202648,
+      "sha256": "414a2b0e21415fff20e711b4a87661ed52bab08e5e83ce2c5e9785fbecf03ff9",
+      "meshes": [
+        {
+          "structureId": "anatomy:muscle:external-intercostal:left",
+          "nodeName": "external-intercostal--left",
+          "name": "External intercostal muscle",
+          "region": "torso"
+        },
+        {
+          "structureId": "anatomy:muscle:external-intercostal:right",
+          "nodeName": "external-intercostal--right",
+          "name": "External intercostal muscle",
+          "region": "torso"
+        },
+        {
+          "structureId": "anatomy:muscle:internal-intercostal:left",
+          "nodeName": "internal-intercostal--left",
+          "name": "Internal intercostal muscle",
+          "region": "torso"
+        },
+        {
+          "structureId": "anatomy:muscle:internal-intercostal:right",
+          "nodeName": "internal-intercostal--right",
+          "name": "Internal intercostal muscle",
+          "region": "torso"
+        },
+        {
+          "structureId": "anatomy:muscle:innermost-intercostal:left",
+          "nodeName": "innermost-intercostal--left",
+          "name": "Innermost intercostal muscle",
+          "region": "torso"
+        },
+        {
+          "structureId": "anatomy:muscle:innermost-intercostal:right",
+          "nodeName": "innermost-intercostal--right",
+          "name": "Innermost intercostal muscle",
+          "region": "torso"
+        },
+        {
+          "structureId": "anatomy:muscle:rotatores:left",
+          "nodeName": "rotatores--left",
+          "name": "Rotatores",
+          "region": "torso"
+        },
+        {
+          "structureId": "anatomy:muscle:rotatores:right",
+          "nodeName": "rotatores--right",
+          "name": "Rotatores",
+          "region": "torso"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "generatedBy": "scripts/verify-m3-head-neck-integration.mjs",
+  "status": "PASS",
+  "baselineCommit": "e03d321fff2f3ee2d2e0d6ee6566c6539b008556",
+  "geometryCommit": "e46a5d11913401e162bda37d7a3bc69b2cb95a69",
+  "batch78GeometryCommit": "587f324a9abd315bdc5e648c4e3f47fd3336d8d1",
+  "totals": {
+    "checks": 77,
+    "passed": 77,
+    "failed": 0
+  },
+  "coverage": {
+    "denominator": 240,
+    "integrated": 187,
+    "unresolved": 53,
+    "runtimeOutsideBasis": 0,
+    "playableHeadNeckTargets": 187
+  },
+  "acceptedStructureCount": 67,
+  "acceptedStructureIds": [
+    "anatomy:muscle:splenius-capitis:left",
+    "anatomy:muscle:splenius-capitis:right",
+    "anatomy:muscle:splenius-cervicis:left",
+    "anatomy:muscle:splenius-cervicis:right",
+    "anatomy:muscle:depressor-septi-nasi:left",
+    "anatomy:muscle:depressor-septi-nasi:right",
+    "anatomy:muscle:palatopharyngeus:left",
+    "anatomy:muscle:palatopharyngeus:right",
+    "anatomy:muscle:posterior-cricoarytenoid:left",
+    "anatomy:muscle:posterior-cricoarytenoid:right",
+    "anatomy:muscle:lateral-cricoarytenoid:left",
+    "anatomy:muscle:lateral-cricoarytenoid:right",
+    "anatomy:muscle:iliocostalis-cervicis:left",
+    "anatomy:muscle:iliocostalis-cervicis:right",
+    "anatomy:muscle:longissimus-cervicis:left",
+    "anatomy:muscle:longissimus-cervicis:right",
+    "anatomy:muscle:spinalis-capitis:left",
+    "anatomy:muscle:spinalis-capitis:right",
+    "anatomy:muscle:spinalis-cervicis:left",
+    "anatomy:muscle:spinalis-cervicis:right",
+    "anatomy:muscle:semispinalis-cervicis:left",
+    "anatomy:muscle:semispinalis-cervicis:right",
+    "anatomy:muscle:cricothyroid:left",
+    "anatomy:muscle:cricothyroid:right",
+    "anatomy:muscle:occipitofrontalis:left",
+    "anatomy:muscle:occipitofrontalis:right",
+    "anatomy:muscle:levator-labii-superioris-alaeque-nasi:left",
+    "anatomy:muscle:levator-labii-superioris-alaeque-nasi:right",
+    "anatomy:muscle:auricularis-anterior:left",
+    "anatomy:muscle:auricularis-anterior:right",
+    "anatomy:muscle:auricularis-superior:left",
+    "anatomy:muscle:auricularis-superior:right",
+    "anatomy:muscle:auricularis-posterior:left",
+    "anatomy:muscle:auricularis-posterior:right",
+    "anatomy:muscle:styloglossus:left",
+    "anatomy:muscle:styloglossus:right",
+    "anatomy:muscle:palatoglossus:left",
+    "anatomy:muscle:palatoglossus:right",
+    "anatomy:muscle:semispinalis-capitis:left",
+    "anatomy:muscle:semispinalis-capitis:right",
+    "anatomy:muscle:tensor-tympani:left",
+    "anatomy:muscle:tensor-tympani:right",
+    "anatomy:muscle:stapedius:left",
+    "anatomy:muscle:stapedius:right",
+    "anatomy:muscle:levator-veli-palatini:left",
+    "anatomy:muscle:levator-veli-palatini:right",
+    "anatomy:muscle:tensor-veli-palatini:left",
+    "anatomy:muscle:tensor-veli-palatini:right",
+    "anatomy:muscle:uvular-muscle:left",
+    "anatomy:muscle:uvular-muscle:right",
+    "anatomy:muscle:salpingopharyngeus:left",
+    "anatomy:muscle:salpingopharyngeus:right",
+    "anatomy:muscle:oblique-arytenoid:left",
+    "anatomy:muscle:oblique-arytenoid:right",
+    "anatomy:muscle:thyroarytenoid:left",
+    "anatomy:muscle:thyroarytenoid:right",
+    "anatomy:muscle:depressor-supercilii:left",
+    "anatomy:muscle:depressor-supercilii:right",
+    "anatomy:muscle:transversus-menti:unpaired",
+    "anatomy:muscle:occipitofrontalis:frontal:left",
+    "anatomy:muscle:occipitofrontalis:frontal:right",
+    "anatomy:muscle:occipitofrontalis:occipital:left",
+    "anatomy:muscle:occipitofrontalis:occipital:right",
+    "anatomy:muscle:digastric:anterior:left",
+    "anatomy:muscle:digastric:anterior:right",
+    "anatomy:muscle:digastric:posterior:left",
+    "anatomy:muscle:digastric:posterior:right"
+  ],
+  "unresolvedIds": [
+    "anatomy:muscle:scalenus-minimus:left",
+    "anatomy:muscle:scalenus-minimus:right",
+    "anatomy:muscle:levator-glandulae-thyroideae:unpaired",
+    "anatomy:muscle:helicis-major:left",
+    "anatomy:muscle:helicis-major:right",
+    "anatomy:muscle:helicis-minor:left",
+    "anatomy:muscle:helicis-minor:right",
+    "anatomy:muscle:tragicus:left",
+    "anatomy:muscle:tragicus:right",
+    "anatomy:muscle:muscle-of-terminal-notch-of-auricle:left",
+    "anatomy:muscle:muscle-of-terminal-notch-of-auricle:right",
+    "anatomy:muscle:pyramidal-muscle-of-auricle:left",
+    "anatomy:muscle:pyramidal-muscle-of-auricle:right",
+    "anatomy:muscle:antitragicus:left",
+    "anatomy:muscle:antitragicus:right",
+    "anatomy:muscle:transverse-muscle-of-auricle:left",
+    "anatomy:muscle:transverse-muscle-of-auricle:right",
+    "anatomy:muscle:oblique-muscle-of-auricle:left",
+    "anatomy:muscle:oblique-muscle-of-auricle:right",
+    "anatomy:muscle:superior-longitudinal-muscle-of-tongue:left",
+    "anatomy:muscle:superior-longitudinal-muscle-of-tongue:right",
+    "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:left",
+    "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:right",
+    "anatomy:muscle:transverse-muscle-of-tongue:left",
+    "anatomy:muscle:transverse-muscle-of-tongue:right",
+    "anatomy:muscle:vertical-muscle-of-tongue:left",
+    "anatomy:muscle:vertical-muscle-of-tongue:right",
+    "anatomy:muscle:ceratocricoid:left",
+    "anatomy:muscle:ceratocricoid:right",
+    "anatomy:muscle:transversus-nuchae:left",
+    "anatomy:muscle:transversus-nuchae:right",
+    "anatomy:muscle:medial-pterygoid:deep:left",
+    "anatomy:muscle:medial-pterygoid:deep:right",
+    "anatomy:muscle:medial-pterygoid:superficial:left",
+    "anatomy:muscle:medial-pterygoid:superficial:right",
+    "anatomy:muscle:sternocleidomastoid:sternal:left",
+    "anatomy:muscle:sternocleidomastoid:sternal:right",
+    "anatomy:muscle:sternocleidomastoid:clavicular:left",
+    "anatomy:muscle:sternocleidomastoid:clavicular:right",
+    "anatomy:muscle:orbicularis-oculi:ciliary:left",
+    "anatomy:muscle:orbicularis-oculi:ciliary:right",
+    "anatomy:muscle:orbicularis-oculi:deep-palpebral:left",
+    "anatomy:muscle:orbicularis-oculi:deep-palpebral:right",
+    "anatomy:muscle:orbicularis-oris:marginal:unpaired",
+    "anatomy:muscle:orbicularis-oris:labial:unpaired",
+    "anatomy:muscle:nasalis:transverse:left",
+    "anatomy:muscle:nasalis:transverse:right",
+    "anatomy:muscle:nasalis:alar:left",
+    "anatomy:muscle:nasalis:alar:right",
+    "anatomy:muscle:omohyoid:superior:left",
+    "anatomy:muscle:omohyoid:superior:right",
+    "anatomy:muscle:omohyoid:inferior:left",
+    "anatomy:muscle:omohyoid:inferior:right"
+  ],
+  "overlapDisposition": {
+    "kiloBatch1": [
+      "anatomy:muscle:spinalis-capitis:left",
+      "anatomy:muscle:spinalis-capitis:right"
+    ],
+    "kiloBatch5": [
+      "anatomy:muscle:levator-veli-palatini:left",
+      "anatomy:muscle:levator-veli-palatini:right",
+      "anatomy:muscle:tensor-veli-palatini:left",
+      "anatomy:muscle:tensor-veli-palatini:right",
+      "anatomy:muscle:salpingopharyngeus:left",
+      "anatomy:muscle:salpingopharyngeus:right"
+    ],
+    "rejectedSubstitutes": [
+      "anatomy:muscle:uvular-muscle:unpaired",
+      "anatomy:muscle:transverse-arytenoid:left",
+      "anatomy:muscle:transverse-arytenoid:right"
+    ]
+  },
+  "evidence": {
+    "baselineCoverageSha256": {
+      "lf": "76b6dbad63cd207ed00bf0654db0cd05904d42c8818cc83d1729057a06e10f90",
+      "crlf": "2d042cb8004e065134dfc576c4b19e8657d9ac2b8dadce912c3eb35733aa4eb8"
+    },
+    "geometry": [
+      {
+        "assetId": "m3-head-neck-batch1",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+        "expectedSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "actualSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "bytes": 5514676,
+        "exists": true,
+        "meshCount": 22
+      },
+      {
+        "assetId": "m3-head-neck-batch2",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch2.glb",
+        "expectedSha256": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7",
+        "actualSha256": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7",
+        "bytes": 468400,
+        "exists": true,
+        "meshCount": 2
+      },
+      {
+        "assetId": "m3-head-neck-batch3",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch3.glb",
+        "expectedSha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+        "actualSha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+        "bytes": 1248588,
+        "exists": true,
+        "meshCount": 4
+      },
+      {
+        "assetId": "m3-head-neck-batch4",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+        "expectedSha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+        "actualSha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+        "bytes": 39864,
+        "exists": true,
+        "meshCount": 6
+      },
+      {
+        "assetId": "m3-head-neck-batch5",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb",
+        "expectedSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "actualSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "bytes": 764804,
+        "exists": true,
+        "meshCount": 18
+      },
+      {
+        "assetId": "m3-head-neck-batch6",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch6.glb",
+        "expectedSha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+        "actualSha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+        "bytes": 3476852,
+        "exists": true,
+        "meshCount": 4
+      },
+      {
+        "assetId": "m3-head-neck-batch7",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch7.glb",
+        "expectedSha256": "395defe784c539e5d601f7939c07270972e544f5fa43259ff3a6decf43e7f014",
+        "actualSha256": "395defe784c539e5d601f7939c07270972e544f5fa43259ff3a6decf43e7f014",
+        "bytes": 12212,
+        "exists": true,
+        "meshCount": 2
+      },
+      {
+        "assetId": "m3-head-neck-batch8",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch8.glb",
+        "expectedSha256": "0b0aeaebffb3f64b74a1479c81ba8e06b2015805fabeec7ef2e3d86f9767065f",
+        "actualSha256": "0b0aeaebffb3f64b74a1479c81ba8e06b2015805fabeec7ef2e3d86f9767065f",
+        "bytes": 6384,
+        "exists": true,
+        "meshCount": 1
+      },
+      {
+        "assetId": "m3-head-neck-batch9",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch9.glb",
+        "expectedSha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e",
+        "actualSha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e",
+        "bytes": 102816,
+        "exists": true,
+        "meshCount": 8
+      }
+    ],
+    "creditsFileSha256": "db86d776fcfb525967e822a4e4ef22ad72129893cd7319b44ebb8e33f5510bf6"
+  },
+  "checks": [
+    {
+      "name": "nine geometry bundles",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "m3-head-neck-batch1 runtime asset",
+      "pass": true,
+      "detail": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d"
+    },
+    {
+      "name": "m3-head-neck-batch2 runtime asset",
+      "pass": true,
+      "detail": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7"
+    },
+    {
+      "name": "m3-head-neck-batch3 runtime asset",
+      "pass": true,
+      "detail": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3"
+    },
+    {
+      "name": "m3-head-neck-batch4 runtime asset",
+      "pass": true,
+      "detail": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8"
+    },
+    {
+      "name": "m3-head-neck-batch5 runtime asset",
+      "pass": true,
+      "detail": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91"
+    },
+    {
+      "name": "m3-head-neck-batch6 runtime asset",
+      "pass": true,
+      "detail": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877"
+    },
+    {
+      "name": "m3-head-neck-batch7 runtime asset",
+      "pass": true,
+      "detail": "395defe784c539e5d601f7939c07270972e544f5fa43259ff3a6decf43e7f014"
+    },
+    {
+      "name": "m3-head-neck-batch8 runtime asset",
+      "pass": true,
+      "detail": "0b0aeaebffb3f64b74a1479c81ba8e06b2015805fabeec7ef2e3d86f9767065f"
+    },
+    {
+      "name": "m3-head-neck-batch9 runtime asset",
+      "pass": true,
+      "detail": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e"
+    },
+    {
+      "name": "m3-head-neck-batch1 records and meshes",
+      "pass": true,
+      "detail": "22 records / 22 meshes"
+    },
+    {
+      "name": "m3-head-neck-batch1 unique record IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "m3-head-neck-batch2 records and meshes",
+      "pass": true,
+      "detail": "2 records / 2 meshes"
+    },
+    {
+      "name": "m3-head-neck-batch2 unique record IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "m3-head-neck-batch3 records and meshes",
+      "pass": true,
+      "detail": "4 records / 4 meshes"
+    },
+    {
+      "name": "m3-head-neck-batch3 unique record IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "m3-head-neck-batch4 records and meshes",
+      "pass": true,
+      "detail": "6 records / 6 meshes"
+    },
+    {
+      "name": "m3-head-neck-batch4 unique record IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "m3-head-neck-batch5 records and meshes",
+      "pass": true,
+      "detail": "18 records / 18 meshes"
+    },
+    {
+      "name": "m3-head-neck-batch5 unique record IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "m3-head-neck-batch6 records and meshes",
+      "pass": true,
+      "detail": "4 records / 4 meshes"
+    },
+    {
+      "name": "m3-head-neck-batch6 unique record IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "m3-head-neck-batch7 records and meshes",
+      "pass": true,
+      "detail": "2 records / 2 meshes"
+    },
+    {
+      "name": "m3-head-neck-batch7 unique record IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "m3-head-neck-batch8 records and meshes",
+      "pass": true,
+      "detail": "1 records / 1 meshes"
+    },
+    {
+      "name": "m3-head-neck-batch8 unique record IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "m3-head-neck-batch9 records and meshes",
+      "pass": true,
+      "detail": "8 records / 8 meshes"
+    },
+    {
+      "name": "m3-head-neck-batch9 unique record IDs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "67 accepted runtime structures",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "accepted runtime IDs unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "accepted IDs derive from frozen evidence transitions",
+      "pass": true,
+      "detail": "79 transition candidates / 67 accepted"
+    },
+    {
+      "name": "no ID regressed to incomplete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "remaining promoted scope rows are curriculum-only unresolved targets",
+      "pass": true,
+      "detail": "14 promoted rows unresolved"
+    },
+    {
+      "name": "transversus menti reclassification migrates both retired rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "transversus menti is one integrated canonical row",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "transversus menti retired IDs are migration aliases only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all accepted IDs integrated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "runtime IDs unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "M3 IDs registered in runtime",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mesh association IDs unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "67 M3 mesh associations",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Batch 9 bellies are independently selectable subdivisions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "M3 geometry association integrity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all M3 facts have sourced references",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "every M3 fact has a source beyond Wikipedia",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "runtime references marked reviewed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "reviewed-secondary sources carry title caveat",
+      "pass": true,
+      "detail": "2 marked references"
+    },
+    {
+      "name": "batch 5 per-node licences retained",
+      "pass": true,
+      "detail": "{\"CC BY-SA 4.0\":4,\"CC BY-SA 2.1 JP\":10,\"3D Slicer License (BSD-style); notice retained\":4}"
+    },
+    {
+      "name": "no batch 5 node inherits bundle licence URL",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "M3 visual profiles registered",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no synthesized attachment markers",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Batch 4 bundle licence sha256",
+      "pass": true,
+      "detail": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69"
+    },
+    {
+      "name": "Batch 5 bundle licence sha256",
+      "pass": true,
+      "detail": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69"
+    },
+    {
+      "name": "Batch 5 Slicer notice sha256",
+      "pass": true,
+      "detail": "03fc5cd907e5c2004ce199d66318d32a08fa2de2b5b28bee184edda6307d0b86"
+    },
+    {
+      "name": "Batch 5 credits sha256",
+      "pass": true,
+      "detail": "db86d776fcfb525967e822a4e4ef22ad72129893cd7319b44ebb8e33f5510bf6"
+    },
+    {
+      "name": "credits hash consistent across manifests",
+      "pass": true,
+      "detail": "db86d776fcfb525967e822a4e4ef22ad72129893cd7319b44ebb8e33f5510bf6"
+    },
+    {
+      "name": "one user-facing head/neck lesson",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "regional head lesson removed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "frozen head/neck registry count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lesson uses exact frozen registry",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "one head/neck progress lesson",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all playable IDs resolve in runtime",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "playable target count recomputed",
+      "pass": true,
+      "detail": "187/187"
+    },
+    {
+      "name": "no repeated progress targets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "current denominator matches curriculum and baseline is preserved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "coverage arithmetic",
+      "pass": true,
+      "detail": "187 + 53 = 240"
+    },
+    {
+      "name": "recomputed integrated count",
+      "pass": true,
+      "detail": "187/187"
+    },
+    {
+      "name": "recomputed unresolved count",
+      "pass": true,
+      "detail": "53/53"
+    },
+    {
+      "name": "no runtime IDs outside inventory",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "runtime snapshot has no missing coverage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "runtime snapshot has no unresolved empty lesson",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "runtime snapshot has no duplicate targets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "runtime snapshot target counts",
+      "pass": true,
+      "detail": "240/187"
+    },
+    {
+      "name": "QA remains pending",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Kilo/Batch 1 overlap recorded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Kilo/Batch 5 overlap recorded",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "M3 associations use Bot2 geometry only",
+      "pass": true,
+      "detail": "9 accepted bundles"
+    }
+  ],
+  "nonClaims": [
+    "This verifies integration wiring, evidence integrity and recomputed inventory coverage only.",
+    "It does not approve anatomy, complete Milestone 3, or certify independent release QA."
+  ]
+}

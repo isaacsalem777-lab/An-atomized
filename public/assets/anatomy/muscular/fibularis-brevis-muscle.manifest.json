@@ -1,0 +1,71 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed; M3 fibularis-brevis-muscle bundle 1.0.0",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original fibularis brevis muscle mesh separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+  "readiness": "runtime-ready",
+  "coverage": {
+    "required": 2,
+    "available": 2,
+    "planned": 0
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "bytes": 498080,
+    "sha256": "5fc3b152046e92dc8322702cc50f990260b346506fb84c4ecdfd618e0a3ed93e"
+  },
+  "meshes": [
+    {
+      "assetId": "m3-muscular:fibularis-brevis:left",
+      "structureId": "anatomy:muscle:fibularis-brevis:left",
+      "sourceMeshId": "z-anatomy:muscular:fibularis-brevis:left",
+      "sourceNodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Lateral_compartment_of_legg/Fibularis_brevis_musclel",
+      "nodePath": "fibularis-brevis-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/fibularis-brevis-muscle.glb",
+      "laterality": "left",
+      "triangles": 3446,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "5fc3b152046e92dc8322702cc50f990260b346506fb84c4ecdfd618e0a3ed93e",
+      "sourceNode": "Fibularis_brevis_musclel"
+    },
+    {
+      "assetId": "m3-muscular:fibularis-brevis:right",
+      "structureId": "anatomy:muscle:fibularis-brevis:right",
+      "sourceMeshId": "z-anatomy:muscular:fibularis-brevis:right",
+      "sourceNodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Lateral_compartment_of_legg/Fibularis_brevis_muscler",
+      "nodePath": "fibularis-brevis-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/fibularis-brevis-muscle.glb",
+      "laterality": "right",
+      "triangles": 3446,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "5fc3b152046e92dc8322702cc50f990260b346506fb84c4ecdfd618e0a3ed93e",
+      "sourceNode": "Fibularis_brevis_muscler"
+    }
+  ]
+}

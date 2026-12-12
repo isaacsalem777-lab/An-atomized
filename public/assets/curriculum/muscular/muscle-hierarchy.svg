@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" role="img" aria-labelledby="asset-title asset-desc">
+  <title id="asset-title">Muscle structural hierarchy</title>
+  <desc id="asset-desc">Original AN-ATOMIZED diagram: whole muscle, fascicle, muscle fiber, myofibril, and sarcomere with epimysium, perimysium, and endomysium.</desc>
+  <rect width="960" height="620" fill="#060A10"/>
+  <g opacity=".24" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960M0 560h960"/>
+    <path d="M80 0v620M160 0v620M240 0v620M320 0v620M400 0v620M480 0v620M560 0v620M640 0v620M720 0v620M800 0v620M880 0v620"/>
+  </g>
+  <path d="M40 34h880" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="70" font-family="Space Grotesk, Manrope, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#D8DCD5">MUSCLE STRUCTURAL HIERARCHY</text>
+  <text x="920" y="66" text-anchor="end" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#8CA7BE">AN-ATOMIZED / MUSCULAR SYSTEM</text>
+
+  <!-- five progressive zoom frames -->
+  <g fill="none" stroke="#1E3850" stroke-width="2">
+    <path d="M120 114 196 152v76l-76 38-76-38v-76Z"/>
+    <path d="M300 114 376 152v76l-76 38-76-38v-76Z"/>
+    <path d="M480 114 556 152v76l-76 38-76-38v-76Z"/>
+    <path d="M660 114 736 152v76l-76 38-76-38v-76Z"/>
+    <path d="M840 114 916 152v76l-76 38-76-38v-76Z"/>
+  </g>
+  <g fill="none" stroke="#F2A33C" stroke-width="1.6" stroke-dasharray="6 5">
+    <path d="M200 190h96m84 0h96m84 0h96m84 0h96"/>
+  </g>
+  <g fill="#F2A33C">
+    <path d="m292 186 8 4-8 4Z"/><path d="m472 186 8 4-8 4Z"/><path d="m652 186 8 4-8 4Z"/><path d="m832 186 8 4-8 4Z"/>
+  </g>
+
+  <!-- 01 whole muscle -->
+  <g>
+    <path d="M58 190q62-44 124 0-62 44-124 0Z" fill="#101D2D" stroke="#D8DCD5" stroke-width="2"/>
+    <path d="M42 190h16m124 0h16" stroke="#F2A33C" stroke-width="3"/>
+    <path d="M70 190q50-30 100 0M84 176q36-16 72 0M84 204q36 16 72 0" fill="none" stroke="#4ED7E5" stroke-width="1.2"/>
+    <path d="M66 172q54-40 108 0M66 208q54 40 108 0" fill="none" stroke="#8CA7BE" stroke-width="1" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- 02 fascicle -->
+  <g fill="none" stroke="#D8DCD5" stroke-width="1.8">
+    <path d="M248 166 344 166 356 190 344 214 248 214 236 190Z" stroke="#8CA7BE" stroke-dasharray="4 4"/>
+    <path d="M252 174h88l8 6-8 6h-88l-8-6Z"/>
+    <path d="M252 188h88l8 6-8 6h-88l-8-6Z"/>
+    <path d="M252 202h64" stroke="#4ED7E5" stroke-width="1.4"/>
+  </g>
+
+  <!-- 03 muscle fiber -->
+  <g>
+    <path d="M428 166h104v48H428Z" fill="#101D2D" stroke="#D8DCD5" stroke-width="2"/>
+    <path d="M428 166h104v48H428Z" fill="none" stroke="#8CA7BE" stroke-width="1" stroke-dasharray="3 4"/>
+    <path d="M440 176h80M440 190h80M440 204h80" stroke="#4ED7E5" stroke-width="1.4"/>
+    <ellipse cx="456" cy="184" rx="4" ry="2" fill="#F2A33C"/>
+    <ellipse cx="496" cy="200" rx="4" ry="2" fill="#F2A33C"/>
+  </g>
+
+  <!-- 04 myofibril -->
+  <g>
+    <path d="M608 162h104v56H608Z" fill="#101D2D" stroke="#D8DCD5" stroke-width="1.5"/>
+    <g stroke="#F2A33C" stroke-width="2">
+      <path d="M620 162v56M648 162v56M676 162v56M704 162v56"/>
+    </g>
+    <g stroke="#4ED7E5" stroke-width="2">
+      <path d="M628 178h16M656 178h16M684 178h16M712 178h16"/>
+    </g>
+    <g stroke="#8CA7BE" stroke-width="1.2">
+      <path d="M628 202h16M656 202h16M684 202h16M712 202h16"/>
+    </g>
+  </g>
+
+  <!-- 05 sarcomere -->
+  <g>
+    <path d="M792 162v56M888 162v56" stroke="#F2A33C" stroke-width="3"/>
+    <path d="M808 178h34M808 190h34M808 202h34" stroke="#D8DCD5" stroke-width="2"/>
+    <path d="M846 178h34M846 190h34M846 202h34" stroke="#D8DCD5" stroke-width="2"/>
+    <path d="M838 178v24" stroke="#4ED7E5" stroke-width="4"/>
+    <path d="M840 190h20" stroke="#456EFF" stroke-width="1.6"/>
+  </g>
+
+  <!-- panel labels -->
+  <g font-family="DM Mono, monospace" text-anchor="middle" letter-spacing="1">
+    <text x="120" y="300" font-size="13" fill="#4ED7E5">01 WHOLE MUSCLE</text>
+    <text x="300" y="300" font-size="13" fill="#4ED7E5">02 FASCICLE</text>
+    <text x="480" y="300" font-size="13" fill="#4ED7E5">03 MUSCLE FIBER</text>
+    <text x="660" y="300" font-size="13" fill="#4ED7E5">04 MYOFIBRIL</text>
+    <text x="840" y="300" font-size="13" fill="#4ED7E5">05 SARCOMERE</text>
+  </g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="10.5" text-anchor="middle" fill="#8CA7BE">
+    <text x="120" y="324">tendons transmit pull to bone</text>
+    <text x="300" y="324">bundled fibers, visible to the eye</text>
+    <text x="480" y="324">one long cell: sarcolemma + endomysium</text>
+    <text x="660" y="324">repeating contractile units</text>
+    <text x="840" y="324">the smallest contractile unit</text>
+  </g>
+
+  <!-- connective tissue layers -->
+  <path d="M40 372h880" stroke="#1E3850" stroke-width="1"/>
+  <text x="40" y="400" font-family="DM Mono, monospace" font-size="12" letter-spacing="2.2" fill="#4ED7E5">CONNECTIVE TISSUE WRAPPING</text>
+  <g>
+    <path d="M40 424h264v108H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M348 424h264v108H348Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M656 424h264v108H656Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <text x="60" y="454" font-family="DM Mono, monospace" font-size="14" letter-spacing="1.6" fill="#F2A33C">EPIMYSIUM</text>
+    <text x="60" y="480" font-family="Manrope, system-ui, sans-serif" font-size="12" fill="#D8DCD5">surrounds the whole muscle</text>
+    <text x="60" y="506" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#8CA7BE">continuous with tendon at each end</text>
+    <text x="368" y="454" font-family="DM Mono, monospace" font-size="14" letter-spacing="1.6" fill="#4ED7E5">PERIMYSIUM</text>
+    <text x="368" y="480" font-family="Manrope, system-ui, sans-serif" font-size="12" fill="#D8DCD5">surrounds each fascicle</text>
+    <text x="368" y="506" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#8CA7BE">carries vessels and nerves</text>
+    <text x="676" y="454" font-family="DM Mono, monospace" font-size="14" letter-spacing="1.6" fill="#D8DCD5">ENDOMYSIUM</text>
+    <text x="676" y="480" font-family="Manrope, system-ui, sans-serif" font-size="12" fill="#D8DCD5">surrounds each muscle fiber</text>
+    <text x="676" y="506" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#8CA7BE">supports capillaries and motor ends</text>
+    <path d="M310 478h32m286 0h32" stroke="#F2A33C" stroke-width="1.6"/>
+    <path d="m338 474 8 4-8 4Zm324 0 8 4-8 4Z" fill="#F2A33C"/>
+  </g>
+  <text x="40" y="578" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.2" fill="#8CA7BE">SOURCES: S1, S7, S22 · Original AN-ATOMIZED artwork · Schematic, not to scale · Not for clinical use</text>
+</svg>

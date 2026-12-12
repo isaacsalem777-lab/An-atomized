@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Active progression element</title>
+  <desc id="asset-desc">Original AN-ATOMIZED active progression element.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 8 52 18v28L32 56 12 46V18Z" stroke="#4ED7E5"/>
+  <path d="M32 18 46 32 32 46 18 32Z"/>
+  <path d="M32 24 40 32 32 40 24 32Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M32 4v6m0 44v6M4 32h6m44 0h6" stroke="#F2A33C" stroke-width="1.8"/>
+</g>
+  </g>
+</svg>

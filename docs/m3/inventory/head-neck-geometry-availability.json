@@ -1,0 +1,1334 @@
+{
+  "summary": {
+    "generatedFrom": "zanatomy-fbx-inventory.json (686 nodes) + head-neck-coverage.json",
+    "sourceDataset": {
+      "bytes": 37343180,
+      "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279"
+    },
+    "license": "CC-BY-SA-4.0",
+    "totalIncomplete": 135,
+    "exact": 2,
+    "candidate": 26,
+    "absent": 107
+  },
+  "targets": [
+    {
+      "id": "anatomy:muscle:occipitofrontalis:left",
+      "name": "Occipitofrontalis",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:right",
+      "name": "Occipitofrontalis",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:styloglossus:left",
+      "name": "Styloglossus",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:styloglossus:right",
+      "name": "Styloglossus",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:palatoglossus:left",
+      "name": "Palatoglossus",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:palatoglossus:right",
+      "name": "Palatoglossus",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:splenius-capitis:left",
+      "name": "Splenius capitis",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Splenius_capitis_musclel",
+          "side": "left",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_musclel",
+          "triangles": 5262,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:splenius-capitis:right",
+      "name": "Splenius capitis",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Splenius_capitis_muscler",
+          "side": "right",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_muscler",
+          "triangles": 5262,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:splenius-cervicis:left",
+      "name": "Splenius cervicis",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:splenius-cervicis:right",
+      "name": "Splenius cervicis",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-capitis:left",
+      "name": "Semispinalis capitis",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-capitis:right",
+      "name": "Semispinalis capitis",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-anterior:left",
+      "name": "Rectus capitis anterior",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Rectus_anterior_capitis_musclel",
+          "side": "left",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Rectus_anterior_capitis_musclel",
+          "triangles": 396,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-anterior:right",
+      "name": "Rectus capitis anterior",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Rectus_anterior_capitis_muscler",
+          "side": "right",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Rectus_anterior_capitis_muscler",
+          "triangles": 396,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-lateralis:left",
+      "name": "Rectus capitis lateralis",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Rectus_lateralis_capitis_musclel",
+          "side": "left",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Rectus_lateralis_capitis_musclel",
+          "triangles": 360,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-lateralis:right",
+      "name": "Rectus capitis lateralis",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Rectus_lateralis_capitis_muscler",
+          "side": "right",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Rectus_lateralis_capitis_muscler",
+          "triangles": 360,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:scalenus-minimus:left",
+      "name": "Scalenus minimus",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:scalenus-minimus:right",
+      "name": "Scalenus minimus",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:levator-glandulae-thyroideae:unpaired",
+      "name": "Levator glandulae thyroideae",
+      "laterality": "unpaired",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-major:left",
+      "name": "Rectus capitis posterior major",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Rectus_posterior_major_capitis_musclel",
+          "side": "left",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Rectus_posterior_major_capitis_musclel",
+          "triangles": 788,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-major:right",
+      "name": "Rectus capitis posterior major",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Rectus_posterior_major_capitis_muscler",
+          "side": "right",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Rectus_posterior_major_capitis_muscler",
+          "triangles": 788,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-minor:left",
+      "name": "Rectus capitis posterior minor",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Rectus_posterior_minor_capitis_musclel",
+          "side": "left",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Rectus_posterior_minor_capitis_musclel",
+          "triangles": 432,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-minor:right",
+      "name": "Rectus capitis posterior minor",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Rectus_posterior_minor_capitis_muscler",
+          "side": "right",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Rectus_posterior_minor_capitis_muscler",
+          "triangles": 432,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-superior:left",
+      "name": "Obliquus capitis superior",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Obliquus_superior_capitis_musclel",
+          "side": "left",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Obliquus_superior_capitis_musclel",
+          "triangles": 654,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-superior:right",
+      "name": "Obliquus capitis superior",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Obliquus_superior_capitis_muscler",
+          "side": "right",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Obliquus_superior_capitis_muscler",
+          "triangles": 654,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-inferior:left",
+      "name": "Obliquus capitis inferior",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Obliquus_inferior_capitis_musclel",
+          "side": "left",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Obliquus_inferior_capitis_musclel",
+          "triangles": 540,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-inferior:right",
+      "name": "Obliquus capitis inferior",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Obliquus_inferior_capitis_muscler",
+          "side": "right",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Obliquus_inferior_capitis_muscler",
+          "triangles": 540,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:auricularis-anterior:left",
+      "name": "Auricularis anterior",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:auricularis-anterior:right",
+      "name": "Auricularis anterior",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:auricularis-superior:left",
+      "name": "Auricularis superior",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:auricularis-superior:right",
+      "name": "Auricularis superior",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:auricularis-posterior:left",
+      "name": "Auricularis posterior",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:auricularis-posterior:right",
+      "name": "Auricularis posterior",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:helicis-major:left",
+      "name": "Helicis major",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:helicis-major:right",
+      "name": "Helicis major",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:helicis-minor:left",
+      "name": "Helicis minor",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:helicis-minor:right",
+      "name": "Helicis minor",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:tragicus:left",
+      "name": "Tragicus",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:tragicus:right",
+      "name": "Tragicus",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:muscle-of-terminal-notch-of-auricle:left",
+      "name": "Muscle of terminal notch of auricle",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:muscle-of-terminal-notch-of-auricle:right",
+      "name": "Muscle of terminal notch of auricle",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:pyramidal-muscle-of-auricle:left",
+      "name": "Pyramidal muscle of auricle",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:pyramidal-muscle-of-auricle:right",
+      "name": "Pyramidal muscle of auricle",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:antitragicus:left",
+      "name": "Antitragicus",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:antitragicus:right",
+      "name": "Antitragicus",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:transverse-muscle-of-auricle:left",
+      "name": "Transverse muscle of auricle",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:transverse-muscle-of-auricle:right",
+      "name": "Transverse muscle of auricle",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:oblique-muscle-of-auricle:left",
+      "name": "Oblique muscle of auricle",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:oblique-muscle-of-auricle:right",
+      "name": "Oblique muscle of auricle",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:tensor-tympani:left",
+      "name": "Tensor tympani",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:tensor-tympani:right",
+      "name": "Tensor tympani",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:stapedius:left",
+      "name": "Stapedius",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:stapedius:right",
+      "name": "Stapedius",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:depressor-septi-nasi:left",
+      "name": "Depressor septi nasi",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:depressor-septi-nasi:right",
+      "name": "Depressor septi nasi",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:depressor-supercilii:left",
+      "name": "Depressor supercilii",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:depressor-supercilii:right",
+      "name": "Depressor supercilii",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:transversus-menti:left",
+      "name": "Transversus menti",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:transversus-menti:right",
+      "name": "Transversus menti",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:left",
+      "name": "Levator labii superioris alaeque nasi",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:right",
+      "name": "Levator labii superioris alaeque nasi",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:superior-longitudinal-muscle-of-tongue:left",
+      "name": "Superior longitudinal muscle of tongue",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:superior-longitudinal-muscle-of-tongue:right",
+      "name": "Superior longitudinal muscle of tongue",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:left",
+      "name": "Inferior longitudinal muscle of tongue",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:right",
+      "name": "Inferior longitudinal muscle of tongue",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:transverse-muscle-of-tongue:left",
+      "name": "Transverse muscle of tongue",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:transverse-muscle-of-tongue:right",
+      "name": "Transverse muscle of tongue",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:vertical-muscle-of-tongue:left",
+      "name": "Vertical muscle of tongue",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:vertical-muscle-of-tongue:right",
+      "name": "Vertical muscle of tongue",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:levator-veli-palatini:left",
+      "name": "Levator veli palatini",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:levator-veli-palatini:right",
+      "name": "Levator veli palatini",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:tensor-veli-palatini:left",
+      "name": "Tensor veli palatini",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:tensor-veli-palatini:right",
+      "name": "Tensor veli palatini",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:uvular-muscle:left",
+      "name": "Uvular muscle",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:uvular-muscle:right",
+      "name": "Uvular muscle",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:palatopharyngeus:left",
+      "name": "Palatopharyngeus",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Palatopharyngeus_musclel",
+          "side": "left",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_musclel",
+          "triangles": 15282,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:palatopharyngeus:right",
+      "name": "Palatopharyngeus",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Palatopharyngeus_muscler",
+          "side": "right",
+          "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_muscler",
+          "triangles": 15282,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:salpingopharyngeus:left",
+      "name": "Salpingopharyngeus",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:salpingopharyngeus:right",
+      "name": "Salpingopharyngeus",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:cricothyroid:left",
+      "name": "Cricothyroid",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Oblique_part_of_cricothyroid_musclel",
+          "side": "left",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_musclel",
+          "triangles": 2060,
+          "extra": 2
+        },
+        {
+          "node": "Straight_part_of_cricothyroid_musclel",
+          "side": "left",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_musclel",
+          "triangles": 1180,
+          "extra": 2
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:cricothyroid:right",
+      "name": "Cricothyroid",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Oblique_part_of_cricothyroid_muscler",
+          "side": "right",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_muscler",
+          "triangles": 2060,
+          "extra": 2
+        },
+        {
+          "node": "Straight_part_of_cricothyroid_muscler",
+          "side": "right",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_muscler",
+          "triangles": 1180,
+          "extra": 2
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:posterior-cricoarytenoid:left",
+      "name": "Posterior cricoarytenoid",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:posterior-cricoarytenoid:right",
+      "name": "Posterior cricoarytenoid",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:ceratocricoid:left",
+      "name": "Ceratocricoid",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:ceratocricoid:right",
+      "name": "Ceratocricoid",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:lateral-cricoarytenoid:left",
+      "name": "Lateral cricoarytenoid",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:lateral-cricoarytenoid:right",
+      "name": "Lateral cricoarytenoid",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:thyroarytenoid:left",
+      "name": "Thyroarytenoid",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:thyroarytenoid:right",
+      "name": "Thyroarytenoid",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:oblique-arytenoid:left",
+      "name": "Oblique arytenoid",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Ary-epiglottic_part_of_oblique_arytenoid_musclel",
+          "side": "left",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Ary-epiglottic_part_of_oblique_arytenoid_musclel",
+          "triangles": 1022,
+          "extra": 3
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:oblique-arytenoid:right",
+      "name": "Oblique arytenoid",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Ary-epiglottic_part_of_oblique_arytenoid_muscler",
+          "side": "right",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Ary-epiglottic_part_of_oblique_arytenoid_muscler",
+          "triangles": 1022,
+          "extra": 3
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transverse-arytenoid:left",
+      "name": "Transverse arytenoid",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-exact",
+      "candidates": [
+        {
+          "node": "Transverse_arytenoid_muscle",
+          "side": "unpaired",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Transverse_arytenoid_muscle",
+          "triangles": 1822,
+          "extra": 0
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transverse-arytenoid:right",
+      "name": "Transverse arytenoid",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-exact",
+      "candidates": [
+        {
+          "node": "Transverse_arytenoid_muscle",
+          "side": "unpaired",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Transverse_arytenoid_muscle",
+          "triangles": 1822,
+          "extra": 0
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transversus-nuchae:left",
+      "name": "Transversus nuchae",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:transversus-nuchae:right",
+      "name": "Transversus nuchae",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:iliocostalis-cervicis:left",
+      "name": "Iliocostalis cervicis",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:iliocostalis-cervicis:right",
+      "name": "Iliocostalis cervicis",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:longissimus-cervicis:left",
+      "name": "Longissimus cervicis",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:longissimus-cervicis:right",
+      "name": "Longissimus cervicis",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:spinalis-capitis:left",
+      "name": "Spinalis capitis",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Spinalis_capitis_musclel",
+          "side": "left",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_musclel",
+          "triangles": 2560,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:spinalis-capitis:right",
+      "name": "Spinalis capitis",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Spinalis_capitis_muscler",
+          "side": "right",
+          "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_muscler",
+          "triangles": 2560,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:spinalis-cervicis:left",
+      "name": "Spinalis cervicis",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:spinalis-cervicis:right",
+      "name": "Spinalis cervicis",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-cervicis:left",
+      "name": "Semispinalis cervicis",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-cervicis:right",
+      "name": "Semispinalis cervicis",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:deep:left",
+      "name": "Deep head of medial pterygoid",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:deep:right",
+      "name": "Deep head of medial pterygoid",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:superficial:left",
+      "name": "Superficial head of medial pterygoid",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:superficial:right",
+      "name": "Superficial head of medial pterygoid",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:sternocleidomastoid:sternal:left",
+      "name": "Sternal head of sternocleidomastoid",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:sternocleidomastoid:sternal:right",
+      "name": "Sternal head of sternocleidomastoid",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:sternocleidomastoid:clavicular:left",
+      "name": "Clavicular head of sternocleidomastoid",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:sternocleidomastoid:clavicular:right",
+      "name": "Clavicular head of sternocleidomastoid",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:ciliary:left",
+      "name": "Ciliary bundle of orbicularis oculi",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:ciliary:right",
+      "name": "Ciliary bundle of orbicularis oculi",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:deep-palpebral:left",
+      "name": "Deep palpebral part of orbicularis oculi",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:deep-palpebral:right",
+      "name": "Deep palpebral part of orbicularis oculi",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oris:marginal:unpaired",
+      "name": "Marginal part of orbicularis oris",
+      "laterality": "unpaired",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oris:labial:unpaired",
+      "name": "Labial part of orbicularis oris",
+      "laterality": "unpaired",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:nasalis:transverse:left",
+      "name": "Transverse part of nasalis",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:nasalis:transverse:right",
+      "name": "Transverse part of nasalis",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:nasalis:alar:left",
+      "name": "Alar part of nasalis",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:nasalis:alar:right",
+      "name": "Alar part of nasalis",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:frontal:left",
+      "name": "Frontal belly of occipitofrontalis",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:frontal:right",
+      "name": "Frontal belly of occipitofrontalis",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:occipital:left",
+      "name": "Occipital belly of occipitofrontalis",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:occipital:right",
+      "name": "Occipital belly of occipitofrontalis",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:digastric:anterior:left",
+      "name": "Anterior belly of digastric",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Anterior_belly_of_digastric_musclel",
+          "side": "left",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Digastric_muscleg/Anterior_belly_of_digastric_musclel",
+          "triangles": 392,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:digastric:anterior:right",
+      "name": "Anterior belly of digastric",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Anterior_belly_of_digastric_muscler",
+          "side": "right",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Digastric_muscleg/Anterior_belly_of_digastric_muscler",
+          "triangles": 392,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:digastric:posterior:left",
+      "name": "Posterior belly of digastric",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Posterior_belly_of_digastric_musclel",
+          "side": "left",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Digastric_muscleg/Posterior_belly_of_digastric_musclel",
+          "triangles": 1276,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:digastric:posterior:right",
+      "name": "Posterior belly of digastric",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "extractable-candidate",
+      "candidates": [
+        {
+          "node": "Posterior_belly_of_digastric_muscler",
+          "side": "right",
+          "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Digastric_muscleg/Posterior_belly_of_digastric_muscler",
+          "triangles": 1276,
+          "extra": 1
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:omohyoid:superior:left",
+      "name": "Superior belly of omohyoid",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:omohyoid:superior:right",
+      "name": "Superior belly of omohyoid",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:omohyoid:inferior:left",
+      "name": "Inferior belly of omohyoid",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    },
+    {
+      "id": "anatomy:muscle:omohyoid:inferior:right",
+      "name": "Inferior belly of omohyoid",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "absent",
+      "candidates": []
+    }
+  ]
+}

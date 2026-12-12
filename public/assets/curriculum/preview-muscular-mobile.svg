@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1520" viewBox="0 0 390 1520" role="img" aria-labelledby="mobile-title mobile-desc">
+  <title id="mobile-title">AN-ATOMIZED muscular graphics mobile preview</title>
+  <desc id="mobile-desc">Mobile-width contact sheet testing all sixteen muscular diagrams and fifteen sprite symbols at 390 pixels wide.</desc>
+  <rect width="390" height="1520" fill="#060A10"/>
+  <g opacity=".28" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h390M0 160h390M0 240h390M0 320h390M0 400h390M0 480h390M0 560h390M0 640h390M0 720h390M0 800h390M0 880h390M0 960h390M0 1040h390M0 1120h390M0 1200h390M0 1280h390M0 1360h390M0 1440h390"/>
+    <path d="M80 0v1520M160 0v1520M240 0v1520M320 0v1520"/>
+  </g>
+  <path d="M16 22h358" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="16" y="54" font-family="Space Grotesk, Manrope, sans-serif" font-size="17" font-weight="700" letter-spacing="1.2" fill="#D8DCD5">MUSCULAR GRAPHICS / MOBILE</text>
+  <text x="374" y="52" text-anchor="end" font-family="DM Mono, monospace" font-size="7" letter-spacing="1" fill="#8CA7BE">390PX CHECK</text>
+
+  <g font-family="DM Mono, monospace" font-size="7.5" letter-spacing=".5" fill="#8CA7BE">
+    <rect x="16" y="70" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/muscle-hierarchy.svg" x="16" y="70" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="16" y="179">HIERARCHY</text>
+    <rect x="200" y="70" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/sarcomere-organization.svg" x="200" y="70" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="200" y="179">SARCOMERE</text>
+    <rect x="16" y="190" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/actin-myosin.svg" x="16" y="190" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="16" y="299">ACTIN + MYOSIN</text>
+    <rect x="200" y="190" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/crossbridge-cycle.svg" x="200" y="190" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="200" y="299">CROSSBRIDGE</text>
+    <rect x="16" y="310" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/neuromuscular-junction.svg" x="16" y="310" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="16" y="419">NMJ</text>
+    <rect x="200" y="310" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/excitation-contraction-coupling.svg" x="200" y="310" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="200" y="419">E–C COUPLING</text>
+    <rect x="16" y="430" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/atp-in-contraction.svg" x="16" y="430" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="16" y="539">ATP ROLES</text>
+    <rect x="200" y="430" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/motor-unit-organization.svg" x="200" y="430" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="200" y="539">MOTOR UNIT</text>
+    <rect x="16" y="550" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/muscle-contraction.svg" x="16" y="550" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="16" y="659">CONTRACTION</text>
+    <rect x="200" y="550" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/attachment-diagram.svg" x="200" y="550" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="200" y="659">ATTACHMENT</text>
+    <rect x="16" y="670" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/origins-insertions.svg" x="16" y="670" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="16" y="779">ORIGINS / INSERTIONS</text>
+    <rect x="200" y="670" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/joint-actions.svg" x="200" y="670" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="200" y="779">JOINT ACTIONS</text>
+    <rect x="16" y="790" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/shoulder-anterior.svg" x="16" y="790" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="16" y="899">ANTERIOR</text>
+    <rect x="200" y="790" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/shoulder-posterior.svg" x="200" y="790" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="200" y="899">POSTERIOR</text>
+    <rect x="16" y="910" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/rotator-cuff-anatomy.svg" x="16" y="910" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="16" y="1019">ROTATOR CUFF</text>
+    <rect x="200" y="910" width="174" height="112" fill="#08111C" stroke="#1E3850"/><image href="muscular/movement-diagram.svg" x="200" y="910" width="174" height="98" preserveAspectRatio="xMidYMid meet"/><text x="200" y="1019">MOVEMENT</text>
+  </g>
+
+  <path d="M16 1040h358" stroke="#1E3850" stroke-width="1"/>
+  <text x="16" y="1062" font-family="DM Mono, monospace" font-size="8" letter-spacing="1.2" fill="#4ED7E5">SPRITE SYMBOLS · 64PX GRID</text>
+  <g fill="none" stroke="#1E3850" stroke-width="1">
+    <rect x="16" y="1074" width="64" height="64"/><rect x="88" y="1074" width="64" height="64"/><rect x="160" y="1074" width="64" height="64"/><rect x="232" y="1074" width="64" height="64"/><rect x="304" y="1074" width="64" height="64"/>
+    <rect x="16" y="1160" width="64" height="64"/><rect x="88" y="1160" width="64" height="64"/><rect x="160" y="1160" width="64" height="64"/><rect x="232" y="1160" width="64" height="64"/><rect x="304" y="1160" width="64" height="64"/>
+    <rect x="16" y="1246" width="64" height="64"/><rect x="88" y="1246" width="64" height="64"/><rect x="160" y="1246" width="64" height="64"/><rect x="232" y="1246" width="64" height="64"/><rect x="304" y="1246" width="64" height="64"/>
+  </g>
+  <g style="color:#D8DCD5">
+    <svg x="16" y="1074" width="64" height="64"><use href="curriculum-icons.svg#muscle-hierarchy"/></svg>
+    <svg x="88" y="1074" width="64" height="64"><use href="curriculum-icons.svg#muscle-sarcomere"/></svg>
+    <svg x="160" y="1074" width="64" height="64"><use href="curriculum-icons.svg#muscle-actin-myosin"/></svg>
+    <svg x="232" y="1074" width="64" height="64"><use href="curriculum-icons.svg#muscle-crossbridge"/></svg>
+    <svg x="304" y="1074" width="64" height="64"><use href="curriculum-icons.svg#muscle-atp"/></svg>
+    <svg x="16" y="1160" width="64" height="64"><use href="curriculum-icons.svg#muscle-ec-coupling"/></svg>
+    <svg x="88" y="1160" width="64" height="64"><use href="curriculum-icons.svg#muscle-motor-unit"/></svg>
+    <svg x="160" y="1160" width="64" height="64"><use href="curriculum-icons.svg#muscle-nmj"/></svg>
+    <svg x="232" y="1160" width="64" height="64"><use href="curriculum-icons.svg#muscle-contraction"/></svg>
+    <svg x="304" y="1160" width="64" height="64"><use href="curriculum-icons.svg#muscle-attachment"/></svg>
+    <svg x="16" y="1246" width="64" height="64"><use href="curriculum-icons.svg#muscle-origins"/></svg>
+    <svg x="88" y="1246" width="64" height="64"><use href="curriculum-icons.svg#muscle-joint-actions"/></svg>
+    <svg x="160" y="1246" width="64" height="64"><use href="curriculum-icons.svg#muscle-movement"/></svg>
+    <svg x="232" y="1246" width="64" height="64"><use href="curriculum-icons.svg#muscle-shoulder"/></svg>
+    <svg x="304" y="1246" width="64" height="64"><use href="curriculum-icons.svg#muscle-rotator-cuff"/></svg>
+  </g>
+  <g font-family="DM Mono, monospace" font-size="6.5" letter-spacing=".2" text-anchor="middle" fill="#8CA7BE">
+    <text x="48" y="1150">HIERARCHY</text><text x="120" y="1150">SARCOMERE</text><text x="192" y="1150">FILAMENTS</text><text x="264" y="1150">CYCLE</text><text x="336" y="1150">ATP</text>
+    <text x="48" y="1236">E–C</text><text x="120" y="1236">UNIT</text><text x="192" y="1236">NMJ</text><text x="264" y="1236">SHORTEN</text><text x="336" y="1236">ATTACH</text>
+    <text x="48" y="1322">ORIGIN</text><text x="120" y="1322">ACTION</text><text x="192" y="1322">MOVE</text><text x="264" y="1322">SHOULDER</text><text x="336" y="1322">CUFF</text>
+  </g>
+
+  <path d="M16 1340h358" stroke="#1E3850" stroke-width="1"/>
+  <text x="16" y="1362" font-family="DM Mono, monospace" font-size="8" letter-spacing="1.1" fill="#4ED7E5">MOBILE RENDER CHECK</text>
+  <text x="16" y="1386" font-family="Manrope, system-ui, sans-serif" font-size="9.5" fill="#D8DCD5">Use native viewBox with max-width:100%; height:auto.</text>
+  <text x="16" y="1410" font-family="Manrope, system-ui, sans-serif" font-size="9.5" fill="#8CA7BE">Use full-width lesson art; below ~160px use sprite symbols instead.</text>
+  <rect x="16" y="1428" width="20" height="8" fill="#4ED7E5"/><rect x="44" y="1428" width="20" height="8" fill="#456EFF"/><rect x="72" y="1428" width="20" height="8" fill="#F2A33C"/><rect x="100" y="1428" width="20" height="8" fill="#D8DCD5"/>
+  <text x="16" y="1460" font-family="DM Mono, monospace" font-size="7" letter-spacing="1" fill="#8CA7BE">CYAN STRUCTURE · BLUE SPECIALIZED ZONE · AMBER ACTION · BONE TISSUE</text>
+  <text x="16" y="1496" font-family="DM Mono, monospace" font-size="7" letter-spacing="1" fill="#8CA7BE">ORIGINAL AN-ATOMIZED ARTWORK · SCHEMATIC · NOT FOR CLINICAL USE</text>
+</svg>

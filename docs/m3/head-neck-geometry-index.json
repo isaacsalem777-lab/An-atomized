@@ -1,0 +1,6224 @@
+{
+  "generatedBy": "scripts/build-head-neck-geometry-index.mjs",
+  "purpose": "Geometry-only discovery index for the 113 incomplete Head and Neck IDs. It is not an approved identity inventory, runtime manifest, or coverage claim.",
+  "sourceEvidence": {
+    "coverage": {
+      "path": "..\\codex-m3-implementation\\docs\\m3\\inventory\\head-neck-coverage.json",
+      "sha256": "76b6dbad63cd207ed00bf0654db0cd05904d42c8818cc83d1729057a06e10f90",
+      "denominator": 220,
+      "denominatorStatus": "Exact for enumerated required rows only; unresolved laterality and subdivision policy must be reconciled before claiming complete coverage.",
+      "integrated": 107,
+      "incompleteIds": 113,
+      "entryCount": 242,
+      "entryStatuses": {
+        "incomplete": 135,
+        "integrated": 107
+      },
+      "incompleteEntriesOutsideDenominator": [
+        {
+          "id": "anatomy:muscle:orbicularis-oculi:ciliary:left",
+          "designation": "scope-review",
+          "subdivision": "ciliary",
+          "inventoryReference": "FIPAT TA2 2068"
+        },
+        {
+          "id": "anatomy:muscle:orbicularis-oculi:ciliary:right",
+          "designation": "scope-review",
+          "subdivision": "ciliary",
+          "inventoryReference": "FIPAT TA2 2068"
+        },
+        {
+          "id": "anatomy:muscle:orbicularis-oculi:deep-palpebral:left",
+          "designation": "scope-review",
+          "subdivision": "deep-palpebral",
+          "inventoryReference": "FIPAT TA2 2069"
+        },
+        {
+          "id": "anatomy:muscle:orbicularis-oculi:deep-palpebral:right",
+          "designation": "scope-review",
+          "subdivision": "deep-palpebral",
+          "inventoryReference": "FIPAT TA2 2069"
+        },
+        {
+          "id": "anatomy:muscle:orbicularis-oris:marginal:unpaired",
+          "designation": "scope-review",
+          "subdivision": "marginal",
+          "inventoryReference": "FIPAT TA2 2074"
+        },
+        {
+          "id": "anatomy:muscle:orbicularis-oris:labial:unpaired",
+          "designation": "scope-review",
+          "subdivision": "labial",
+          "inventoryReference": "FIPAT TA2 2075"
+        },
+        {
+          "id": "anatomy:muscle:nasalis:transverse:left",
+          "designation": "scope-review",
+          "subdivision": "transverse",
+          "inventoryReference": "FIPAT TA2 2063"
+        },
+        {
+          "id": "anatomy:muscle:nasalis:transverse:right",
+          "designation": "scope-review",
+          "subdivision": "transverse",
+          "inventoryReference": "FIPAT TA2 2063"
+        },
+        {
+          "id": "anatomy:muscle:nasalis:alar:left",
+          "designation": "scope-review",
+          "subdivision": "alar",
+          "inventoryReference": "FIPAT TA2 2064"
+        },
+        {
+          "id": "anatomy:muscle:nasalis:alar:right",
+          "designation": "scope-review",
+          "subdivision": "alar",
+          "inventoryReference": "FIPAT TA2 2064"
+        },
+        {
+          "id": "anatomy:muscle:occipitofrontalis:frontal:left",
+          "designation": "scope-review",
+          "subdivision": "frontal",
+          "inventoryReference": "Bot1 §5.1"
+        },
+        {
+          "id": "anatomy:muscle:occipitofrontalis:frontal:right",
+          "designation": "scope-review",
+          "subdivision": "frontal",
+          "inventoryReference": "Bot1 §5.1"
+        },
+        {
+          "id": "anatomy:muscle:occipitofrontalis:occipital:left",
+          "designation": "scope-review",
+          "subdivision": "occipital",
+          "inventoryReference": "Bot1 §5.1"
+        },
+        {
+          "id": "anatomy:muscle:occipitofrontalis:occipital:right",
+          "designation": "scope-review",
+          "subdivision": "occipital",
+          "inventoryReference": "Bot1 §5.1"
+        },
+        {
+          "id": "anatomy:muscle:digastric:anterior:left",
+          "designation": "scope-review",
+          "subdivision": "anterior",
+          "inventoryReference": "FIPAT TA2 2161"
+        },
+        {
+          "id": "anatomy:muscle:digastric:anterior:right",
+          "designation": "scope-review",
+          "subdivision": "anterior",
+          "inventoryReference": "FIPAT TA2 2161"
+        },
+        {
+          "id": "anatomy:muscle:digastric:posterior:left",
+          "designation": "scope-review",
+          "subdivision": "posterior",
+          "inventoryReference": "FIPAT TA2 2163"
+        },
+        {
+          "id": "anatomy:muscle:digastric:posterior:right",
+          "designation": "scope-review",
+          "subdivision": "posterior",
+          "inventoryReference": "FIPAT TA2 2163"
+        },
+        {
+          "id": "anatomy:muscle:omohyoid:superior:left",
+          "designation": "scope-review",
+          "subdivision": "superior",
+          "inventoryReference": "FIPAT TA2 2170"
+        },
+        {
+          "id": "anatomy:muscle:omohyoid:superior:right",
+          "designation": "scope-review",
+          "subdivision": "superior",
+          "inventoryReference": "FIPAT TA2 2170"
+        },
+        {
+          "id": "anatomy:muscle:omohyoid:inferior:left",
+          "designation": "scope-review",
+          "subdivision": "inferior",
+          "inventoryReference": "FIPAT TA2 2172"
+        },
+        {
+          "id": "anatomy:muscle:omohyoid:inferior:right",
+          "designation": "scope-review",
+          "subdivision": "inferior",
+          "inventoryReference": "FIPAT TA2 2172"
+        }
+      ],
+      "lateralityDiscrepancy": "Approved inventory lists orbicularis oris as bilateral; the runtime treats it as one midline ring. This matrix uses the runtime convention pending explicit inventory reconciliation."
+    },
+    "fbxInventory": {
+      "path": "..\\bot2-muscle-assets\\scripts\\zanatomy-fbx-inventory.json",
+      "sha256": "43afce5d5ffee7f220e3ffecf139c5713412741410577157055a9738f029bc1d",
+      "source": {
+        "bytes": 37343180,
+        "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279"
+      },
+      "meshCount": 686
+    },
+    "pinnedFbx": {
+      "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+      "bytes": 37343180,
+      "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt",
+      "upstreamCredit": "Z-Anatomy by Lluís Vinent Juanico and contributors; upstream attribution also names BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan."
+    },
+    "terminology": {
+      "fipatTa2": "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+      "note": "TA2/FMA identities are taken from the coverage input and Bot1 reference; geometry classifications here do not approve taxonomy."
+    }
+  },
+  "summary": {
+    "records": 113,
+    "readinessCounts": {
+      "requires-approval": 8,
+      "blocked-source-search": 71,
+      "batch-1-extractable": 22,
+      "blocked-part-proxy": 2,
+      "blocked-laterality": 2,
+      "blocked-head-split": 8
+    },
+    "classificationCounts": {
+      "composite-named-parts": 6,
+      "absent-from-pinned-source": 71,
+      "exact-name": 12,
+      "terminology-alias": 12,
+      "partial-named-part": 2,
+      "laterality-conflict": 2,
+      "whole-node-only": 8
+    },
+    "exactOrAliasPairs": 22,
+    "exactOrAliasIds": [
+      "anatomy:muscle:splenius-capitis:left",
+      "anatomy:muscle:splenius-capitis:right",
+      "anatomy:muscle:splenius-cervicis:left",
+      "anatomy:muscle:splenius-cervicis:right",
+      "anatomy:muscle:depressor-septi-nasi:left",
+      "anatomy:muscle:depressor-septi-nasi:right",
+      "anatomy:muscle:palatopharyngeus:left",
+      "anatomy:muscle:palatopharyngeus:right",
+      "anatomy:muscle:posterior-cricoarytenoid:left",
+      "anatomy:muscle:posterior-cricoarytenoid:right",
+      "anatomy:muscle:lateral-cricoarytenoid:left",
+      "anatomy:muscle:lateral-cricoarytenoid:right",
+      "anatomy:muscle:iliocostalis-cervicis:left",
+      "anatomy:muscle:iliocostalis-cervicis:right",
+      "anatomy:muscle:longissimus-cervicis:left",
+      "anatomy:muscle:longissimus-cervicis:right",
+      "anatomy:muscle:spinalis-capitis:left",
+      "anatomy:muscle:spinalis-capitis:right",
+      "anatomy:muscle:spinalis-cervicis:left",
+      "anatomy:muscle:spinalis-cervicis:right",
+      "anatomy:muscle:semispinalis-cervicis:left",
+      "anatomy:muscle:semispinalis-cervicis:right"
+    ],
+    "requiresApprovalIds": [
+      "anatomy:muscle:occipitofrontalis:left",
+      "anatomy:muscle:occipitofrontalis:right",
+      "anatomy:muscle:levator-labii-superioris-alaeque-nasi:left",
+      "anatomy:muscle:levator-labii-superioris-alaeque-nasi:right",
+      "anatomy:muscle:cricothyroid:left",
+      "anatomy:muscle:cricothyroid:right",
+      "anatomy:muscle:thyroarytenoid:left",
+      "anatomy:muscle:thyroarytenoid:right"
+    ],
+    "blockedIds": [
+      "anatomy:muscle:styloglossus:left",
+      "anatomy:muscle:styloglossus:right",
+      "anatomy:muscle:palatoglossus:left",
+      "anatomy:muscle:palatoglossus:right",
+      "anatomy:muscle:semispinalis-capitis:left",
+      "anatomy:muscle:semispinalis-capitis:right",
+      "anatomy:muscle:rectus-capitis-anterior:left",
+      "anatomy:muscle:rectus-capitis-anterior:right",
+      "anatomy:muscle:rectus-capitis-lateralis:left",
+      "anatomy:muscle:rectus-capitis-lateralis:right",
+      "anatomy:muscle:scalenus-minimus:left",
+      "anatomy:muscle:scalenus-minimus:right",
+      "anatomy:muscle:levator-glandulae-thyroideae:unpaired",
+      "anatomy:muscle:rectus-capitis-posterior-major:left",
+      "anatomy:muscle:rectus-capitis-posterior-major:right",
+      "anatomy:muscle:rectus-capitis-posterior-minor:left",
+      "anatomy:muscle:rectus-capitis-posterior-minor:right",
+      "anatomy:muscle:obliquus-capitis-superior:left",
+      "anatomy:muscle:obliquus-capitis-superior:right",
+      "anatomy:muscle:obliquus-capitis-inferior:left",
+      "anatomy:muscle:obliquus-capitis-inferior:right",
+      "anatomy:muscle:auricularis-anterior:left",
+      "anatomy:muscle:auricularis-anterior:right",
+      "anatomy:muscle:auricularis-superior:left",
+      "anatomy:muscle:auricularis-superior:right",
+      "anatomy:muscle:auricularis-posterior:left",
+      "anatomy:muscle:auricularis-posterior:right",
+      "anatomy:muscle:helicis-major:left",
+      "anatomy:muscle:helicis-major:right",
+      "anatomy:muscle:helicis-minor:left",
+      "anatomy:muscle:helicis-minor:right",
+      "anatomy:muscle:tragicus:left",
+      "anatomy:muscle:tragicus:right",
+      "anatomy:muscle:muscle-of-terminal-notch-of-auricle:left",
+      "anatomy:muscle:muscle-of-terminal-notch-of-auricle:right",
+      "anatomy:muscle:pyramidal-muscle-of-auricle:left",
+      "anatomy:muscle:pyramidal-muscle-of-auricle:right",
+      "anatomy:muscle:antitragicus:left",
+      "anatomy:muscle:antitragicus:right",
+      "anatomy:muscle:transverse-muscle-of-auricle:left",
+      "anatomy:muscle:transverse-muscle-of-auricle:right",
+      "anatomy:muscle:oblique-muscle-of-auricle:left",
+      "anatomy:muscle:oblique-muscle-of-auricle:right",
+      "anatomy:muscle:tensor-tympani:left",
+      "anatomy:muscle:tensor-tympani:right",
+      "anatomy:muscle:stapedius:left",
+      "anatomy:muscle:stapedius:right",
+      "anatomy:muscle:depressor-supercilii:left",
+      "anatomy:muscle:depressor-supercilii:right",
+      "anatomy:muscle:transversus-menti:left",
+      "anatomy:muscle:transversus-menti:right",
+      "anatomy:muscle:superior-longitudinal-muscle-of-tongue:left",
+      "anatomy:muscle:superior-longitudinal-muscle-of-tongue:right",
+      "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:left",
+      "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:right",
+      "anatomy:muscle:transverse-muscle-of-tongue:left",
+      "anatomy:muscle:transverse-muscle-of-tongue:right",
+      "anatomy:muscle:vertical-muscle-of-tongue:left",
+      "anatomy:muscle:vertical-muscle-of-tongue:right",
+      "anatomy:muscle:levator-veli-palatini:left",
+      "anatomy:muscle:levator-veli-palatini:right",
+      "anatomy:muscle:tensor-veli-palatini:left",
+      "anatomy:muscle:tensor-veli-palatini:right",
+      "anatomy:muscle:uvular-muscle:left",
+      "anatomy:muscle:uvular-muscle:right",
+      "anatomy:muscle:salpingopharyngeus:left",
+      "anatomy:muscle:salpingopharyngeus:right",
+      "anatomy:muscle:ceratocricoid:left",
+      "anatomy:muscle:ceratocricoid:right",
+      "anatomy:muscle:oblique-arytenoid:left",
+      "anatomy:muscle:oblique-arytenoid:right",
+      "anatomy:muscle:transverse-arytenoid:left",
+      "anatomy:muscle:transverse-arytenoid:right",
+      "anatomy:muscle:transversus-nuchae:left",
+      "anatomy:muscle:transversus-nuchae:right",
+      "anatomy:muscle:medial-pterygoid:deep:left",
+      "anatomy:muscle:medial-pterygoid:deep:right",
+      "anatomy:muscle:medial-pterygoid:superficial:left",
+      "anatomy:muscle:medial-pterygoid:superficial:right",
+      "anatomy:muscle:sternocleidomastoid:sternal:left",
+      "anatomy:muscle:sternocleidomastoid:sternal:right",
+      "anatomy:muscle:sternocleidomastoid:clavicular:left",
+      "anatomy:muscle:sternocleidomastoid:clavicular:right"
+    ]
+  },
+  "records": [
+    {
+      "id": "anatomy:muscle:occipitofrontalis:left",
+      "name": "Occipitofrontalis",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma9624`",
+      "designation": "required",
+      "classification": "composite-named-parts",
+      "readiness": "requires-approval",
+      "confidence": "M",
+      "risk": [
+        "R4",
+        "R3"
+      ],
+      "note": "Only named parts exist. A whole-target mesh would have to merge exact source parts; that requires anatomy review before extraction.",
+      "sourceNodes": [
+        {
+          "name": "Frontalis_musclel",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_musclel",
+          "type": "Mesh",
+          "vertices": 17622,
+          "triangles": 5874,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Superficial"
+          ],
+          "worldMin": [
+            0.0042,
+            160.4219,
+            4.2627
+          ],
+          "worldMax": [
+            5.8486,
+            167.4345,
+            8.9511
+          ],
+          "localMin": [
+            -0.0292,
+            -0.0356,
+            -0.032
+          ],
+          "localMax": [
+            0.0292,
+            0.0346,
+            0.0148
+          ],
+          "matrixWorld": [
+            -99.999992,
+            0,
+            0,
+            0,
+            0,
+            99.99996,
+            -0.000002,
+            0,
+            0,
+            0.000002,
+            99.999959,
+            0,
+            2.925183,
+            163.978621,
+            7.467228,
+            1
+          ]
+        },
+        {
+          "name": "Occipitalis_musclel",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_musclel",
+          "type": "Mesh",
+          "vertices": 7806,
+          "triangles": 2602,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Superficial"
+          ],
+          "worldMin": [
+            1.4849,
+            158.5156,
+            -10.4706
+          ],
+          "worldMax": [
+            6.1436,
+            161.8201,
+            -5.8132
+          ],
+          "localMin": [
+            -0.0215,
+            -0.0273,
+            -0.0166
+          ],
+          "localMax": [
+            0.0251,
+            0.0193,
+            0.0165
+          ],
+          "matrixWorld": [
+            -99.999992,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -99.999959,
+            0,
+            0,
+            99.99996,
+            -0.000006,
+            0,
+            3.992871,
+            160.173336,
+            -8.539818,
+            1
+          ]
+        },
+        {
+          "name": "Epicranial_aponeurosisl",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Epicranial_aponeurosisl",
+          "type": "Mesh",
+          "vertices": 60354,
+          "triangles": 20118,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon"
+          ],
+          "worldMin": [
+            0.001,
+            159.8522,
+            -10.5191
+          ],
+          "worldMax": [
+            6.6894,
+            170.7575,
+            8.3314
+          ],
+          "localMin": [
+            -0.0351,
+            -0.1208,
+            -0.0694
+          ],
+          "localMax": [
+            0.0318,
+            0.0678,
+            0.0396
+          ],
+          "matrixWorld": [
+            -99.999992,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -99.999959,
+            0,
+            0,
+            99.99996,
+            -0.000006,
+            0,
+            3.182444,
+            166.794725,
+            -3.743735,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:right",
+      "name": "Occipitofrontalis",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma9624`",
+      "designation": "required",
+      "classification": "composite-named-parts",
+      "readiness": "requires-approval",
+      "confidence": "M",
+      "risk": [
+        "R4",
+        "R3"
+      ],
+      "note": "Only named parts exist. A whole-target mesh would have to merge exact source parts; that requires anatomy review before extraction.",
+      "sourceNodes": [
+        {
+          "name": "Frontalis_muscler",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_muscler",
+          "type": "Mesh",
+          "vertices": 17622,
+          "triangles": 5874,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Superficial"
+          ],
+          "worldMin": [
+            -5.8486,
+            160.4219,
+            4.2627
+          ],
+          "worldMax": [
+            -0.0042,
+            167.4345,
+            8.9511
+          ],
+          "localMin": [
+            -0.0292,
+            -0.0356,
+            -0.032
+          ],
+          "localMax": [
+            0.0292,
+            0.0346,
+            0.0148
+          ],
+          "matrixWorld": [
+            99.999992,
+            0,
+            0,
+            0,
+            0,
+            99.99996,
+            0.000004,
+            0,
+            0,
+            -0.000004,
+            99.999959,
+            0,
+            -2.925182,
+            163.978621,
+            7.467228,
+            1
+          ]
+        },
+        {
+          "name": "Occipitalis_muscler",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_muscler",
+          "type": "Mesh",
+          "vertices": 7806,
+          "triangles": 2602,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Superficial"
+          ],
+          "worldMin": [
+            -6.1436,
+            158.5156,
+            -10.4706
+          ],
+          "worldMax": [
+            -1.4849,
+            161.8201,
+            -5.8132
+          ],
+          "localMin": [
+            -0.0215,
+            -0.0273,
+            -0.0166
+          ],
+          "localMax": [
+            0.0251,
+            0.0193,
+            0.0165
+          ],
+          "matrixWorld": [
+            99.999992,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -99.999959,
+            0,
+            0,
+            99.99996,
+            -0.000003,
+            0,
+            -3.992871,
+            160.173336,
+            -8.539818,
+            1
+          ]
+        },
+        {
+          "name": "Epicranial_aponeurosisr",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Epicranial_aponeurosisr",
+          "type": "Mesh",
+          "vertices": 60354,
+          "triangles": 20118,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon"
+          ],
+          "worldMin": [
+            -6.6894,
+            159.8522,
+            -10.5191
+          ],
+          "worldMax": [
+            -0.001,
+            170.7575,
+            8.3314
+          ],
+          "localMin": [
+            -0.0351,
+            -0.1208,
+            -0.0694
+          ],
+          "localMax": [
+            0.0318,
+            0.0678,
+            0.0396
+          ],
+          "matrixWorld": [
+            99.999992,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -99.999959,
+            0,
+            0,
+            99.99996,
+            -0.000003,
+            0,
+            -3.182443,
+            166.794725,
+            -3.743735,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:styloglossus:left",
+      "name": "Styloglossus",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma46692`",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:styloglossus:right",
+      "name": "Styloglossus",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma46692`",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:palatoglossus:left",
+      "name": "Palatoglossus",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma46697`",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:palatoglossus:right",
+      "name": "Palatoglossus",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma46697`",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:splenius-capitis:left",
+      "name": "Splenius capitis",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma22653`",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Splenius_capitis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_musclel",
+          "type": "Mesh",
+          "vertices": 15786,
+          "triangles": 5262,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Abductor"
+          ],
+          "worldMin": [
+            -0.0721,
+            135.7788,
+            -10.3266
+          ],
+          "worldMax": [
+            6.0621,
+            157.3432,
+            -1.8954
+          ],
+          "localMin": [
+            -0.0402,
+            -0.0411,
+            -0.113
+          ],
+          "localMax": [
+            0.0211,
+            0.0433,
+            0.1026
+          ],
+          "matrixWorld": [
+            -100.000006,
+            -0.000009,
+            0.000006,
+            0,
+            -0.000006,
+            -0.000016,
+            -100.000008,
+            0,
+            -0.000009,
+            100.000008,
+            -0.000016,
+            0,
+            2.03716,
+            147.080256,
+            -6.001515,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_muscler",
+        "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_musclel"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:splenius-capitis:right",
+      "name": "Splenius capitis",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma22653`",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Splenius_capitis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_muscler",
+          "type": "Mesh",
+          "vertices": 15786,
+          "triangles": 5262,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Abductor"
+          ],
+          "worldMin": [
+            -6.0621,
+            135.7788,
+            -10.3266
+          ],
+          "worldMax": [
+            0.0721,
+            157.3432,
+            -1.8954
+          ],
+          "localMin": [
+            -0.0402,
+            -0.0411,
+            -0.113
+          ],
+          "localMax": [
+            0.0211,
+            0.0433,
+            0.1026
+          ],
+          "matrixWorld": [
+            100.000006,
+            -0.000009,
+            -0.000006,
+            0,
+            -0.000006,
+            0.000016,
+            -100.000008,
+            0,
+            0.000009,
+            100.000008,
+            0.000016,
+            0,
+            -2.037156,
+            147.080265,
+            -6.001514,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_muscler",
+        "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_musclel"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:splenius-cervicis:left",
+      "name": "Splenius cervicis",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma22681`",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "batch-1-extractable",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+      "sourceNodes": [
+        {
+          "name": "Splenius_colli_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_colli_musclel",
+          "type": "Mesh",
+          "vertices": 12942,
+          "triangles": 4314,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Abductor"
+          ],
+          "worldMin": [
+            -0.1084,
+            128.5377,
+            -10.4389
+          ],
+          "worldMax": [
+            4.263,
+            154.2955,
+            -1.214
+          ],
+          "localMin": [
+            -0.025,
+            -0.0686,
+            -0.1004
+          ],
+          "localMax": [
+            0.0188,
+            0.0237,
+            0.1572
+          ],
+          "matrixWorld": [
+            -100.000006,
+            -0.000009,
+            0.000006,
+            0,
+            -0.000006,
+            -0.000016,
+            -100.000008,
+            0,
+            -0.000009,
+            100.000008,
+            -0.000016,
+            0,
+            1.767388,
+            138.574549,
+            -8.069867,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:splenius-cervicis:right",
+      "name": "Splenius cervicis",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma22681`",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "batch-1-extractable",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+      "sourceNodes": [
+        {
+          "name": "Splenius_colli_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_colli_muscler",
+          "type": "Mesh",
+          "vertices": 12942,
+          "triangles": 4314,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Abductor"
+          ],
+          "worldMin": [
+            -4.263,
+            128.5377,
+            -10.4389
+          ],
+          "worldMax": [
+            0.1084,
+            154.2955,
+            -1.214
+          ],
+          "localMin": [
+            -0.025,
+            -0.0686,
+            -0.1004
+          ],
+          "localMax": [
+            0.0188,
+            0.0237,
+            0.1572
+          ],
+          "matrixWorld": [
+            100.000006,
+            -0.000009,
+            -0.000006,
+            0,
+            -0.000006,
+            0.000016,
+            -100.000008,
+            0,
+            0.000009,
+            100.000008,
+            0.000016,
+            0,
+            -1.767384,
+            138.574567,
+            -8.069867,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-capitis:left",
+      "name": "Semispinalis capitis",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma22830`",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-capitis:right",
+      "name": "Semispinalis capitis",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.1 `fma22830`",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-anterior:left",
+      "name": "Rectus capitis anterior",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2150 — rectus anterior capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-anterior:right",
+      "name": "Rectus capitis anterior",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2150 — rectus anterior capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-lateralis:left",
+      "name": "Rectus capitis lateralis",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2151 — rectus lateralis capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-lateralis:right",
+      "name": "Rectus capitis lateralis",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2151 — rectus lateralis capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:scalenus-minimus:left",
+      "name": "Scalenus minimus",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2155 — scalenus minimus muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:scalenus-minimus:right",
+      "name": "Scalenus minimus",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2155 — scalenus minimus muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:levator-glandulae-thyroideae:unpaired",
+      "name": "Levator glandulae thyroideae",
+      "laterality": "unpaired",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2175 — levator glandulae thyroideae",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-major:left",
+      "name": "Rectus capitis posterior major",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2249 — rectus posterior major capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-major:right",
+      "name": "Rectus capitis posterior major",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2249 — rectus posterior major capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-minor:left",
+      "name": "Rectus capitis posterior minor",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2250 — rectus posterior minor capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-minor:right",
+      "name": "Rectus capitis posterior minor",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2250 — rectus posterior minor capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-superior:left",
+      "name": "Obliquus capitis superior",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2251 — obliquus superior capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-superior:right",
+      "name": "Obliquus capitis superior",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2251 — obliquus superior capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-inferior:left",
+      "name": "Obliquus capitis inferior",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2252 — obliquus inferior capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-inferior:right",
+      "name": "Obliquus capitis inferior",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2252 — obliquus inferior capitis muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:auricularis-anterior:left",
+      "name": "Auricularis anterior",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2089 — auricularis anterior muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:auricularis-anterior:right",
+      "name": "Auricularis anterior",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2089 — auricularis anterior muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:auricularis-superior:left",
+      "name": "Auricularis superior",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2090 — auricularis superior muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:auricularis-superior:right",
+      "name": "Auricularis superior",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2090 — auricularis superior muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:auricularis-posterior:left",
+      "name": "Auricularis posterior",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2091 — auricularis posterior muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:auricularis-posterior:right",
+      "name": "Auricularis posterior",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2091 — auricularis posterior muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:helicis-major:left",
+      "name": "Helicis major",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2093 — helicis major muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:helicis-major:right",
+      "name": "Helicis major",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2093 — helicis major muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:helicis-minor:left",
+      "name": "Helicis minor",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2094 — helicis minor muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:helicis-minor:right",
+      "name": "Helicis minor",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2094 — helicis minor muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:tragicus:left",
+      "name": "Tragicus",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2095 — tragicus muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:tragicus:right",
+      "name": "Tragicus",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2095 — tragicus muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:muscle-of-terminal-notch-of-auricle:left",
+      "name": "Muscle of terminal notch of auricle",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2096 — muscle of terminal notch",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:muscle-of-terminal-notch-of-auricle:right",
+      "name": "Muscle of terminal notch of auricle",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2096 — muscle of terminal notch",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:pyramidal-muscle-of-auricle:left",
+      "name": "Pyramidal muscle of auricle",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2097 — pyramidal muscle of auricle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:pyramidal-muscle-of-auricle:right",
+      "name": "Pyramidal muscle of auricle",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2097 — pyramidal muscle of auricle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:antitragicus:left",
+      "name": "Antitragicus",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2098 — antitragicus muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:antitragicus:right",
+      "name": "Antitragicus",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2098 — antitragicus muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transverse-muscle-of-auricle:left",
+      "name": "Transverse muscle of auricle",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2099 — transverse muscle of auricle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transverse-muscle-of-auricle:right",
+      "name": "Transverse muscle of auricle",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2099 — transverse muscle of auricle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:oblique-muscle-of-auricle:left",
+      "name": "Oblique muscle of auricle",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2100 — oblique muscle of auricle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:oblique-muscle-of-auricle:right",
+      "name": "Oblique muscle of auricle",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2100 — oblique muscle of auricle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:tensor-tympani:left",
+      "name": "Tensor tympani",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2102 — tensor tympani",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:tensor-tympani:right",
+      "name": "Tensor tympani",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2102 — tensor tympani",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:stapedius:left",
+      "name": "Stapedius",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2103 — stapedius muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:stapedius:right",
+      "name": "Stapedius",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2103 — stapedius muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:depressor-septi-nasi:left",
+      "name": "Depressor septi nasi",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2065 — depressor septi nasi",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Depressor_septi_nasil",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasil",
+          "type": "Mesh",
+          "vertices": 828,
+          "triangles": 276,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Depressor"
+          ],
+          "worldMin": [
+            0.0049,
+            154.1712,
+            8.1672
+          ],
+          "worldMax": [
+            1.6696,
+            155.7843,
+            8.9245
+          ],
+          "localMin": [
+            -0.0104,
+            -0.0023,
+            -0.0059
+          ],
+          "localMax": [
+            0.0062,
+            0.0053,
+            0.0103
+          ],
+          "matrixWorld": [
+            -100.000017,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -99.999984,
+            0,
+            0,
+            99.999993,
+            -0.000006,
+            0,
+            0.627546,
+            154.758065,
+            8.698009,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasil",
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasir"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:depressor-septi-nasi:right",
+      "name": "Depressor septi nasi",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2065 — depressor septi nasi",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Depressor_septi_nasir",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasir",
+          "type": "Mesh",
+          "vertices": 828,
+          "triangles": 276,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Depressor"
+          ],
+          "worldMin": [
+            -1.6696,
+            154.1712,
+            8.1672
+          ],
+          "worldMax": [
+            -0.0049,
+            155.7843,
+            8.9245
+          ],
+          "localMin": [
+            -0.0104,
+            -0.0023,
+            -0.0059
+          ],
+          "localMax": [
+            0.0062,
+            0.0053,
+            0.0103
+          ],
+          "matrixWorld": [
+            100.000017,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -99.999984,
+            0,
+            0,
+            99.999993,
+            -0.000003,
+            0,
+            -0.62755,
+            154.758065,
+            8.698009,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasil",
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasir"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:depressor-supercilii:left",
+      "name": "Depressor supercilii",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2072 — depressor supercilii",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:depressor-supercilii:right",
+      "name": "Depressor supercilii",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2072 — depressor supercilii",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transversus-menti:left",
+      "name": "Transversus menti",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2077 — transversus menti muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transversus-menti:right",
+      "name": "Transversus menti",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2077 — transversus menti muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:left",
+      "name": "Levator labii superioris alaeque nasi",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2082 — levator nasolabialis",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "requires-approval",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source node is Levator_nasolabialis; the target register uses levator labii superioris alaeque nasi. Treat as a synonym candidate, not a direct label match.",
+      "sourceNodes": [
+        {
+          "name": "Levator_nasolabialisl",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisl",
+          "type": "Mesh",
+          "vertices": 516,
+          "triangles": 172,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Levator"
+          ],
+          "worldMin": [
+            1.0637,
+            155.7562,
+            7.715
+          ],
+          "worldMax": [
+            1.6089,
+            158.6667,
+            8.4378
+          ],
+          "localMin": [
+            -0.0023,
+            -0.004,
+            -0.0159
+          ],
+          "localMax": [
+            0.0031,
+            0.0032,
+            0.0133
+          ],
+          "matrixWorld": [
+            -100.000017,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -99.999984,
+            0,
+            0,
+            99.999993,
+            -0.000006,
+            0,
+            1.374317,
+            157.341658,
+            8.037201,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:right",
+      "name": "Levator labii superioris alaeque nasi",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2082 — levator nasolabialis",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "requires-approval",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source node is Levator_nasolabialis; the target register uses levator labii superioris alaeque nasi. Treat as a synonym candidate, not a direct label match.",
+      "sourceNodes": [
+        {
+          "name": "Levator_nasolabialisr",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisr",
+          "type": "Mesh",
+          "vertices": 516,
+          "triangles": 172,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Levator"
+          ],
+          "worldMin": [
+            -1.6089,
+            155.7562,
+            7.715
+          ],
+          "worldMax": [
+            -1.0637,
+            158.6667,
+            8.4378
+          ],
+          "localMin": [
+            -0.0023,
+            -0.004,
+            -0.0159
+          ],
+          "localMax": [
+            0.0031,
+            0.0032,
+            0.0133
+          ],
+          "matrixWorld": [
+            100.000017,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -99.999984,
+            0,
+            0,
+            99.999993,
+            -0.000003,
+            0,
+            -1.374321,
+            157.341658,
+            8.037201,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:superior-longitudinal-muscle-of-tongue:left",
+      "name": "Superior longitudinal muscle of tongue",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2122 — superior longitudinal lingual muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:superior-longitudinal-muscle-of-tongue:right",
+      "name": "Superior longitudinal muscle of tongue",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2122 — superior longitudinal lingual muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:left",
+      "name": "Inferior longitudinal muscle of tongue",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2123 — inferior longitudinal lingual muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:right",
+      "name": "Inferior longitudinal muscle of tongue",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2123 — inferior longitudinal lingual muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transverse-muscle-of-tongue:left",
+      "name": "Transverse muscle of tongue",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2124 — transversus linguae muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transverse-muscle-of-tongue:right",
+      "name": "Transverse muscle of tongue",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2124 — transversus linguae muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:vertical-muscle-of-tongue:left",
+      "name": "Vertical muscle of tongue",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2125 — verticalis linguae muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:vertical-muscle-of-tongue:right",
+      "name": "Vertical muscle of tongue",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2125 — verticalis linguae muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:levator-veli-palatini:left",
+      "name": "Levator veli palatini",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2128 — levator veli palatini",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:levator-veli-palatini:right",
+      "name": "Levator veli palatini",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2128 — levator veli palatini",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:tensor-veli-palatini:left",
+      "name": "Tensor veli palatini",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2129 — tensor veli palatini",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:tensor-veli-palatini:right",
+      "name": "Tensor veli palatini",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2129 — tensor veli palatini",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:uvular-muscle:left",
+      "name": "Uvular muscle",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2130 — musculus uvulae",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:uvular-muscle:right",
+      "name": "Uvular muscle",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2130 — musculus uvulae",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:palatopharyngeus:left",
+      "name": "Palatopharyngeus",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2132 — palatopharyngeus muscle",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Palatopharyngeus_musclel",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_musclel",
+          "type": "Mesh",
+          "vertices": 45846,
+          "triangles": 15282,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Depressor"
+          ],
+          "worldMin": [
+            -0.0664,
+            146.3035,
+            -0.0168
+          ],
+          "worldMax": [
+            1.9809,
+            155.1056,
+            1.5102
+          ],
+          "localMin": [
+            -0.0096,
+            -0.0082,
+            -0.0419
+          ],
+          "localMax": [
+            0.0108,
+            0.0071,
+            0.0462
+          ],
+          "matrixWorld": [
+            -100.000007,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -100.00001,
+            0,
+            0,
+            100.000012,
+            -0.000006,
+            0,
+            1.017867,
+            150.490053,
+            0.693511,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_muscler",
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_musclel"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:palatopharyngeus:right",
+      "name": "Palatopharyngeus",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2132 — palatopharyngeus muscle",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Palatopharyngeus_muscler",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_muscler",
+          "type": "Mesh",
+          "vertices": 45846,
+          "triangles": 15282,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Depressor"
+          ],
+          "worldMin": [
+            -1.9809,
+            146.3035,
+            -0.0168
+          ],
+          "worldMax": [
+            0.0664,
+            155.1056,
+            1.5102
+          ],
+          "localMin": [
+            -0.0096,
+            -0.0082,
+            -0.0419
+          ],
+          "localMax": [
+            0.0108,
+            0.0071,
+            0.0462
+          ],
+          "matrixWorld": [
+            100.000007,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.00001,
+            0,
+            0,
+            100.000012,
+            -0.000003,
+            0,
+            -1.017864,
+            150.490053,
+            0.693511,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_muscler",
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_musclel"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:salpingopharyngeus:left",
+      "name": "Salpingopharyngeus",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2191 — salpingopharyngeus muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:salpingopharyngeus:right",
+      "name": "Salpingopharyngeus",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2191 — salpingopharyngeus muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:cricothyroid:left",
+      "name": "Cricothyroid",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2193 — cricothyroid muscle",
+      "designation": "required",
+      "classification": "composite-named-parts",
+      "readiness": "requires-approval",
+      "confidence": "M",
+      "risk": [
+        "R4",
+        "R3"
+      ],
+      "note": "Only named parts exist. A whole-target mesh would have to merge exact source parts; that requires anatomy review before extraction.",
+      "sourceNodes": [
+        {
+          "name": "Oblique_part_of_cricothyroid_musclel",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_musclel",
+          "type": "Mesh",
+          "vertices": 6180,
+          "triangles": 2060,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Levator"
+          ],
+          "worldMin": [
+            0.4892,
+            145.8869,
+            0.458
+          ],
+          "worldMax": [
+            1.3734,
+            146.8163,
+            2.0425
+          ],
+          "localMin": [
+            -0.0022,
+            -0.0087,
+            -0.0049
+          ],
+          "localMax": [
+            0.0066,
+            0.0072,
+            0.0044
+          ],
+          "matrixWorld": [
+            -99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000006,
+            0,
+            1.149952,
+            146.379959,
+            1.177361,
+            1
+          ]
+        },
+        {
+          "name": "Straight_part_of_cricothyroid_musclel",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_musclel",
+          "type": "Mesh",
+          "vertices": 3540,
+          "triangles": 1180,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Levator"
+          ],
+          "worldMin": [
+            0.2286,
+            146.3042,
+            0.65
+          ],
+          "worldMax": [
+            1.2014,
+            147.3336,
+            1.3347
+          ],
+          "localMin": [
+            -0.0044,
+            -0.0026,
+            -0.006
+          ],
+          "localMax": [
+            0.0053,
+            0.0043,
+            0.0043
+          ],
+          "matrixWorld": [
+            -99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000006,
+            0,
+            0.758395,
+            146.902513,
+            1.079158,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_muscler",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:cricothyroid:right",
+      "name": "Cricothyroid",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2193 — cricothyroid muscle",
+      "designation": "required",
+      "classification": "composite-named-parts",
+      "readiness": "requires-approval",
+      "confidence": "M",
+      "risk": [
+        "R4",
+        "R3"
+      ],
+      "note": "Only named parts exist. A whole-target mesh would have to merge exact source parts; that requires anatomy review before extraction.",
+      "sourceNodes": [
+        {
+          "name": "Oblique_part_of_cricothyroid_muscler",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_muscler",
+          "type": "Mesh",
+          "vertices": 6180,
+          "triangles": 2060,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Levator"
+          ],
+          "worldMin": [
+            -1.3733,
+            145.8869,
+            0.458
+          ],
+          "worldMax": [
+            -0.4892,
+            146.8163,
+            2.0425
+          ],
+          "localMin": [
+            -0.0022,
+            -0.0087,
+            -0.0049
+          ],
+          "localMax": [
+            0.0066,
+            0.0072,
+            0.0044
+          ],
+          "matrixWorld": [
+            99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000003,
+            0,
+            -1.149945,
+            146.379947,
+            1.177361,
+            1
+          ]
+        },
+        {
+          "name": "Straight_part_of_cricothyroid_muscler",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_muscler",
+          "type": "Mesh",
+          "vertices": 3540,
+          "triangles": 1180,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Levator"
+          ],
+          "worldMin": [
+            -1.2014,
+            146.3041,
+            0.65
+          ],
+          "worldMax": [
+            -0.2286,
+            147.3336,
+            1.3347
+          ],
+          "localMin": [
+            -0.0044,
+            -0.0026,
+            -0.006
+          ],
+          "localMax": [
+            0.0053,
+            0.0043,
+            0.0043
+          ],
+          "matrixWorld": [
+            99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000003,
+            0,
+            -0.758388,
+            146.902501,
+            1.079158,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_muscler",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:posterior-cricoarytenoid:left",
+      "name": "Posterior cricoarytenoid",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2196 — posterior cricoarytenoid muscle",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Posterior_crico-arytenoid_musclel",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Posterior_crico-arytenoid_musclel",
+          "type": "Mesh",
+          "vertices": 5436,
+          "triangles": 1812,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Phonation"
+          ],
+          "worldMin": [
+            0.229,
+            146.5312,
+            -0.5494
+          ],
+          "worldMax": [
+            1.1375,
+            147.9673,
+            0.0241
+          ],
+          "localMin": [
+            -0.005,
+            -0.0039,
+            -0.0058
+          ],
+          "localMax": [
+            0.0041,
+            0.0019,
+            0.0086
+          ],
+          "matrixWorld": [
+            -99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000006,
+            0,
+            0.638979,
+            147.10629,
+            -0.36234,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:posterior-cricoarytenoid:right",
+      "name": "Posterior cricoarytenoid",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2196 — posterior cricoarytenoid muscle",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Posterior_crico-arytenoid_muscler",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Posterior_crico-arytenoid_muscler",
+          "type": "Mesh",
+          "vertices": 5436,
+          "triangles": 1812,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Phonation"
+          ],
+          "worldMin": [
+            -1.1375,
+            146.5312,
+            -0.5494
+          ],
+          "worldMax": [
+            -0.2289,
+            147.9673,
+            0.0241
+          ],
+          "localMin": [
+            -0.005,
+            -0.0039,
+            -0.0058
+          ],
+          "localMax": [
+            0.0041,
+            0.0019,
+            0.0086
+          ],
+          "matrixWorld": [
+            99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000003,
+            0,
+            -0.638972,
+            147.106278,
+            -0.36234,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:ceratocricoid:left",
+      "name": "Ceratocricoid",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2197 — ceratocricoid muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:ceratocricoid:right",
+      "name": "Ceratocricoid",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2197 — ceratocricoid muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:lateral-cricoarytenoid:left",
+      "name": "Lateral cricoarytenoid",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2198 — lateral cricoarytenoid muscle",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Lateral_crico-arytenoid_musclel",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Lateral_crico-arytenoid_musclel",
+          "type": "Mesh",
+          "vertices": 4872,
+          "triangles": 1624,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Phonation"
+          ],
+          "worldMin": [
+            0.7297,
+            146.9268,
+            -0.0842
+          ],
+          "worldMax": [
+            1.1739,
+            148.0014,
+            0.9103
+          ],
+          "localMin": [
+            -0.0015,
+            -0.0057,
+            -0.0059
+          ],
+          "localMax": [
+            0.0029,
+            0.0042,
+            0.0048
+          ],
+          "matrixWorld": [
+            -99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000006,
+            0,
+            1.021178,
+            147.517049,
+            0.335475,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:lateral-cricoarytenoid:right",
+      "name": "Lateral cricoarytenoid",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2198 — lateral cricoarytenoid muscle",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Lateral_crico-arytenoid_muscler",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Lateral_crico-arytenoid_muscler",
+          "type": "Mesh",
+          "vertices": 4872,
+          "triangles": 1624,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Phonation"
+          ],
+          "worldMin": [
+            -1.1739,
+            146.9268,
+            -0.0842
+          ],
+          "worldMax": [
+            -0.7297,
+            148.0014,
+            0.9103
+          ],
+          "localMin": [
+            -0.0015,
+            -0.0057,
+            -0.0059
+          ],
+          "localMax": [
+            0.0029,
+            0.0042,
+            0.0048
+          ],
+          "matrixWorld": [
+            99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000003,
+            0,
+            -1.021171,
+            147.517037,
+            0.335475,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:thyroarytenoid:left",
+      "name": "Thyroarytenoid",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2199 — thyroarytenoid muscle",
+      "designation": "required",
+      "classification": "composite-named-parts",
+      "readiness": "requires-approval",
+      "confidence": "M",
+      "risk": [
+        "R4",
+        "R3"
+      ],
+      "note": "Only named parts exist. A whole-target mesh would have to merge exact source parts; that requires anatomy review before extraction.",
+      "sourceNodes": [
+        {
+          "name": "External_part_of_thyro-arytenoid_musclel",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/External_part_of_thyro-arytenoid_musclel",
+          "type": "Mesh",
+          "vertices": 6708,
+          "triangles": 2236,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Phonation"
+          ],
+          "worldMin": [
+            0.2394,
+            147.1136,
+            0.4844
+          ],
+          "worldMax": [
+            0.8365,
+            148.0347,
+            2.5626
+          ],
+          "localMin": [
+            -0.0026,
+            -0.0125,
+            -0.0049
+          ],
+          "localMax": [
+            0.0033,
+            0.0083,
+            0.0043
+          ],
+          "matrixWorld": [
+            -99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000006,
+            0,
+            0.573367,
+            147.608375,
+            1.31441,
+            1
+          ]
+        },
+        {
+          "name": "Thyro-epiglottic_part_of_thyro-arytenoid_musclel",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Thyro-epiglottic_part_of_thyro-arytenoid_musclel",
+          "type": "Mesh",
+          "vertices": 9330,
+          "triangles": 3110,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Ingestion"
+          ],
+          "worldMin": [
+            0.0294,
+            147.7888,
+            0.9476
+          ],
+          "worldMax": [
+            0.8775,
+            150.2791,
+            2.8255
+          ],
+          "localMin": [
+            -0.0028,
+            -0.011,
+            -0.0111
+          ],
+          "localMax": [
+            0.0057,
+            0.0077,
+            0.0138
+          ],
+          "matrixWorld": [
+            -99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000006,
+            0,
+            0.595388,
+            148.901677,
+            1.720764,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:thyroarytenoid:right",
+      "name": "Thyroarytenoid",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2199 — thyroarytenoid muscle",
+      "designation": "required",
+      "classification": "composite-named-parts",
+      "readiness": "requires-approval",
+      "confidence": "M",
+      "risk": [
+        "R4",
+        "R3"
+      ],
+      "note": "Only named parts exist. A whole-target mesh would have to merge exact source parts; that requires anatomy review before extraction.",
+      "sourceNodes": [
+        {
+          "name": "External_part_of_thyro-arytenoid_muscler",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/External_part_of_thyro-arytenoid_muscler",
+          "type": "Mesh",
+          "vertices": 6708,
+          "triangles": 2236,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Phonation"
+          ],
+          "worldMin": [
+            -0.8365,
+            147.1136,
+            0.4844
+          ],
+          "worldMax": [
+            -0.2394,
+            148.0347,
+            2.5626
+          ],
+          "localMin": [
+            -0.0026,
+            -0.0125,
+            -0.0049
+          ],
+          "localMax": [
+            0.0033,
+            0.0083,
+            0.0043
+          ],
+          "matrixWorld": [
+            99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000003,
+            0,
+            -0.573358,
+            147.608375,
+            1.31441,
+            1
+          ]
+        },
+        {
+          "name": "Thyro-epiglottic_part_of_thyro-arytenoid_muscler",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Thyro-epiglottic_part_of_thyro-arytenoid_muscler",
+          "type": "Mesh",
+          "vertices": 9330,
+          "triangles": 3110,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Ingestion"
+          ],
+          "worldMin": [
+            -0.8775,
+            147.7888,
+            0.9476
+          ],
+          "worldMax": [
+            -0.0294,
+            150.2791,
+            2.8255
+          ],
+          "localMin": [
+            -0.0028,
+            -0.011,
+            -0.0111
+          ],
+          "localMax": [
+            0.0057,
+            0.0077,
+            0.0138
+          ],
+          "matrixWorld": [
+            99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000003,
+            0,
+            -0.595381,
+            148.901665,
+            1.720764,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:oblique-arytenoid:left",
+      "name": "Oblique arytenoid",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2203 — oblique arytenoid muscle",
+      "designation": "required",
+      "classification": "partial-named-part",
+      "readiness": "blocked-part-proxy",
+      "confidence": "L",
+      "risk": [
+        "R11",
+        "R3"
+      ],
+      "note": "Only the ary-epiglottic part of oblique arytenoid is present; it is not the whole muscle and must not be registered as such.",
+      "sourceNodes": [
+        {
+          "name": "Ary-epiglottic_part_of_oblique_arytenoid_musclel",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Ary-epiglottic_part_of_oblique_arytenoid_musclel",
+          "type": "Mesh",
+          "vertices": 3066,
+          "triangles": 1022,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Phonation"
+          ],
+          "worldMin": [
+            0.4799,
+            148.1357,
+            0.6787
+          ],
+          "worldMax": [
+            0.9042,
+            150.4786,
+            1.942
+          ],
+          "localMin": [
+            -0.0021,
+            -0.0059,
+            -0.0116
+          ],
+          "localMax": [
+            0.0021,
+            0.0067,
+            0.0118
+          ],
+          "matrixWorld": [
+            -99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000006,
+            0,
+            0.694157,
+            149.299323,
+            1.352149,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Ary-epiglottic_part_of_oblique_arytenoid_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Ary-epiglottic_part_of_oblique_arytenoid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:oblique-arytenoid:right",
+      "name": "Oblique arytenoid",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2203 — oblique arytenoid muscle",
+      "designation": "required",
+      "classification": "partial-named-part",
+      "readiness": "blocked-part-proxy",
+      "confidence": "L",
+      "risk": [
+        "R11",
+        "R3"
+      ],
+      "note": "Only the ary-epiglottic part of oblique arytenoid is present; it is not the whole muscle and must not be registered as such.",
+      "sourceNodes": [
+        {
+          "name": "Ary-epiglottic_part_of_oblique_arytenoid_muscler",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Ary-epiglottic_part_of_oblique_arytenoid_muscler",
+          "type": "Mesh",
+          "vertices": 3066,
+          "triangles": 1022,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Phonation"
+          ],
+          "worldMin": [
+            -0.9042,
+            148.1356,
+            0.6787
+          ],
+          "worldMax": [
+            -0.4799,
+            150.4786,
+            1.942
+          ],
+          "localMin": [
+            -0.0021,
+            -0.0059,
+            -0.0116
+          ],
+          "localMax": [
+            0.0021,
+            0.0067,
+            0.0118
+          ],
+          "matrixWorld": [
+            99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000003,
+            0,
+            -0.69415,
+            149.299311,
+            1.352149,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Ary-epiglottic_part_of_oblique_arytenoid_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Ary-epiglottic_part_of_oblique_arytenoid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transverse-arytenoid:left",
+      "name": "Transverse arytenoid",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2205 — transverse arytenoid muscle",
+      "designation": "required",
+      "classification": "laterality-conflict",
+      "readiness": "blocked-laterality",
+      "confidence": "M",
+      "risk": [
+        "R6",
+        "R9"
+      ],
+      "note": "The pinned source has a single unsuffixed midline node, while the matrix has separate left and right IDs. It cannot supply two independently selectable meshes.",
+      "sourceNodes": [
+        {
+          "name": "Transverse_arytenoid_muscle",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Transverse_arytenoid_muscle",
+          "type": "Mesh",
+          "vertices": 5466,
+          "triangles": 1822,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Phonation"
+          ],
+          "worldMin": [
+            -0.8004,
+            147.3222,
+            0.4262
+          ],
+          "worldMax": [
+            0.6677,
+            147.9448,
+            0.7319
+          ],
+          "localMin": [
+            -0.0073,
+            -0.0017,
+            -0.0032
+          ],
+          "localMax": [
+            0.0074,
+            0.0014,
+            0.003
+          ],
+          "matrixWorld": [
+            99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000003,
+            0,
+            -0.073097,
+            147.64477,
+            0.565917,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Transverse_arytenoid_muscle"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transverse-arytenoid:right",
+      "name": "Transverse arytenoid",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2205 — transverse arytenoid muscle",
+      "designation": "required",
+      "classification": "laterality-conflict",
+      "readiness": "blocked-laterality",
+      "confidence": "M",
+      "risk": [
+        "R6",
+        "R9"
+      ],
+      "note": "The pinned source has a single unsuffixed midline node, while the matrix has separate left and right IDs. It cannot supply two independently selectable meshes.",
+      "sourceNodes": [
+        {
+          "name": "Transverse_arytenoid_muscle",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Transverse_arytenoid_muscle",
+          "type": "Mesh",
+          "vertices": 5466,
+          "triangles": 1822,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Phonation"
+          ],
+          "worldMin": [
+            -0.8004,
+            147.3222,
+            0.4262
+          ],
+          "worldMax": [
+            0.6677,
+            147.9448,
+            0.7319
+          ],
+          "localMin": [
+            -0.0073,
+            -0.0017,
+            -0.0032
+          ],
+          "localMax": [
+            0.0074,
+            0.0014,
+            0.003
+          ],
+          "matrixWorld": [
+            99.999996,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000003,
+            0,
+            -0.073097,
+            147.64477,
+            0.565917,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Transverse_arytenoid_muscle"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transversus-nuchae:left",
+      "name": "Transversus nuchae",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2230 — transversus nuchae muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transversus-nuchae:right",
+      "name": "Transversus nuchae",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "DR-031 TA2 2230 — transversus nuchae muscle",
+      "designation": "required",
+      "classification": "absent-from-pinned-source",
+      "readiness": "blocked-source-search",
+      "confidence": "L",
+      "risk": [
+        "R7",
+        "R8",
+        "R9"
+      ],
+      "note": "No exact or acceptable alias node found in the pinned 686-node inventory. External licensed sources remain to be searched.",
+      "sourceNodes": [],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:iliocostalis-cervicis:left",
+      "name": "Iliocostalis cervicis",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.2 `fma22704`",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "batch-1-extractable",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+      "sourceNodes": [
+        {
+          "name": "Iliocostalis_colli_muscle",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_colli_muscle",
+          "type": "Mesh",
+          "vertices": 6150,
+          "triangles": 2050,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            2.4495,
+            131.5541,
+            -9.6948
+          ],
+          "worldMax": [
+            7.4944,
+            149.1936,
+            -0.9998
+          ],
+          "localMin": [
+            -0.0211,
+            -0.0491,
+            -0.0934
+          ],
+          "localMax": [
+            0.0293,
+            0.0378,
+            0.083
+          ],
+          "matrixWorld": [
+            -99.99997,
+            0.000009,
+            0.000006,
+            0,
+            -0.000006,
+            -0.000016,
+            -99.999999,
+            0,
+            0.000009,
+            99.999999,
+            -0.000016,
+            0,
+            5.383348,
+            140.890426,
+            -5.910375,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:iliocostalis-cervicis:right",
+      "name": "Iliocostalis cervicis",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.2 `fma22704`",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "batch-1-extractable",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+      "sourceNodes": [
+        {
+          "name": "Iliocostalis_colli_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_colli_muscler",
+          "type": "Mesh",
+          "vertices": 6150,
+          "triangles": 2050,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            -7.4944,
+            131.5541,
+            -9.6948
+          ],
+          "worldMax": [
+            -2.4495,
+            149.1936,
+            -0.9998
+          ],
+          "localMin": [
+            -0.0211,
+            -0.0491,
+            -0.0934
+          ],
+          "localMax": [
+            0.0293,
+            0.0378,
+            0.083
+          ],
+          "matrixWorld": [
+            100.000006,
+            -0.000009,
+            -0.000006,
+            0,
+            -0.000006,
+            0.000016,
+            -100.000008,
+            0,
+            0.000009,
+            100.000008,
+            0.000016,
+            0,
+            -5.383348,
+            140.890417,
+            -5.91037,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:longissimus-cervicis:left",
+      "name": "Longissimus cervicis",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.2 `fma22711`",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "batch-1-extractable",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+      "sourceNodes": [
+        {
+          "name": "Longissimus_colli_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_colli_musclel",
+          "type": "Mesh",
+          "vertices": 5478,
+          "triangles": 1826,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            2.3098,
+            133.0148,
+            -9.2434
+          ],
+          "worldMax": [
+            4.223,
+            151.9588,
+            -1.119
+          ],
+          "localMin": [
+            -0.0095,
+            -0.0365,
+            -0.1056
+          ],
+          "localMax": [
+            0.0096,
+            0.0448,
+            0.0839
+          ],
+          "matrixWorld": [
+            -100.000006,
+            -0.000009,
+            0.000006,
+            0,
+            -0.000006,
+            -0.000016,
+            -100.000008,
+            0,
+            -0.000009,
+            100.000008,
+            -0.000016,
+            0,
+            3.26948,
+            143.573493,
+            -4.765008,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:longissimus-cervicis:right",
+      "name": "Longissimus cervicis",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.2 `fma22711`",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "batch-1-extractable",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+      "sourceNodes": [
+        {
+          "name": "Longissimus_colli_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_colli_muscler",
+          "type": "Mesh",
+          "vertices": 5478,
+          "triangles": 1826,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            -4.223,
+            133.0148,
+            -9.2434
+          ],
+          "worldMax": [
+            -2.3098,
+            151.9588,
+            -1.119
+          ],
+          "localMin": [
+            -0.0095,
+            -0.0365,
+            -0.1056
+          ],
+          "localMax": [
+            0.0096,
+            0.0448,
+            0.0839
+          ],
+          "matrixWorld": [
+            100.000006,
+            -0.000009,
+            -0.000006,
+            0,
+            -0.000006,
+            0.000016,
+            -100.000008,
+            0,
+            0.000009,
+            100.000008,
+            0.000016,
+            0,
+            -3.269478,
+            143.573493,
+            -4.765007,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:spinalis-capitis:left",
+      "name": "Spinalis capitis",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.2 `fma22775`",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Spinalis_capitis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_musclel",
+          "type": "Mesh",
+          "vertices": 7680,
+          "triangles": 2560,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            0.2814,
+            144.9056,
+            -7.9382
+          ],
+          "worldMax": [
+            4.4311,
+            157.3156,
+            -2.474
+          ],
+          "localMin": [
+            -0.0198,
+            -0.025,
+            -0.073
+          ],
+          "localMax": [
+            0.0217,
+            0.0297,
+            0.0511
+          ],
+          "matrixWorld": [
+            -100.000006,
+            -0.000009,
+            0.000006,
+            0,
+            -0.000006,
+            -0.000016,
+            -100.000008,
+            0,
+            -0.000009,
+            100.000008,
+            -0.000016,
+            0,
+            2.452156,
+            152.202824,
+            -4.971634,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_muscler",
+        "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_musclel"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:spinalis-capitis:right",
+      "name": "Spinalis capitis",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.2 `fma22775`",
+      "designation": "required",
+      "classification": "exact-name",
+      "readiness": "batch-1-extractable",
+      "confidence": "H",
+      "risk": [
+        "R1"
+      ],
+      "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+      "sourceNodes": [
+        {
+          "name": "Spinalis_capitis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_muscler",
+          "type": "Mesh",
+          "vertices": 7680,
+          "triangles": 2560,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            -4.4311,
+            144.9056,
+            -7.9382
+          ],
+          "worldMax": [
+            -0.2814,
+            157.3156,
+            -2.474
+          ],
+          "localMin": [
+            -0.0198,
+            -0.025,
+            -0.073
+          ],
+          "localMax": [
+            0.0217,
+            0.0297,
+            0.0511
+          ],
+          "matrixWorld": [
+            100.000006,
+            -0.000009,
+            -0.000006,
+            0,
+            -0.000006,
+            0.000016,
+            -100.000008,
+            0,
+            0.000009,
+            100.000008,
+            0.000016,
+            0,
+            -2.452152,
+            152.202824,
+            -4.971634,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_muscler",
+        "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_musclel"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:spinalis-cervicis:left",
+      "name": "Spinalis cervicis",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.2 `fma22770`",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "batch-1-extractable",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+      "sourceNodes": [
+        {
+          "name": "Spinalis_colli_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_colli_musclel",
+          "type": "Mesh",
+          "vertices": 1788,
+          "triangles": 596,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            0.1296,
+            140.6653,
+            -8.7762
+          ],
+          "worldMax": [
+            0.9218,
+            151.2421,
+            -4.3949
+          ],
+          "localMin": [
+            -0.0047,
+            -0.0187,
+            -0.0529
+          ],
+          "localMax": [
+            0.0033,
+            0.0251,
+            0.0529
+          ],
+          "matrixWorld": [
+            -100.000006,
+            -0.000009,
+            0.000006,
+            0,
+            -0.000006,
+            -0.000016,
+            -100.000008,
+            0,
+            -0.000009,
+            100.000008,
+            -0.000016,
+            0,
+            0.454962,
+            145.951898,
+            -6.269383,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:spinalis-cervicis:right",
+      "name": "Spinalis cervicis",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.2 `fma22770`",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "batch-1-extractable",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+      "sourceNodes": [
+        {
+          "name": "Spinalis_colli_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_colli_muscler",
+          "type": "Mesh",
+          "vertices": 1788,
+          "triangles": 596,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            -0.9218,
+            140.6653,
+            -8.7762
+          ],
+          "worldMax": [
+            -0.1296,
+            151.2421,
+            -4.3949
+          ],
+          "localMin": [
+            -0.0047,
+            -0.0187,
+            -0.0529
+          ],
+          "localMax": [
+            0.0033,
+            0.0251,
+            0.0529
+          ],
+          "matrixWorld": [
+            100.000006,
+            -0.000009,
+            -0.000006,
+            0,
+            -0.000006,
+            0.000016,
+            -100.000008,
+            0,
+            0.000009,
+            100.000008,
+            0.000016,
+            0,
+            -0.454959,
+            145.951898,
+            -6.269383,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-cervicis:left",
+      "name": "Semispinalis cervicis",
+      "laterality": "left",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.2 `fma22829`",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "batch-1-extractable",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+      "sourceNodes": [
+        {
+          "name": "Semispinalis_colli_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_colli_musclel",
+          "type": "Mesh",
+          "vertices": 7752,
+          "triangles": 2584,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Internal rotator"
+          ],
+          "worldMin": [
+            0.0101,
+            136.0642,
+            -8.3729
+          ],
+          "worldMax": [
+            3.4058,
+            150.31,
+            -3.1021
+          ],
+          "localMin": [
+            -0.0162,
+            -0.0264,
+            -0.0814
+          ],
+          "localMax": [
+            0.0177,
+            0.0263,
+            0.0611
+          ],
+          "matrixWorld": [
+            -99.99997,
+            0.000009,
+            0.000006,
+            0,
+            -0.000006,
+            -0.000016,
+            -99.999999,
+            0,
+            0.000009,
+            99.999999,
+            -0.000016,
+            0,
+            1.78405,
+            144.201501,
+            -5.738052,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-cervicis:right",
+      "name": "Semispinalis cervicis",
+      "laterality": "right",
+      "subdivision": null,
+      "parentId": null,
+      "inventoryReference": "Bot1 §5.2 `fma22829`",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "readiness": "batch-1-extractable",
+      "confidence": "M",
+      "risk": [
+        "R3"
+      ],
+      "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+      "sourceNodes": [
+        {
+          "name": "Semispinalis_colli_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_colli_muscler",
+          "type": "Mesh",
+          "vertices": 7752,
+          "triangles": 2584,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Internal rotator"
+          ],
+          "worldMin": [
+            -3.4058,
+            136.0641,
+            -8.3729
+          ],
+          "worldMax": [
+            -0.0101,
+            150.31,
+            -3.1021
+          ],
+          "localMin": [
+            -0.0162,
+            -0.0264,
+            -0.0814
+          ],
+          "localMax": [
+            0.0177,
+            0.0263,
+            0.0611
+          ],
+          "matrixWorld": [
+            100.000006,
+            -0.000009,
+            -0.000006,
+            0,
+            -0.000006,
+            0.000016,
+            -100.000008,
+            0,
+            0.000009,
+            100.000008,
+            0.000016,
+            0,
+            -1.784047,
+            144.201492,
+            -5.738049,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:deep:left",
+      "name": "Deep head of medial pterygoid",
+      "laterality": "left",
+      "subdivision": "deep",
+      "parentId": "anatomy:muscle:medial-pterygoid:left",
+      "inventoryReference": "FIPAT TA2 2114",
+      "designation": "required",
+      "classification": "whole-node-only",
+      "readiness": "blocked-head-split",
+      "confidence": "L",
+      "risk": [
+        "R3",
+        "R9"
+      ],
+      "note": "The pinned source has an exact bilateral whole-muscle node but no independently named head/part node. Assigning the whole node to a head would duplicate geometry and is not permitted.",
+      "sourceNodes": [
+        {
+          "name": "Medial_pterygoid_musclel",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_musclel",
+          "type": "Mesh",
+          "vertices": 1488,
+          "triangles": 496,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            1.4518,
+            152.685,
+            1.1267
+          ],
+          "worldMax": [
+            3.7,
+            157.6067,
+            4.1931
+          ],
+          "localMin": [
+            -0.0087,
+            -0.017,
+            -0.0208
+          ],
+          "localMax": [
+            0.0138,
+            0.0137,
+            0.0284
+          ],
+          "matrixWorld": [
+            -100.000007,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -99.999986,
+            0,
+            0,
+            99.999962,
+            -0.000006,
+            0,
+            2.834611,
+            154.767909,
+            2.494611,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_musclel",
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:deep:right",
+      "name": "Deep head of medial pterygoid",
+      "laterality": "right",
+      "subdivision": "deep",
+      "parentId": "anatomy:muscle:medial-pterygoid:right",
+      "inventoryReference": "FIPAT TA2 2114",
+      "designation": "required",
+      "classification": "whole-node-only",
+      "readiness": "blocked-head-split",
+      "confidence": "L",
+      "risk": [
+        "R3",
+        "R9"
+      ],
+      "note": "The pinned source has an exact bilateral whole-muscle node but no independently named head/part node. Assigning the whole node to a head would duplicate geometry and is not permitted.",
+      "sourceNodes": [
+        {
+          "name": "Medial_pterygoid_muscler",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_muscler",
+          "type": "Mesh",
+          "vertices": 1488,
+          "triangles": 496,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            -3.7,
+            152.685,
+            1.1267
+          ],
+          "worldMax": [
+            -1.4517,
+            157.6067,
+            4.1931
+          ],
+          "localMin": [
+            -0.0087,
+            -0.017,
+            -0.0208
+          ],
+          "localMax": [
+            0.0138,
+            0.0137,
+            0.0284
+          ],
+          "matrixWorld": [
+            100.000007,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -99.999986,
+            0,
+            0,
+            99.999962,
+            -0.000003,
+            0,
+            -2.834601,
+            154.767909,
+            2.494611,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_musclel",
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:superficial:left",
+      "name": "Superficial head of medial pterygoid",
+      "laterality": "left",
+      "subdivision": "superficial",
+      "parentId": "anatomy:muscle:medial-pterygoid:left",
+      "inventoryReference": "FIPAT TA2 2115",
+      "designation": "required",
+      "classification": "whole-node-only",
+      "readiness": "blocked-head-split",
+      "confidence": "L",
+      "risk": [
+        "R3",
+        "R9"
+      ],
+      "note": "The pinned source has an exact bilateral whole-muscle node but no independently named head/part node. Assigning the whole node to a head would duplicate geometry and is not permitted.",
+      "sourceNodes": [
+        {
+          "name": "Medial_pterygoid_musclel",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_musclel",
+          "type": "Mesh",
+          "vertices": 1488,
+          "triangles": 496,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            1.4518,
+            152.685,
+            1.1267
+          ],
+          "worldMax": [
+            3.7,
+            157.6067,
+            4.1931
+          ],
+          "localMin": [
+            -0.0087,
+            -0.017,
+            -0.0208
+          ],
+          "localMax": [
+            0.0138,
+            0.0137,
+            0.0284
+          ],
+          "matrixWorld": [
+            -100.000007,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -99.999986,
+            0,
+            0,
+            99.999962,
+            -0.000006,
+            0,
+            2.834611,
+            154.767909,
+            2.494611,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_musclel",
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:medial-pterygoid:superficial:right",
+      "name": "Superficial head of medial pterygoid",
+      "laterality": "right",
+      "subdivision": "superficial",
+      "parentId": "anatomy:muscle:medial-pterygoid:right",
+      "inventoryReference": "FIPAT TA2 2115",
+      "designation": "required",
+      "classification": "whole-node-only",
+      "readiness": "blocked-head-split",
+      "confidence": "L",
+      "risk": [
+        "R3",
+        "R9"
+      ],
+      "note": "The pinned source has an exact bilateral whole-muscle node but no independently named head/part node. Assigning the whole node to a head would duplicate geometry and is not permitted.",
+      "sourceNodes": [
+        {
+          "name": "Medial_pterygoid_muscler",
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_muscler",
+          "type": "Mesh",
+          "vertices": 1488,
+          "triangles": 496,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            -3.7,
+            152.685,
+            1.1267
+          ],
+          "worldMax": [
+            -1.4517,
+            157.6067,
+            4.1931
+          ],
+          "localMin": [
+            -0.0087,
+            -0.017,
+            -0.0208
+          ],
+          "localMax": [
+            0.0138,
+            0.0137,
+            0.0284
+          ],
+          "matrixWorld": [
+            100.000007,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -99.999986,
+            0,
+            0,
+            99.999962,
+            -0.000003,
+            0,
+            -2.834601,
+            154.767909,
+            2.494611,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_musclel",
+        "Cranial_part_of_muscular_systemg/Muscles_of_headg/Masticatory_musclesg/Medial_pterygoid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:sternocleidomastoid:sternal:left",
+      "name": "Sternal head of sternocleidomastoid",
+      "laterality": "left",
+      "subdivision": "sternal",
+      "parentId": "anatomy:muscle:sternocleidomastoid:left",
+      "inventoryReference": "FIPAT TA2 2157",
+      "designation": "required",
+      "classification": "whole-node-only",
+      "readiness": "blocked-head-split",
+      "confidence": "L",
+      "risk": [
+        "R3",
+        "R9"
+      ],
+      "note": "The pinned source has an exact bilateral whole-muscle node but no independently named head/part node. Assigning the whole node to a head would duplicate geometry and is not permitted.",
+      "sourceNodes": [
+        {
+          "name": "Sternocleidomastoid_musclel",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_musclel",
+          "type": "Mesh",
+          "vertices": 14856,
+          "triangles": 4952,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Internal rotator"
+          ],
+          "worldMin": [
+            0.3684,
+            138.1715,
+            -4.9297
+          ],
+          "worldMax": [
+            6.1432,
+            157.5435,
+            6.4375
+          ],
+          "localMin": [
+            -0.0255,
+            -0.0484,
+            -0.0875
+          ],
+          "localMax": [
+            0.0323,
+            0.0652,
+            0.1062
+          ],
+          "matrixWorld": [
+            -100.000002,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000006,
+            0,
+            3.594184,
+            146.921992,
+            1.594889,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:sternocleidomastoid:sternal:right",
+      "name": "Sternal head of sternocleidomastoid",
+      "laterality": "right",
+      "subdivision": "sternal",
+      "parentId": "anatomy:muscle:sternocleidomastoid:right",
+      "inventoryReference": "FIPAT TA2 2157",
+      "designation": "required",
+      "classification": "whole-node-only",
+      "readiness": "blocked-head-split",
+      "confidence": "L",
+      "risk": [
+        "R3",
+        "R9"
+      ],
+      "note": "The pinned source has an exact bilateral whole-muscle node but no independently named head/part node. Assigning the whole node to a head would duplicate geometry and is not permitted.",
+      "sourceNodes": [
+        {
+          "name": "Sternocleidomastoid_muscler",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_muscler",
+          "type": "Mesh",
+          "vertices": 14856,
+          "triangles": 4952,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Internal rotator"
+          ],
+          "worldMin": [
+            -6.1432,
+            138.1715,
+            -4.9297
+          ],
+          "worldMax": [
+            -0.3684,
+            157.5435,
+            6.4375
+          ],
+          "localMin": [
+            -0.0255,
+            -0.0484,
+            -0.0875
+          ],
+          "localMax": [
+            0.0323,
+            0.0652,
+            0.1062
+          ],
+          "matrixWorld": [
+            100.000002,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000003,
+            0,
+            -3.594179,
+            146.921983,
+            1.594889,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:sternocleidomastoid:clavicular:left",
+      "name": "Clavicular head of sternocleidomastoid",
+      "laterality": "left",
+      "subdivision": "clavicular",
+      "parentId": "anatomy:muscle:sternocleidomastoid:left",
+      "inventoryReference": "FIPAT TA2 2158",
+      "designation": "required",
+      "classification": "whole-node-only",
+      "readiness": "blocked-head-split",
+      "confidence": "L",
+      "risk": [
+        "R3",
+        "R9"
+      ],
+      "note": "The pinned source has an exact bilateral whole-muscle node but no independently named head/part node. Assigning the whole node to a head would duplicate geometry and is not permitted.",
+      "sourceNodes": [
+        {
+          "name": "Sternocleidomastoid_musclel",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_musclel",
+          "type": "Mesh",
+          "vertices": 14856,
+          "triangles": 4952,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Internal rotator"
+          ],
+          "worldMin": [
+            0.3684,
+            138.1715,
+            -4.9297
+          ],
+          "worldMax": [
+            6.1432,
+            157.5435,
+            6.4375
+          ],
+          "localMin": [
+            -0.0255,
+            -0.0484,
+            -0.0875
+          ],
+          "localMax": [
+            0.0323,
+            0.0652,
+            0.1062
+          ],
+          "matrixWorld": [
+            -100.000002,
+            0,
+            0,
+            0,
+            0,
+            -0.000006,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000006,
+            0,
+            3.594184,
+            146.921992,
+            1.594889,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    },
+    {
+      "id": "anatomy:muscle:sternocleidomastoid:clavicular:right",
+      "name": "Clavicular head of sternocleidomastoid",
+      "laterality": "right",
+      "subdivision": "clavicular",
+      "parentId": "anatomy:muscle:sternocleidomastoid:right",
+      "inventoryReference": "FIPAT TA2 2158",
+      "designation": "required",
+      "classification": "whole-node-only",
+      "readiness": "blocked-head-split",
+      "confidence": "L",
+      "risk": [
+        "R3",
+        "R9"
+      ],
+      "note": "The pinned source has an exact bilateral whole-muscle node but no independently named head/part node. Assigning the whole node to a head would duplicate geometry and is not permitted.",
+      "sourceNodes": [
+        {
+          "name": "Sternocleidomastoid_muscler",
+          "nodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_muscler",
+          "type": "Mesh",
+          "vertices": 14856,
+          "triangles": 4952,
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Internal rotator"
+          ],
+          "worldMin": [
+            -6.1432,
+            138.1715,
+            -4.9297
+          ],
+          "worldMax": [
+            -0.3684,
+            157.5435,
+            6.4375
+          ],
+          "localMin": [
+            -0.0255,
+            -0.0484,
+            -0.0875
+          ],
+          "localMax": [
+            0.0323,
+            0.0652,
+            0.1062
+          ],
+          "matrixWorld": [
+            100.000002,
+            0,
+            0,
+            0,
+            0,
+            -0.000003,
+            -100.000001,
+            0,
+            0,
+            100.000001,
+            -0.000003,
+            0,
+            -3.594179,
+            146.921983,
+            1.594889,
+            1
+          ]
+        }
+      ],
+      "missingSourceNodeNames": [],
+      "priorCoveragePinnedCandidates": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Sternocleidomastoid_muscler"
+      ],
+      "lesson": null,
+      "status": "incomplete",
+      "issues": [
+        "Missing independently registered geometry",
+        "Missing sourced educational fields",
+        "Missing lesson assignment"
+      ]
+    }
+  ]
+}

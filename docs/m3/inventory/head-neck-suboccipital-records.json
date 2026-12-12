@@ -1,0 +1,342 @@
+{
+  "bundle": "suboccipital-posterior-neck",
+  "count": 14,
+  "records": [
+    {
+      "id": "anatomy:muscle:spinalis-capitis:left",
+      "name": "Spinalis capitis left",
+      "laterality": "left",
+      "facts": {
+        "location": "Deep posterior neck, medial to semispinalis capitis, within the erector spinae group.",
+        "origin": "Spinous processes of the lower cervical and upper thoracic vertebrae (C7-T1).",
+        "insertion": "Posterior mastoid process of the temporal bone, between the superior and inferior nuchal lines.",
+        "action": "Extends the head; unilaterally rotates the head to the same side.",
+        "innervation": "Posterior rami of cervical spinal nerves (C1-C4)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "spinalis-capitis-left"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:spinalis-capitis:right",
+      "name": "Spinalis capitis right",
+      "laterality": "right",
+      "facts": {
+        "location": "Deep posterior neck, medial to semispinalis capitis, within the erector spinae group.",
+        "origin": "Spinous processes of the lower cervical and upper thoracic vertebrae (C7-T1).",
+        "insertion": "Posterior mastoid process of the temporal bone, between the superior and inferior nuchal lines.",
+        "action": "Extends the head; unilaterally rotates the head to the same side.",
+        "innervation": "Posterior rami of cervical spinal nerves (C1-C4)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "spinalis-capitis-right"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-anterior:left",
+      "name": "Rectus capitis anterior left",
+      "laterality": "left",
+      "facts": {
+        "location": "Deep prevertebral neck, anterior to the atlanto-occipital joint.",
+        "origin": "Anterior surface of the lateral mass of the atlas (C1).",
+        "insertion": "Inferior surface of the occipital bone (basion).",
+        "action": "Flexes the head at the atlanto-occipital joint.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "rectus-capitis-anterior-left"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-anterior:right",
+      "name": "Rectus capitis anterior right",
+      "laterality": "right",
+      "facts": {
+        "location": "Deep prevertebral neck, anterior to the atlanto-occipital joint.",
+        "origin": "Anterior surface of the lateral mass of the atlas (C1).",
+        "insertion": "Inferior surface of the occipital bone (basion).",
+        "action": "Flexes the head at the atlanto-occipital joint.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "rectus-capitis-anterior-right"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-lateralis:left",
+      "name": "Rectus capitis lateralis left",
+      "laterality": "left",
+      "facts": {
+        "location": "Deep lateral neck, lateral to the atlanto-occipital joint.",
+        "origin": "Transverse process of the atlas (C1).",
+        "insertion": "Inferior surface of the occipital bone, lateral to the occipital condyle.",
+        "action": "Lateral flexion of the head at the atlanto-occipital joint.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "rectus-capitis-lateralis-left"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-lateralis:right",
+      "name": "Rectus capitis lateralis right",
+      "laterality": "right",
+      "facts": {
+        "location": "Deep lateral neck, lateral to the atlanto-occipital joint.",
+        "origin": "Transverse process of the atlas (C1).",
+        "insertion": "Inferior surface of the occipital bone, lateral to the occipital condyle.",
+        "action": "Lateral flexion of the head at the atlanto-occipital joint.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "rectus-capitis-lateralis-right"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-major:left",
+      "name": "Rectus capitis posterior major left",
+      "laterality": "left",
+      "facts": {
+        "location": "Deep suboccipital region, posterior to the atlas.",
+        "origin": "Spinous process of the axis (C2).",
+        "insertion": "Inferior nuchal line of the occipital bone, lateral to rectus capitis posterior minor.",
+        "action": "Extends the head; unilaterally rotates the head to the same side.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "rectus-capitis-posterior-major-left"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-major:right",
+      "name": "Rectus capitis posterior major right",
+      "laterality": "right",
+      "facts": {
+        "location": "Deep suboccipital region, posterior to the atlas.",
+        "origin": "Spinous process of the axis (C2).",
+        "insertion": "Inferior nuchal line of the occipital bone, lateral to rectus capitis posterior minor.",
+        "action": "Extends the head; unilaterally rotates the head to the same side.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "rectus-capitis-posterior-major-right"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-minor:left",
+      "name": "Rectus capitis posterior minor left",
+      "laterality": "left",
+      "facts": {
+        "location": "Deep suboccipital region, medial to rectus capitis posterior major.",
+        "origin": "Posterior tubercle of the atlas (C1).",
+        "insertion": "Inferior nuchal line of the occipital bone, medial to rectus capitis posterior major.",
+        "action": "Extends the head at the atlanto-occipital joint.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "rectus-capitis-posterior-minor-left"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:rectus-capitis-posterior-minor:right",
+      "name": "Rectus capitis posterior minor right",
+      "laterality": "right",
+      "facts": {
+        "location": "Deep suboccipital region, medial to rectus capitis posterior major.",
+        "origin": "Posterior tubercle of the atlas (C1).",
+        "insertion": "Inferior nuchal line of the occipital bone, medial to rectus capitis posterior major.",
+        "action": "Extends the head at the atlanto-occipital joint.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "rectus-capitis-posterior-minor-right"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-superior:left",
+      "name": "Obliquus capitis superior left",
+      "laterality": "left",
+      "facts": {
+        "location": "Deep suboccipital region, superolateral.",
+        "origin": "Transverse process of the atlas (C1).",
+        "insertion": "Inferior nuchal line of the occipital bone, between rectus capitis posterior major and semispinalis capitis.",
+        "action": "Extends the head; unilaterally laterally flexes the head.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "obliquus-capitis-superior-left"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-superior:right",
+      "name": "Obliquus capitis superior right",
+      "laterality": "right",
+      "facts": {
+        "location": "Deep suboccipital region, superolateral.",
+        "origin": "Transverse process of the atlas (C1).",
+        "insertion": "Inferior nuchal line of the occipital bone, between rectus capitis posterior major and semispinalis capitis.",
+        "action": "Extends the head; unilaterally laterally flexes the head.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "obliquus-capitis-superior-right"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-inferior:left",
+      "name": "Obliquus capitis inferior left",
+      "laterality": "left",
+      "facts": {
+        "location": "Deep suboccipital region, inferior.",
+        "origin": "Spinous process of the axis (C2).",
+        "insertion": "Transverse process of the atlas (C1).",
+        "action": "Rotates the head to the same side at the atlanto-axial joint.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "obliquus-capitis-inferior-left"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    },
+    {
+      "id": "anatomy:muscle:obliquus-capitis-inferior:right",
+      "name": "Obliquus capitis inferior right",
+      "laterality": "right",
+      "facts": {
+        "location": "Deep suboccipital region, inferior.",
+        "origin": "Spinous process of the axis (C2).",
+        "insertion": "Transverse process of the atlas (C1).",
+        "action": "Rotates the head to the same side at the atlanto-axial joint.",
+        "innervation": "Suboccipital nerve (C1)."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+          "node": "obliquus-capitis-inferior-right"
+        }
+      ],
+      "sources": {
+        "primary": "https://www.stritch.luc.edu/lumen/meded/grossanatomy/homepage/muscletables/head-neckmuscletable.pdf",
+        "reference": "Gray's Anatomy (2016), Posterior & Suboccipital Neck; Terminologia Anatomica (TA2, 2011)"
+      },
+      "license": "CC-BY-SA-4.0 (Z-Anatomy MuscularSystem100; BodyParts3D CC-BY-SA 2.1 Japan attribution)",
+      "status": "integration-ready"
+    }
+  ]
+}

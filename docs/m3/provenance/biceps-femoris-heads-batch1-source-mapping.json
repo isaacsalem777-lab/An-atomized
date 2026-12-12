@@ -1,0 +1,219 @@
+{
+  "schemaVersion": "m3.bot2.biceps-femoris-heads-batch1-source-mapping/1.0",
+  "generated": "2026-11-27",
+  "directiveAcknowledgement": "ACCELERATION DIRECTIVE ACTIVE \u2014 Issued November 27, 2026, at 12:30 PM.",
+  "author": "HEPHESTUS / Bot2",
+  "batch": "m3-biceps-femoris-heads-batch1",
+  "region": "leg",
+  "sourceEvidence": {
+    "worktree": "local source worktree omitted",
+    "commit": "0d2d918a58661b94aef11f14278b7ca9995f1243",
+    "file": "docs/m3/inventory/LIMB-HAND-FOOT-TORSO-GEOMETRY-EVIDENCE.json",
+    "sha256": "5fdb8a9f00a2a5e693f832136c7db3a91060734668541bfd343d7512876da6f1",
+    "generated": "2026-11-27"
+  },
+  "sourceGeometry": {
+    "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+    "sourceUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sourceSha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "sourceBytes": 37343180,
+    "localFbxSha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "localFbxMatchesAcceptedSource": true,
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "localLicenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "localLicenseMatchesAcceptedHash": true,
+    "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Llu\u00eds Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC BY-SA 2.1 Japan. Each exported node must retain source hashes, attribution and viewer-neutral material.",
+    "alignment": {
+      "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "scale": 0.02413549976446772,
+      "sourceCenter": [
+        7.152557373046875e-06,
+        85.7012287297915,
+        0.3159635364348432
+      ],
+      "targetCenter": [
+        0,
+        -0.0001125335693359375,
+        4.79966402053833e-05
+      ],
+      "bakedIntoVertexPositions": true,
+      "evidence": "accepted deep-chest-wall.manifest.json and prior trunk evidence contract"
+    }
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      7.152557373046875e-06,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      4.79966402053833e-05
+    ],
+    "bakedIntoVertexPositions": true,
+    "evidence": "accepted deep-chest-wall.manifest.json and prior trunk evidence contract"
+  },
+  "targets": [
+    {
+      "id": "anatomy:muscle:biceps-femoris:long:left",
+      "name": "Long head of biceps femoris",
+      "fma": "fma22356",
+      "laterality": "left",
+      "region": "leg",
+      "authoritySection": "5.4",
+      "classification": "Bilateral; true heads; hamstring member",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact authored head node exported as independent record; whole biceps femoris union remains a separate delivered identity.",
+      "sourceNodes": [
+        {
+          "name": "Long_head_of_biceps_femorisl",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Posterior_compartment_of_thighg/Long_head_of_biceps_femorisl",
+          "triangles": 7258,
+          "vertices": 21774,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            5.0052,
+            39.4771,
+            -7.6619
+          ],
+          "worldMax": [
+            12.8297,
+            82.0177,
+            -2.0792
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:biceps-femoris:short:left",
+      "name": "Short head of biceps femoris",
+      "fma": "fma22356",
+      "laterality": "left",
+      "region": "leg",
+      "authoritySection": "5.4",
+      "classification": "Bilateral; true heads; hamstring member",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact authored head node exported as independent record; whole biceps femoris union remains a separate delivered identity.",
+      "sourceNodes": [
+        {
+          "name": "Short_head_of_biceps_femorisl",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Posterior_compartment_of_thighg/Short_head_of_biceps_femorisl",
+          "triangles": 2476,
+          "vertices": 7428,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            8.6675,
+            40.3204,
+            -5.6094
+          ],
+          "worldMax": [
+            12.3522,
+            70.4552,
+            -1.4214
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:biceps-femoris:long:right",
+      "name": "Long head of biceps femoris",
+      "fma": "fma22356",
+      "laterality": "right",
+      "region": "leg",
+      "authoritySection": "5.4",
+      "classification": "Bilateral; true heads; hamstring member",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact authored head node exported as independent record; whole biceps femoris union remains a separate delivered identity.",
+      "sourceNodes": [
+        {
+          "name": "Long_head_of_biceps_femorisr",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Posterior_compartment_of_thighg/Long_head_of_biceps_femorisr",
+          "triangles": 7258,
+          "vertices": 21774,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            -12.8297,
+            39.4771,
+            -7.6619
+          ],
+          "worldMax": [
+            -5.0052,
+            82.0177,
+            -2.0792
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:biceps-femoris:short:right",
+      "name": "Short head of biceps femoris",
+      "fma": "fma22356",
+      "laterality": "right",
+      "region": "leg",
+      "authoritySection": "5.4",
+      "classification": "Bilateral; true heads; hamstring member",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact authored head node exported as independent record; whole biceps femoris union remains a separate delivered identity.",
+      "sourceNodes": [
+        {
+          "name": "Short_head_of_biceps_femorisr",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Posterior_compartment_of_thighg/Short_head_of_biceps_femorisr",
+          "triangles": 2476,
+          "vertices": 7428,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            -12.3522,
+            40.3204,
+            -5.6094
+          ],
+          "worldMax": [
+            -8.6675,
+            70.4552,
+            -1.4214
+          ]
+        }
+      ]
+    }
+  ]
+}

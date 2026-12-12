@@ -1,0 +1,52 @@
+{
+  "reviewedCatalogTerms": {
+    "pectoralis-major": 2301,
+    "latissimus-dorsi": 2231,
+    "deltoid": 2452,
+    "trapezius": 2226,
+    "supraspinatus": 2457,
+    "infraspinatus": 2458,
+    "teres-minor": 2459,
+    "subscapularis": 2460,
+    "serratus-anterior": 2307,
+    "biceps-brachii": 2464,
+    "triceps-brachii": 2471,
+    "rectus-abdominis": 2357,
+    "external-oblique": 2364,
+    "orbicularis-oris": 2073,
+    "diaphragm": 2327,
+    "splenius-capitis": 2273,
+    "splenius-cervicis": 2274,
+    "iliocostalis-cervicis": 2261,
+    "longissimus-cervicis": 2265,
+    "spinalis-capitis": 2270,
+    "spinalis-cervicis": 2269,
+    "semispinalis-cervicis": 2282,
+    "occipitofrontalis": 2055,
+    "styloglossus": 2121,
+    "palatoglossus": 2131,
+    "semispinalis-capitis": 2283,
+    "occipitofrontalis:frontal": 2056,
+    "occipitofrontalis:occipital": 2057
+  },
+  "classificationHeadings": [
+    2040, 2041, 2053, 2060, 2088, 2092, 2101, 2104, 2116, 2126, 2146,
+    2159, 2167, 2176, 2192, 2225, 2247, 2248, 2299, 2356, 2397, 2413,
+    2414, 2425, 2450, 2451, 2463, 2470, 2476, 2477, 2490, 2494, 2495,
+    2511, 2519, 2592, 2597, 2603, 2609, 2626, 2637, 2643, 2651, 2654,
+    2655, 2664, 2669
+  ],
+  "aggregateTermsForScopeReview": [
+    2054, 2254, 2271, 2275, 2290, 2294, 2402, 2456, 2461, 2532, 2533,
+    2534, 2593, 2613, 2656
+  ],
+  "associatedNonMuscleEntries": [
+    2046, 2047, 2049, 2050, 2059, 2085, 2127, 2162, 2171, 2177, 2178,
+    2253, 2255, 2256, 2333, 2334, 2335, 2338, 2339, 2340, 2341, 2342,
+    2343, 2344, 2348, 2349, 2350, 2353, 2354, 2358, 2359, 2360, 2361,
+    2362, 2365, 2366, 2367, 2368, 2369, 2370, 2371, 2372, 2376, 2377,
+    2378, 2379, 2380, 2381, 2398, 2399, 2400, 2401, 2410, 2411, 2415,
+    2419, 2467, 2489, 2498, 2501, 2502, 2503, 2504, 2505, 2601, 2611,
+    2612, 2621, 2622, 2623, 2624, 2634, 2646, 2647, 2648, 2661, 2662
+  ]
+}

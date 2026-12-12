@@ -1,0 +1,1060 @@
+{
+  "bundle": "m3-head-neck-batch7",
+  "generatedBy": "scripts/build-head-neck-batch7-records.mjs",
+  "count": 2,
+  "geometrySha256": "395defe784c539e5d601f7939c07270972e544f5fa43259ff3a6decf43e7f014",
+  "unsupportedFieldCount": 0,
+  "unsupportedFields": [],
+  "records": [
+    {
+      "id": "anatomy:muscle:depressor-supercilii:left",
+      "name": "Depressor supercilii left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "authored-whole-slip-node-terminology-id",
+      "identifiers": {
+        "ta2": "2072",
+        "ta98": "A04.1.03.019",
+        "fma": "46798",
+        "latin": "m. depressor supercilii",
+        "sideSpecificFma": "46800",
+        "aliases": [
+          "depressor supercilii muscle",
+          "musculus depressor supercilii",
+          "m. depressor supercilii"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Small paired facial muscle of the medial eyebrow/glabella region, adjacent to corrugator supercilii and the medial orbital portion of orbicularis oculi."
+          ],
+          "references": [
+            {
+              "id": "ta2-2072",
+              "title": "TA2: musculus depressor supercilii",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2072",
+              "supports": [
+                "name",
+                "laterality",
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.019",
+              "title": "IFAA TA98 entity A04.1.03.019: m. depressor supercilii",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.019%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46798",
+              "title": "FMA: depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46798",
+              "supports": [
+                "name",
+                "laterality",
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46800",
+              "title": "FMA: left depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46800",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Frontal process of the maxilla near the medial canthal tendon at the medial orbital rim (cadaveric dissection)."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46800",
+              "title": "FMA: left depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46800",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Dermis of the medial eyebrow, approximately 13-14 mm superior to the medial canthal tendon; brief tabulations also describe a medial orbital attachment, so the cadaveric dermal insertion is retained as the primary wording."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46800",
+              "title": "FMA: left depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46800",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Depresses the medial eyebrow and contributes to oblique glabellar brow lines."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46800",
+              "title": "FMA: left depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46800",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Facial nerve (CN VII); branch-level descriptions vary."
+          ],
+          "references": [
+            {
+              "id": "angular-nerve-pmid-20737954",
+              "title": "Angular nerve of facial nerve: anatomic research",
+              "publisher": "Chinese Journal of Plastic Surgery",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20737954/",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46798",
+              "title": "FMA: depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46798",
+              "supports": [
+                "name",
+                "laterality",
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46800",
+              "title": "FMA: left depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46800",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "sourceVariation": {
+          "values": [
+            "Cook et al. found two distinct heads in most cadaveric specimens and a single head in others; angular vessels passed between the heads when two were present. The delivered lucgrn3 node is one authored whole slip and is not presented as a two-head partition."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "terminologyStatus": {
+          "values": [
+            "TA98 and FMA recognize depressor supercilii as a named muscle, while some anatomical authorities treat it as part of orbicularis oculi. Both interpretations are noted rather than silently merged."
+          ],
+          "references": [
+            {
+              "id": "ta98-A04.1.03.019",
+              "title": "IFAA TA98 entity A04.1.03.019: m. depressor supercilii",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.019%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46798",
+              "title": "FMA: depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46798",
+              "supports": [
+                "name",
+                "laterality",
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "attachmentReview": {
+          "values": [
+            "The lower-Y endpoint is a candidate medial orbital rim attachment and the upper-Y endpoint is a candidate medial eyebrow attachment. Independent registered confirmation is assigned to SIX-SIDED-PRISM."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "sourceMapping": {
+          "values": [
+            "Current coverage matrix DR-031 TA2 2072 identifies depressor supercilii. The licensed dataset exposes one independently named whole-slip node ta2-2072.l for the left side, with an upstream credit describing a slip from the medial orbital margin to the medial eyebrow."
+          ],
+          "references": [
+            {
+              "id": "ta2-2072",
+              "title": "TA2: musculus depressor supercilii",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2072",
+              "supports": [
+                "name",
+                "laterality",
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46800",
+              "title": "FMA: left depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46800",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "registeredAttachmentLandmarks": {
+          "values": [
+            "Source rim [0.01065261023385184,1.6000279017857142,0.07985551016671316]; source brow [0.012204028941966868,1.6165455005787037,0.08881717258029513].",
+            "Registered rim [0.025719227136245793,1.7932403002466473,0.19476356942738804]; registered brow [0.02946490897900528,1.833119719116776,0.21640024085839588].",
+            "Method: mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Bilateral identities, TA2/TA98/FMA IDs, and field-level facts were reviewed. Cadaveric and summary sources differ on the exact insertion wording and on whether the muscle is separate from orbicularis oculi; both are retained. Registered endpoint measurements do not constitute attachment approval."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch7.glb",
+          "node": "depressor-supercilii--left",
+          "sha256": "395defe784c539e5d601f7939c07270972e544f5fa43259ff3a6decf43e7f014",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "ta2-2072.l"
+          ],
+          "sourceLoaderNodeName": "ta2-2072l",
+          "sourceNodePaths": [],
+          "triangles": 300,
+          "vertices": 152,
+          "runtimeGeometrySha256": "bbfbff34a63943a7d3a9f4f21c62dadbf896f130792d99ede9857e02693bba79",
+          "sourceCredit": {
+            "source": "ours",
+            "licence": "CC BY-SA 4.0",
+            "modified": "modelled: slip from the medial orbital margin to the medial eyebrow; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+          },
+          "sourceAttachmentLandmarks": {
+            "method": "mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow",
+            "fraction": 0.15,
+            "axis": "Y",
+            "yRange": [
+              1.5989990234375,
+              1.6175537109375
+            ],
+            "cuts": [
+              1.6017822265625,
+              1.6147705078125
+            ],
+            "rimVertexCount": 28,
+            "browVertexCount": 27,
+            "rim": [
+              0.01065261023385184,
+              1.6000279017857142,
+              0.07985551016671316
+            ],
+            "brow": [
+              0.012204028941966868,
+              1.6165455005787037,
+              0.08881717258029513
+            ]
+          },
+          "runtimeAttachmentLandmarks": {
+            "method": "mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow",
+            "fraction": 0.15,
+            "axis": "Y",
+            "yRange": [
+              1.7907562255859375,
+              1.8355538845062256
+            ],
+            "cuts": [
+              1.7974758744239807,
+              1.8288342356681824
+            ],
+            "rimVertexCount": 28,
+            "browVertexCount": 27,
+            "rim": [
+              0.025719227136245793,
+              1.7932403002466473,
+              0.19476356942738804
+            ],
+            "brow": [
+              0.02946490897900528,
+              1.833119719116776,
+              0.21640024085839588
+            ]
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 7 extracts the exact independently named licensed whole-slip nodes ta2-2072.l and ta2-2072.r, bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. The upstream per-node record credits these slips as authored models from the medial orbital margin to the medial eyebrow; that notice is retained verbatim in LUCGRN3-BATCH7-CREDITS.md. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH7-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-BATCH7-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made. Registered attachment verification is pending with SIX-SIDED-PRISM."
+      }
+    },
+    {
+      "id": "anatomy:muscle:depressor-supercilii:right",
+      "name": "Depressor supercilii right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "authored-whole-slip-node-terminology-id",
+      "identifiers": {
+        "ta2": "2072",
+        "ta98": "A04.1.03.019",
+        "fma": "46798",
+        "latin": "m. depressor supercilii",
+        "sideSpecificFma": "46799",
+        "aliases": [
+          "depressor supercilii muscle",
+          "musculus depressor supercilii",
+          "m. depressor supercilii"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Small paired facial muscle of the medial eyebrow/glabella region, adjacent to corrugator supercilii and the medial orbital portion of orbicularis oculi."
+          ],
+          "references": [
+            {
+              "id": "ta2-2072",
+              "title": "TA2: musculus depressor supercilii",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2072",
+              "supports": [
+                "name",
+                "laterality",
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.019",
+              "title": "IFAA TA98 entity A04.1.03.019: m. depressor supercilii",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.019%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46798",
+              "title": "FMA: depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46798",
+              "supports": [
+                "name",
+                "laterality",
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46799",
+              "title": "FMA: right depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46799",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Frontal process of the maxilla near the medial canthal tendon at the medial orbital rim (cadaveric dissection)."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46799",
+              "title": "FMA: right depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46799",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Dermis of the medial eyebrow, approximately 13-14 mm superior to the medial canthal tendon; brief tabulations also describe a medial orbital attachment, so the cadaveric dermal insertion is retained as the primary wording."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46799",
+              "title": "FMA: right depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46799",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Depresses the medial eyebrow and contributes to oblique glabellar brow lines."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46799",
+              "title": "FMA: right depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46799",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Facial nerve (CN VII); branch-level descriptions vary."
+          ],
+          "references": [
+            {
+              "id": "angular-nerve-pmid-20737954",
+              "title": "Angular nerve of facial nerve: anatomic research",
+              "publisher": "Chinese Journal of Plastic Surgery",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20737954/",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46798",
+              "title": "FMA: depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46798",
+              "supports": [
+                "name",
+                "laterality",
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46799",
+              "title": "FMA: right depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46799",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "sourceVariation": {
+          "values": [
+            "Cook et al. found two distinct heads in most cadaveric specimens and a single head in others; angular vessels passed between the heads when two were present. The delivered lucgrn3 node is one authored whole slip and is not presented as a two-head partition."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "terminologyStatus": {
+          "values": [
+            "TA98 and FMA recognize depressor supercilii as a named muscle, while some anatomical authorities treat it as part of orbicularis oculi. Both interpretations are noted rather than silently merged."
+          ],
+          "references": [
+            {
+              "id": "ta98-A04.1.03.019",
+              "title": "IFAA TA98 entity A04.1.03.019: m. depressor supercilii",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.019%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46798",
+              "title": "FMA: depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46798",
+              "supports": [
+                "name",
+                "laterality",
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "attachmentReview": {
+          "values": [
+            "The lower-Y endpoint is a candidate medial orbital rim attachment and the upper-Y endpoint is a candidate medial eyebrow attachment. Independent registered confirmation is assigned to SIX-SIDED-PRISM."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-depressor-supercilii",
+              "title": "Depressor supercilii muscle",
+              "publisher": "Wikipedia (CC BY-SA 4.0; cited only for summary terminology and facial-nerve supply)",
+              "url": "https://en.wikipedia.org/wiki/Depressor_supercilii_muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "sourceMapping": {
+          "values": [
+            "Current coverage matrix DR-031 TA2 2072 identifies depressor supercilii. The licensed dataset exposes one independently named whole-slip node ta2-2072.r for the right side, with an upstream credit describing a slip from the medial orbital margin to the medial eyebrow."
+          ],
+          "references": [
+            {
+              "id": "ta2-2072",
+              "title": "TA2: musculus depressor supercilii",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2072",
+              "supports": [
+                "name",
+                "laterality",
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46799",
+              "title": "FMA: right depressor supercilii",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46799",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "registeredAttachmentLandmarks": {
+          "values": [
+            "Source rim [-0.010650805064610072,1.600032261439732,0.0798560551234654]; source brow [-0.012204064263237847,1.6165455005787037,0.08881717258029513].",
+            "Registered rim [-0.02571486881268876,1.7932508247239247,0.19476488551923204]; registered brow [-0.029464994246761002,1.833119719116776,0.21640024085839588].",
+            "Method: mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow."
+          ],
+          "references": [
+            {
+              "id": "cook-2001-depressor-supercilii",
+              "title": "Cook BE, Lucarelli MJ, Lemke BN. Depressor supercilii muscle: anatomy, histology, and cosmetic implications. Ophthalmic Plast Reconstr Surg. 2001;17(6):404-411. PMID 11766019; doi:10.1097/00002341-200111000-00004",
+              "publisher": "PubMed / Ophthalmic Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=11766019&retmode=xml",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Bilateral identities, TA2/TA98/FMA IDs, and field-level facts were reviewed. Cadaveric and summary sources differ on the exact insertion wording and on whether the muscle is separate from orbicularis oculi; both are retained. Registered endpoint measurements do not constitute attachment approval."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch7.glb",
+          "node": "depressor-supercilii--right",
+          "sha256": "395defe784c539e5d601f7939c07270972e544f5fa43259ff3a6decf43e7f014",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "ta2-2072.r"
+          ],
+          "sourceLoaderNodeName": "ta2-2072r",
+          "sourceNodePaths": [],
+          "triangles": 300,
+          "vertices": 152,
+          "runtimeGeometrySha256": "bf3d6528823f12b36de5e802d7f5a679c960d3509e5d3c58d8d81f9c7c9b1c9f",
+          "sourceCredit": {
+            "source": "ours",
+            "licence": "CC BY-SA 4.0",
+            "modified": "modelled: slip from the medial orbital margin to the medial eyebrow; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+          },
+          "sourceAttachmentLandmarks": {
+            "method": "mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow",
+            "fraction": 0.15,
+            "axis": "Y",
+            "yRange": [
+              1.5989990234375,
+              1.6175537109375
+            ],
+            "cuts": [
+              1.6017822265625,
+              1.6147705078125
+            ],
+            "rimVertexCount": 28,
+            "browVertexCount": 27,
+            "rim": [
+              -0.010650805064610072,
+              1.600032261439732,
+              0.0798560551234654
+            ],
+            "brow": [
+              -0.012204064263237847,
+              1.6165455005787037,
+              0.08881717258029513
+            ]
+          },
+          "runtimeAttachmentLandmarks": {
+            "method": "mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow",
+            "fraction": 0.15,
+            "axis": "Y",
+            "yRange": [
+              1.7907562255859375,
+              1.8355538845062256
+            ],
+            "cuts": [
+              1.7974758744239807,
+              1.8288342356681824
+            ],
+            "rimVertexCount": 28,
+            "browVertexCount": 27,
+            "rim": [
+              -0.02571486881268876,
+              1.7932508247239247,
+              0.19476488551923204
+            ],
+            "brow": [
+              -0.029464994246761002,
+              1.833119719116776,
+              0.21640024085839588
+            ]
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 7 extracts the exact independently named licensed whole-slip nodes ta2-2072.l and ta2-2072.r, bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. The upstream per-node record credits these slips as authored models from the medial orbital margin to the medial eyebrow; that notice is retained verbatim in LUCGRN3-BATCH7-CREDITS.md. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH7-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-BATCH7-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made. Registered attachment verification is pending with SIX-SIDED-PRISM."
+      }
+    }
+  ]
+}

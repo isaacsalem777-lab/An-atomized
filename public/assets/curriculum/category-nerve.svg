@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Nerve category icon</title>
+  <desc id="asset-desc">Original AN-ATOMIZED nerve category icon.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 16 30 32 16 48M48 16 34 32 48 48"/>
+  <path d="M24 24 32 32 40 24" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M30 32h4" stroke="#F2A33C" stroke-width="2.4"/>
+  <path d="M12 12 16 16 12 20 8 16ZM52 12 56 16 52 20 48 16ZM12 44 16 48 12 52 8 48ZM52 44 56 48 52 52 48 48Z" fill="#4ED7E5" stroke="none"/>
+</g>
+  </g>
+</svg>

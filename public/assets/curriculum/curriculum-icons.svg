@@ -1,0 +1,411 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <title>AN-ATOMIZED curriculum icon sprite</title>
+  <desc>Original reusable curriculum symbols. Usage: &lt;svg&gt;&lt;use href="/assets/curriculum/curriculum-icons.svg#ID" /&gt;&lt;/svg&gt;</desc>
+  <symbol id="chapter-skeleton" viewBox="0 0 64 64">
+    <title>chapter skeleton</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M21 23 26 14H38L43 23 41 37 35 42V50H29V42L23 37Z"/>
+  <path d="M26 30 31 27 36 30 31 35Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M25 45v5m5-5v5m5-5v5" stroke="#F2A33C" stroke-width="1.6"/>
+  <path d="M18 18 14 14m32 4 4-4" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M32 8v4" stroke="#F2A33C" stroke-width="2"/>
+</g>
+  </symbol>
+  <symbol id="chapter-muscular" viewBox="0 0 64 64">
+    <title>chapter muscular</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M14 20 32 31 50 20M14 44 32 33 50 44"/>
+  <path d="M20 16 32 27 44 16M20 48 32 37 44 48" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M32 24 38 32 32 40 26 32Z" fill="#F2A33C" stroke="none"/>
+  <path d="M12 32h8m24 0h8" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="chapter-nervous" viewBox="0 0 64 64">
+    <title>chapter nervous</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 24 18 14M32 24 46 14M24 32 12 34M40 32 52 34M32 40 20 52M32 40 44 52"/>
+  <path d="M32 23 41 32 32 41 23 32Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M18 10 22 14 18 18 14 14ZM46 10 50 14 46 18 42 14ZM10 30 14 34 10 38 6 34ZM54 30 58 34 54 38 50 34ZM18 48 22 52 18 56 14 52ZM46 48 50 52 46 56 42 52Z" fill="#F2A33C" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="chapter-circulatory" viewBox="0 0 64 64">
+    <title>chapter circulatory</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 10 47 18 50 34 39 47 22 45 14 31 21 18Z"/>
+  <path d="M32 17 41 22 43 33 35 41 25 39 20 30 25 22Z" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M28 28 32 24 36 28 32 32Z" fill="#F2A33C" stroke="none"/>
+  <path d="M14 31H9m46 3h-5" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="chapter-respiratory" viewBox="0 0 64 64">
+    <title>chapter respiratory</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 10v20M32 30 20 38 16 52M32 30 44 38 48 52"/>
+  <path d="M20 38 12 42 14 54 25 56 26 44Z"/>
+  <path d="M44 38 52 42 50 54 39 56 38 44Z"/>
+  <path d="M24 44 18 48m22-4 6 4" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M26 22h12" stroke="#F2A33C" stroke-width="2"/>
+</g>
+  </symbol>
+  <symbol id="chapter-digestive" viewBox="0 0 64 64">
+    <title>chapter digestive</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M18 16h22v10H26v10h20v12H22"/>
+  <path d="M40 26h6m-6 10h10" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M18 12v4m22-4v4M22 48v4" stroke="#F2A33C" stroke-width="1.6"/>
+  <path d="M20 46h8" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="chapter-endocrine" viewBox="0 0 64 64">
+    <title>chapter endocrine</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 16 44 27 40 44H24L20 27Z"/>
+  <path d="M32 23 37 29 34 38h-4l-3-9Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M32 12V5m17 12 5-5m-3 23h6M15 17l-5-5m5 22H9m23 18v7" stroke="#4ED7E5" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="2.2" fill="#F2A33C" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="chapter-lymphatic" viewBox="0 0 64 64">
+    <title>chapter lymphatic</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 20 32 32 48 20M16 20 20 44 32 32 44 44 48 20"/>
+  <path d="M16 16 20 20 16 24 12 20ZM32 28 36 32 32 36 28 32ZM48 16 52 20 48 24 44 20ZM20 40 24 44 20 48 16 44ZM44 40 48 44 44 48 40 44Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M26 26 32 32 38 26" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="chapter-urinary" viewBox="0 0 64 64">
+    <title>chapter urinary</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 16h10l6 16M48 16H38l-6 16"/>
+  <path d="M32 32 26 40v10h12V40Z"/>
+  <path d="M22 30h20" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M32 36v10" stroke="#F2A33C" stroke-width="1.8"/>
+  <path d="M14 12h6m24 0h6" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="chapter-reproductive" viewBox="0 0 64 64">
+    <title>chapter reproductive</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M22 14c16 8 16 28 0 36M42 14C26 22 26 42 42 50"/>
+  <path d="M26 22h12M24 32h16M26 42h12" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M32 24 38 32 32 40 26 32Z" fill="#F2A33C" stroke="none"/>
+  <path d="M16 12v4m32-4v4" stroke="#EF6672" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="category-bone" viewBox="0 0 64 64">
+    <title>category bone</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 20 24 15h16l8 5-4 8-6-3h-12l-6 3Z"/>
+  <path d="M20 28 24 44h16l4-16" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M26 34h12M28 40h8" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="category-cartilage" viewBox="0 0 64 64">
+    <title>category cartilage</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M12 42Q32 12 52 42"/>
+  <path d="M20 42Q32 24 44 42" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M32 30v-8M24 36l-4-4m20 4 4-4" stroke="#F2A33C" stroke-width="1.6"/>
+  <path d="M10 46h44" stroke="#4ED7E5" stroke-width="1.2"/>
+</g>
+  </symbol>
+  <symbol id="category-disc" viewBox="0 0 64 64">
+    <title>category disc</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 10 50 20v24L32 54 14 44V20Z"/>
+  <path d="M32 18 43 25v14L32 46 21 39V25Z" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M28 28h8v8h-8Z" fill="#F2A33C" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="category-organ" viewBox="0 0 64 64">
+    <title>category organ</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M18 16 38 14 48 25 44 44 27 50 15 39Z"/>
+  <path d="M24 28 34 24 40 30 36 42 26 44Z" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="m20 36 8 2 8-6" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="category-vessel" viewBox="0 0 64 64">
+    <title>category vessel</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M14 44 26 32 24 18M50 44 38 32 40 18" stroke-width="3"/>
+  <path d="M19 44 31 32 29 18M45 44 33 32 35 18" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M28 25h8M27 34h10" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="category-nerve" viewBox="0 0 64 64">
+    <title>category nerve</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 16 30 32 16 48M48 16 34 32 48 48"/>
+  <path d="M24 24 32 32 40 24" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M30 32h4" stroke="#F2A33C" stroke-width="2.4"/>
+  <path d="M12 12 16 16 12 20 8 16ZM52 12 56 16 52 20 48 16ZM12 44 16 48 12 52 8 48ZM52 44 56 48 52 52 48 48Z" fill="#4ED7E5" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="phase-learn" viewBox="0 0 64 64">
+    <title>phase learn</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 14v36M20 20h18l8 8-8 8H20"/>
+  <path d="M24 28h12M24 34h8" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="m46 18 4-4m-4 32 4 4" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="phase-practice" viewBox="0 0 64 64">
+    <title>phase practice</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M18 18h10M18 18v10M46 18H36M46 18v10M18 46h10M18 46V36M46 46H36M46 46V36" stroke="#4ED7E5"/>
+  <path d="M32 20 44 32 32 44 20 32Z"/>
+  <path d="M32 27 37 32 32 37 27 32Z" fill="#F2A33C" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="phase-challenge" viewBox="0 0 64 64">
+    <title>phase challenge</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M24 18 38 14 48 24 44 38 30 48 16 42 14 28Z"/>
+  <path d="M24 28 34 20 42 27 34 36 24 32Z" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M28 30h8v8h-8Z" fill="#F2A33C" stroke="none"/>
+  <path d="M18 18 12 12m34 34 6 6" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="phase-review" viewBox="0 0 64 64">
+    <title>phase review</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M46 24A20 20 0 1 0 48 40"/>
+  <path d="M48 14v10H38" stroke="#4ED7E5"/>
+  <path d="m24 34 6 6 13-15" stroke="#F2A33C" stroke-width="3"/>
+</g>
+  </symbol>
+  <symbol id="progress-locked" viewBox="0 0 64 64">
+    <title>progress locked</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 8 52 18v28L32 56 12 46V18Z" stroke="#4ED7E5"/>
+  <path d="M24 30v-6a8 8 0 0 1 16 0v6"/>
+  <path d="M22 30h20v16H22Z" fill="#101D2D" stroke="currentColor"/>
+  <path d="M32 36v4" stroke="#F2A33C" stroke-width="2"/>
+</g>
+  </symbol>
+  <symbol id="progress-available" viewBox="0 0 64 64">
+    <title>progress available</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 8 52 18v28L32 56 12 46V18Z" stroke="#4ED7E5"/>
+  <path d="M22 22h20v20H22Z"/>
+  <path d="M27 32h12m-5-5 5 5-5 5" stroke="#F2A33C" stroke-width="2"/>
+</g>
+  </symbol>
+  <symbol id="progress-active" viewBox="0 0 64 64">
+    <title>progress active</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 8 52 18v28L32 56 12 46V18Z" stroke="#4ED7E5"/>
+  <path d="M32 18 46 32 32 46 18 32Z"/>
+  <path d="M32 24 40 32 32 40 24 32Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M32 4v6m0 44v6M4 32h6m44 0h6" stroke="#F2A33C" stroke-width="1.8"/>
+</g>
+  </symbol>
+  <symbol id="progress-complete" viewBox="0 0 64 64">
+    <title>progress complete</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 8 52 18v28L32 56 12 46V18Z" stroke="#4ED7E5"/>
+  <path d="m20 32 8 8 17-18" stroke="#F2A33C" stroke-width="3"/>
+  <path d="M16 18h8m16 28h8" stroke="#4ED7E5" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="progress-mastered" viewBox="0 0 64 64">
+    <title>progress mastered</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 6 54 19v26L32 58 10 45V19Z" stroke="#4ED7E5"/>
+  <path d="M32 14 47 23v18L32 50 17 41V23Z"/>
+  <path d="M32 22 36 29 44 30 38 36 40 44 32 40 24 44 26 36 20 30 28 29Z" fill="#F2A33C" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="mark-chain" viewBox="0 0 64 64">
+    <title>mark chain</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M20 32 28 24h12l8 8-8 8H28Z"/>
+  <path d="M28 32h12" stroke="#4ED7E5"/>
+  <path d="M20 32h8m12 0h12" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="mark-atom" viewBox="0 0 64 64">
+    <title>mark atom</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <ellipse cx="32" cy="32" rx="24" ry="10"/>
+  <ellipse cx="32" cy="32" rx="24" ry="10" transform="rotate(60 32 32)" stroke="#4ED7E5"/>
+  <ellipse cx="32" cy="32" rx="24" ry="10" transform="rotate(120 32 32)" stroke="#4ED7E5"/>
+  <path d="M32 27 37 32 32 37 27 32Z" fill="#F2A33C" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="completion-seal" viewBox="0 0 128 128">
+    <title>completion seal</title>
+<g fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+  <path d="M64 12 108 32v44L64 116 20 76V32Z" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M64 20 100 37v36L64 108 28 73V37Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+  <path d="M64 30 76 42 64 54 52 42Z" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M52 42h24M64 30v24" stroke="#4ED7E5" stroke-width="1"/>
+  <path d="m40 66 14 14 32-34" stroke="#F2A33C" stroke-width="5"/>
+  <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+</g>
+  </symbol>
+  <symbol id="progress-track" viewBox="0 0 640 24">
+    <title>progress track</title>
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square">
+  <path d="M4 12h632" stroke="#1E3850" stroke-width="2"/>
+  <path d="M8 6h96v12H8Z" stroke="#1E3850"/>
+  <path d="M136 6h96v12h-96Z" stroke="#8CA7BE"/>
+  <path d="M264 6h96v12h-96Z" stroke="#456EFF"/>
+  <path d="M392 6h96v12h-96Z" stroke="#4ED7E5"/>
+  <path d="M520 6h96v12h-96Z" stroke="#F2A33C"/>
+  <path d="M56 2 64 6 56 10 48 6Z" fill="#1E3850" stroke="#08111C"/>
+  <path d="M184 2 192 6 184 10 176 6Z" fill="#8CA7BE" stroke="#08111C"/>
+  <path d="M312 2 320 6 312 10 304 6Z" fill="#456EFF" stroke="#08111C"/>
+  <path d="M440 2 448 6 440 10 432 6Z" fill="#4ED7E5" stroke="#08111C"/>
+  <path d="M568 2 576 6 568 10 560 6Z" fill="#F2A33C" stroke="#08111C"/>
+</g>
+  </symbol>
+  <symbol id="muscle-hierarchy" viewBox="0 0 64 64">
+    <title>muscle hierarchy</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M8 12h48v40H8Z" stroke="#1E3850"/>
+  <path d="M16 20h32v24H16Z" stroke="#4ED7E5"/>
+  <path d="M24 27h16v10H24Z"/>
+  <path d="M30 29v6m-4-3h8" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="muscle-sarcomere" viewBox="0 0 64 64">
+    <title>muscle sarcomere</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M10 14v36M54 14v36" stroke="#F2A33C"/>
+  <path d="M20 22h14m-14 10h14m-14 10h14" stroke="#D8DCD5" stroke-width="2"/>
+  <path d="M30 22h14m-14 10h14m-14 10h14" stroke="#4ED7E5" stroke-width="2"/>
+  <path d="M32 14v36" stroke="#456EFF" stroke-width="1.2" stroke-dasharray="3 3"/>
+</g>
+  </symbol>
+  <symbol id="muscle-actin-myosin" viewBox="0 0 64 64">
+    <title>actin and myosin</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M8 26h20m8 12h20" stroke="#D8DCD5"/>
+  <path d="M20 26h24" stroke="#4ED7E5" stroke-width="3"/>
+  <path d="M26 26l-4-6m10 6-4-6m10 6-4-6" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M14 26h4m24 12h4" stroke="#F2A33C" stroke-width="1.6"/>
+  <circle cx="16" cy="26" r="2" fill="#D8DCD5" stroke="none"/>
+  <circle cx="44" cy="38" r="2" fill="#D8DCD5" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="muscle-nmj" viewBox="0 0 64 64">
+    <title>neuromuscular junction</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M8 14h22l10 12"/>
+  <path d="M30 22h20l6 8-6 10H32l-8-10Z" stroke="#4ED7E5"/>
+  <circle cx="38" cy="30" r="2" fill="#F2A33C" stroke="none"/>
+  <circle cx="46" cy="32" r="2" fill="#F2A33C" stroke="none"/>
+  <path d="M12 54h44M14 54v-6h6v6m10 0v-6h6v6m10 0v-6h6v6m6 0v-6h4v6"/>
+</g>
+  </symbol>
+  <symbol id="muscle-contraction" viewBox="0 0 64 64">
+    <title>muscle contraction</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M10 18v28M54 18v28" stroke="#F2A33C"/>
+  <path d="M18 26h12m4 0h12M18 38h12m4 0h12" stroke="#D8DCD5"/>
+  <path d="M32 32h-4m4 0h4m-4 0v-6m0 12v-6" stroke="#F2A33C" stroke-width="1.6"/>
+  <path d="M26 22h-6m2-4-4 4 4 4m22 16h6m-2-4 4 4-4 4" stroke="#4ED7E5" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="muscle-shoulder" viewBox="0 0 64 64">
+    <title>shoulder muscle groups</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 10v8M20 18h24l8 8-8 10-8-8-8 8-8-8Z" stroke="#4ED7E5"/>
+  <path d="M28 18 18 30l4 24M36 18l10 12-4 24" stroke="#F2A33C"/>
+  <path d="M26 42h12" stroke="#D8DCD5" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="muscle-attachment" viewBox="0 0 64 64">
+    <title>muscle attachment</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M8 16h12v12H8ZM44 36h12v12H44Z" stroke="#7E96AE"/>
+  <path d="M20 22q12-8 24 18" stroke="#D8DCD5" stroke-width="3"/>
+  <circle cx="20" cy="22" r="3" fill="#F2A33C" stroke="none"/>
+  <circle cx="44" cy="40" r="3" fill="#4ED7E5" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="muscle-movement" viewBox="0 0 64 64">
+    <title>muscle movement</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M12 44h20l12-12" stroke="#7E96AE" stroke-width="3"/>
+  <path d="M20 32q14-16 28-4" stroke="#F2A33C"/>
+  <path d="m44 24 6 6-8 4" stroke="#4ED7E5"/>
+  <circle cx="32" cy="44" r="4" fill="none" stroke="#D8DCD5"/>
+</g>
+  </symbol>
+  <symbol id="muscle-crossbridge" viewBox="0 0 64 64">
+    <title>crossbridge cycle</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M8 34h48" stroke="#D8DCD5" stroke-width="2"/>
+  <circle cx="14" cy="34" r="2" fill="#D8DCD5" stroke="none"/><circle cx="22" cy="34" r="2" fill="#D8DCD5" stroke="none"/><circle cx="30" cy="34" r="2" fill="#D8DCD5" stroke="none"/><circle cx="38" cy="34" r="2" fill="#D8DCD5" stroke="none"/><circle cx="46" cy="34" r="2" fill="#D8DCD5" stroke="none"/><circle cx="54" cy="34" r="2" fill="#D8DCD5" stroke="none"/>
+  <path d="M34 56V42l-8-8" stroke="#4ED7E5" stroke-width="3"/>
+  <rect x="22" y="28" width="10" height="8" fill="#F2A33C" stroke="none"/>
+  <path d="M42 20h10m-5-5v10" stroke="#456EFF" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="muscle-atp" viewBox="0 0 64 64">
+    <title>ATP roles in contraction</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 8 44 20 32 32 20 20Z" fill="#456EFF" stroke="none"/>
+  <path d="M32 32v16m0 0-10-8m10 8 10-8" stroke="#F2A33C"/>
+  <path d="M10 44h14M40 44h14" stroke="#D8DCD5" stroke-width="2"/>
+  <circle cx="12" cy="52" r="2" fill="#4ED7E5" stroke="none"/><circle cx="20" cy="52" r="2" fill="#4ED7E5" stroke="none"/><circle cx="44" cy="52" r="2" fill="#4ED7E5" stroke="none"/><circle cx="52" cy="52" r="2" fill="#4ED7E5" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="muscle-ec-coupling" viewBox="0 0 64 64">
+    <title>excitation contraction coupling</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M8 14h16l10 10" stroke="#D8DCD5"/>
+  <path d="M34 24h18l4 6-4 8H38l-6-8Z" stroke="#4ED7E5"/>
+  <circle cx="40" cy="30" r="2" fill="#F2A33C" stroke="none"/><circle cx="47" cy="32" r="2" fill="#F2A33C" stroke="none"/>
+  <path d="M32 48v-10M28 48v-10M36 48v-10" stroke="#456EFF" stroke-width="3"/>
+  <path d="M12 54h40" stroke="#D8DCD5" stroke-width="2"/>
+  <circle cx="20" cy="46" r="2" fill="#F2A33C" stroke="none"/><circle cx="44" cy="46" r="2" fill="#F2A33C" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="muscle-motor-unit" viewBox="0 0 64 64">
+    <title>motor unit organization</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M10 26h12v12H10Z" fill="#101D2D"/>
+  <path d="M22 32h12v-12h12M34 32h24M34 32h12v14h10" stroke="#4ED7E5"/>
+  <rect x="46" y="14" width="10" height="8" stroke="#D8DCD5"/>
+  <rect x="46" y="28" width="10" height="8" stroke="#D8DCD5"/>
+  <rect x="46" y="42" width="10" height="8" stroke="#D8DCD5"/>
+  <circle cx="16" cy="32" r="3" fill="#F2A33C" stroke="none"/>
+</g>
+  </symbol>
+  <symbol id="muscle-rotator-cuff" viewBox="0 0 64 64">
+    <title>rotator cuff</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M8 20 28 14 34 28 20 50 8 42Z" stroke="#8CA7BE"/>
+  <circle cx="38" cy="32" r="9" stroke="#D8DCD5"/>
+  <path d="M14 22q12-8 20 2" stroke="#F2A33C"/>
+  <path d="M14 34q12 0 16-4" stroke="#4ED7E5"/>
+  <path d="M18 44q10-8 14-12" stroke="#456EFF"/>
+  <path d="M42 41 54 54" stroke="#D8DCD5" stroke-width="3"/>
+</g>
+  </symbol>
+  <symbol id="muscle-origins" viewBox="0 0 64 64">
+    <title>origins and insertions</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M6 20h12v12H6ZM46 32h12v12H46Z" stroke="#8CA7BE"/>
+  <path d="M18 26q14-10 28 12" stroke="#D8DCD5" stroke-width="3"/>
+  <circle cx="18" cy="26" r="3" fill="#F2A33C" stroke="none"/>
+  <circle cx="46" cy="38" r="3" fill="#4ED7E5" stroke="none"/>
+  <path d="M26 14h14m-4-4 4 4-4 4" stroke="#4ED7E5" stroke-width="1.6"/>
+</g>
+  </symbol>
+  <symbol id="muscle-joint-actions" viewBox="0 0 64 64">
+    <title>joint actions</title>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M10 48h22l12-12" stroke="#7E96AE" stroke-width="3"/>
+  <circle cx="32" cy="48" r="4" fill="none" stroke="#D8DCD5"/>
+  <path d="M20 34q14-18 28-4" stroke="#F2A33C"/>
+  <path d="m44 24 6 6-8 4" stroke="#4ED7E5"/>
+  <path d="M14 54h36" stroke="#456EFF" stroke-width="1.6"/>
+</g>
+  </symbol>
+</svg>

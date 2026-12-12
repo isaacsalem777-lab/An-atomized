@@ -1,0 +1,218 @@
+{
+  "dataset": "BodyParts3D 4.0 (IS-A tree, 99% reduction)",
+  "assetId": "m3-head-neck-batch6",
+  "version": "1.0.0",
+  "generatedBy": "scripts/build-head-neck-batch6.mjs",
+  "purpose": "Bot2 BP3D geometry contribution for Bot10 review; not an approved runtime manifest.",
+  "readiness": "geometry-candidate-batch-6",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "licenseNoticeFile": "BP3D4-LICENSE-NOTICE.md",
+  "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0. doi:10.1093/nar/gkn613. Legacy OBJ headers retain the CC BY-SA 2.1 Japan notice; see BP3D4-LICENSE-NOTICE.md.",
+  "source": {
+    "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/",
+    "cache": "checkout/-bp3d-cache",
+    "extractedObjDirectory": "checkout/-bp3d-cache\\isa\\isa_BP3D_4.0_obj_99",
+    "noDuplicateDownload": true,
+    "noDuplicateExtraction": true
+  },
+  "alignment": {
+    "method": "Kilo build-bp3d-palate-glb.mjs: full BP3D bounds center + uniform scale to app skeleton bounds, Z-up->Y-up",
+    "scale": 0.002373622406,
+    "globalMin": [
+      -334.119,
+      -246.783,
+      -78.1112
+    ],
+    "globalMax": [
+      332.825,
+      45.2476,
+      1651.63
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "evidence": {
+    "analysis": "docs/m3/inventory/bp3d-unmatched-analysis.json",
+    "analysisSha256": "ec04505ec904dc94193e59b382ad119c4d47fb293ae0df5e85992720c5a29045",
+    "ontologySha256": {
+      "isa_parts_list_e.txt": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513",
+      "isa_element_parts.txt": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf",
+      "isa_inclusion_relation_list.txt": "26e7d818e03a8c909fe09c561f38d0d513423c87681f9450a803bc38f5b07564",
+      "partof_parts_list_e.txt": "9224080557053e6f1322f1e13ab27f0ecde0db19bb3b505f0631afad230eeebd",
+      "partof_element_parts.txt": "3f5f6df1028eb122b30de77c711597b6bb8e5541658e5985859fd228adbf88ea",
+      "partof_inclusion_relation_list.txt": "1b40738270931e3c1d955ce34e0fce0d8d10d8c5ad543463e40b4b4c0243007c"
+    },
+    "licenseNoticeSha256": "41c801fda28141be17a193f52106caef35a779575bd0212a24b158ecdf0d9635"
+  },
+  "runtime": {
+    "url": "/assets/anatomy/muscular/m3-head-neck-batch6.glb",
+    "bytes": 3476852,
+    "sha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877"
+  },
+  "validation": {
+    "expectedMeshes": 4,
+    "expectedTriangles": 44512,
+    "ontologyVerifiedIds": [
+      "anatomy:muscle:thyroarytenoid:left",
+      "anatomy:muscle:thyroarytenoid:right",
+      "anatomy:muscle:oblique-arytenoid:left",
+      "anatomy:muscle:oblique-arytenoid:right"
+    ],
+    "crossingMidlineLateralityIds": [
+      "anatomy:muscle:oblique-arytenoid:left",
+      "anatomy:muscle:oblique-arytenoid:right"
+    ],
+    "syntheticSubstitute": false,
+    "arbitraryPartition": false,
+    "mirroredSubstitute": false,
+    "duplicateDeliveredIds": []
+  },
+  "meshes": [
+    {
+      "structureId": "anatomy:muscle:oblique-arytenoid:left",
+      "nodeName": "anatomy_muscle_oblique_arytenoid_left",
+      "laterality": "left",
+      "classification": "bp3d-exact-side-labelled-whole-muscle",
+      "anatomyBasis": "BodyParts3D 4.0 side-labelled whole-muscle concept; oblique arytenoid fibres cross the midline, so laterality is taken from the source concept label and the mesh was checked for integrity, head placement and skeleton containment.",
+      "sourceConceptName": "left oblique arytenoid",
+      "sourceFma": "FMA46585",
+      "sourceBp": "BP8893",
+      "sourceNodeNames": [
+        "left oblique arytenoid"
+      ],
+      "sourceObjs": [
+        {
+          "obj": "FJ2780.obj",
+          "sha256": "9ad13a6a95301607fa5968e68ae47efc458ebc67f9582f6fc0861672b7b4de17"
+        }
+      ],
+      "crossingMidline": true,
+      "triangles": 6304,
+      "vertices": 18912,
+      "runtimeGeometrySha256": "b627ca0fa79619c77498d8c82b79099145ec11cbacc2f554340a8bc409160adc",
+      "runtimeBoundsMin": [
+        -0.015785157680511475,
+        1.464146614074707,
+        -0.01695977710187435
+      ],
+      "runtimeBoundsMax": [
+        0.014960111118853092,
+        1.4798599481582642,
+        -0.009469334967434406
+      ],
+      "runtimeSignedCenterX": -0.0004125232808291912
+    },
+    {
+      "structureId": "anatomy:muscle:oblique-arytenoid:right",
+      "nodeName": "anatomy_muscle_oblique_arytenoid_right",
+      "laterality": "right",
+      "classification": "bp3d-exact-side-labelled-whole-muscle",
+      "anatomyBasis": "BodyParts3D 4.0 side-labelled whole-muscle concept; oblique arytenoid fibres cross the midline, so laterality is taken from the source concept label and the mesh was checked for integrity, head placement and skeleton containment.",
+      "sourceConceptName": "right oblique arytenoid",
+      "sourceFma": "FMA46584",
+      "sourceBp": "BP9152",
+      "sourceNodeNames": [
+        "right oblique arytenoid"
+      ],
+      "sourceObjs": [
+        {
+          "obj": "FJ2798.obj",
+          "sha256": "706e265f99131c2bde1b61c4bc2cdfab7ae384ed2c84f10c8cbff91a295ca22c"
+        }
+      ],
+      "crossingMidline": true,
+      "triangles": 6084,
+      "vertices": 18252,
+      "runtimeGeometrySha256": "a2fda91454875bb20223fe395cb47a97f5392a12e9a726e409935d576bcb758a",
+      "runtimeBoundsMin": [
+        -0.015006634406745434,
+        1.4641703367233276,
+        -0.016970444470643997
+      ],
+      "runtimeBoundsMax": [
+        0.015712501481175423,
+        1.4798837900161743,
+        -0.009497096762061119
+      ],
+      "runtimeSignedCenterX": -0.00035293353721499443
+    },
+    {
+      "structureId": "anatomy:muscle:thyroarytenoid:left",
+      "nodeName": "anatomy_muscle_thyroarytenoid_left",
+      "laterality": "left",
+      "classification": "bp3d-exact-side-labelled-whole-muscle",
+      "anatomyBasis": "BodyParts3D 4.0 side-labelled whole-muscle concept; both source OBJ elements for that side are merged into one selectable mesh.",
+      "sourceConceptName": "left thyro-arytenoid",
+      "sourceFma": "FMA46590",
+      "sourceBp": "BP7801",
+      "sourceNodeNames": [
+        "left thyro-arytenoid element 1",
+        "left thyro-arytenoid element 2"
+      ],
+      "sourceObjs": [
+        {
+          "obj": "FJ2784.obj",
+          "sha256": "6b0698f8b6a6cb877d3610dc959abe0b9c4691bb6e746fd85c8e523fcebc74a9"
+        },
+        {
+          "obj": "FJ2785.obj",
+          "sha256": "a785608978d62c2c14f2057cfe2606fe183523dbf92fc587801234bc0be41e2a"
+        }
+      ],
+      "crossingMidline": false,
+      "triangles": 15382,
+      "vertices": 46146,
+      "runtimeGeometrySha256": "2e8965279d728503e164e696ee1de61e14ef328329b8d9c80b5818b1e1b0a7c5",
+      "runtimeBoundsMin": [
+        -0.0009468616917729378,
+        1.4611083269119263,
+        -0.011659238487482071
+      ],
+      "runtimeBoundsMax": [
+        0.019264841452240944,
+        1.5267390012741089,
+        0.0397612527012825
+      ],
+      "runtimeSignedCenterX": 0.009158989880234003
+    },
+    {
+      "structureId": "anatomy:muscle:thyroarytenoid:right",
+      "nodeName": "anatomy_muscle_thyroarytenoid_right",
+      "laterality": "right",
+      "classification": "bp3d-exact-side-labelled-whole-muscle",
+      "anatomyBasis": "BodyParts3D 4.0 side-labelled whole-muscle concept; both source OBJ elements for that side are merged into one selectable mesh.",
+      "sourceConceptName": "right thyro-arytenoid",
+      "sourceFma": "FMA46589",
+      "sourceBp": "BP7867",
+      "sourceNodeNames": [
+        "right thyro-arytenoid element 1",
+        "right thyro-arytenoid element 2"
+      ],
+      "sourceObjs": [
+        {
+          "obj": "FJ2802.obj",
+          "sha256": "68d5990536538ba707bd1b1b967b7ab14266ed74e5f0d1e33230a5922181c322"
+        },
+        {
+          "obj": "FJ2803.obj",
+          "sha256": "fd38f2f5befd554ba19bd4fbab0d0a4ae137a59bb24d3dd0852eb5caa910d3e2"
+        }
+      ],
+      "crossingMidline": false,
+      "triangles": 16742,
+      "vertices": 50226,
+      "runtimeGeometrySha256": "0efa345e1c0fa0f4b82a56d58d1f63dc6aa61dc6ac02da52fdc07fa00c7248f4",
+      "runtimeBoundsMin": [
+        -0.019299520179629326,
+        1.4611796140670776,
+        -0.011690568178892136
+      ],
+      "runtimeBoundsMax": [
+        0.0009144190698862076,
+        1.5267390012741089,
+        0.03976362571120262
+      ],
+      "runtimeSignedCenterX": 0.00919255055487156
+    }
+  ]
+}

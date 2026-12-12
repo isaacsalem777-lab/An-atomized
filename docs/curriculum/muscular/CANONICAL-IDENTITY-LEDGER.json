@@ -1,0 +1,4187 @@
+{
+  "id": "axiom-canonical-muscular-identity-ledger",
+  "version": "1.0.0",
+  "acknowledgment": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "generated": "2026-11-27",
+  "owner": "Bot 7 / AXIOM",
+  "coordination": {
+    "bot1Author": "CYBERPSYCO ACOLYTE / Bot1.2",
+    "evidencePath": "research-inputs/worktrees/m3-hn-bot1-facial/docs/m3/inventory/LIMB-HAND-FOOT-TORSO-GEOMETRY-EVIDENCE.json",
+    "evidenceSha256": "5fdb8a9f00a2a5e693f832136c7db3a91060734668541bfd343d7512876da6f1",
+    "role": "Canonical identities, laterality, FMA/TA2 crosswalk and exact Z-Anatomy node evidence are consumed unchanged. AXIOM does not rediscover or renumber them."
+  },
+  "preservedBasis": {
+    "headNeckIdentities": 240,
+    "expectedTargets": 240,
+    "playableTargets": 176,
+    "openIdentities": 64,
+    "runtimeOutsideBasis": 0,
+    "note": "This regional evidence pass does not renumber, hide, stub, merge or add to the adopted 240/176/64 basis. Head/neck coverage work remains open."
+  },
+  "groupingRegister": [
+    {
+      "name": "Rotator cuff",
+      "members": [
+        "supraspinatus",
+        "infraspinatus",
+        "teres minor",
+        "subscapularis"
+      ],
+      "rule": "Membership only; no whole identity named rotator-cuff."
+    },
+    {
+      "name": "Quadriceps femoris",
+      "members": [
+        "rectus femoris",
+        "vastus lateralis",
+        "vastus medialis",
+        "vastus intermedius"
+      ],
+      "rule": "Four muscles, not one four-headed identity."
+    },
+    {
+      "name": "Hamstrings",
+      "members": [
+        "biceps femoris",
+        "semitendinosus",
+        "semimembranosus"
+      ],
+      "rule": "Grouping only; individual muscles stay distinct."
+    },
+    {
+      "name": "Iliopsoas",
+      "members": [
+        "psoas major",
+        "iliacus"
+      ],
+      "rule": "Grouping only; carried from trunk evidence."
+    },
+    {
+      "name": "Triceps surae",
+      "members": [
+        "gastrocnemius",
+        "soleus"
+      ],
+      "rule": "Grouping only; soleus is not a gastrocnemius head."
+    },
+    {
+      "name": "Thenar muscles",
+      "members": [
+        "abductor pollicis brevis",
+        "opponens pollicis",
+        "flexor pollicis brevis",
+        "adductor pollicis"
+      ],
+      "rule": "Regional grouping; no thenar identity."
+    },
+    {
+      "name": "Hypothenar muscles",
+      "members": [
+        "abductor digiti minimi of hand",
+        "flexor digiti minimi brevis of hand",
+        "opponens digiti minimi of hand"
+      ],
+      "rule": "Regional grouping; no hypothenar identity."
+    },
+    {
+      "name": "Intermediate hand muscles",
+      "members": [
+        "lumbricals of hand",
+        "palmar interossei of hand",
+        "dorsal interossei of hand"
+      ],
+      "rule": "Numbered instances require a granularity policy."
+    },
+    {
+      "name": "Intermediate foot muscles",
+      "members": [
+        "lumbricals of foot",
+        "plantar interossei of foot",
+        "dorsal interossei of foot"
+      ],
+      "rule": "Numbered instances require a granularity policy."
+    }
+  ],
+  "policy": {
+    "noRuntimeRegistration": true,
+    "noCoverageChange": true,
+    "noAnatomyDataEdit": true,
+    "noUiEdit": true,
+    "factsPolicy": "Facts are populated only where an existing reviewed source register is present. Unsourced rows remain explicit gaps; no anatomical claim is inferred.",
+    "lessonPolicy": "Identification Learn and Test only. No advanced questions, alternate mastery mechanics, mixed quizzes or spaced-repetition scoring."
+  },
+  "counts": {
+    "identityRows": 131,
+    "sourcedRuntimeIntegratedRows": 21,
+    "pendingRows": 110
+  },
+  "identityRows": [
+    {
+      "key": "pectoralis-major",
+      "name": "Pectoralis major",
+      "bot1Region": "arm",
+      "curriculumRegion": "Trunk (Bot1 arm grouping; AXIOM upper-torso lesson)",
+      "fma": "fma9627",
+      "cls": "Bilateral; recognized parts",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:pectoralis-major:left",
+        "anatomy:muscle:pectoralis-major:right",
+        "anatomy:muscle:pectoralis-major:clavicular:left",
+        "anatomy:muscle:pectoralis-major:clavicular:right",
+        "anatomy:muscle:pectoralis-major:sternocostal:left",
+        "anatomy:muscle:pectoralis-major:sternocostal:right",
+        "anatomy:muscle:pectoralis-major:abdominal:left",
+        "anatomy:muscle:pectoralis-major:abdominal:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:pectoralis-major:left",
+        "anatomy:muscle:pectoralis-major:right",
+        "anatomy:muscle:pectoralis-major:clavicular:left",
+        "anatomy:muscle:pectoralis-major:clavicular:right",
+        "anatomy:muscle:pectoralis-major:sternocostal:left",
+        "anatomy:muscle:pectoralis-major:sternocostal:right",
+        "anatomy:muscle:pectoralis-major:abdominal:left",
+        "anatomy:muscle:pectoralis-major:abdominal:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:pectoralis-major:left",
+        "anatomy:muscle:pectoralis-major:right",
+        "anatomy:muscle:pectoralis-major:clavicular:left",
+        "anatomy:muscle:pectoralis-major:clavicular:right",
+        "anatomy:muscle:pectoralis-major:sternocostal:left",
+        "anatomy:muscle:pectoralis-major:sternocostal:right"
+      ],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:pectoralis-major:abdominal:left",
+        "anatomy:muscle:pectoralis-major:abdominal:right"
+      ],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 3,
+        "right": 3
+      },
+      "note": "Whole and clavicular/sternocostal parts are runtime-integrated. The accepted pectoralis-parts manifest also contains abdominal-part meshes, but runtime coverage registers no abdominal-part identities; keep those two IDs open as geometry-backed, unregistered evidence."
+    },
+    {
+      "key": "deltoid",
+      "name": "Deltoid",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma32521",
+      "cls": "Bilateral; recognized parts",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:deltoid:left",
+        "anatomy:muscle:deltoid:right",
+        "anatomy:muscle:deltoid:clavicular:left",
+        "anatomy:muscle:deltoid:clavicular:right",
+        "anatomy:muscle:deltoid:acromial:left",
+        "anatomy:muscle:deltoid:acromial:right",
+        "anatomy:muscle:deltoid:scapular-spinal:left",
+        "anatomy:muscle:deltoid:scapular-spinal:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:deltoid:left",
+        "anatomy:muscle:deltoid:right",
+        "anatomy:muscle:deltoid:clavicular:left",
+        "anatomy:muscle:deltoid:clavicular:right",
+        "anatomy:muscle:deltoid:acromial:left",
+        "anatomy:muscle:deltoid:acromial:right",
+        "anatomy:muscle:deltoid:scapular-spinal:left",
+        "anatomy:muscle:deltoid:scapular-spinal:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:deltoid:left",
+        "anatomy:muscle:deltoid:right",
+        "anatomy:muscle:deltoid:clavicular:left",
+        "anatomy:muscle:deltoid:clavicular:right",
+        "anatomy:muscle:deltoid:acromial:left",
+        "anatomy:muscle:deltoid:acromial:right",
+        "anatomy:muscle:deltoid:scapular-spinal:left",
+        "anatomy:muscle:deltoid:scapular-spinal:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 3,
+        "right": 3
+      },
+      "note": "Already runtime-integrated as whole plus clavicular/anterior, acromial/middle and scapular-spinal/posterior parts. Preserve the existing runtime part IDs; do not rename to anterior/middle/posterior."
+    },
+    {
+      "key": "supraspinatus",
+      "name": "Supraspinatus",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma9629",
+      "cls": "Bilateral; rotator cuff member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:supraspinatus:left",
+        "anatomy:muscle:supraspinatus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:supraspinatus:left",
+        "anatomy:muscle:supraspinatus:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:supraspinatus:left",
+        "anatomy:muscle:supraspinatus:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Rotator cuff membership is not a whole identity; keep the four cuff muscles distinct."
+    },
+    {
+      "key": "infraspinatus",
+      "name": "Infraspinatus",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma32546",
+      "cls": "Bilateral; rotator cuff member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:infraspinatus:left",
+        "anatomy:muscle:infraspinatus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:infraspinatus:left",
+        "anatomy:muscle:infraspinatus:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:infraspinatus:left",
+        "anatomy:muscle:infraspinatus:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Independently selectable exact node pair."
+    },
+    {
+      "key": "teres-minor",
+      "name": "Teres minor",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma32550",
+      "cls": "Bilateral; rotator cuff member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:teres-minor:left",
+        "anatomy:muscle:teres-minor:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:teres-minor:left",
+        "anatomy:muscle:teres-minor:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:teres-minor:left",
+        "anatomy:muscle:teres-minor:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Do not conflate with teres major."
+    },
+    {
+      "key": "subscapularis",
+      "name": "Subscapularis",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma13413",
+      "cls": "Bilateral; rotator cuff member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:subscapularis:left",
+        "anatomy:muscle:subscapularis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:subscapularis:left",
+        "anatomy:muscle:subscapularis:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:subscapularis:left",
+        "anatomy:muscle:subscapularis:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Fiber regions are descriptive only."
+    },
+    {
+      "key": "biceps-brachii",
+      "name": "Biceps brachii",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma37670",
+      "cls": "Bilateral; true heads",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:biceps-brachii:left",
+        "anatomy:muscle:biceps-brachii:right",
+        "anatomy:muscle:biceps-brachii:long:left",
+        "anatomy:muscle:biceps-brachii:long:right",
+        "anatomy:muscle:biceps-brachii:short:left",
+        "anatomy:muscle:biceps-brachii:short:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:biceps-brachii:left",
+        "anatomy:muscle:biceps-brachii:right",
+        "anatomy:muscle:biceps-brachii:long:left",
+        "anatomy:muscle:biceps-brachii:long:right",
+        "anatomy:muscle:biceps-brachii:short:left",
+        "anatomy:muscle:biceps-brachii:short:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:biceps-brachii:left",
+        "anatomy:muscle:biceps-brachii:right",
+        "anatomy:muscle:biceps-brachii:long:left",
+        "anatomy:muscle:biceps-brachii:long:right",
+        "anatomy:muscle:biceps-brachii:short:left",
+        "anatomy:muscle:biceps-brachii:short:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole and both true heads are already runtime-integrated."
+    },
+    {
+      "key": "triceps-brachii",
+      "name": "Triceps brachii",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma37688",
+      "cls": "Bilateral; true heads",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:triceps-brachii:left",
+        "anatomy:muscle:triceps-brachii:right",
+        "anatomy:muscle:triceps-brachii:long:left",
+        "anatomy:muscle:triceps-brachii:long:right",
+        "anatomy:muscle:triceps-brachii:lateral:left",
+        "anatomy:muscle:triceps-brachii:lateral:right",
+        "anatomy:muscle:triceps-brachii:medial:left",
+        "anatomy:muscle:triceps-brachii:medial:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:triceps-brachii:left",
+        "anatomy:muscle:triceps-brachii:right",
+        "anatomy:muscle:triceps-brachii:long:left",
+        "anatomy:muscle:triceps-brachii:long:right",
+        "anatomy:muscle:triceps-brachii:lateral:left",
+        "anatomy:muscle:triceps-brachii:lateral:right",
+        "anatomy:muscle:triceps-brachii:medial:left",
+        "anatomy:muscle:triceps-brachii:medial:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:triceps-brachii:left",
+        "anatomy:muscle:triceps-brachii:right",
+        "anatomy:muscle:triceps-brachii:long:left",
+        "anatomy:muscle:triceps-brachii:long:right",
+        "anatomy:muscle:triceps-brachii:lateral:left",
+        "anatomy:muscle:triceps-brachii:lateral:right",
+        "anatomy:muscle:triceps-brachii:medial:left",
+        "anatomy:muscle:triceps-brachii:medial:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 3,
+        "right": 3
+      },
+      "note": "Whole and all three true heads are already runtime-integrated."
+    },
+    {
+      "key": "teres-major",
+      "name": "Teres major",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma32549",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:teres-major:left",
+        "anatomy:muscle:teres-major:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:teres-major:left",
+        "anatomy:muscle:teres-major:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:teres-major:left",
+        "anatomy:muscle:teres-major:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Not a rotator cuff member; exact sided meshes exist."
+    },
+    {
+      "key": "coracobrachialis",
+      "name": "Coracobrachialis",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma37664",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:coracobrachialis:left",
+        "anatomy:muscle:coracobrachialis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:coracobrachialis:left",
+        "anatomy:muscle:coracobrachialis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:coracobrachialis:left",
+        "anatomy:muscle:coracobrachialis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Pirogoff aponeurosis is not part of this identity."
+    },
+    {
+      "key": "brachialis",
+      "name": "Brachialis",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma37667",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:brachialis:left",
+        "anatomy:muscle:brachialis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:brachialis:left",
+        "anatomy:muscle:brachialis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:brachialis:left",
+        "anatomy:muscle:brachialis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "brachioradialis",
+      "name": "Brachioradialis",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38485",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:brachioradialis:left",
+        "anatomy:muscle:brachioradialis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:brachioradialis:left",
+        "anatomy:muscle:brachioradialis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:brachioradialis:left",
+        "anatomy:muscle:brachioradialis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "anconeus",
+      "name": "Anconeus",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma37704",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:anconeus:left",
+        "anatomy:muscle:anconeus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:anconeus:left",
+        "anatomy:muscle:anconeus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:anconeus:left",
+        "anatomy:muscle:anconeus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "pronator-teres",
+      "name": "Pronator teres",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38450",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:pronator-teres:left",
+        "anatomy:muscle:pronator-teres:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:pronator-teres:left",
+        "anatomy:muscle:pronator-teres:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:pronator-teres:left",
+        "anatomy:muscle:pronator-teres:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole-muscle identity requires both authored head nodes per side. Do not promote either head alone without a separate granularity decision."
+    },
+    {
+      "key": "pronator-quadratus",
+      "name": "Pronator quadratus",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38453",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:pronator-quadratus:left",
+        "anatomy:muscle:pronator-quadratus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:pronator-quadratus:left",
+        "anatomy:muscle:pronator-quadratus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:pronator-quadratus:left",
+        "anatomy:muscle:pronator-quadratus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "supinator",
+      "name": "Supinator",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38512",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:supinator:left",
+        "anatomy:muscle:supinator:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:supinator:left",
+        "anatomy:muscle:supinator:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:supinator:left",
+        "anatomy:muscle:supinator:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "flexor-carpi-radialis",
+      "name": "Flexor carpi radialis",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38459",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-carpi-radialis:left",
+        "anatomy:muscle:flexor-carpi-radialis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-carpi-radialis:left",
+        "anatomy:muscle:flexor-carpi-radialis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-carpi-radialis:left",
+        "anatomy:muscle:flexor-carpi-radialis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Its tendon sheath is excluded."
+    },
+    {
+      "key": "palmaris-longus",
+      "name": "Palmaris longus",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38462",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:palmaris-longus:left",
+        "anatomy:muscle:palmaris-longus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:palmaris-longus:left",
+        "anatomy:muscle:palmaris-longus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:palmaris-longus:left",
+        "anatomy:muscle:palmaris-longus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact mesh pair; presence variation is not asserted by the pinned reference inventory."
+    },
+    {
+      "key": "flexor-carpi-ulnaris",
+      "name": "Flexor carpi ulnaris",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38465",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-carpi-ulnaris:left",
+        "anatomy:muscle:flexor-carpi-ulnaris:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-carpi-ulnaris:left",
+        "anatomy:muscle:flexor-carpi-ulnaris:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-carpi-ulnaris:left",
+        "anatomy:muscle:flexor-carpi-ulnaris:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole identity requires both authored head nodes per side."
+    },
+    {
+      "key": "flexor-digitorum-superficialis",
+      "name": "Flexor digitorum superficialis",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38469",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-superficialis:left",
+        "anatomy:muscle:flexor-digitorum-superficialis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-superficialis:left",
+        "anatomy:muscle:flexor-digitorum-superficialis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-superficialis:left",
+        "anatomy:muscle:flexor-digitorum-superficialis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole identity requires both authored head nodes per side; tendon sheaths excluded."
+    },
+    {
+      "key": "flexor-pollicis-longus",
+      "name": "Flexor pollicis longus",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38481",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-pollicis-longus:left",
+        "anatomy:muscle:flexor-pollicis-longus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-pollicis-longus:left",
+        "anatomy:muscle:flexor-pollicis-longus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-pollicis-longus:left",
+        "anatomy:muscle:flexor-pollicis-longus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact mesh pair; sheath excluded."
+    },
+    {
+      "key": "flexor-digitorum-profundus",
+      "name": "Flexor digitorum profundus",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38478",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-profundus:left",
+        "anatomy:muscle:flexor-digitorum-profundus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-profundus:left",
+        "anatomy:muscle:flexor-digitorum-profundus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-profundus:left",
+        "anatomy:muscle:flexor-digitorum-profundus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "extensor-carpi-radialis-longus",
+      "name": "Extensor carpi radialis longus",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38494",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-carpi-radialis-longus:left",
+        "anatomy:muscle:extensor-carpi-radialis-longus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-carpi-radialis-longus:left",
+        "anatomy:muscle:extensor-carpi-radialis-longus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-carpi-radialis-longus:left",
+        "anatomy:muscle:extensor-carpi-radialis-longus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "extensor-carpi-radialis-brevis",
+      "name": "Extensor carpi radialis brevis",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38497",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-carpi-radialis-brevis:left",
+        "anatomy:muscle:extensor-carpi-radialis-brevis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-carpi-radialis-brevis:left",
+        "anatomy:muscle:extensor-carpi-radialis-brevis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-carpi-radialis-brevis:left",
+        "anatomy:muscle:extensor-carpi-radialis-brevis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "extensor-digitorum",
+      "name": "Extensor digitorum",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38500",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-digitorum:left",
+        "anatomy:muscle:extensor-digitorum:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-digitorum:left",
+        "anatomy:muscle:extensor-digitorum:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-digitorum:left",
+        "anatomy:muscle:extensor-digitorum:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact whole-muscle mesh pair; shared tendon sheath excluded."
+    },
+    {
+      "key": "extensor-digiti-minimi",
+      "name": "Extensor digiti minimi",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38503",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-digiti-minimi:left",
+        "anatomy:muscle:extensor-digiti-minimi:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-digiti-minimi:left",
+        "anatomy:muscle:extensor-digiti-minimi:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-digiti-minimi:left",
+        "anatomy:muscle:extensor-digiti-minimi:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "extensor-carpi-ulnaris",
+      "name": "Extensor carpi ulnaris",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38506",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-carpi-ulnaris:left",
+        "anatomy:muscle:extensor-carpi-ulnaris:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-carpi-ulnaris:left",
+        "anatomy:muscle:extensor-carpi-ulnaris:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-carpi-ulnaris:left",
+        "anatomy:muscle:extensor-carpi-ulnaris:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole identity requires both authored head nodes per side; sheath excluded."
+    },
+    {
+      "key": "abductor-pollicis-longus",
+      "name": "Abductor pollicis longus",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38515",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:abductor-pollicis-longus:left",
+        "anatomy:muscle:abductor-pollicis-longus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:abductor-pollicis-longus:left",
+        "anatomy:muscle:abductor-pollicis-longus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:abductor-pollicis-longus:left",
+        "anatomy:muscle:abductor-pollicis-longus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact forearm mesh pair; do not substitute the thumb tendon sheath."
+    },
+    {
+      "key": "extensor-pollicis-brevis",
+      "name": "Extensor pollicis brevis",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38518",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-pollicis-brevis:left",
+        "anatomy:muscle:extensor-pollicis-brevis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-pollicis-brevis:left",
+        "anatomy:muscle:extensor-pollicis-brevis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-pollicis-brevis:left",
+        "anatomy:muscle:extensor-pollicis-brevis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "extensor-pollicis-longus",
+      "name": "Extensor pollicis longus",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38521",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-pollicis-longus:left",
+        "anatomy:muscle:extensor-pollicis-longus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-pollicis-longus:left",
+        "anatomy:muscle:extensor-pollicis-longus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-pollicis-longus:left",
+        "anatomy:muscle:extensor-pollicis-longus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "extensor-indicis",
+      "name": "Extensor indicis",
+      "bot1Region": "arm",
+      "curriculumRegion": "Arm",
+      "fma": "fma38524",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-indicis:left",
+        "anatomy:muscle:extensor-indicis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-indicis:left",
+        "anatomy:muscle:extensor-indicis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-indicis:left",
+        "anatomy:muscle:extensor-indicis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "abductor-pollicis-brevis",
+      "name": "Abductor pollicis brevis",
+      "bot1Region": "hands",
+      "curriculumRegion": "Hands",
+      "fma": "fma37373",
+      "cls": "Bilateral; thenar grouping member",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:abductor-pollicis-brevis:left",
+        "anatomy:muscle:abductor-pollicis-brevis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:abductor-pollicis-brevis:left",
+        "anatomy:muscle:abductor-pollicis-brevis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:abductor-pollicis-brevis:left",
+        "anatomy:muscle:abductor-pollicis-brevis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Thenar grouping is not a whole identity; this muscle remains distinct."
+    },
+    {
+      "key": "opponens-pollicis",
+      "name": "Opponens pollicis",
+      "bot1Region": "hands",
+      "curriculumRegion": "Hands",
+      "fma": "fma37379",
+      "cls": "Bilateral; thenar grouping member",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:opponens-pollicis:left",
+        "anatomy:muscle:opponens-pollicis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:opponens-pollicis:left",
+        "anatomy:muscle:opponens-pollicis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:opponens-pollicis:left",
+        "anatomy:muscle:opponens-pollicis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "flexor-pollicis-brevis",
+      "name": "Flexor pollicis brevis",
+      "bot1Region": "hands",
+      "curriculumRegion": "Hands",
+      "fma": "fma37378",
+      "cls": "Bilateral; thenar grouping member",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-pollicis-brevis:left",
+        "anatomy:muscle:flexor-pollicis-brevis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-pollicis-brevis:left",
+        "anatomy:muscle:flexor-pollicis-brevis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-pollicis-brevis:left",
+        "anatomy:muscle:flexor-pollicis-brevis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole identity requires both authored head nodes per side; no separate head IDs are proposed without granularity policy."
+    },
+    {
+      "key": "adductor-pollicis",
+      "name": "Adductor pollicis",
+      "bot1Region": "hands",
+      "curriculumRegion": "Hands",
+      "fma": "fma37380",
+      "cls": "Bilateral; thenar grouping member",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:adductor-pollicis:left",
+        "anatomy:muscle:adductor-pollicis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:adductor-pollicis:left",
+        "anatomy:muscle:adductor-pollicis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:adductor-pollicis:left",
+        "anatomy:muscle:adductor-pollicis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole identity requires both authored head nodes per side."
+    },
+    {
+      "key": "abductor-digiti-minimi-of-hand",
+      "name": "Abductor digiti minimi of hand",
+      "bot1Region": "hands",
+      "curriculumRegion": "Hands",
+      "fma": "fma37382",
+      "cls": "Bilateral; hypothenar grouping member",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:abductor-digiti-minimi-of-hand:left",
+        "anatomy:muscle:abductor-digiti-minimi-of-hand:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:abductor-digiti-minimi-of-hand:left",
+        "anatomy:muscle:abductor-digiti-minimi-of-hand:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:abductor-digiti-minimi-of-hand:left",
+        "anatomy:muscle:abductor-digiti-minimi-of-hand:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Hand identity; do not substitute the foot abductor."
+    },
+    {
+      "key": "flexor-digiti-minimi-brevis-of-hand",
+      "name": "Flexor digiti minimi brevis of hand",
+      "bot1Region": "hands",
+      "curriculumRegion": "Hands",
+      "fma": "fma37383",
+      "cls": "Bilateral; hypothenar grouping member",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-hand:left",
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-hand:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-hand:left",
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-hand:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-hand:left",
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-hand:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Hand identity; do not substitute the foot muscle."
+    },
+    {
+      "key": "opponens-digiti-minimi-of-hand",
+      "name": "Opponens digiti minimi of hand",
+      "bot1Region": "hands",
+      "curriculumRegion": "Hands",
+      "fma": "fma37384",
+      "cls": "Bilateral; hypothenar grouping member",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:opponens-digiti-minimi-of-hand:left",
+        "anatomy:muscle:opponens-digiti-minimi-of-hand:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:opponens-digiti-minimi-of-hand:left",
+        "anatomy:muscle:opponens-digiti-minimi-of-hand:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:opponens-digiti-minimi-of-hand:left",
+        "anatomy:muscle:opponens-digiti-minimi-of-hand:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes; preserve the authored node label."
+    },
+    {
+      "key": "lumbrical-of-hand",
+      "name": "Lumbrical of hand",
+      "bot1Region": "hands",
+      "curriculumRegion": "Hands",
+      "fma": "fma37385",
+      "cls": "Segmental bilateral grouping",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:lumbrical-of-hand:left",
+        "anatomy:muscle:lumbrical-of-hand:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:lumbrical-of-hand:left",
+        "anatomy:muscle:lumbrical-of-hand:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:lumbrical-of-hand:left",
+        "anatomy:muscle:lumbrical-of-hand:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "One whole-layer grouping mesh per side. Numbered lumbrical identities require a separate granularity policy and independently labelled source."
+    },
+    {
+      "key": "palmar-interosseous-of-hand",
+      "name": "Palmar interosseous of hand",
+      "bot1Region": "hands",
+      "curriculumRegion": "Hands",
+      "fma": "fma37419",
+      "cls": "Segmental bilateral grouping",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:palmar-interosseous-of-hand:left",
+        "anatomy:muscle:palmar-interosseous-of-hand:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:palmar-interosseous-of-hand:left",
+        "anatomy:muscle:palmar-interosseous-of-hand:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:palmar-interosseous-of-hand:left",
+        "anatomy:muscle:palmar-interosseous-of-hand:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Whole-group mesh per side only; no numbered partition is authorized."
+    },
+    {
+      "key": "dorsal-interosseous-of-hand",
+      "name": "Dorsal interosseous of hand",
+      "bot1Region": "hands",
+      "curriculumRegion": "Hands",
+      "fma": "fma37418",
+      "cls": "Segmental bilateral grouping",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:dorsal-interosseous-of-hand:left",
+        "anatomy:muscle:dorsal-interosseous-of-hand:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:dorsal-interosseous-of-hand:left",
+        "anatomy:muscle:dorsal-interosseous-of-hand:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:dorsal-interosseous-of-hand:left",
+        "anatomy:muscle:dorsal-interosseous-of-hand:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Whole-group mesh per side only; no numbered partition is authorized."
+    },
+    {
+      "key": "gluteus-maximus",
+      "name": "Gluteus maximus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22314",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:gluteus-maximus:left",
+        "anatomy:muscle:gluteus-maximus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:gluteus-maximus:left",
+        "anatomy:muscle:gluteus-maximus:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:gluteus-maximus:left",
+        "anatomy:muscle:gluteus-maximus:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Already runtime-integrated."
+    },
+    {
+      "key": "gluteus-medius",
+      "name": "Gluteus medius",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22315",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:gluteus-medius:left",
+        "anatomy:muscle:gluteus-medius:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:gluteus-medius:left",
+        "anatomy:muscle:gluteus-medius:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:gluteus-medius:left",
+        "anatomy:muscle:gluteus-medius:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Already runtime-integrated."
+    },
+    {
+      "key": "gluteus-minimus",
+      "name": "Gluteus minimus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22317",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:gluteus-minimus:left",
+        "anatomy:muscle:gluteus-minimus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:gluteus-minimus:left",
+        "anatomy:muscle:gluteus-minimus:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:gluteus-minimus:left",
+        "anatomy:muscle:gluteus-minimus:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Already runtime-integrated."
+    },
+    {
+      "key": "tensor-fasciae-latae",
+      "name": "Tensor fasciae latae",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22423",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:tensor-fasciae-latae:left",
+        "anatomy:muscle:tensor-fasciae-latae:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:tensor-fasciae-latae:left",
+        "anatomy:muscle:tensor-fasciae-latae:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:tensor-fasciae-latae:left",
+        "anatomy:muscle:tensor-fasciae-latae:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact muscle node pair exists. Iliotibial tract is fascia and is excluded."
+    },
+    {
+      "key": "piriformis",
+      "name": "Piriformis",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma19082",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:piriformis:left",
+        "anatomy:muscle:piriformis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:piriformis:left",
+        "anatomy:muscle:piriformis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:piriformis:left",
+        "anatomy:muscle:piriformis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "obturator-internus",
+      "name": "Obturator internus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22298",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:obturator-internus:left",
+        "anatomy:muscle:obturator-internus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:obturator-internus:left",
+        "anatomy:muscle:obturator-internus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:obturator-internus:left",
+        "anatomy:muscle:obturator-internus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "obturator-externus",
+      "name": "Obturator externus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22299",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:obturator-externus:left",
+        "anatomy:muscle:obturator-externus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:obturator-externus:left",
+        "anatomy:muscle:obturator-externus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:obturator-externus:left",
+        "anatomy:muscle:obturator-externus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "gemellus-superior",
+      "name": "Gemellus superior",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22318",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:gemellus-superior:left",
+        "anatomy:muscle:gemellus-superior:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:gemellus-superior:left",
+        "anatomy:muscle:gemellus-superior:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:gemellus-superior:left",
+        "anatomy:muscle:gemellus-superior:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "gemellus-inferior",
+      "name": "Gemellus inferior",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22320",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:gemellus-inferior:left",
+        "anatomy:muscle:gemellus-inferior:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:gemellus-inferior:left",
+        "anatomy:muscle:gemellus-inferior:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:gemellus-inferior:left",
+        "anatomy:muscle:gemellus-inferior:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "quadratus-femoris",
+      "name": "Quadratus femoris",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22321",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:quadratus-femoris:left",
+        "anatomy:muscle:quadratus-femoris:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:quadratus-femoris:left",
+        "anatomy:muscle:quadratus-femoris:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:quadratus-femoris:left",
+        "anatomy:muscle:quadratus-femoris:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "adductor-longus",
+      "name": "Adductor longus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22441",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:adductor-longus:left",
+        "anatomy:muscle:adductor-longus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:adductor-longus:left",
+        "anatomy:muscle:adductor-longus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:adductor-longus:left",
+        "anatomy:muscle:adductor-longus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "adductor-brevis",
+      "name": "Adductor brevis",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22442",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:adductor-brevis:left",
+        "anatomy:muscle:adductor-brevis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:adductor-brevis:left",
+        "anatomy:muscle:adductor-brevis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:adductor-brevis:left",
+        "anatomy:muscle:adductor-brevis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "adductor-magnus",
+      "name": "Adductor magnus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22443",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:adductor-magnus:left",
+        "anatomy:muscle:adductor-magnus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:adductor-magnus:left",
+        "anatomy:muscle:adductor-magnus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:adductor-magnus:left",
+        "anatomy:muscle:adductor-magnus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Use only Adductor_magnus nodes. The separate Adductor minimus nodes are not a head partition and are not authorized."
+    },
+    {
+      "key": "pectineus",
+      "name": "Pectineus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22440",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:pectineus:left",
+        "anatomy:muscle:pectineus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:pectineus:left",
+        "anatomy:muscle:pectineus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:pectineus:left",
+        "anatomy:muscle:pectineus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "gracilis",
+      "name": "Gracilis",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma43882",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:gracilis:left",
+        "anatomy:muscle:gracilis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:gracilis:left",
+        "anatomy:muscle:gracilis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:gracilis:left",
+        "anatomy:muscle:gracilis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "rectus-femoris",
+      "name": "Rectus femoris",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22430",
+      "cls": "Bilateral; quadriceps femoris member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:rectus-femoris:left",
+        "anatomy:muscle:rectus-femoris:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:rectus-femoris:left",
+        "anatomy:muscle:rectus-femoris:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:rectus-femoris:left",
+        "anatomy:muscle:rectus-femoris:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Quadriceps femoris is a grouping of four muscles, not one identity."
+    },
+    {
+      "key": "vastus-lateralis",
+      "name": "Vastus lateralis",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22431",
+      "cls": "Bilateral; quadriceps femoris member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:vastus-lateralis:left",
+        "anatomy:muscle:vastus-lateralis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:vastus-lateralis:left",
+        "anatomy:muscle:vastus-lateralis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:vastus-lateralis:left",
+        "anatomy:muscle:vastus-lateralis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "vastus-medialis",
+      "name": "Vastus medialis",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22432",
+      "cls": "Bilateral; quadriceps femoris member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:vastus-medialis:left",
+        "anatomy:muscle:vastus-medialis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:vastus-medialis:left",
+        "anatomy:muscle:vastus-medialis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:vastus-medialis:left",
+        "anatomy:muscle:vastus-medialis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "vastus-intermedius",
+      "name": "Vastus intermedius",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22433",
+      "cls": "Bilateral; quadriceps femoris member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:vastus-intermedius:left",
+        "anatomy:muscle:vastus-intermedius:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:vastus-intermedius:left",
+        "anatomy:muscle:vastus-intermedius:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:vastus-intermedius:left",
+        "anatomy:muscle:vastus-intermedius:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "sartorius",
+      "name": "Sartorius",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22353",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:sartorius:left",
+        "anatomy:muscle:sartorius:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:sartorius:left",
+        "anatomy:muscle:sartorius:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:sartorius:left",
+        "anatomy:muscle:sartorius:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "biceps-femoris",
+      "name": "Biceps femoris",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22356",
+      "cls": "Bilateral; true heads; hamstring member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:biceps-femoris:left",
+        "anatomy:muscle:biceps-femoris:right",
+        "anatomy:muscle:biceps-femoris:long:left",
+        "anatomy:muscle:biceps-femoris:long:right",
+        "anatomy:muscle:biceps-femoris:short:left",
+        "anatomy:muscle:biceps-femoris:short:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:biceps-femoris:left",
+        "anatomy:muscle:biceps-femoris:right",
+        "anatomy:muscle:biceps-femoris:long:left",
+        "anatomy:muscle:biceps-femoris:long:right",
+        "anatomy:muscle:biceps-femoris:short:left",
+        "anatomy:muscle:biceps-femoris:short:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:biceps-femoris:left",
+        "anatomy:muscle:biceps-femoris:right",
+        "anatomy:muscle:biceps-femoris:long:left",
+        "anatomy:muscle:biceps-femoris:long:right",
+        "anatomy:muscle:biceps-femoris:short:left",
+        "anatomy:muscle:biceps-femoris:short:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole and both true heads are selectable from exact authored nodes. Hamstrings remains a grouping, not an identity."
+    },
+    {
+      "key": "semitendinosus",
+      "name": "Semitendinosus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22357",
+      "cls": "Bilateral; hamstring member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:semitendinosus:left",
+        "anatomy:muscle:semitendinosus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:semitendinosus:left",
+        "anatomy:muscle:semitendinosus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:semitendinosus:left",
+        "anatomy:muscle:semitendinosus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "semimembranosus",
+      "name": "Semimembranosus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22438",
+      "cls": "Bilateral; hamstring member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:semimembranosus:left",
+        "anatomy:muscle:semimembranosus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:semimembranosus:left",
+        "anatomy:muscle:semimembranosus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:semimembranosus:left",
+        "anatomy:muscle:semimembranosus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "tibialis-anterior",
+      "name": "Tibialis anterior",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22532",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:tibialis-anterior:left",
+        "anatomy:muscle:tibialis-anterior:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:tibialis-anterior:left",
+        "anatomy:muscle:tibialis-anterior:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:tibialis-anterior:left",
+        "anatomy:muscle:tibialis-anterior:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Already runtime-integrated."
+    },
+    {
+      "key": "extensor-hallucis-longus",
+      "name": "Extensor hallucis longus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22533",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-hallucis-longus:left",
+        "anatomy:muscle:extensor-hallucis-longus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-hallucis-longus:left",
+        "anatomy:muscle:extensor-hallucis-longus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-hallucis-longus:left",
+        "anatomy:muscle:extensor-hallucis-longus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "extensor-digitorum-longus",
+      "name": "Extensor digitorum longus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22534",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-digitorum-longus:left",
+        "anatomy:muscle:extensor-digitorum-longus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-digitorum-longus:left",
+        "anatomy:muscle:extensor-digitorum-longus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-digitorum-longus:left",
+        "anatomy:muscle:extensor-digitorum-longus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Use muscle node only; the separate tendon node is excluded."
+    },
+    {
+      "key": "fibularis-tertius",
+      "name": "Fibularis tertius",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22538",
+      "cls": "Bilateral; variable",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:fibularis-tertius:left",
+        "anatomy:muscle:fibularis-tertius:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:fibularis-tertius:left",
+        "anatomy:muscle:fibularis-tertius:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:fibularis-tertius:left",
+        "anatomy:muscle:fibularis-tertius:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact mesh pair exists. Reference reports variable presence; retain a presence annotation and do not present it as universally present."
+    },
+    {
+      "key": "fibularis-longus",
+      "name": "Fibularis longus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22539",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:fibularis-longus:left",
+        "anatomy:muscle:fibularis-longus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:fibularis-longus:left",
+        "anatomy:muscle:fibularis-longus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:fibularis-longus:left",
+        "anatomy:muscle:fibularis-longus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "fibularis-brevis",
+      "name": "Fibularis brevis",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22540",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:fibularis-brevis:left",
+        "anatomy:muscle:fibularis-brevis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:fibularis-brevis:left",
+        "anatomy:muscle:fibularis-brevis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:fibularis-brevis:left",
+        "anatomy:muscle:fibularis-brevis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "gastrocnemius",
+      "name": "Gastrocnemius",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22541",
+      "cls": "Bilateral; true heads; triceps surae member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:gastrocnemius:left",
+        "anatomy:muscle:gastrocnemius:right",
+        "anatomy:muscle:gastrocnemius:medial:left",
+        "anatomy:muscle:gastrocnemius:medial:right",
+        "anatomy:muscle:gastrocnemius:lateral:left",
+        "anatomy:muscle:gastrocnemius:lateral:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:gastrocnemius:left",
+        "anatomy:muscle:gastrocnemius:right",
+        "anatomy:muscle:gastrocnemius:medial:left",
+        "anatomy:muscle:gastrocnemius:medial:right",
+        "anatomy:muscle:gastrocnemius:lateral:left",
+        "anatomy:muscle:gastrocnemius:lateral:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:gastrocnemius:left",
+        "anatomy:muscle:gastrocnemius:right",
+        "anatomy:muscle:gastrocnemius:medial:left",
+        "anatomy:muscle:gastrocnemius:medial:right",
+        "anatomy:muscle:gastrocnemius:lateral:left",
+        "anatomy:muscle:gastrocnemius:lateral:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole and medial/lateral heads are runtime-integrated. Soleus is not a gastrocnemius head."
+    },
+    {
+      "key": "soleus",
+      "name": "Soleus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22542",
+      "cls": "Bilateral; triceps surae member",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:soleus:left",
+        "anatomy:muscle:soleus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:soleus:left",
+        "anatomy:muscle:soleus:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:soleus:left",
+        "anatomy:muscle:soleus:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Already runtime-integrated; triceps surae remains a grouping."
+    },
+    {
+      "key": "plantaris",
+      "name": "Plantaris",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22543",
+      "cls": "Bilateral; variable",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:plantaris:left",
+        "anatomy:muscle:plantaris:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:plantaris:left",
+        "anatomy:muscle:plantaris:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:plantaris:left",
+        "anatomy:muscle:plantaris:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact mesh pair exists. Reference reports absence variability; retain a presence annotation."
+    },
+    {
+      "key": "popliteus",
+      "name": "Popliteus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22590",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:popliteus:left",
+        "anatomy:muscle:popliteus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:popliteus:left",
+        "anatomy:muscle:popliteus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:popliteus:left",
+        "anatomy:muscle:popliteus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "flexor-digitorum-longus",
+      "name": "Flexor digitorum longus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma51071",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-longus:left",
+        "anatomy:muscle:flexor-digitorum-longus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-longus:left",
+        "anatomy:muscle:flexor-digitorum-longus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-longus:left",
+        "anatomy:muscle:flexor-digitorum-longus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes; sheath excluded."
+    },
+    {
+      "key": "flexor-hallucis-longus",
+      "name": "Flexor hallucis longus",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma22593",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-hallucis-longus:left",
+        "anatomy:muscle:flexor-hallucis-longus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-hallucis-longus:left",
+        "anatomy:muscle:flexor-hallucis-longus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-hallucis-longus:left",
+        "anatomy:muscle:flexor-hallucis-longus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes; sheath excluded."
+    },
+    {
+      "key": "tibialis-posterior",
+      "name": "Tibialis posterior",
+      "bot1Region": "leg",
+      "curriculumRegion": "Leg",
+      "fma": "fma51099",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:tibialis-posterior:left",
+        "anatomy:muscle:tibialis-posterior:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:tibialis-posterior:left",
+        "anatomy:muscle:tibialis-posterior:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:tibialis-posterior:left",
+        "anatomy:muscle:tibialis-posterior:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes; sheath excluded."
+    },
+    {
+      "key": "extensor-digitorum-brevis",
+      "name": "Extensor digitorum brevis",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma51140",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-digitorum-brevis:left",
+        "anatomy:muscle:extensor-digitorum-brevis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-digitorum-brevis:left",
+        "anatomy:muscle:extensor-digitorum-brevis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-digitorum-brevis:left",
+        "anatomy:muscle:extensor-digitorum-brevis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "extensor-hallucis-brevis",
+      "name": "Extensor hallucis brevis",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma51141",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:extensor-hallucis-brevis:left",
+        "anatomy:muscle:extensor-hallucis-brevis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:extensor-hallucis-brevis:left",
+        "anatomy:muscle:extensor-hallucis-brevis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:extensor-hallucis-brevis:left",
+        "anatomy:muscle:extensor-hallucis-brevis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "flexor-digitorum-brevis",
+      "name": "Flexor digitorum brevis",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma37450",
+      "cls": "Bilateral; plantar layer",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-brevis:left",
+        "anatomy:muscle:flexor-digitorum-brevis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-brevis:left",
+        "anatomy:muscle:flexor-digitorum-brevis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-digitorum-brevis:left",
+        "anatomy:muscle:flexor-digitorum-brevis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "abductor-hallucis",
+      "name": "Abductor hallucis",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma37448",
+      "cls": "Bilateral; plantar layer",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:abductor-hallucis:left",
+        "anatomy:muscle:abductor-hallucis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:abductor-hallucis:left",
+        "anatomy:muscle:abductor-hallucis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:abductor-hallucis:left",
+        "anatomy:muscle:abductor-hallucis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact independently selectable left/right meshes."
+    },
+    {
+      "key": "abductor-digiti-minimi-of-foot",
+      "name": "Abductor digiti minimi of foot",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma37451",
+      "cls": "Bilateral; plantar layer",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:abductor-digiti-minimi-of-foot:left",
+        "anatomy:muscle:abductor-digiti-minimi-of-foot:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:abductor-digiti-minimi-of-foot:left",
+        "anatomy:muscle:abductor-digiti-minimi-of-foot:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:abductor-digiti-minimi-of-foot:left",
+        "anatomy:muscle:abductor-digiti-minimi-of-foot:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Foot identity; do not substitute the hand muscle."
+    },
+    {
+      "key": "flexor-accessorius",
+      "name": "Flexor accessorius",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma37452",
+      "cls": "Bilateral; plantar layer",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-accessorius:left",
+        "anatomy:muscle:flexor-accessorius:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-accessorius:left",
+        "anatomy:muscle:flexor-accessorius:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-accessorius:left",
+        "anatomy:muscle:flexor-accessorius:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "FMA preferred label is Flexor accessorius; source node uses common label Quadratus plantae. Do not create a second alias identity."
+    },
+    {
+      "key": "lumbrical-of-foot",
+      "name": "Lumbrical of foot",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma37453",
+      "cls": "Segmental bilateral grouping; plantar layer",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:lumbrical-of-foot:left",
+        "anatomy:muscle:lumbrical-of-foot:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:lumbrical-of-foot:left",
+        "anatomy:muscle:lumbrical-of-foot:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:lumbrical-of-foot:left",
+        "anatomy:muscle:lumbrical-of-foot:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Whole-group mesh per side only. Numbered foot lumbricals require a separate granularity policy."
+    },
+    {
+      "key": "flexor-hallucis-brevis",
+      "name": "Flexor hallucis brevis",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma37449",
+      "cls": "Bilateral; plantar layer",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-hallucis-brevis:left",
+        "anatomy:muscle:flexor-hallucis-brevis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-hallucis-brevis:left",
+        "anatomy:muscle:flexor-hallucis-brevis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-hallucis-brevis:left",
+        "anatomy:muscle:flexor-hallucis-brevis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole identity requires both authored head nodes per side."
+    },
+    {
+      "key": "adductor-hallucis",
+      "name": "Adductor hallucis",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma37454",
+      "cls": "Bilateral; plantar layer",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:adductor-hallucis:left",
+        "anatomy:muscle:adductor-hallucis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:adductor-hallucis:left",
+        "anatomy:muscle:adductor-hallucis:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:adductor-hallucis:left",
+        "anatomy:muscle:adductor-hallucis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole identity requires both authored head nodes per side."
+    },
+    {
+      "key": "flexor-digiti-minimi-brevis-of-foot",
+      "name": "Flexor digiti minimi brevis of foot",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma37455",
+      "cls": "Bilateral; plantar layer",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-foot:left",
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-foot:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-foot:left",
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-foot:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-foot:left",
+        "anatomy:muscle:flexor-digiti-minimi-brevis-of-foot:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Foot identity; do not substitute the hand muscle."
+    },
+    {
+      "key": "plantar-interosseous-of-foot",
+      "name": "Plantar interosseous of foot",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma37458",
+      "cls": "Segmental bilateral grouping; plantar layer",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:plantar-interosseous-of-foot:left",
+        "anatomy:muscle:plantar-interosseous-of-foot:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:plantar-interosseous-of-foot:left",
+        "anatomy:muscle:plantar-interosseous-of-foot:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:plantar-interosseous-of-foot:left",
+        "anatomy:muscle:plantar-interosseous-of-foot:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Whole-group mesh per side only; no numbered partition is authorized."
+    },
+    {
+      "key": "dorsal-interosseous-of-foot",
+      "name": "Dorsal interosseous of foot",
+      "bot1Region": "feet",
+      "curriculumRegion": "Feet",
+      "fma": "fma37457",
+      "cls": "Segmental bilateral grouping; plantar layer",
+      "laterality": "segmental-or-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:dorsal-interosseous-of-foot:left",
+        "anatomy:muscle:dorsal-interosseous-of-foot:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:dorsal-interosseous-of-foot:left",
+        "anatomy:muscle:dorsal-interosseous-of-foot:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:dorsal-interosseous-of-foot:left",
+        "anatomy:muscle:dorsal-interosseous-of-foot:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Whole-group mesh per side only; no numbered partition is authorized."
+    },
+    {
+      "key": "coccygeus",
+      "name": "Coccygeus",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma19088",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:coccygeus:left",
+        "anatomy:muscle:coccygeus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:coccygeus:left",
+        "anatomy:muscle:coccygeus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:coccygeus:left",
+        "anatomy:muscle:coccygeus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "New relative to the prior trunk pass; exact independently selectable left/right meshes exist."
+    },
+    {
+      "key": "external-anal-sphincter",
+      "name": "External anal sphincter",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma21930",
+      "cls": "Bilateral / sphincter",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:external-anal-sphincter:left",
+        "anatomy:muscle:external-anal-sphincter:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:external-anal-sphincter:left",
+        "anatomy:muscle:external-anal-sphincter:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:external-anal-sphincter:left",
+        "anatomy:muscle:external-anal-sphincter:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact sided sphincter meshes exist. Preserve reference laterality; do not silently convert to an unpaired identity."
+    },
+    {
+      "key": "levator-ani",
+      "name": "Levator ani",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma19087",
+      "cls": "Bilateral; component taxonomy disputed",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:levator-ani:left",
+        "anatomy:muscle:levator-ani:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:levator-ani:left",
+        "anatomy:muscle:levator-ani:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:levator-ani:left",
+        "anatomy:muscle:levator-ani:right"
+      ],
+      "geometryReadiness": "identity-decision-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 3,
+        "right": 3
+      },
+      "note": "Held: reference lists puborectalis but no identically labelled source node. Do not equate Pubo-analis with puborectalis without a naming decision. Tendinous arch is excluded. M3-IDENTITY-INVENTORY records unpaired while the reference records bilateral; do not merge sides."
+    },
+    {
+      "key": "bulbospongiosus",
+      "name": "Bulbospongiosus",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma19729",
+      "cls": "Bilateral + sex-specific",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:bulbospongiosus:left",
+        "anatomy:muscle:bulbospongiosus:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:bulbospongiosus:left",
+        "anatomy:muscle:bulbospongiosus:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:bulbospongiosus:left",
+        "anatomy:muscle:bulbospongiosus:right"
+      ],
+      "geometryReadiness": "source-gap",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 0,
+        "right": 0
+      },
+      "note": "No independently labelled bulbospongiosus mesh found in MuscularSystem100.fbx; sex-specific forms require a separate identity decision."
+    },
+    {
+      "key": "superficial-transverse-perineal",
+      "name": "Superficial transverse perineal muscle",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma19731",
+      "cls": "Bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:superficial-transverse-perineal:left",
+        "anatomy:muscle:superficial-transverse-perineal:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:superficial-transverse-perineal:left",
+        "anatomy:muscle:superficial-transverse-perineal:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:superficial-transverse-perineal:left",
+        "anatomy:muscle:superficial-transverse-perineal:right"
+      ],
+      "geometryReadiness": "source-gap",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 0,
+        "right": 0
+      },
+      "note": "No independently labelled mesh found; do not substitute another perineal node."
+    },
+    {
+      "key": "deep-transverse-perineal",
+      "name": "Deep transverse perineal muscle",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma19732",
+      "cls": "Bilateral; sex-associated",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:deep-transverse-perineal:left",
+        "anatomy:muscle:deep-transverse-perineal:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:deep-transverse-perineal:left",
+        "anatomy:muscle:deep-transverse-perineal:right"
+      ],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:deep-transverse-perineal:left",
+        "anatomy:muscle:deep-transverse-perineal:right"
+      ],
+      "geometryReadiness": "source-gap",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 0,
+        "right": 0
+      },
+      "note": "No independently labelled mesh found; female homologues require separate treatment."
+    },
+    {
+      "key": "compressor-urethrae",
+      "name": "Compressor urethrae",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma30438",
+      "cls": "Sex-associated",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "source-gap",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 0,
+        "right": 0
+      },
+      "note": "No source mesh; sex-associated laterality/identity policy not established. Do not invent left/right IDs."
+    },
+    {
+      "key": "sphincter-urethrovaginalis",
+      "name": "Sphincter urethrovaginalis",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma30439",
+      "cls": "Sex-associated",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "source-gap",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 0,
+        "right": 0
+      },
+      "note": "No source mesh; sex-associated identity policy not established."
+    },
+    {
+      "key": "external-urethral-sphincter",
+      "name": "External urethral sphincter",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma85274",
+      "cls": "Sphincter",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "source-gap",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 0,
+        "right": 0
+      },
+      "note": "No source mesh; laterality/unpaired policy not established by the pinned reference inventory."
+    },
+    {
+      "key": "rectus-abdominis",
+      "name": "Rectus abdominis",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma9628",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:rectus-abdominis:left",
+        "anatomy:muscle:rectus-abdominis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:rectus-abdominis:left",
+        "anatomy:muscle:rectus-abdominis:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:rectus-abdominis:left",
+        "anatomy:muscle:rectus-abdominis:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Already runtime-integrated. Tendinous intersections remain non-muscular exclusions."
+    },
+    {
+      "key": "external-oblique",
+      "name": "External oblique",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma13335",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:external-oblique:left",
+        "anatomy:muscle:external-oblique:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:external-oblique:left",
+        "anatomy:muscle:external-oblique:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:external-oblique:left",
+        "anatomy:muscle:external-oblique:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Already runtime-integrated. Aponeurosis and inguinal ligament remain excluded."
+    },
+    {
+      "key": "internal-oblique",
+      "name": "Internal oblique",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma13891",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:internal-oblique:left",
+        "anatomy:muscle:internal-oblique:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:internal-oblique:left",
+        "anatomy:muscle:internal-oblique:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact left/right FBX meshes exist and are independently selectable."
+    },
+    {
+      "key": "transversus-abdominis",
+      "name": "Transversus abdominis",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma15570",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:transversus-abdominis:left",
+        "anatomy:muscle:transversus-abdominis:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:transversus-abdominis:left",
+        "anatomy:muscle:transversus-abdominis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact left/right FBX meshes exist and are independently selectable."
+    },
+    {
+      "key": "pyramidalis",
+      "name": "Pyramidalis",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma15568",
+      "cls": "variable-bilateral-unpaired-conflict",
+      "laterality": "variable-bilateral-unpaired-conflict",
+      "proposedIdentityIds": [
+        "anatomy:muscle:pyramidalis:left",
+        "anatomy:muscle:pyramidalis:right",
+        "anatomy:muscle:pyramidalis:unpaired"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:pyramidalis:left",
+        "anatomy:muscle:pyramidalis:right",
+        "anatomy:muscle:pyramidalis:unpaired"
+      ],
+      "geometryReadiness": "identity-laterality-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Bot1 reference records bilateral/variable; M3-IDENTITY-INVENTORY records unpaired. Z-Anatomy supplies separate left/right nodes. Do not merge or mirror until CYBERPSYCO/Bot1.2 and AXIOM resolve laterality."
+    },
+    {
+      "key": "quadratus-lumborum",
+      "name": "Quadratus lumborum",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma15569",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:quadratus-lumborum:left",
+        "anatomy:muscle:quadratus-lumborum:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:quadratus-lumborum:left",
+        "anatomy:muscle:quadratus-lumborum:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact left/right FBX meshes exist and are independently selectable."
+    },
+    {
+      "key": "psoas-major",
+      "name": "Psoas major",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma18060",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:psoas-major:left",
+        "anatomy:muscle:psoas-major:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:psoas-major:left",
+        "anatomy:muscle:psoas-major:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Iliopsoas grouping member; exact left/right FBX meshes are independently selectable. Keep iliacus separate."
+    },
+    {
+      "key": "iliacus",
+      "name": "Iliacus",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma22310",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:iliacus:left",
+        "anatomy:muscle:iliacus:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:iliacus:left",
+        "anatomy:muscle:iliacus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Iliopsoas grouping member; exact left/right FBX meshes are independently selectable. Keep psoas major separate."
+    },
+    {
+      "key": "diaphragm",
+      "name": "Diaphragm",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma13295",
+      "cls": "unpaired",
+      "laterality": "unpaired",
+      "proposedIdentityIds": [
+        "anatomy:muscle:diaphragm:unpaired"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:diaphragm:unpaired"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:diaphragm:unpaired"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 0,
+        "right": 0
+      },
+      "note": "Already runtime-integrated from accepted breathing-muscles manifest. Parts and central tendon are not separate whole-muscle identities."
+    },
+    {
+      "key": "transversus-thoracis",
+      "name": "Transversus thoracis",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": null,
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:transversus-thoracis:left",
+        "anatomy:muscle:transversus-thoracis:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:transversus-thoracis:left",
+        "anatomy:muscle:transversus-thoracis:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:transversus-thoracis:left",
+        "anatomy:muscle:transversus-thoracis:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Already runtime-integrated from accepted deep-chest-wall manifest. FMA identifier was not established by the Bot1 reference inventory; do not renumber the accepted IDs."
+    },
+    {
+      "key": "external-intercostal",
+      "name": "External intercostal muscle",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma9756",
+      "cls": "segmental-bilateral-grouping",
+      "laterality": "segmental-bilateral-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:external-intercostal:left",
+        "anatomy:muscle:external-intercostal:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:external-intercostal:left",
+        "anatomy:muscle:external-intercostal:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Z-Anatomy supplies one whole-layer mesh per side, not independently labelled rib-space muscles. Extract only after AXIOM confirms unnumbered group identities; numbered spaces require a separate granularity decision and independently labelled source."
+    },
+    {
+      "key": "internal-intercostal",
+      "name": "Internal intercostal muscle",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma9757",
+      "cls": "segmental-bilateral-grouping",
+      "laterality": "segmental-bilateral-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:internal-intercostal:left",
+        "anatomy:muscle:internal-intercostal:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:internal-intercostal:left",
+        "anatomy:muscle:internal-intercostal:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Whole-layer side mesh only. No rib-space partition is authorized."
+    },
+    {
+      "key": "innermost-intercostal",
+      "name": "Innermost intercostal muscle",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma9758",
+      "cls": "segmental-bilateral-grouping",
+      "laterality": "segmental-bilateral-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:innermost-intercostal:left",
+        "anatomy:muscle:innermost-intercostal:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:innermost-intercostal:left",
+        "anatomy:muscle:innermost-intercostal:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Whole-layer side mesh only. No rib-space partition is authorized."
+    },
+    {
+      "key": "subcostal",
+      "name": "Subcostal muscle",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": null,
+      "cls": "bilateral-segmental-grouping",
+      "laterality": "bilateral-segmental-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:subcostal:left",
+        "anatomy:muscle:subcostal:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:subcostal:left",
+        "anatomy:muscle:subcostal:right"
+      ],
+      "geometryReadiness": "source-gap",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 0,
+        "right": 0
+      },
+      "note": "No independently labelled subcostal mesh found in MuscularSystem100.fbx; do not substitute intercostal or transversus thoracis geometry."
+    },
+    {
+      "key": "serratus-anterior",
+      "name": "Serratus anterior",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma13397",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:serratus-anterior:left",
+        "anatomy:muscle:serratus-anterior:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:serratus-anterior:left",
+        "anatomy:muscle:serratus-anterior:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:serratus-anterior:left",
+        "anatomy:muscle:serratus-anterior:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Already runtime-integrated. Superior/intermediate/inferior fiber regions remain descriptive, not selectable heads."
+    },
+    {
+      "key": "pectoralis-minor",
+      "name": "Pectoralis minor",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma13109",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:pectoralis-minor:left",
+        "anatomy:muscle:pectoralis-minor:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:pectoralis-minor:left",
+        "anatomy:muscle:pectoralis-minor:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact left/right FBX meshes exist and are independently selectable."
+    },
+    {
+      "key": "subclavius",
+      "name": "Subclavius",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma13410",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:subclavius:left",
+        "anatomy:muscle:subclavius:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:subclavius:left",
+        "anatomy:muscle:subclavius:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact left/right FBX meshes exist and are independently selectable."
+    },
+    {
+      "key": "trapezius",
+      "name": "Trapezius",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma9626",
+      "cls": "bilateral-with-recognized-parts",
+      "laterality": "bilateral-with-recognized-parts",
+      "proposedIdentityIds": [
+        "anatomy:muscle:trapezius:left",
+        "anatomy:muscle:trapezius:right",
+        "anatomy:muscle:trapezius:descending:left",
+        "anatomy:muscle:trapezius:descending:right",
+        "anatomy:muscle:trapezius:transverse:left",
+        "anatomy:muscle:trapezius:transverse:right",
+        "anatomy:muscle:trapezius:ascending:left",
+        "anatomy:muscle:trapezius:ascending:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:trapezius:left",
+        "anatomy:muscle:trapezius:right",
+        "anatomy:muscle:trapezius:descending:left",
+        "anatomy:muscle:trapezius:descending:right",
+        "anatomy:muscle:trapezius:transverse:left",
+        "anatomy:muscle:trapezius:transverse:right",
+        "anatomy:muscle:trapezius:ascending:left",
+        "anatomy:muscle:trapezius:ascending:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:trapezius:left",
+        "anatomy:muscle:trapezius:right",
+        "anatomy:muscle:trapezius:descending:left",
+        "anatomy:muscle:trapezius:descending:right",
+        "anatomy:muscle:trapezius:transverse:left",
+        "anatomy:muscle:trapezius:transverse:right",
+        "anatomy:muscle:trapezius:ascending:left",
+        "anatomy:muscle:trapezius:ascending:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 3,
+        "right": 3
+      },
+      "note": "Already runtime-integrated as whole plus recognized selectable parts. Part nodes are authored subdivisions, not arbitrary partitions."
+    },
+    {
+      "key": "latissimus-dorsi",
+      "name": "Latissimus dorsi",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma13357",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:latissimus-dorsi:left",
+        "anatomy:muscle:latissimus-dorsi:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:latissimus-dorsi:left",
+        "anatomy:muscle:latissimus-dorsi:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:latissimus-dorsi:left",
+        "anatomy:muscle:latissimus-dorsi:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "sourced-runtime-integrated",
+      "lessonEligible": true,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Already runtime-integrated. Fiber regions are descriptive only."
+    },
+    {
+      "key": "levator-scapulae",
+      "name": "Levator scapulae",
+      "bot1Region": "torso",
+      "curriculumRegion": "Head/Neck (preserved in singular head-neck lesson)",
+      "fma": "fma32519",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:levator-scapulae:left",
+        "anatomy:muscle:levator-scapulae:right"
+      ],
+      "runtimeIdentityIds": [
+        "anatomy:muscle:levator-scapulae:left",
+        "anatomy:muscle:levator-scapulae:right"
+      ],
+      "runtimePresent": [
+        "anatomy:muscle:levator-scapulae:left",
+        "anatomy:muscle:levator-scapulae:right"
+      ],
+      "missingProposedIdentityIds": [],
+      "geometryReadiness": "runtime-integrated",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": true,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Already runtime-integrated in the head/neck asset set."
+    },
+    {
+      "key": "rhomboid-major",
+      "name": "Rhomboid major",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma13379",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:rhomboid-major:left",
+        "anatomy:muscle:rhomboid-major:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:rhomboid-major:left",
+        "anatomy:muscle:rhomboid-major:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact left/right FBX meshes exist and are independently selectable."
+    },
+    {
+      "key": "rhomboid-minor",
+      "name": "Rhomboid minor",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma13380",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:rhomboid-minor:left",
+        "anatomy:muscle:rhomboid-minor:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:rhomboid-minor:left",
+        "anatomy:muscle:rhomboid-minor:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact left/right FBX meshes exist and are independently selectable."
+    },
+    {
+      "key": "serratus-posterior-superior",
+      "name": "Serratus posterior superior",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": null,
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:serratus-posterior-superior:left",
+        "anatomy:muscle:serratus-posterior-superior:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:serratus-posterior-superior:left",
+        "anatomy:muscle:serratus-posterior-superior:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact left/right FBX meshes exist. FMA identifier not established by the pinned Bot1 reference inventory; do not invent one in runtime."
+    },
+    {
+      "key": "serratus-posterior-inferior",
+      "name": "Serratus posterior inferior",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": null,
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:serratus-posterior-inferior:left",
+        "anatomy:muscle:serratus-posterior-inferior:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:serratus-posterior-inferior:left",
+        "anatomy:muscle:serratus-posterior-inferior:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact left/right FBX meshes exist. FMA identifier not established by the pinned Bot1 reference inventory; do not invent one in runtime."
+    },
+    {
+      "key": "iliocostalis-thoracis",
+      "name": "Iliocostalis thoracis",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma22703",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:iliocostalis-thoracis:left",
+        "anatomy:muscle:iliocostalis-thoracis:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:iliocostalis-thoracis:left",
+        "anatomy:muscle:iliocostalis-thoracis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Regional erector spinae column; exact left/right authored meshes."
+    },
+    {
+      "key": "iliocostalis-lumborum",
+      "name": "Iliocostalis lumborum",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma22702",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:iliocostalis-lumborum:left",
+        "anatomy:muscle:iliocostalis-lumborum:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:iliocostalis-lumborum:left",
+        "anatomy:muscle:iliocostalis-lumborum:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Regional erector spinae column; exact left/right authored meshes."
+    },
+    {
+      "key": "longissimus-thoracis",
+      "name": "Longissimus thoracis",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma22709",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:longissimus-thoracis:left",
+        "anatomy:muscle:longissimus-thoracis:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:longissimus-thoracis:left",
+        "anatomy:muscle:longissimus-thoracis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Regional erector spinae column; exact left/right authored meshes."
+    },
+    {
+      "key": "spinalis-thoracis",
+      "name": "Spinalis thoracis",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma22765",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:spinalis-thoracis:left",
+        "anatomy:muscle:spinalis-thoracis:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:spinalis-thoracis:left",
+        "anatomy:muscle:spinalis-thoracis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Regional erector spinae column; exact left/right authored meshes."
+    },
+    {
+      "key": "semispinalis-thoracis",
+      "name": "Semispinalis thoracis",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma22828",
+      "cls": "bilateral",
+      "laterality": "bilateral",
+      "proposedIdentityIds": [
+        "anatomy:muscle:semispinalis-thoracis:left",
+        "anatomy:muscle:semispinalis-thoracis:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:semispinalis-thoracis:left",
+        "anatomy:muscle:semispinalis-thoracis:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Exact left/right authored transversospinales meshes."
+    },
+    {
+      "key": "multifidus",
+      "name": "Multifidus",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma22827",
+      "cls": "bilateral-whole-muscle",
+      "laterality": "bilateral-whole-muscle",
+      "proposedIdentityIds": [
+        "anatomy:muscle:multifidus:left",
+        "anatomy:muscle:multifidus:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:multifidus:left",
+        "anatomy:muscle:multifidus:right"
+      ],
+      "geometryReadiness": "geometry-ready-for-extraction",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Whole-muscle identity requires both authored regional nodes per side. Do not promote thoracis or lumborum alone as the whole."
+    },
+    {
+      "key": "rotatores",
+      "name": "Rotatores",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": null,
+      "cls": "segmental-grouping",
+      "laterality": "segmental-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:rotatores:left",
+        "anatomy:muscle:rotatores:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:rotatores:left",
+        "anatomy:muscle:rotatores:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 1,
+        "right": 1
+      },
+      "note": "Whole-side authored grouping mesh. Numbered rotatores identities require a separate granularity policy and independently labelled source."
+    },
+    {
+      "key": "interspinales",
+      "name": "Interspinales",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": null,
+      "cls": "segmental-grouping",
+      "laterality": "segmental-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:interspinales:left",
+        "anatomy:muscle:interspinales:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:interspinales:left",
+        "anatomy:muscle:interspinales:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Thoracic and lumbar whole-group nodes exist; cervical nodes are outside this trunk pass. No numbered spinal-level identities are authorized."
+    },
+    {
+      "key": "intertransversarii",
+      "name": "Intertransversarii",
+      "bot1Region": "torso",
+      "curriculumRegion": "Trunk",
+      "fma": "fma22848",
+      "cls": "segmental-grouping",
+      "laterality": "segmental-grouping",
+      "proposedIdentityIds": [
+        "anatomy:muscle:intertransversarii:left",
+        "anatomy:muscle:intertransversarii:right"
+      ],
+      "runtimeIdentityIds": [],
+      "runtimePresent": [],
+      "missingProposedIdentityIds": [
+        "anatomy:muscle:intertransversarii:left",
+        "anatomy:muscle:intertransversarii:right"
+      ],
+      "geometryReadiness": "identity-granularity-required",
+      "factsStatus": "pending-reviewed-facts",
+      "lessonEligible": false,
+      "preservedInHeadNeckLesson": false,
+      "zAnatomyNodeCounts": {
+        "left": 2,
+        "right": 2
+      },
+      "note": "Only dorsal/ventral lumbar grouping nodes were found. Do not treat them as complete thoracic/cervical intertransversarii or split them into segmental identities."
+    }
+  ]
+}

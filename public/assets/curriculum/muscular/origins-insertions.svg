@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-labelledby="oi-title oi-desc">
+  <title id="oi-title">Upper-limb muscle origins and insertions</title>
+  <desc id="oi-desc">Reference table of origins, insertions, and primary actions for deltoid, pectoralis major, latissimus dorsi, trapezius, serratus anterior, biceps brachii, triceps brachii, and supraspinatus. Origins and insertions are mobility conventions and can reverse in different movement contexts.</desc>
+  <rect width="960" height="720" fill="#060A10"/>
+  <g opacity=".24" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960M0 560h960M0 640h960M0 700h960"/>
+    <path d="M80 0v720M160 0v720M240 0v720M320 0v720M400 0v720M480 0v720M560 0v720M640 0v720M720 0v720M800 0v720M880 0v720"/>
+  </g>
+  <path d="M40 34h880" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="70" font-family="Space Grotesk, Manrope, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#D8DCD5">ORIGINS + INSERTIONS</text>
+  <text x="920" y="66" text-anchor="end" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#8CA7BE">AN-ATOMIZED / MUSCULAR SYSTEM</text>
+  <text x="40" y="101" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#F2A33C">UPPER LIMB + SHOULDER GIRDLE · ORIGIN IS USUALLY PROXIMAL / LESS MOBILE · INSERTION USUALLY DISTAL / MORE MOBILE</text>
+
+  <path d="M40 118h880v530H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <g font-family="DM Mono, monospace" font-size="10" letter-spacing="1.2" fill="#4ED7E5">
+    <text x="56" y="144">MUSCLE</text>
+    <text x="236" y="144">ORIGIN</text>
+    <text x="486" y="144">INSERTION</text>
+    <text x="706" y="144">PRIMARY ACTION</text>
+  </g>
+  <path d="M40 152h880" stroke="#1E3850" stroke-width="1"/>
+
+  <!-- row 1 -->
+  <path d="M40 154h880v64H40Z" fill="#101D2D" opacity=".38"/>
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1" fill="#F2A33C"><text x="56" y="178">DELTOID</text></g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="10.2" fill="#D8DCD5">
+    <text x="236" y="178">Lateral third of clavicle; acromion;</text>
+    <text x="236" y="196">spine of scapula</text>
+    <text x="486" y="178">Deltoid tuberosity of humerus</text>
+    <text x="706" y="178">Middle fibers abduct; anterior flex /</text>
+    <text x="706" y="196">medially rotate; posterior extend / laterally rotate</text>
+  </g>
+
+  <!-- row 2 -->
+  <path d="M40 218h880v64H40Z" fill="#08111C"/>
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1" fill="#F2A33C"><text x="56" y="242">PECTORALIS MAJOR</text></g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="10.2" fill="#D8DCD5">
+    <text x="236" y="242">Clavicle; sternum; upper costal cartilages</text>
+    <text x="486" y="242">Lateral lip of intertubercular groove</text>
+    <text x="706" y="242">Adducts and medially rotates humerus;</text>
+    <text x="706" y="260">clavicular head flexes, sternocostal extends from flexion</text>
+  </g>
+
+  <!-- row 3 -->
+  <path d="M40 282h880v64H40Z" fill="#101D2D" opacity=".38"/>
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1" fill="#F2A33C"><text x="56" y="306">LATISSIMUS DORSI</text></g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="10.2" fill="#D8DCD5">
+    <text x="236" y="306">Thoracolumbar fascia; lower thoracic spinous</text>
+    <text x="236" y="324">processes; iliac crest</text>
+    <text x="486" y="306">Floor of intertubercular groove</text>
+    <text x="706" y="306">Extends, adducts, and medially rotates</text>
+    <text x="706" y="324">the humerus</text>
+  </g>
+
+  <!-- row 4 -->
+  <path d="M40 346h880v64H40Z" fill="#08111C"/>
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1" fill="#4ED7E5"><text x="56" y="370">TRAPEZIUS</text></g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="10.2" fill="#D8DCD5">
+    <text x="236" y="370">Occipital bone; nuchal ligament;</text>
+    <text x="236" y="388">C7–T12 spinous processes</text>
+    <text x="486" y="370">Clavicle; acromion; scapular spine</text>
+    <text x="706" y="370">Elevates, retracts, upwardly rotates</text>
+    <text x="706" y="388">scapula; no humeral insertion</text>
+  </g>
+
+  <!-- row 5 -->
+  <path d="M40 410h880v64H40Z" fill="#101D2D" opacity=".38"/>
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1" fill="#4ED7E5"><text x="56" y="434">SERRATUS ANTERIOR</text></g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="10.2" fill="#D8DCD5">
+    <text x="236" y="434">Lateral surfaces of upper ribs</text>
+    <text x="486" y="434">Anterior medial border of scapula</text>
+    <text x="706" y="434">Protracts and upwardly rotates scapula;</text>
+    <text x="706" y="452">holds scapula against thoracic wall</text>
+  </g>
+
+  <!-- row 6 -->
+  <path d="M40 474h880v64H40Z" fill="#08111C"/>
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1" fill="#F2A33C"><text x="56" y="498">BICEPS BRACHII</text></g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="10.2" fill="#D8DCD5">
+    <text x="236" y="498">Long head: supraglenoid tubercle;</text>
+    <text x="236" y="516">short head: coracoid process</text>
+    <text x="486" y="498">Radial tuberosity; bicipital aponeurosis</text>
+    <text x="706" y="498">Elbow flexion; forearm supination</text>
+  </g>
+
+  <!-- row 7 -->
+  <path d="M40 538h880v64H40Z" fill="#101D2D" opacity=".38"/>
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1" fill="#F2A33C"><text x="56" y="562">TRICEPS BRACHII</text></g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="10.2" fill="#D8DCD5">
+    <text x="236" y="562">Long head: infraglenoid tubercle;</text>
+    <text x="236" y="580">medial / lateral heads: posterior humerus</text>
+    <text x="486" y="562">Olecranon</text>
+    <text x="706" y="562">Elbow extension; long head assists</text>
+    <text x="706" y="580">shoulder extension</text>
+  </g>
+
+  <!-- row 8 -->
+  <path d="M40 602h880v46H40Z" fill="#08111C"/>
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1" fill="#4ED7E5"><text x="56" y="626">SUPRASPINATUS</text></g>
+  <g font-family="Manrope, system-ui, sans-serif" font-size="10.2" fill="#D8DCD5">
+    <text x="236" y="626">Supraspinous fossa</text>
+    <text x="486" y="626">Greater tubercle, superior facet</text>
+    <text x="706" y="626">Assists abduction; stabilizes humeral head</text>
+  </g>
+  <g stroke="#1E3850" stroke-width="1">
+    <path d="M40 218h880M40 282h880M40 346h880M40 410h880M40 474h880M40 538h880M40 602h880"/>
+    <path d="M224 154v494M474 154v494M694 154v494"/>
+  </g>
+
+  <text x="40" y="674" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">Origin and insertion are mobility conventions; roles can reverse in closed-chain or fixed-distal movements.</text>
+  <text x="40" y="696" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.1" fill="#8CA7BE">SOURCES: S4, S14–S22, S23–S26 · Original AN-ATOMIZED educational artwork · Not for clinical use</text>
+  <text x="920" y="712" text-anchor="end" font-family="DM Mono, monospace" font-size="9" letter-spacing="1" fill="#8CA7BE">COMPANION: attachment-diagram.svg · rotator-cuff-anatomy.svg</text>
+</svg>

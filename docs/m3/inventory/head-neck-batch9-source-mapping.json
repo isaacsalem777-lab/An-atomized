@@ -1,0 +1,143 @@
+{
+  "generatedBy": "HEPHESTUS (Bot2) from CYBERPSYCO ACOLYTE handoff a1210ceafe95d343de137eedde9500010b61ca8f (HEAD-NECK-HEPHESTUS-EXTRACTION-HANDOFF.md, HEAD-NECK-NAMED-SUBDIVISION-SOURCE-AUDIT.json)",
+  "purpose": "Bot2 licensed external geometry crosswalk for eight exact named subdivision nodes (occipitofrontalis frontal/occipital bellies, digastric anterior/posterior bellies). Not an approval of lesson registration, runtime integration, or curriculum coverage.",
+  "source": {
+    "dataset": "lucgrn3/anatomy-models muscles.glb",
+    "url": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/muscles.glb",
+    "sha256": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981",
+    "bytes": 3951324,
+    "indexUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/index.json",
+    "indexSha256": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19",
+    "creditsUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/credits.json",
+    "creditsSha256": "eae07727e53559ff4584bb10aa1955af78ebf11b8530edaaca21c28178a3116a",
+    "licenseUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/LICENSE",
+    "licenseSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69",
+    "licenseId": "lucgrn3-cc-by-sa-4.0",
+    "frame": {
+      "up": "+Y",
+      "anterior": "+Z",
+      "units": "m"
+    }
+  },
+  "selectionRules": [
+    "Only the exact independently named whole nodes listed below are accepted. No partition, mirror, synthesis, decimation, or whole-parent substitution.",
+    "Apply the documented uniform center-scale registration consistently to all eight nodes and record hashes/counts.",
+    "Frontal belly medial crossing is tiny (0.0000644703468424268) and must be reviewed, not partition-corrected.",
+    "TA2/FMA nomenclature equivalence (frontalis/occipitalis muscle body labels vs coverage belly wording) is an explicit anatomy gate; FMA query results alone are not anatomical acceptance.",
+    "No runtime registration, lesson/registry/coverage edit, or coverage claim by this package."
+  ],
+  "targets": [
+    {
+      "id": "anatomy:muscle:occipitofrontalis:frontal:left",
+      "laterality": "left",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2056 frontal belly of occipitofrontalis. Exact licensed whole node ta2-2056.l; nomenclature equivalence to adopted occipitofrontalis:frontal identity requires independent anatomy review.",
+      "sourceNode": {
+        "indexName": "ta2-2056.l",
+        "loaderName": "ta2-2056l",
+        "triangles": 1598,
+        "creditSource": "zanatomy",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "cleaned, decimated, AO baked"
+      }
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:frontal:right",
+      "laterality": "right",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2056 frontal belly of occipitofrontalis. Exact licensed whole node ta2-2056.r; nomenclature equivalence to adopted occipitofrontalis:frontal identity requires independent anatomy review.",
+      "sourceNode": {
+        "indexName": "ta2-2056.r",
+        "loaderName": "ta2-2056r",
+        "triangles": 1598,
+        "creditSource": "zanatomy",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "cleaned, decimated, AO baked"
+      }
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:occipital:left",
+      "laterality": "left",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2057 occipital belly of occipitofrontalis. Exact licensed whole node ta2-2057.l; nomenclature equivalence to adopted occipitofrontalis:occipital identity requires independent anatomy review.",
+      "sourceNode": {
+        "indexName": "ta2-2057.l",
+        "loaderName": "ta2-2057l",
+        "triangles": 708,
+        "creditSource": "zanatomy",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "cleaned, decimated, AO baked"
+      }
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:occipital:right",
+      "laterality": "right",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2057 occipital belly of occipitofrontalis. Exact licensed whole node ta2-2057.r; nomenclature equivalence to adopted occipitofrontalis:occipital identity requires independent anatomy review.",
+      "sourceNode": {
+        "indexName": "ta2-2057.r",
+        "loaderName": "ta2-2057r",
+        "triangles": 708,
+        "creditSource": "zanatomy",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "cleaned, decimated, AO baked"
+      }
+    },
+    {
+      "id": "anatomy:muscle:digastric:anterior:left",
+      "laterality": "left",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2161 anterior belly of digastric. Exact licensed whole node ta2-2161.l.",
+      "sourceNode": {
+        "indexName": "ta2-2161.l",
+        "loaderName": "ta2-2161l",
+        "triangles": 300,
+        "creditSource": "zanatomy",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "cleaned, decimated, AO baked"
+      }
+    },
+    {
+      "id": "anatomy:muscle:digastric:anterior:right",
+      "laterality": "right",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2161 anterior belly of digastric. Exact licensed whole node ta2-2161.r.",
+      "sourceNode": {
+        "indexName": "ta2-2161.r",
+        "loaderName": "ta2-2161r",
+        "triangles": 300,
+        "creditSource": "zanatomy",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "cleaned, decimated, AO baked"
+      }
+    },
+    {
+      "id": "anatomy:muscle:digastric:posterior:left",
+      "laterality": "left",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2163 posterior belly of digastric. Exact licensed whole node ta2-2163.l.",
+      "sourceNode": {
+        "indexName": "ta2-2163.l",
+        "loaderName": "ta2-2163l",
+        "triangles": 346,
+        "creditSource": "zanatomy",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "cleaned, decimated, AO baked"
+      }
+    },
+    {
+      "id": "anatomy:muscle:digastric:posterior:right",
+      "laterality": "right",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2163 posterior belly of digastric. Exact licensed whole node ta2-2163.r.",
+      "sourceNode": {
+        "indexName": "ta2-2163.r",
+        "loaderName": "ta2-2163r",
+        "triangles": 346,
+        "creditSource": "zanatomy",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "cleaned, decimated, AO baked"
+      }
+    }
+  ]
+}

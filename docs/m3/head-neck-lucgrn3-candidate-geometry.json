@@ -1,0 +1,344 @@
+{
+  "purpose": "Geometry-only evidence for licensed external auricular candidates; anatomy mapping is decided separately.",
+  "source": {
+    "url": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/muscles.glb",
+    "bytes": 3951324,
+    "sha256": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981",
+    "indexUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/index.json",
+    "creditsUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/credits.json",
+    "licenseUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/LICENSE",
+    "indexSha256": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19",
+    "creditsSha256": "eae07727e53559ff4584bb10aa1955af78ebf11b8530edaaca21c28178a3116a",
+    "licenseSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69",
+    "frame": {
+      "up": "+Y",
+      "anterior": "+Z",
+      "units": "m"
+    },
+    "license": "CC BY-SA 4.0",
+    "notices": [
+      "Z-Anatomy - The libre 3D atlas of anatomy - CC BY-SA 4.0 (Gauthier Kervyn, Marcin Zielinski). Models modified.",
+      "BodyParts3D, (c) The Database Center for Life Science, licensed under CC BY-SA 2.1 Japan. Models modified.",
+      "NIH 3D (3d.nih.gov), 'Human Skeleton' series by My Segmenter, CC BY 4.0. Meshes registered and modified.",
+      "Sketchfab models under CC BY 4.0 by ebauer4 (Elon University), usf-idex-access3d (University of South Florida) and OSU.Multimedia (The Ohio State University). Meshes registered and modified.",
+      "Open Anatomy Project inner ear atlas (Surgical Planning Laboratory, Brigham and Women's Hospital): distributed under the 3D Slicer License; Part B is reproduced in LICENSE-slicer.txt.",
+      "This model set (content/models) is distributed under CC BY-SA 4.0."
+    ]
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full muscles.glb mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 2.4143591570303786,
+    "sourceCenter": [
+      0,
+      0.85724162993,
+      -0.0007934570000000113
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ]
+  },
+  "skeletonBounds": {
+    "min": [
+      -0.8099575042724609,
+      -2.0529887676239014,
+      -0.3026498854160309
+    ],
+    "max": [
+      0.8099575042724609,
+      2.0527637004852295,
+      0.30274587869644165
+    ]
+  },
+  "measurements": [
+    {
+      "indexNodeName": "ta2-2089.l",
+      "loaderNodeName": "ta2-2089l",
+      "laterality": "left",
+      "ta2": "2089",
+      "triangles": 326,
+      "indexBox": [
+        0.06,
+        1.59344,
+        0.00243,
+        0.06683,
+        1.61608,
+        0.03295
+      ],
+      "indexCenter": [
+        0.06416,
+        1.60468,
+        0.01868
+      ],
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled: fan from the temporal fascia to the spine of the helix; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      },
+      "rawBoundsMin": [
+        0.14485564827919006,
+        1.7771990299224854,
+        0.007830488495528698
+      ],
+      "rawBoundsMax": [
+        0.16136007010936737,
+        1.832017183303833,
+        0.08152930438518524
+      ],
+      "alignedBoundsMin": [
+        0.14485564827919006,
+        1.7771990299224854,
+        0.007830488495528698
+      ],
+      "alignedBoundsMax": [
+        0.16136007010936737,
+        1.832017183303833,
+        0.08152930438518524
+      ],
+      "alignedSignedCenterX": 0.15310785919427872,
+      "alignedMedialCrossing": 0,
+      "insidePaddedSkeleton": true
+    },
+    {
+      "indexNodeName": "ta2-2089.r",
+      "loaderNodeName": "ta2-2089r",
+      "laterality": "right",
+      "ta2": "2089",
+      "triangles": 326,
+      "indexBox": [
+        -0.06683,
+        1.59344,
+        0.00243,
+        -0.06,
+        1.61608,
+        0.03295
+      ],
+      "indexCenter": [
+        -0.06416,
+        1.60468,
+        0.01868
+      ],
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled: fan from the temporal fascia to the spine of the helix; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      },
+      "rawBoundsMin": [
+        -0.16136007010936737,
+        1.7771990299224854,
+        0.007830488495528698
+      ],
+      "rawBoundsMax": [
+        -0.14485564827919006,
+        1.832017183303833,
+        0.08152930438518524
+      ],
+      "alignedBoundsMin": [
+        -0.16136007010936737,
+        1.7771990299224854,
+        0.007830488495528698
+      ],
+      "alignedBoundsMax": [
+        -0.14485564827919006,
+        1.832017183303833,
+        0.08152930438518524
+      ],
+      "alignedSignedCenterX": 0.15310785919427872,
+      "alignedMedialCrossing": 0,
+      "insidePaddedSkeleton": true
+    },
+    {
+      "indexNodeName": "ta2-2090.l",
+      "loaderNodeName": "ta2-2090l",
+      "laterality": "left",
+      "ta2": "2090",
+      "triangles": 408,
+      "indexBox": [
+        0.07132,
+        1.60812,
+        -0.02909,
+        0.07845,
+        1.64701,
+        0.00815
+      ],
+      "indexCenter": [
+        0.07576,
+        1.63082,
+        -0.01005
+      ],
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled: fan from the epicranial aponeurosis to the cranial surface of the auricle; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      },
+      "rawBoundsMin": [
+        0.1721910834312439,
+        1.812860369682312,
+        -0.06828135997056961
+      ],
+      "rawBoundsMax": [
+        0.1894138753414154,
+        1.9065817594528198,
+        0.021631747484207153
+      ],
+      "alignedBoundsMin": [
+        0.1721910834312439,
+        1.812860369682312,
+        -0.06828135997056961
+      ],
+      "alignedBoundsMax": [
+        0.1894138753414154,
+        1.9065817594528198,
+        0.021631747484207153
+      ],
+      "alignedSignedCenterX": 0.18080247938632965,
+      "alignedMedialCrossing": 0,
+      "insidePaddedSkeleton": true
+    },
+    {
+      "indexNodeName": "ta2-2090.r",
+      "loaderNodeName": "ta2-2090r",
+      "laterality": "right",
+      "ta2": "2090",
+      "triangles": 408,
+      "indexBox": [
+        -0.07845,
+        1.60812,
+        -0.02909,
+        -0.07132,
+        1.64701,
+        0.00815
+      ],
+      "indexCenter": [
+        -0.07576,
+        1.63082,
+        -0.01005
+      ],
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled: fan from the epicranial aponeurosis to the cranial surface of the auricle; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      },
+      "rawBoundsMin": [
+        -0.1894138753414154,
+        1.812860369682312,
+        -0.06828135997056961
+      ],
+      "rawBoundsMax": [
+        -0.1721910834312439,
+        1.9065817594528198,
+        0.021631747484207153
+      ],
+      "alignedBoundsMin": [
+        -0.1894138753414154,
+        1.812860369682312,
+        -0.06828135997056961
+      ],
+      "alignedBoundsMax": [
+        -0.1721910834312439,
+        1.9065817594528198,
+        0.021631747484207153
+      ],
+      "alignedSignedCenterX": 0.18080247938632965,
+      "alignedMedialCrossing": 0,
+      "insidePaddedSkeleton": true
+    },
+    {
+      "indexNodeName": "ta2-2091.l",
+      "loaderNodeName": "ta2-2091l",
+      "laterality": "left",
+      "ta2": "2091",
+      "triangles": 300,
+      "indexBox": [
+        0.05694,
+        1.56276,
+        -0.0225,
+        0.06957,
+        1.57603,
+        -0.01474
+      ],
+      "indexCenter": [
+        0.06311,
+        1.56872,
+        -0.01863
+      ],
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled: strap from the mastoid process to the ponticulus of the concha; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      },
+      "rawBoundsMin": [
+        0.13746920228004456,
+        1.7032239437103271,
+        -0.05236639454960823
+      ],
+      "rawBoundsMax": [
+        0.1679728776216507,
+        1.7353485822677612,
+        -0.03362854942679405
+      ],
+      "alignedBoundsMin": [
+        0.13746920228004456,
+        1.7032239437103271,
+        -0.05236639454960823
+      ],
+      "alignedBoundsMax": [
+        0.1679728776216507,
+        1.7353485822677612,
+        -0.03362854942679405
+      ],
+      "alignedSignedCenterX": 0.15272103995084763,
+      "alignedMedialCrossing": 0,
+      "insidePaddedSkeleton": true
+    },
+    {
+      "indexNodeName": "ta2-2091.r",
+      "loaderNodeName": "ta2-2091r",
+      "laterality": "right",
+      "ta2": "2091",
+      "triangles": 300,
+      "indexBox": [
+        -0.06957,
+        1.56276,
+        -0.0225,
+        -0.05694,
+        1.57603,
+        -0.01474
+      ],
+      "indexCenter": [
+        -0.06311,
+        1.56871,
+        -0.01863
+      ],
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled: strap from the mastoid process to the ponticulus of the concha; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      },
+      "rawBoundsMin": [
+        -0.1679728776216507,
+        1.7032239437103271,
+        -0.05236639454960823
+      ],
+      "rawBoundsMax": [
+        -0.13746920228004456,
+        1.7353485822677612,
+        -0.03362854942679405
+      ],
+      "alignedBoundsMin": [
+        -0.1679728776216507,
+        1.7032239437103271,
+        -0.05236639454960823
+      ],
+      "alignedBoundsMax": [
+        -0.13746920228004456,
+        1.7353485822677612,
+        -0.03362854942679405
+      ],
+      "alignedSignedCenterX": 0.15272103995084763,
+      "alignedMedialCrossing": 0,
+      "insidePaddedSkeleton": true
+    }
+  ]
+}

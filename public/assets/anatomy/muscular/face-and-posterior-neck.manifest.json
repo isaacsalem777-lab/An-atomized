@@ -1,0 +1,211 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed; M3 face-and-posterior-neck bundle 1.0.0",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original face and posterior neck muscle separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+  "readiness": "runtime-ready",
+  "coverage": {
+    "required": 12,
+    "available": 12,
+    "planned": 0
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "bytes": 945928,
+    "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07"
+  },
+  "meshes": [
+    {
+      "assetId": "m3-muscular:corrugator-supercilii:left",
+      "structureId": "anatomy:muscle:corrugator-supercilii:left",
+      "sourceMeshId": "z-anatomy:muscular:corrugator-supercilii:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Corrugator_superciliil",
+      "nodePath": "corrugator-supercilii-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "left",
+      "triangles": 278,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Corrugator_superciliil"
+    },
+    {
+      "assetId": "m3-muscular:corrugator-supercilii:right",
+      "structureId": "anatomy:muscle:corrugator-supercilii:right",
+      "sourceMeshId": "z-anatomy:muscular:corrugator-supercilii:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Corrugator_superciliir",
+      "nodePath": "corrugator-supercilii-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "right",
+      "triangles": 278,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Corrugator_superciliir"
+    },
+    {
+      "assetId": "m3-muscular:levator-anguli-oris:left",
+      "structureId": "anatomy:muscle:levator-anguli-oris:left",
+      "sourceMeshId": "z-anatomy:muscular:levator-anguli-oris:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_anguli_orisl",
+      "nodePath": "levator-anguli-oris-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "left",
+      "triangles": 330,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Levator_anguli_orisl"
+    },
+    {
+      "assetId": "m3-muscular:levator-anguli-oris:right",
+      "structureId": "anatomy:muscle:levator-anguli-oris:right",
+      "sourceMeshId": "z-anatomy:muscular:levator-anguli-oris:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_anguli_orisr",
+      "nodePath": "levator-anguli-oris-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "right",
+      "triangles": 330,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Levator_anguli_orisr"
+    },
+    {
+      "assetId": "m3-muscular:levator-labii-superioris:left",
+      "structureId": "anatomy:muscle:levator-labii-superioris:left",
+      "sourceMeshId": "z-anatomy:muscular:levator-labii-superioris:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_labii_superiorisl",
+      "nodePath": "levator-labii-superioris-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "left",
+      "triangles": 540,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Levator_labii_superiorisl"
+    },
+    {
+      "assetId": "m3-muscular:levator-labii-superioris:right",
+      "structureId": "anatomy:muscle:levator-labii-superioris:right",
+      "sourceMeshId": "z-anatomy:muscular:levator-labii-superioris:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_labii_superiorisr",
+      "nodePath": "levator-labii-superioris-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "right",
+      "triangles": 540,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Levator_labii_superiorisr"
+    },
+    {
+      "assetId": "m3-muscular:nasalis:left",
+      "structureId": "anatomy:muscle:nasalis:left",
+      "sourceMeshId": "z-anatomy:muscular:nasalis:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Nasalis_musclel",
+      "nodePath": "nasalis-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "left",
+      "triangles": 704,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Nasalis_musclel"
+    },
+    {
+      "assetId": "m3-muscular:nasalis:right",
+      "structureId": "anatomy:muscle:nasalis:right",
+      "sourceMeshId": "z-anatomy:muscular:nasalis:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Nasalis_muscler",
+      "nodePath": "nasalis-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "right",
+      "triangles": 704,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Nasalis_muscler"
+    },
+    {
+      "assetId": "m3-muscular:levator-scapulae:left",
+      "structureId": "anatomy:muscle:levator-scapulae:left",
+      "sourceMeshId": "z-anatomy:muscular:levator-scapulae:left",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Levator_scapulael",
+      "nodePath": "levator-scapulae-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "left",
+      "triangles": 3082,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Levator_scapulael"
+    },
+    {
+      "assetId": "m3-muscular:levator-scapulae:right",
+      "structureId": "anatomy:muscle:levator-scapulae:right",
+      "sourceMeshId": "z-anatomy:muscular:levator-scapulae:right",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Levator_scapulaer",
+      "nodePath": "levator-scapulae-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "right",
+      "triangles": 3082,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Levator_scapulaer"
+    },
+    {
+      "assetId": "m3-muscular:longissimus-capitis:left",
+      "structureId": "anatomy:muscle:longissimus-capitis:left",
+      "sourceMeshId": "z-anatomy:muscular:longissimus-capitis:left",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_capitis_musclel",
+      "nodePath": "longissimus-capitis-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "left",
+      "triangles": 1574,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Longissimus_capitis_musclel"
+    },
+    {
+      "assetId": "m3-muscular:longissimus-capitis:right",
+      "structureId": "anatomy:muscle:longissimus-capitis:right",
+      "sourceMeshId": "z-anatomy:muscular:longissimus-capitis:right",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_capitis_muscler",
+      "nodePath": "longissimus-capitis-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "laterality": "right",
+      "triangles": 1574,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "sourceNode": "Longissimus_capitis_muscler"
+    }
+  ]
+}

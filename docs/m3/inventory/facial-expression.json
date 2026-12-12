@@ -1,0 +1,503 @@
+{
+  "status": "provisional-source-reconciliation",
+  "scope": "Selected periocular and perioral facial-expression muscles and TA2 subdivisions",
+  "foundation": "c6ac3ee8b9570d6302bc9fa6c7e2cbf88a1adff7",
+  "sources": {
+    "ta2": {
+      "release": "2.07",
+      "url": "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+      "pages": [
+        74,
+        75
+      ],
+      "endnotes": [
+        298,
+        301
+      ]
+    },
+    "fma": {
+      "exactPreferredLabelSearchUrl": "https://www.ebi.ac.uk/ols4/api/search?ontology=fma&exact=true",
+      "iriPrefix": "http://purl.org/sig/ont/fma/fma",
+      "note": "Exact preferred-label crosswalk as served by EMBL-EBI OLS4. Null means no exact match verified; this does not establish ontology absence."
+    },
+    "meshInventory": {
+      "commit": "10db7d3",
+      "file": "scripts/zanatomy-fbx-inventory.json",
+      "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+      "fbxSha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+      "fbxBytes": 37343180,
+      "license": "CC BY-SA 4.0; upstream BodyParts3D attribution applies",
+      "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed"
+    }
+  },
+  "records": [
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:left",
+      "parentId": null,
+      "name": "Orbicularis oculi",
+      "kind": "whole",
+      "side": "left",
+      "ta2Id": 2066,
+      "fmaTermId": "FMA:46779",
+      "fmaInstanceId": "FMA:46793",
+      "aliases": [],
+      "geometryStatus": "source-aggregate-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Orbital_part_of_orbicularis_oculil",
+          "triangles": 2390,
+          "sourceXBounds": [
+            0.9089,
+            5.3366
+          ]
+        },
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Palpebral_part_of_orbicularis_oculil",
+          "triangles": 830,
+          "sourceXBounds": [
+            1.2751,
+            4.6372
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:right",
+      "parentId": null,
+      "name": "Orbicularis oculi",
+      "kind": "whole",
+      "side": "right",
+      "ta2Id": 2066,
+      "fmaTermId": "FMA:46779",
+      "fmaInstanceId": "FMA:46792",
+      "aliases": [],
+      "geometryStatus": "source-aggregate-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Orbital_part_of_orbicularis_oculir",
+          "triangles": 2390,
+          "sourceXBounds": [
+            -5.3366,
+            -0.9089
+          ]
+        },
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Palpebral_part_of_orbicularis_oculir",
+          "triangles": 830,
+          "sourceXBounds": [
+            -4.6372,
+            -1.2751
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:orbital:left",
+      "parentId": "anatomy:muscle:orbicularis-oculi:left",
+      "name": "Orbital part of orbicularis oculi",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2070,
+      "fmaTermId": "FMA:46781",
+      "fmaInstanceId": "FMA:46783",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Orbital_part_of_orbicularis_oculil",
+          "triangles": 2390,
+          "sourceXBounds": [
+            0.9089,
+            5.3366
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:orbital:right",
+      "parentId": "anatomy:muscle:orbicularis-oculi:right",
+      "name": "Orbital part of orbicularis oculi",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2070,
+      "fmaTermId": "FMA:46781",
+      "fmaInstanceId": "FMA:46782",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Orbital_part_of_orbicularis_oculir",
+          "triangles": 2390,
+          "sourceXBounds": [
+            -5.3366,
+            -0.9089
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:palpebral:left",
+      "parentId": "anatomy:muscle:orbicularis-oculi:left",
+      "name": "Palpebral part of orbicularis oculi",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2067,
+      "fmaTermId": "FMA:46784",
+      "fmaInstanceId": "FMA:46786",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Palpebral_part_of_orbicularis_oculil",
+          "triangles": 830,
+          "sourceXBounds": [
+            1.2751,
+            4.6372
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:palpebral:right",
+      "parentId": "anatomy:muscle:orbicularis-oculi:right",
+      "name": "Palpebral part of orbicularis oculi",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2067,
+      "fmaTermId": "FMA:46784",
+      "fmaInstanceId": "FMA:46785",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Palpebral_part_of_orbicularis_oculir",
+          "triangles": 830,
+          "sourceXBounds": [
+            -4.6372,
+            -1.2751
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:deep-palpebral:left",
+      "parentId": "anatomy:muscle:orbicularis-oculi:palpebral:left",
+      "name": "Deep palpebral part of orbicularis oculi",
+      "kind": "part",
+      "side": "left",
+      "ta2Id": 2069,
+      "fmaTermId": "FMA:59420",
+      "fmaInstanceId": "FMA:59424",
+      "aliases": [
+        "Lacrimal part of orbicularis oculi",
+        "Horner's muscle"
+      ],
+      "geometryStatus": "missing-independent-source-node",
+      "sourceNodes": [],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:deep-palpebral:right",
+      "parentId": "anatomy:muscle:orbicularis-oculi:palpebral:right",
+      "name": "Deep palpebral part of orbicularis oculi",
+      "kind": "part",
+      "side": "right",
+      "ta2Id": 2069,
+      "fmaTermId": "FMA:59420",
+      "fmaInstanceId": "FMA:59423",
+      "aliases": [
+        "Lacrimal part of orbicularis oculi",
+        "Horner's muscle"
+      ],
+      "geometryStatus": "missing-independent-source-node",
+      "sourceNodes": [],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:ciliary:left",
+      "parentId": "anatomy:muscle:orbicularis-oculi:palpebral:left",
+      "name": "Ciliary bundle of orbicularis oculi",
+      "kind": "bundle",
+      "side": "left",
+      "ta2Id": 2068,
+      "fmaTermId": "FMA:59419",
+      "fmaInstanceId": "FMA:59422",
+      "aliases": [
+        "Ciliary part of orbicularis oculi",
+        "Muscle of Riolan"
+      ],
+      "geometryStatus": "missing-independent-source-node",
+      "sourceNodes": [],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oculi:ciliary:right",
+      "parentId": "anatomy:muscle:orbicularis-oculi:palpebral:right",
+      "name": "Ciliary bundle of orbicularis oculi",
+      "kind": "bundle",
+      "side": "right",
+      "ta2Id": 2068,
+      "fmaTermId": "FMA:59419",
+      "fmaInstanceId": "FMA:59421",
+      "aliases": [
+        "Ciliary part of orbicularis oculi",
+        "Muscle of Riolan"
+      ],
+      "geometryStatus": "missing-independent-source-node",
+      "sourceNodes": [],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:zygomaticus-major:left",
+      "parentId": null,
+      "name": "Zygomaticus major",
+      "kind": "whole",
+      "side": "left",
+      "ta2Id": 2079,
+      "fmaTermId": "FMA:46810",
+      "fmaInstanceId": "FMA:46813",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Zygomaticus_major_musclel",
+          "triangles": 798,
+          "sourceXBounds": [
+            2.6094,
+            5.5477
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:zygomaticus-major:right",
+      "parentId": null,
+      "name": "Zygomaticus major",
+      "kind": "whole",
+      "side": "right",
+      "ta2Id": 2079,
+      "fmaTermId": "FMA:46810",
+      "fmaInstanceId": "FMA:46812",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Zygomaticus_major_muscler",
+          "triangles": 798,
+          "sourceXBounds": [
+            -5.5477,
+            -2.6094
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:zygomaticus-minor:left",
+      "parentId": null,
+      "name": "Zygomaticus minor",
+      "kind": "whole",
+      "side": "left",
+      "ta2Id": 2080,
+      "fmaTermId": "FMA:46811",
+      "fmaInstanceId": "FMA:46815",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Zygomaticus_minor_musclel",
+          "triangles": 432,
+          "sourceXBounds": [
+            1.2737,
+            5.0343
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:zygomaticus-minor:right",
+      "parentId": null,
+      "name": "Zygomaticus minor",
+      "kind": "whole",
+      "side": "right",
+      "ta2Id": 2080,
+      "fmaTermId": "FMA:46811",
+      "fmaInstanceId": "FMA:46814",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Zygomaticus_minor_muscler",
+          "triangles": 432,
+          "sourceXBounds": [
+            -5.0344,
+            -1.2737
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:buccinator:left",
+      "parentId": null,
+      "name": "Buccinator",
+      "kind": "whole",
+      "side": "left",
+      "ta2Id": 2086,
+      "fmaTermId": "FMA:46834",
+      "fmaInstanceId": "FMA:46836",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Bucinatorl",
+          "triangles": 884,
+          "sourceXBounds": [
+            2.0879,
+            3.5856
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:buccinator:right",
+      "parentId": null,
+      "name": "Buccinator",
+      "kind": "whole",
+      "side": "right",
+      "ta2Id": 2086,
+      "fmaTermId": "FMA:46834",
+      "fmaInstanceId": "FMA:46835",
+      "aliases": [],
+      "geometryStatus": "source-independent-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Bucinatorr",
+          "triangles": 884,
+          "sourceXBounds": [
+            -3.5856,
+            -2.0879
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oris:unpaired",
+      "parentId": null,
+      "name": "Orbicularis oris",
+      "kind": "whole",
+      "side": "unpaired",
+      "ta2Id": 2073,
+      "fmaTermId": "FMA:46841",
+      "fmaInstanceId": "FMA:46841",
+      "aliases": [
+        "Orbicularis oris muscle"
+      ],
+      "geometryStatus": "source-aggregate-candidate",
+      "sourceNodes": [
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Orbicularis_oris_musclel",
+          "triangles": 1880,
+          "sourceXBounds": [
+            0.0038,
+            3.2143
+          ]
+        },
+        {
+          "nodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Orbicularis_oris_muscler",
+          "triangles": 1880,
+          "sourceXBounds": [
+            -3.2143,
+            -0.0038
+          ]
+        }
+      ],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oris:marginal:unpaired",
+      "parentId": "anatomy:muscle:orbicularis-oris:unpaired",
+      "name": "Marginal part of orbicularis oris",
+      "kind": "part",
+      "side": "unpaired",
+      "ta2Id": 2074,
+      "fmaTermId": "FMA:276073",
+      "fmaInstanceId": "FMA:276073",
+      "aliases": [],
+      "geometryStatus": "missing-independent-source-node",
+      "sourceNodes": [],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    },
+    {
+      "id": "anatomy:muscle:orbicularis-oris:labial:unpaired",
+      "parentId": "anatomy:muscle:orbicularis-oris:unpaired",
+      "name": "Labial part of orbicularis oris",
+      "kind": "part",
+      "side": "unpaired",
+      "ta2Id": 2075,
+      "fmaTermId": null,
+      "fmaInstanceId": null,
+      "aliases": [],
+      "geometryStatus": "missing-independent-source-node",
+      "sourceNodes": [],
+      "runtimeStatus": "not-integrated",
+      "factStatus": "not-reviewed"
+    }
+  ],
+  "unresolved": [
+    {
+      "issue": "Orbicularis oris laterality and geometry",
+      "detail": "One provisional whole perioral complex. FMA exact lookup found no exact left/right terms. Verify midline alignment. TA2 marginal/labial part boundaries cannot be inferred from bilateral source halves.",
+      "references": [
+        "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+        "https://pubmed.ncbi.nlm.nih.gov/16547604/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11184418/"
+      ]
+    },
+    {
+      "issue": "Orbicularis oculi fine subdivisions",
+      "detail": "Model contains separate orbital and palpebral nodes per side without separately named deep palpebral or ciliary nodes. Review coverage inside the aggregate. Preserve the ciliary bundle classification pending separate selection review.",
+      "references": [
+        "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC1571450/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11184418/"
+      ]
+    },
+    {
+      "issue": "Labial versus peripheral naming",
+      "detail": "Exact FMA lookup found peripheral part FMA:276067, without an exact TA2-named labial match. Review boundaries before assigning equivalence.",
+      "references": [
+        "https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf",
+        "https://www.ebi.ac.uk/ols4/ontologies/fma"
+      ]
+    }
+  ]
+}

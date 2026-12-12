@@ -1,0 +1,59 @@
+{
+  "generatedBy": "manual review of lucgrn3/anatomy-models index.json, credits.json, LICENSE and docs/m3/inventory/head-neck-coverage.json at HEPHESTUS Bot2 e74940d; candidate reference integration/m3-head-neck-geometry at 7b1228f",
+  "purpose": "Bot2 licensed external geometry crosswalk for the bilateral depressor supercilii nodes that are independently named in lucgrn3/anatomy-models but absent from the pinned Z-Anatomy inventory. Not an approval of lesson registration or curriculum coverage.",
+  "source": {
+    "dataset": "lucgrn3/anatomy-models muscles.glb",
+    "url": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/muscles.glb",
+    "sha256": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981",
+    "bytes": 3951324,
+    "indexUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/index.json",
+    "indexSha256": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19",
+    "creditsUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/credits.json",
+    "creditsSha256": "eae07727e53559ff4584bb10aa1955af78ebf11b8530edaaca21c28178a3116a",
+    "licenseUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/LICENSE",
+    "licenseSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69",
+    "licenseId": "lucgrn3-cc-by-sa-4.0",
+    "frame": {
+      "up": "+Y",
+      "anterior": "+Z",
+      "units": "m"
+    }
+  },
+  "selectionRules": [
+    "Only the exact independently named whole-slip nodes ta2-2072.l and ta2-2072.r are accepted for TA2 2072 depressor supercilii.",
+    "Node laterality is verified after alignment by signed centroid X against the established runtime convention (left positive, right negative).",
+    "The upstream 'ours' credit and CC BY-SA 4.0 licence are retained verbatim. These are licensed authored whole-slip models, not synthetic placeholders, mirrored substitutes, or arbitrary mesh partitions.",
+    "Registered endpoint measurements are reported for SIX-SIDED-PRISM review. They are geometry measurements only and do not themselves approve the medial orbital rim or medial eyebrow attachment interpretation.",
+    "No other layer, group, label-only structure, or neighbouring facial muscle is included."
+  ],
+  "targets": [
+    {
+      "id": "anatomy:muscle:depressor-supercilii:left",
+      "laterality": "left",
+      "classification": "authored-whole-slip-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix DR-031 TA2 2072 identifies depressor supercilii. The licensed dataset exposes one independently named whole-slip node ta2-2072.l for the left side, with an upstream credit describing a slip from the medial orbital margin to the medial eyebrow.",
+      "sourceNode": {
+        "indexName": "ta2-2072.l",
+        "loaderName": "ta2-2072l",
+        "triangles": 300,
+        "creditSource": "ours",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "modelled: slip from the medial orbital margin to the medial eyebrow; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      }
+    },
+    {
+      "id": "anatomy:muscle:depressor-supercilii:right",
+      "laterality": "right",
+      "classification": "authored-whole-slip-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix DR-031 TA2 2072 identifies depressor supercilii. The licensed dataset exposes one independently named whole-slip node ta2-2072.r for the right side, with an upstream credit describing a slip from the medial orbital margin to the medial eyebrow.",
+      "sourceNode": {
+        "indexName": "ta2-2072.r",
+        "loaderName": "ta2-2072r",
+        "triangles": 300,
+        "creditSource": "ours",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "modelled: slip from the medial orbital margin to the medial eyebrow; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      }
+    }
+  ]
+}

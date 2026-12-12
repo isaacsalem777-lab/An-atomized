@@ -1,0 +1,624 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1720" height="1240" viewBox="0 0 1720 1240" role="img" aria-labelledby="preview-title preview-desc">
+  <title id="preview-title">AN-ATOMIZED curriculum visual identity preview</title>
+  <desc id="preview-desc">Preview sheet showing chapter emblems, chapter identity plates, anatomical category icons, lesson phase symbols, and progression elements.</desc>
+  <rect width="1720" height="1240" fill="#060A10"/>
+  <g opacity=".32" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h1720M0 160h1720M0 240h1720M0 320h1720M0 400h1720M0 480h1720M0 560h1720M0 640h1720M0 720h1720M0 800h1720M0 880h1720M0 960h1720M0 1040h1720M0 1120h1720M0 1200h1720"/>
+    <path d="M80 0v1240M160 0v1240M240 0v1240M320 0v1240M400 0v1240M480 0v1240M560 0v1240M640 0v1240M720 0v1240M800 0v1240M880 0v1240M960 0v1240M1040 0v1240M1120 0v1240M1200 0v1240M1280 0v1240M1360 0v1240M1440 0v1240M1520 0v1240M1600 0v1240M1680 0v1240"/>
+  </g>
+  <path d="M40 34h1640" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="72" font-family="Space Grotesk, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="4" fill="#D8DCD5">AN-ATOMIZED <tspan fill="#4ED7E5">/</tspan> CURRICULUM VISUAL SYSTEM</text>
+  <text x="1680" y="70" text-anchor="end" font-family="DM Mono, Consolas, monospace" font-size="12" letter-spacing="1.4" fill="#8CA7BE">ORIGINAL SVG ASSET PACK · 64PX ICON GRID · CYAN / ELECTRIC / AMBER</text>
+
+  <text x="40" y="132" font-family="DM Mono, Consolas, monospace" font-size="12" letter-spacing="2.4" fill="#4ED7E5">01</text><text x="92" y="132" font-family="Space Grotesk, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#D8DCD5">CHAPTER EMBLEMS</text><path d="M40 146h1640" stroke="#1E3850" stroke-width="1"/>
+  <g transform="translate(112 168)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M21 23 26 14H38L43 23 41 37 35 42V50H29V42L23 37Z"/>
+  <path d="M26 30 31 27 36 30 31 35Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M25 45v5m5-5v5m5-5v5" stroke="#F2A33C" stroke-width="1.6"/>
+  <path d="M18 18 14 14m32 4 4-4" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M32 8v4" stroke="#F2A33C" stroke-width="2"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">01</text>
+  </g></g>
+  <text x="176" y="312" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">01 SKELETON</text>
+  <g transform="translate(262 168)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M14 20 32 31 50 20M14 44 32 33 50 44"/>
+  <path d="M20 16 32 27 44 16M20 48 32 37 44 48" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M32 24 38 32 32 40 26 32Z" fill="#F2A33C" stroke="none"/>
+  <path d="M12 32h8m24 0h8" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">02</text>
+  </g></g>
+  <text x="326" y="312" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">02 MUSCULAR SYSTEM</text>
+  <g transform="translate(412 168)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 24 18 14M32 24 46 14M24 32 12 34M40 32 52 34M32 40 20 52M32 40 44 52"/>
+  <path d="M32 23 41 32 32 41 23 32Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M18 10 22 14 18 18 14 14ZM46 10 50 14 46 18 42 14ZM10 30 14 34 10 38 6 34ZM54 30 58 34 54 38 50 34ZM18 48 22 52 18 56 14 52ZM46 48 50 52 46 56 42 52Z" fill="#F2A33C" stroke="none"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">03</text>
+  </g></g>
+  <text x="476" y="312" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">03 NERVOUS SYSTEM</text>
+  <g transform="translate(562 168)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 10 47 18 50 34 39 47 22 45 14 31 21 18Z"/>
+  <path d="M32 17 41 22 43 33 35 41 25 39 20 30 25 22Z" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M28 28 32 24 36 28 32 32Z" fill="#F2A33C" stroke="none"/>
+  <path d="M14 31H9m46 3h-5" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">04</text>
+  </g></g>
+  <text x="626" y="312" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">04 CIRCULATORY SYSTEM</text>
+  <g transform="translate(712 168)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 10v20M32 30 20 38 16 52M32 30 44 38 48 52"/>
+  <path d="M20 38 12 42 14 54 25 56 26 44Z"/>
+  <path d="M44 38 52 42 50 54 39 56 38 44Z"/>
+  <path d="M24 44 18 48m22-4 6 4" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M26 22h12" stroke="#F2A33C" stroke-width="2"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">05</text>
+  </g></g>
+  <text x="776" y="312" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">05 RESPIRATORY SYSTEM</text>
+  <g transform="translate(862 168)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M18 16h22v10H26v10h20v12H22"/>
+  <path d="M40 26h6m-6 10h10" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M18 12v4m22-4v4M22 48v4" stroke="#F2A33C" stroke-width="1.6"/>
+  <path d="M20 46h8" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">06</text>
+  </g></g>
+  <text x="926" y="312" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">06 DIGESTIVE SYSTEM</text>
+  <g transform="translate(1012 168)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 16 44 27 40 44H24L20 27Z"/>
+  <path d="M32 23 37 29 34 38h-4l-3-9Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M32 12V5m17 12 5-5m-3 23h6M15 17l-5-5m5 22H9m23 18v7" stroke="#4ED7E5" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="2.2" fill="#F2A33C" stroke="none"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">07</text>
+  </g></g>
+  <text x="1076" y="312" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">07 ENDOCRINE SYSTEM</text>
+  <g transform="translate(1162 168)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 20 32 32 48 20M16 20 20 44 32 32 44 44 48 20"/>
+  <path d="M16 16 20 20 16 24 12 20ZM32 28 36 32 32 36 28 32ZM48 16 52 20 48 24 44 20ZM20 40 24 44 20 48 16 44ZM44 40 48 44 44 48 40 44Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M26 26 32 32 38 26" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">08</text>
+  </g></g>
+  <text x="1226" y="312" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">08 LYMPHATIC SYSTEM</text>
+  <g transform="translate(1312 168)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 16h10l6 16M48 16H38l-6 16"/>
+  <path d="M32 32 26 40v10h12V40Z"/>
+  <path d="M22 30h20" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M32 36v10" stroke="#F2A33C" stroke-width="1.8"/>
+  <path d="M14 12h6m24 0h6" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">09</text>
+  </g></g>
+  <text x="1376" y="312" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">09 URINARY SYSTEM</text>
+  <g transform="translate(1462 168)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M22 14c16 8 16 28 0 36M42 14C26 22 26 42 42 50"/>
+  <path d="M26 22h12M24 32h16M26 42h12" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M32 24 38 32 32 40 26 32Z" fill="#F2A33C" stroke="none"/>
+  <path d="M16 12v4m32-4v4" stroke="#EF6672" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">10</text>
+  </g></g>
+  <text x="1526" y="312" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">10 REPRODUCTIVE SYSTEM</text>
+
+  <text x="40" y="360" font-family="DM Mono, Consolas, monospace" font-size="12" letter-spacing="2.4" fill="#4ED7E5">02</text><text x="92" y="360" font-family="Space Grotesk, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#D8DCD5">CHAPTER IDENTITY PLATES</text><path d="M40 374h1640" stroke="#1E3850" stroke-width="1"/>
+  <g transform="translate(28 392) scale(0.5)"><g style="color:#D8DCD5">
+    <path d="M20 10h600l10 10v180l-10 10H20L10 200V20Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M20 10h120M500 10h120M20 210h120M500 210h120" stroke="#4ED7E5" stroke-width="2"/>
+    <g opacity=".24" stroke="#1E3850" stroke-width="1" fill="none">
+      <path d="M0 44h640M0 88h640M0 132h640M0 176h640"/>
+      <path d="M44 0v220M88 0v220M132 0v220M176 0v220M220 0v220M264 0v220M308 0v220M352 0v220M396 0v220M440 0v220M484 0v220M528 0v220M572 0v220M616 0v220"/>
+    </g>
+    <g transform="translate(28 42)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M21 23 26 14H38L43 23 41 37 35 42V50H29V42L23 37Z"/>
+  <path d="M26 30 31 27 36 30 31 35Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M25 45v5m5-5v5m5-5v5" stroke="#F2A33C" stroke-width="1.6"/>
+  <path d="M18 18 14 14m32 4 4-4" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M32 8v4" stroke="#F2A33C" stroke-width="2"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    
+  </g></g>
+    <path d="M178 20v180" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M174 44h8m-8 46h8m-8 46h8m-8 46h8" stroke="#F2A33C" stroke-width="2"/>
+    <text x="202" y="58" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="3" fill="#4ED7E5">CHAPTER 01</text>
+    <text x="202" y="96" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#D8DCD5">SKELETON</text>
+    <text x="202" y="124" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#8CA7BE">Bones of the skull, spine, thorax, pelvis, and limbs</text>
+    <text x="610" y="58" text-anchor="end" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2A33C">01<tspan font-size="11" fill="#8CA7BE"> / 10</tspan></text>
+    <path d="M202 174h300" stroke="#1E3850" stroke-width="1"/>
+    <rect x="202" y="170" width="22" height="9" fill="#F2A33C" opacity="1"/><rect x="232" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="262" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="292" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="322" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="352" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="382" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="412" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="442" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="472" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/>
+    <text x="520" y="180" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.5" fill="#8CA7BE">AN-ATOMIZED</text>
+    <path d="M550 196 558 188h18l8 8-8 8h-18Z" fill="none" stroke="#4ED7E5" stroke-width="1.4"/>
+    <path d="M558 196h18" stroke="#F2A33C" stroke-width="1.4"/>
+  </g></g>
+  <g transform="translate(364 392) scale(0.5)"><g style="color:#D8DCD5">
+    <path d="M20 10h600l10 10v180l-10 10H20L10 200V20Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M20 10h120M500 10h120M20 210h120M500 210h120" stroke="#4ED7E5" stroke-width="2"/>
+    <g opacity=".24" stroke="#1E3850" stroke-width="1" fill="none">
+      <path d="M0 44h640M0 88h640M0 132h640M0 176h640"/>
+      <path d="M44 0v220M88 0v220M132 0v220M176 0v220M220 0v220M264 0v220M308 0v220M352 0v220M396 0v220M440 0v220M484 0v220M528 0v220M572 0v220M616 0v220"/>
+    </g>
+    <g transform="translate(28 42)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M14 20 32 31 50 20M14 44 32 33 50 44"/>
+  <path d="M20 16 32 27 44 16M20 48 32 37 44 48" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M32 24 38 32 32 40 26 32Z" fill="#F2A33C" stroke="none"/>
+  <path d="M12 32h8m24 0h8" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    
+  </g></g>
+    <path d="M178 20v180" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M174 44h8m-8 46h8m-8 46h8m-8 46h8" stroke="#F2A33C" stroke-width="2"/>
+    <text x="202" y="58" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="3" fill="#4ED7E5">CHAPTER 02</text>
+    <text x="202" y="96" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#D8DCD5">MUSCULAR SYSTEM</text>
+    <text x="202" y="124" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#8CA7BE">Muscles that move the skeleton</text>
+    <text x="610" y="58" text-anchor="end" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2A33C">02<tspan font-size="11" fill="#8CA7BE"> / 10</tspan></text>
+    <path d="M202 174h300" stroke="#1E3850" stroke-width="1"/>
+    <rect x="202" y="170" width="22" height="9" fill="#F2A33C" opacity="1"/><rect x="232" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="262" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="292" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="322" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="352" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="382" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="412" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="442" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="472" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/>
+    <text x="520" y="180" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.5" fill="#8CA7BE">AN-ATOMIZED</text>
+    <path d="M550 196 558 188h18l8 8-8 8h-18Z" fill="none" stroke="#4ED7E5" stroke-width="1.4"/>
+    <path d="M558 196h18" stroke="#F2A33C" stroke-width="1.4"/>
+  </g></g>
+  <g transform="translate(700 392) scale(0.5)"><g style="color:#D8DCD5">
+    <path d="M20 10h600l10 10v180l-10 10H20L10 200V20Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M20 10h120M500 10h120M20 210h120M500 210h120" stroke="#4ED7E5" stroke-width="2"/>
+    <g opacity=".24" stroke="#1E3850" stroke-width="1" fill="none">
+      <path d="M0 44h640M0 88h640M0 132h640M0 176h640"/>
+      <path d="M44 0v220M88 0v220M132 0v220M176 0v220M220 0v220M264 0v220M308 0v220M352 0v220M396 0v220M440 0v220M484 0v220M528 0v220M572 0v220M616 0v220"/>
+    </g>
+    <g transform="translate(28 42)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 24 18 14M32 24 46 14M24 32 12 34M40 32 52 34M32 40 20 52M32 40 44 52"/>
+  <path d="M32 23 41 32 32 41 23 32Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M18 10 22 14 18 18 14 14ZM46 10 50 14 46 18 42 14ZM10 30 14 34 10 38 6 34ZM54 30 58 34 54 38 50 34ZM18 48 22 52 18 56 14 52ZM46 48 50 52 46 56 42 52Z" fill="#F2A33C" stroke="none"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    
+  </g></g>
+    <path d="M178 20v180" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M174 44h8m-8 46h8m-8 46h8m-8 46h8" stroke="#F2A33C" stroke-width="2"/>
+    <text x="202" y="58" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="3" fill="#4ED7E5">CHAPTER 03</text>
+    <text x="202" y="96" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#D8DCD5">NERVOUS SYSTEM</text>
+    <text x="202" y="124" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#8CA7BE">Brain, nerves, and signaling</text>
+    <text x="610" y="58" text-anchor="end" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2A33C">03<tspan font-size="11" fill="#8CA7BE"> / 10</tspan></text>
+    <path d="M202 174h300" stroke="#1E3850" stroke-width="1"/>
+    <rect x="202" y="170" width="22" height="9" fill="#F2A33C" opacity="1"/><rect x="232" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="262" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="292" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="322" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="352" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="382" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="412" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="442" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="472" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/>
+    <text x="520" y="180" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.5" fill="#8CA7BE">AN-ATOMIZED</text>
+    <path d="M550 196 558 188h18l8 8-8 8h-18Z" fill="none" stroke="#4ED7E5" stroke-width="1.4"/>
+    <path d="M558 196h18" stroke="#F2A33C" stroke-width="1.4"/>
+  </g></g>
+  <g transform="translate(1036 392) scale(0.5)"><g style="color:#D8DCD5">
+    <path d="M20 10h600l10 10v180l-10 10H20L10 200V20Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M20 10h120M500 10h120M20 210h120M500 210h120" stroke="#4ED7E5" stroke-width="2"/>
+    <g opacity=".24" stroke="#1E3850" stroke-width="1" fill="none">
+      <path d="M0 44h640M0 88h640M0 132h640M0 176h640"/>
+      <path d="M44 0v220M88 0v220M132 0v220M176 0v220M220 0v220M264 0v220M308 0v220M352 0v220M396 0v220M440 0v220M484 0v220M528 0v220M572 0v220M616 0v220"/>
+    </g>
+    <g transform="translate(28 42)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 10 47 18 50 34 39 47 22 45 14 31 21 18Z"/>
+  <path d="M32 17 41 22 43 33 35 41 25 39 20 30 25 22Z" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M28 28 32 24 36 28 32 32Z" fill="#F2A33C" stroke="none"/>
+  <path d="M14 31H9m46 3h-5" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    
+  </g></g>
+    <path d="M178 20v180" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M174 44h8m-8 46h8m-8 46h8m-8 46h8" stroke="#F2A33C" stroke-width="2"/>
+    <text x="202" y="58" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="3" fill="#4ED7E5">CHAPTER 04</text>
+    <text x="202" y="96" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#D8DCD5">CIRCULATORY SYSTEM</text>
+    <text x="202" y="124" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#8CA7BE">Heart, blood, and vessels</text>
+    <text x="610" y="58" text-anchor="end" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2A33C">04<tspan font-size="11" fill="#8CA7BE"> / 10</tspan></text>
+    <path d="M202 174h300" stroke="#1E3850" stroke-width="1"/>
+    <rect x="202" y="170" width="22" height="9" fill="#F2A33C" opacity="1"/><rect x="232" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="262" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="292" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="322" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="352" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="382" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="412" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="442" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="472" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/>
+    <text x="520" y="180" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.5" fill="#8CA7BE">AN-ATOMIZED</text>
+    <path d="M550 196 558 188h18l8 8-8 8h-18Z" fill="none" stroke="#4ED7E5" stroke-width="1.4"/>
+    <path d="M558 196h18" stroke="#F2A33C" stroke-width="1.4"/>
+  </g></g>
+  <g transform="translate(1372 392) scale(0.5)"><g style="color:#D8DCD5">
+    <path d="M20 10h600l10 10v180l-10 10H20L10 200V20Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M20 10h120M500 10h120M20 210h120M500 210h120" stroke="#4ED7E5" stroke-width="2"/>
+    <g opacity=".24" stroke="#1E3850" stroke-width="1" fill="none">
+      <path d="M0 44h640M0 88h640M0 132h640M0 176h640"/>
+      <path d="M44 0v220M88 0v220M132 0v220M176 0v220M220 0v220M264 0v220M308 0v220M352 0v220M396 0v220M440 0v220M484 0v220M528 0v220M572 0v220M616 0v220"/>
+    </g>
+    <g transform="translate(28 42)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 10v20M32 30 20 38 16 52M32 30 44 38 48 52"/>
+  <path d="M20 38 12 42 14 54 25 56 26 44Z"/>
+  <path d="M44 38 52 42 50 54 39 56 38 44Z"/>
+  <path d="M24 44 18 48m22-4 6 4" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M26 22h12" stroke="#F2A33C" stroke-width="2"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    
+  </g></g>
+    <path d="M178 20v180" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M174 44h8m-8 46h8m-8 46h8m-8 46h8" stroke="#F2A33C" stroke-width="2"/>
+    <text x="202" y="58" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="3" fill="#4ED7E5">CHAPTER 05</text>
+    <text x="202" y="96" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#D8DCD5">RESPIRATORY SYSTEM</text>
+    <text x="202" y="124" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#8CA7BE">Lungs and airways</text>
+    <text x="610" y="58" text-anchor="end" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2A33C">05<tspan font-size="11" fill="#8CA7BE"> / 10</tspan></text>
+    <path d="M202 174h300" stroke="#1E3850" stroke-width="1"/>
+    <rect x="202" y="170" width="22" height="9" fill="#F2A33C" opacity="1"/><rect x="232" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="262" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="292" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="322" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="352" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="382" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="412" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="442" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="472" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/>
+    <text x="520" y="180" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.5" fill="#8CA7BE">AN-ATOMIZED</text>
+    <path d="M550 196 558 188h18l8 8-8 8h-18Z" fill="none" stroke="#4ED7E5" stroke-width="1.4"/>
+    <path d="M558 196h18" stroke="#F2A33C" stroke-width="1.4"/>
+  </g></g>
+  <g transform="translate(28 528) scale(0.5)"><g style="color:#D8DCD5">
+    <path d="M20 10h600l10 10v180l-10 10H20L10 200V20Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M20 10h120M500 10h120M20 210h120M500 210h120" stroke="#4ED7E5" stroke-width="2"/>
+    <g opacity=".24" stroke="#1E3850" stroke-width="1" fill="none">
+      <path d="M0 44h640M0 88h640M0 132h640M0 176h640"/>
+      <path d="M44 0v220M88 0v220M132 0v220M176 0v220M220 0v220M264 0v220M308 0v220M352 0v220M396 0v220M440 0v220M484 0v220M528 0v220M572 0v220M616 0v220"/>
+    </g>
+    <g transform="translate(28 42)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M18 16h22v10H26v10h20v12H22"/>
+  <path d="M40 26h6m-6 10h10" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M18 12v4m22-4v4M22 48v4" stroke="#F2A33C" stroke-width="1.6"/>
+  <path d="M20 46h8" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    
+  </g></g>
+    <path d="M178 20v180" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M174 44h8m-8 46h8m-8 46h8m-8 46h8" stroke="#F2A33C" stroke-width="2"/>
+    <text x="202" y="58" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="3" fill="#4ED7E5">CHAPTER 06</text>
+    <text x="202" y="96" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#D8DCD5">DIGESTIVE SYSTEM</text>
+    <text x="202" y="124" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#8CA7BE">From mouth to intestines</text>
+    <text x="610" y="58" text-anchor="end" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2A33C">06<tspan font-size="11" fill="#8CA7BE"> / 10</tspan></text>
+    <path d="M202 174h300" stroke="#1E3850" stroke-width="1"/>
+    <rect x="202" y="170" width="22" height="9" fill="#F2A33C" opacity="1"/><rect x="232" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="262" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="292" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="322" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="352" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="382" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="412" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="442" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="472" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/>
+    <text x="520" y="180" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.5" fill="#8CA7BE">AN-ATOMIZED</text>
+    <path d="M550 196 558 188h18l8 8-8 8h-18Z" fill="none" stroke="#4ED7E5" stroke-width="1.4"/>
+    <path d="M558 196h18" stroke="#F2A33C" stroke-width="1.4"/>
+  </g></g>
+  <g transform="translate(364 528) scale(0.5)"><g style="color:#D8DCD5">
+    <path d="M20 10h600l10 10v180l-10 10H20L10 200V20Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M20 10h120M500 10h120M20 210h120M500 210h120" stroke="#4ED7E5" stroke-width="2"/>
+    <g opacity=".24" stroke="#1E3850" stroke-width="1" fill="none">
+      <path d="M0 44h640M0 88h640M0 132h640M0 176h640"/>
+      <path d="M44 0v220M88 0v220M132 0v220M176 0v220M220 0v220M264 0v220M308 0v220M352 0v220M396 0v220M440 0v220M484 0v220M528 0v220M572 0v220M616 0v220"/>
+    </g>
+    <g transform="translate(28 42)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 16 44 27 40 44H24L20 27Z"/>
+  <path d="M32 23 37 29 34 38h-4l-3-9Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M32 12V5m17 12 5-5m-3 23h6M15 17l-5-5m5 22H9m23 18v7" stroke="#4ED7E5" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="2.2" fill="#F2A33C" stroke="none"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    
+  </g></g>
+    <path d="M178 20v180" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M174 44h8m-8 46h8m-8 46h8m-8 46h8" stroke="#F2A33C" stroke-width="2"/>
+    <text x="202" y="58" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="3" fill="#4ED7E5">CHAPTER 07</text>
+    <text x="202" y="96" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#D8DCD5">ENDOCRINE SYSTEM</text>
+    <text x="202" y="124" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#8CA7BE">Hormones and glands</text>
+    <text x="610" y="58" text-anchor="end" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2A33C">07<tspan font-size="11" fill="#8CA7BE"> / 10</tspan></text>
+    <path d="M202 174h300" stroke="#1E3850" stroke-width="1"/>
+    <rect x="202" y="170" width="22" height="9" fill="#F2A33C" opacity="1"/><rect x="232" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="262" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="292" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="322" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="352" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="382" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="412" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="442" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="472" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/>
+    <text x="520" y="180" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.5" fill="#8CA7BE">AN-ATOMIZED</text>
+    <path d="M550 196 558 188h18l8 8-8 8h-18Z" fill="none" stroke="#4ED7E5" stroke-width="1.4"/>
+    <path d="M558 196h18" stroke="#F2A33C" stroke-width="1.4"/>
+  </g></g>
+  <g transform="translate(700 528) scale(0.5)"><g style="color:#D8DCD5">
+    <path d="M20 10h600l10 10v180l-10 10H20L10 200V20Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M20 10h120M500 10h120M20 210h120M500 210h120" stroke="#4ED7E5" stroke-width="2"/>
+    <g opacity=".24" stroke="#1E3850" stroke-width="1" fill="none">
+      <path d="M0 44h640M0 88h640M0 132h640M0 176h640"/>
+      <path d="M44 0v220M88 0v220M132 0v220M176 0v220M220 0v220M264 0v220M308 0v220M352 0v220M396 0v220M440 0v220M484 0v220M528 0v220M572 0v220M616 0v220"/>
+    </g>
+    <g transform="translate(28 42)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 20 32 32 48 20M16 20 20 44 32 32 44 44 48 20"/>
+  <path d="M16 16 20 20 16 24 12 20ZM32 28 36 32 32 36 28 32ZM48 16 52 20 48 24 44 20ZM20 40 24 44 20 48 16 44ZM44 40 48 44 44 48 40 44Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M26 26 32 32 38 26" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    
+  </g></g>
+    <path d="M178 20v180" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M174 44h8m-8 46h8m-8 46h8m-8 46h8" stroke="#F2A33C" stroke-width="2"/>
+    <text x="202" y="58" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="3" fill="#4ED7E5">CHAPTER 08</text>
+    <text x="202" y="96" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#D8DCD5">LYMPHATIC SYSTEM</text>
+    <text x="202" y="124" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#8CA7BE">Immunity and fluid balance</text>
+    <text x="610" y="58" text-anchor="end" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2A33C">08<tspan font-size="11" fill="#8CA7BE"> / 10</tspan></text>
+    <path d="M202 174h300" stroke="#1E3850" stroke-width="1"/>
+    <rect x="202" y="170" width="22" height="9" fill="#F2A33C" opacity="1"/><rect x="232" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="262" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="292" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="322" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="352" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="382" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="412" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="442" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="472" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/>
+    <text x="520" y="180" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.5" fill="#8CA7BE">AN-ATOMIZED</text>
+    <path d="M550 196 558 188h18l8 8-8 8h-18Z" fill="none" stroke="#4ED7E5" stroke-width="1.4"/>
+    <path d="M558 196h18" stroke="#F2A33C" stroke-width="1.4"/>
+  </g></g>
+  <g transform="translate(1036 528) scale(0.5)"><g style="color:#D8DCD5">
+    <path d="M20 10h600l10 10v180l-10 10H20L10 200V20Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M20 10h120M500 10h120M20 210h120M500 210h120" stroke="#4ED7E5" stroke-width="2"/>
+    <g opacity=".24" stroke="#1E3850" stroke-width="1" fill="none">
+      <path d="M0 44h640M0 88h640M0 132h640M0 176h640"/>
+      <path d="M44 0v220M88 0v220M132 0v220M176 0v220M220 0v220M264 0v220M308 0v220M352 0v220M396 0v220M440 0v220M484 0v220M528 0v220M572 0v220M616 0v220"/>
+    </g>
+    <g transform="translate(28 42)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 16h10l6 16M48 16H38l-6 16"/>
+  <path d="M32 32 26 40v10h12V40Z"/>
+  <path d="M22 30h20" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M32 36v10" stroke="#F2A33C" stroke-width="1.8"/>
+  <path d="M14 12h6m24 0h6" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    
+  </g></g>
+    <path d="M178 20v180" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M174 44h8m-8 46h8m-8 46h8m-8 46h8" stroke="#F2A33C" stroke-width="2"/>
+    <text x="202" y="58" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="3" fill="#4ED7E5">CHAPTER 09</text>
+    <text x="202" y="96" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#D8DCD5">URINARY SYSTEM</text>
+    <text x="202" y="124" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#8CA7BE">Kidneys and waste removal</text>
+    <text x="610" y="58" text-anchor="end" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2A33C">09<tspan font-size="11" fill="#8CA7BE"> / 10</tspan></text>
+    <path d="M202 174h300" stroke="#1E3850" stroke-width="1"/>
+    <rect x="202" y="170" width="22" height="9" fill="#F2A33C" opacity="1"/><rect x="232" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="262" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="292" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="322" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="352" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="382" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="412" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="442" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="472" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/>
+    <text x="520" y="180" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.5" fill="#8CA7BE">AN-ATOMIZED</text>
+    <path d="M550 196 558 188h18l8 8-8 8h-18Z" fill="none" stroke="#4ED7E5" stroke-width="1.4"/>
+    <path d="M558 196h18" stroke="#F2A33C" stroke-width="1.4"/>
+  </g></g>
+  <g transform="translate(1372 528) scale(0.5)"><g style="color:#D8DCD5">
+    <path d="M20 10h600l10 10v180l-10 10H20L10 200V20Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M20 10h120M500 10h120M20 210h120M500 210h120" stroke="#4ED7E5" stroke-width="2"/>
+    <g opacity=".24" stroke="#1E3850" stroke-width="1" fill="none">
+      <path d="M0 44h640M0 88h640M0 132h640M0 176h640"/>
+      <path d="M44 0v220M88 0v220M132 0v220M176 0v220M220 0v220M264 0v220M308 0v220M352 0v220M396 0v220M440 0v220M484 0v220M528 0v220M572 0v220M616 0v220"/>
+    </g>
+    <g transform="translate(28 42)"><g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M22 14c16 8 16 28 0 36M42 14C26 22 26 42 42 50"/>
+  <path d="M26 22h12M24 32h16M26 42h12" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M32 24 38 32 32 40 26 32Z" fill="#F2A33C" stroke="none"/>
+  <path d="M16 12v4m32-4v4" stroke="#EF6672" stroke-width="1.6"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    
+  </g></g>
+    <path d="M178 20v180" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M174 44h8m-8 46h8m-8 46h8m-8 46h8" stroke="#F2A33C" stroke-width="2"/>
+    <text x="202" y="58" font-family="DM Mono, Consolas, monospace" font-size="11" letter-spacing="3" fill="#4ED7E5">CHAPTER 10</text>
+    <text x="202" y="96" font-family="Space Grotesk, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="3" fill="#D8DCD5">REPRODUCTIVE SYSTEM</text>
+    <text x="202" y="124" font-family="Manrope, Arial, sans-serif" font-size="13" fill="#8CA7BE">Human reproduction</text>
+    <text x="610" y="58" text-anchor="end" font-family="Space Grotesk, Arial, sans-serif" font-size="26" font-weight="700" fill="#F2A33C">10<tspan font-size="11" fill="#8CA7BE"> / 10</tspan></text>
+    <path d="M202 174h300" stroke="#1E3850" stroke-width="1"/>
+    <rect x="202" y="170" width="22" height="9" fill="#F2A33C" opacity="1"/><rect x="232" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="262" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="292" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="322" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="352" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="382" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="412" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="442" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/><rect x="472" y="170" width="22" height="9" fill="#1E3850" opacity="0.65"/>
+    <text x="520" y="180" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="1.5" fill="#8CA7BE">AN-ATOMIZED</text>
+    <path d="M550 196 558 188h18l8 8-8 8h-18Z" fill="none" stroke="#4ED7E5" stroke-width="1.4"/>
+    <path d="M558 196h18" stroke="#F2A33C" stroke-width="1.4"/>
+  </g></g>
+
+  <text x="40" y="676" font-family="DM Mono, Consolas, monospace" font-size="12" letter-spacing="2.4" fill="#4ED7E5">03</text><text x="92" y="676" font-family="Space Grotesk, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#D8DCD5">ANATOMICAL CATEGORY ICONS</text><path d="M40 690h1640" stroke="#1E3850" stroke-width="1"/>
+  <g transform="translate(92 710) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 20 24 15h16l8 5-4 8-6-3h-12l-6 3Z"/>
+  <path d="M20 28 24 44h16l4-16" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M26 34h12M28 40h8" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+  <text x="140" y="826" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">BONE</text>
+  <g transform="translate(224 710) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M12 42Q32 12 52 42"/>
+  <path d="M20 42Q32 24 44 42" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M32 30v-8M24 36l-4-4m20 4 4-4" stroke="#F2A33C" stroke-width="1.6"/>
+  <path d="M10 46h44" stroke="#4ED7E5" stroke-width="1.2"/>
+</g></g>
+  <text x="272" y="826" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">CARTILAGE</text>
+  <g transform="translate(356 710) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 10 50 20v24L32 54 14 44V20Z"/>
+  <path d="M32 18 43 25v14L32 46 21 39V25Z" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M28 28h8v8h-8Z" fill="#F2A33C" stroke="none"/>
+</g></g>
+  <text x="404" y="826" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">DISC</text>
+  <g transform="translate(488 710) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M18 16 38 14 48 25 44 44 27 50 15 39Z"/>
+  <path d="M24 28 34 24 40 30 36 42 26 44Z" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="m20 36 8 2 8-6" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+  <text x="536" y="826" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">ORGAN</text>
+  <g transform="translate(620 710) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M14 44 26 32 24 18M50 44 38 32 40 18" stroke-width="3"/>
+  <path d="M19 44 31 32 29 18M45 44 33 32 35 18" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M28 25h8M27 34h10" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+  <text x="668" y="826" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">VESSEL</text>
+  <g transform="translate(752 710) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 16 30 32 16 48M48 16 34 32 48 48"/>
+  <path d="M24 24 32 32 40 24" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M30 32h4" stroke="#F2A33C" stroke-width="2.4"/>
+  <path d="M12 12 16 16 12 20 8 16ZM52 12 56 16 52 20 48 16ZM12 44 16 48 12 52 8 48ZM52 44 56 48 52 52 48 48Z" fill="#4ED7E5" stroke="none"/>
+</g></g>
+  <text x="800" y="826" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">NERVE</text>
+
+  <text x="40" y="864" font-family="DM Mono, Consolas, monospace" font-size="12" letter-spacing="2.4" fill="#4ED7E5">04</text><text x="92" y="864" font-family="Space Grotesk, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#D8DCD5">LESSON PHASE SYMBOLS</text><path d="M40 878h1640" stroke="#1E3850" stroke-width="1"/>
+  <g transform="translate(116 898) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 14v36M20 20h18l8 8-8 8H20"/>
+  <path d="M24 28h12M24 34h8" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="m46 18 4-4m-4 32 4 4" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+  <text x="164" y="1014" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">LEARN</text>
+  <g transform="translate(276 898) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M18 18h10M18 18v10M46 18H36M46 18v10M18 46h10M18 46V36M46 46H36M46 46V36" stroke="#4ED7E5"/>
+  <path d="M32 20 44 32 32 44 20 32Z"/>
+  <path d="M32 27 37 32 32 37 27 32Z" fill="#F2A33C" stroke="none"/>
+</g></g>
+  <text x="324" y="1014" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">PRACTICE</text>
+  <g transform="translate(436 898) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M24 18 38 14 48 24 44 38 30 48 16 42 14 28Z"/>
+  <path d="M24 28 34 20 42 27 34 36 24 32Z" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M28 30h8v8h-8Z" fill="#F2A33C" stroke="none"/>
+  <path d="M18 18 12 12m34 34 6 6" stroke="#F2A33C" stroke-width="1.6"/>
+</g></g>
+  <text x="484" y="1014" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">CHALLENGE</text>
+  <g transform="translate(596 898) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M46 24A20 20 0 1 0 48 40"/>
+  <path d="M48 14v10H38" stroke="#4ED7E5"/>
+  <path d="m24 34 6 6 13-15" stroke="#F2A33C" stroke-width="3"/>
+</g></g>
+  <text x="644" y="1014" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">REVIEW</text>
+
+  <text x="40" y="1052" font-family="DM Mono, Consolas, monospace" font-size="12" letter-spacing="2.4" fill="#4ED7E5">05</text><text x="92" y="1052" font-family="Space Grotesk, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#D8DCD5">PROGRESSION + COMPLETION</text><path d="M40 1066h1640" stroke="#1E3850" stroke-width="1"/>
+  <g transform="translate(116 1086) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 8 52 18v28L32 56 12 46V18Z" stroke="#4ED7E5"/>
+  <path d="M24 30v-6a8 8 0 0 1 16 0v6"/>
+  <path d="M22 30h20v16H22Z" fill="#101D2D" stroke="currentColor"/>
+  <path d="M32 36v4" stroke="#F2A33C" stroke-width="2"/>
+</g></g>
+  <text x="164" y="1202" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">LOCKED</text>
+  <g transform="translate(276 1086) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 8 52 18v28L32 56 12 46V18Z" stroke="#4ED7E5"/>
+  <path d="M22 22h20v20H22Z"/>
+  <path d="M27 32h12m-5-5 5 5-5 5" stroke="#F2A33C" stroke-width="2"/>
+</g></g>
+  <text x="324" y="1202" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">AVAILABLE</text>
+  <g transform="translate(436 1086) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 8 52 18v28L32 56 12 46V18Z" stroke="#4ED7E5"/>
+  <path d="M32 18 46 32 32 46 18 32Z"/>
+  <path d="M32 24 40 32 32 40 24 32Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M32 4v6m0 44v6M4 32h6m44 0h6" stroke="#F2A33C" stroke-width="1.8"/>
+</g></g>
+  <text x="484" y="1202" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">ACTIVE</text>
+  <g transform="translate(596 1086) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 8 52 18v28L32 56 12 46V18Z" stroke="#4ED7E5"/>
+  <path d="m20 32 8 8 17-18" stroke="#F2A33C" stroke-width="3"/>
+  <path d="M16 18h8m16 28h8" stroke="#4ED7E5" stroke-width="1.6"/>
+</g></g>
+  <text x="644" y="1202" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">COMPLETE</text>
+  <g transform="translate(756 1086) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 6 54 19v26L32 58 10 45V19Z" stroke="#4ED7E5"/>
+  <path d="M32 14 47 23v18L32 50 17 41V23Z"/>
+  <path d="M32 22 36 29 44 30 38 36 40 44 32 40 24 44 26 36 20 30 28 29Z" fill="#F2A33C" stroke="none"/>
+</g></g>
+  <text x="804" y="1202" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">MASTERED</text>
+  <g transform="translate(916 1086) scale(1.5)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+  <path d="M64 12 108 32v44L64 116 20 76V32Z" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M64 20 100 37v36L64 108 28 73V37Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+  <path d="M64 30 76 42 64 54 52 42Z" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M52 42h24M64 30v24" stroke="#4ED7E5" stroke-width="1"/>
+  <path d="m40 66 14 14 32-34" stroke="#F2A33C" stroke-width="5"/>
+</g></g>
+  <text x="964" y="1202" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">SEAL</text>
+  <g transform="translate(1070 1092) scale(.75)" style="color:#D8DCD5"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square">
+  <path d="M4 12h632" stroke="#1E3850" stroke-width="2"/>
+  <path d="M8 6h96v12H8Z" stroke="#1E3850"/>
+  <path d="M136 6h96v12h-96Z" stroke="#8CA7BE"/>
+  <path d="M264 6h96v12h-96Z" stroke="#456EFF"/>
+  <path d="M392 6h96v12h-96Z" stroke="#4ED7E5"/>
+  <path d="M520 6h96v12h-96Z" stroke="#F2A33C"/>
+  <path d="M56 2 64 6 56 10 48 6Z" fill="#1E3850" stroke="#08111C"/>
+  <path d="M184 2 192 6 184 10 176 6Z" fill="#8CA7BE" stroke="#08111C"/>
+  <path d="M312 2 320 6 312 10 304 6Z" fill="#456EFF" stroke="#08111C"/>
+  <path d="M440 2 448 6 440 10 432 6Z" fill="#4ED7E5" stroke="#08111C"/>
+  <path d="M568 2 576 6 568 10 560 6Z" fill="#F2A33C" stroke="#08111C"/>
+</g></g>
+  <text x="1310" y="1202" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">PROGRESSION TRACK</text>
+  <path d="M40 1224h1640" stroke="#1E3850" stroke-width="1"/>
+  <rect x="1490" y="1212" width="16" height="8" fill="#4ED7E5"/><rect x="1510" y="1212" width="16" height="8" fill="#456EFF"/><rect x="1530" y="1212" width="16" height="8" fill="#F2A33C"/><rect x="1550" y="1212" width="16" height="8" fill="#D8DCD5"/>
+</svg>

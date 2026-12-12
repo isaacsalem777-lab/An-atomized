@@ -1,0 +1,94 @@
+{
+  "tasks": [
+    {
+      "key": "muscular-results-live-region",
+      "topics": [
+        "muscular",
+        "accessibility",
+        "results",
+        "lesson-flow"
+      ],
+      "file": "src/components/MuscularLessonView.tsx",
+      "title": "Announce muscular lesson identification result updates politely",
+      "objective": "Add aria-live=\"polite\" to the muscular lesson identification result summary so score updates are announced without interrupting alerts. Preserve existing result text and storage error behavior.",
+      "source_windows": [
+        [
+          "            <p>Identification {displayedResult ? displayedResult.correct + ' / ' + displayedResult.total : 'incomplete'}</p>",
+          "            {!mastery && <p>Finish identification to unlock the next lesson.</p>}"
+        ]
+      ],
+      "trusted_regions": [
+        "            <p aria-live=\"polite\">Identification {displayedResult ? displayedResult.correct + ' / ' + displayedResult.total : 'incomplete'}</p>"
+      ],
+      "verification": [
+        [
+          "node",
+          "node_modules/typescript/bin/tsc",
+          "-p",
+          "tsconfig.app.json",
+          "--noEmit"
+        ]
+      ]
+    },
+    {
+      "key": "muscular-results-retry-label",
+      "topics": [
+        "muscular",
+        "results",
+        "ux",
+        "lesson-flow"
+      ],
+      "file": "src/components/MuscularLessonView.tsx",
+      "title": "Clarify replay action for unmastered muscular results",
+      "objective": "When a muscular lesson result is not mastered, label the restart action \"Try again\"; when mastered, keep \"Replay lesson\". Preserve restart behavior and button styling.",
+      "source_windows": [
+        [
+          "              <button className=\"primary-button\" type=\"button\" onClick={restart}>Replay lesson</button>",
+          "            </div>"
+        ]
+      ],
+      "trusted_regions": [
+        "              <button className=\"primary-button\" type=\"button\" onClick={restart}>{mastery ? 'Replay lesson' : 'Try again'}</button>"
+      ],
+      "verification": [
+        [
+          "node",
+          "node_modules/typescript/bin/tsc",
+          "-p",
+          "tsconfig.app.json",
+          "--noEmit"
+        ]
+      ]
+    },
+    {
+      "key": "muscular-results-unmastered-status",
+      "topics": [
+        "muscular",
+        "accessibility",
+        "results",
+        "lesson-flow"
+      ],
+      "file": "src/components/MuscularLessonView.tsx",
+      "title": "Announce unmastered muscular completion prompt as status",
+      "objective": "Expose the non-mastery completion prompt as a polite status region so assistive technology announces the unlock requirement. Preserve existing text and mastery gating.",
+      "source_windows": [
+        [
+          "            {!mastery && <p>Finish identification to unlock the next lesson.</p>}",
+          "            <div className=\"challenge-actions\">"
+        ]
+      ],
+      "trusted_regions": [
+        "            {!mastery && <p role=\"status\">Finish identification to unlock the next lesson.</p>}"
+      ],
+      "verification": [
+        [
+          "node",
+          "node_modules/typescript/bin/tsc",
+          "-p",
+          "tsconfig.app.json",
+          "--noEmit"
+        ]
+      ]
+    }
+  ]
+}

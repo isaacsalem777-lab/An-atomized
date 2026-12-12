@@ -1,0 +1,138 @@
+{
+  "generatedBy": "scripts/validate-head-neck-batch3.mjs",
+  "generatedAt": "2026-11-27T04:19:59.899Z",
+  "assetId": "m3-head-neck-batch3",
+  "glbSha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+  "pass": true,
+  "checks": [
+    {
+      "name": "glb bytes",
+      "pass": true,
+      "detail": "1248588 vs 1248588"
+    },
+    {
+      "name": "glb sha256",
+      "pass": true,
+      "detail": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3"
+    },
+    {
+      "name": "source fbx bytes",
+      "pass": true,
+      "detail": "37343180 vs 37343180"
+    },
+    {
+      "name": "source fbx sha256",
+      "pass": true,
+      "detail": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279"
+    },
+    {
+      "name": "license file",
+      "pass": true,
+      "detail": "public\\assets\\anatomy\\muscular\\UPSTREAM-LICENSE.txt"
+    },
+    {
+      "name": "source mapping sha256 in manifest",
+      "pass": true,
+      "detail": "8b17a16b640614e615bf4dff032a128561b7778c73b5bbf5a15c6abc6379d695"
+    },
+    {
+      "name": "availability sha256 in manifest",
+      "pass": true,
+      "detail": "c3d0efa12f3e08de1b0e86a26fec030bce3ec7177839290252eb9a20a1cdea79"
+    },
+    {
+      "name": "inventory sha256 in manifest",
+      "pass": true,
+      "detail": "43afce5d5ffee7f220e3ffecf139c5713412741410577157055a9738f029bc1d"
+    },
+    {
+      "name": "coverage sha256 in manifest",
+      "pass": true,
+      "detail": "76b6dbad63cd207ed00bf0654db0cd05904d42c8818cc83d1729057a06e10f90"
+    },
+    {
+      "name": "no accepted M2 source overlap",
+      "pass": true,
+      "detail": "0 overlaps"
+    },
+    {
+      "name": "no duplicate delivered structure IDs",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "exported mesh count",
+      "pass": true,
+      "detail": "4 vs 4"
+    },
+    {
+      "name": "triangle total",
+      "pass": true,
+      "detail": "17296 vs 17296"
+    },
+    {
+      "name": "triangle counts per mesh",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "finite positions",
+      "pass": true,
+      "detail": "0 meshes"
+    },
+    {
+      "name": "runtime geometry hashes",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "skeleton bounds containment",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "laterality by aligned centroid",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "required-target source provenance",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "manifest overlap field",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "manifest synthetic declaration",
+      "pass": true,
+      "detail": "false/false"
+    },
+    {
+      "name": "declared whole-muscle part merge",
+      "pass": true,
+      "detail": "frontalis + occipitalis = whole occipitofrontalis muscle bellies"
+    },
+    {
+      "name": "declared excluded epicranius parts",
+      "pass": true,
+      "detail": "epicranial aponeurosis (TA2 2059, epicranius aponeurosis) and temporoparietalis (TA2 2058, epicranius sibling) excluded from the occipitofrontalis target"
+    },
+    {
+      "name": "declared terminology alias",
+      "pass": true,
+      "detail": "levator nasolabialis -> levator labii superioris alaeque nasi"
+    }
+  ],
+  "totals": {
+    "meshes": 4,
+    "triangles": 17296,
+    "failedChecks": 0
+  },
+  "nonClaims": [
+    "This validates geometry extraction, provenance, and deduplication only.",
+    "It does not approve anatomy, lesson registration, runtime integration, or curriculum coverage."
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Vessel category icon</title>
+  <desc id="asset-desc">Original AN-ATOMIZED vessel category icon.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M14 44 26 32 24 18M50 44 38 32 40 18" stroke-width="3"/>
+  <path d="M19 44 31 32 29 18M45 44 33 32 35 18" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M28 25h8M27 34h10" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </g>
+</svg>

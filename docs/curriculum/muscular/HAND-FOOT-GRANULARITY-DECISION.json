@@ -1,0 +1,128 @@
+{
+  "id": "axiom-hand-foot-granularity-decision",
+  "version": "1.0.0",
+  "acknowledgment": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "generated": "2026-11-27",
+  "owner": "Bot 7 / AXIOM",
+  "status": "published",
+  "scope": "Identity granularity approval for hand/foot intrinsic muscle candidates; curriculum/pedagogy only.",
+  "basis": {
+    "authority": "CYBERPSYCO ACOLYTE / Bot1.2 source resolution consumed unchanged",
+    "sourceResolution": {
+      "path": "research-inputs/worktrees/m3-hn-bot1-facial/docs/m3/inventory/FULL-BODY-CLASSIFICATION-SOURCE-RESOLUTION.json",
+      "sha256": "727ae045f79d3a5ec532bb9618bd9e08cc9fa09af583c297831b86ba58c69d28"
+    },
+    "componentAudit": {
+      "path": "research-inputs/worktrees/m3-hn-bot1-facial/docs/m3/inventory/HAND-FOOT-COMPONENT-AUDIT.json",
+      "sha256": "50d35432635f4599e3aa13e7fa2ccaf79c1e015d5d6c9bbae71917177a764ea5",
+      "sourceFbxSha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279"
+    },
+    "sourceMeshes": {
+      "lucgrn3GlbSha256": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981",
+      "lucgrn3IndexSha256": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19"
+    }
+  },
+  "decision": {
+    "accepted": {
+      "principle": "Accept a numbered individual identity per side where the pinned component audit verifies an independently selectable source component and FMA supplies a distinct sided accession. A plural TA2 group term is classification metadata only and is not promoted to an individual TA2 identity.",
+      "acceptedIdentityCount": 15,
+      "acceptedSidedRows": 30,
+      "families": [
+        {
+          "family": "hand lumbricals",
+          "classificationKey": "lumbrical-of-hand",
+          "ta2GroupId": "2532",
+          "keys": [
+            "first-lumbrical-of-hand",
+            "second-lumbrical-of-hand",
+            "third-lumbrical-of-hand",
+            "fourth-lumbrical-of-hand"
+          ],
+          "componentCountPerSide": 4
+        },
+        {
+          "family": "hand dorsal interossei",
+          "classificationKey": "dorsal-interosseous-of-hand",
+          "ta2GroupId": "2533",
+          "keys": [
+            "first-dorsal-interosseous-of-hand",
+            "second-dorsal-interosseous-of-hand",
+            "third-dorsal-interosseous-of-hand",
+            "fourth-dorsal-interosseous-of-hand"
+          ],
+          "componentCountPerSide": 4
+        },
+        {
+          "family": "foot dorsal interossei",
+          "classificationKey": "dorsal-interosseous-of-foot",
+          "ta2GroupId": "2686",
+          "keys": [
+            "first-dorsal-interosseous-of-foot",
+            "second-dorsal-interosseous-of-foot",
+            "third-dorsal-interosseous-of-foot",
+            "fourth-dorsal-interosseous-of-foot"
+          ],
+          "componentCountPerSide": 4
+        },
+        {
+          "family": "foot plantar interossei",
+          "classificationKey": "plantar-interosseous-of-foot",
+          "ta2GroupId": "2687",
+          "keys": [
+            "first-plantar-interosseous-of-foot",
+            "second-plantar-interosseous-of-foot",
+            "third-plantar-interosseous-of-foot"
+          ],
+          "componentCountPerSide": 3
+        }
+      ]
+    },
+    "held": [
+      {
+        "groupKey": "palmar-interosseous-of-hand",
+        "status": "source-gap-held",
+        "reason": "The upstream Z-Anatomy group mesh is one connected component and lucgrn3 supplies no individually labelled nodes. TA2 2534/2535 conflict requires preservation, not silent equation of FMA first with TA2 pollical.",
+        "heldIdentityIds": [
+          "anatomy:muscle:palmar-interosseous-of-hand:left",
+          "anatomy:muscle:palmar-interosseous-of-hand:right"
+        ]
+      },
+      {
+        "groupKey": "lumbrical-of-foot",
+        "status": "source-gap-held",
+        "reason": "The upstream Z-Anatomy group mesh is one connected component and lucgrn3 supplies no individually labelled nodes.",
+        "heldIdentityIds": [
+          "anatomy:muscle:lumbrical-of-foot:left",
+          "anatomy:muscle:lumbrical-of-foot:right"
+        ]
+      }
+    ],
+    "classificationOnlyKeys": [
+      "lumbrical-of-hand",
+      "dorsal-interosseous-of-hand",
+      "palmar-interosseous-of-hand",
+      "lumbrical-of-foot",
+      "dorsal-interosseous-of-foot",
+      "plantar-interosseous-of-foot"
+    ]
+  },
+  "rules": [
+    "One accepted numbered identity has exactly one identity key and distinct left/right IDs; no alias collapse.",
+    "Group meshes may not stand in for accepted numbered individuals; group keys remain non-selectable classification metadata.",
+    "No synthetic cut, mirror, equal partition, parent substitution or whole-layer partition is authorized.",
+    "Partial component geometry is not presented as complete anatomy; extraction and isolated-selection review remain downstream gates.",
+    "AXIOM publishes facts only; it does not extract geometry, register runtime IDs, change coverage, edit candidates, merge or push."
+  ],
+  "effectOnLedger": {
+    "canonicalLedgerRows": 131,
+    "ledgerUnchanged": true,
+    "reason": "The accepted numbered identities are a separate CYBERPSYCO source-resolution action outside the 131-row regional Bot1 evidence ledger; they are not inserted into that ledger by AXIOM.",
+    "factsPackage": "SOURCED-FACTS-INCREMENT-2HF-NUMBERED.json"
+  },
+  "downstreamGates": [
+    "HEPHESTUS must extract the exact-sided upstream components under the documented registration contract.",
+    "SIX-SIDED-PRISM must verify placement and isolated selection.",
+    "SOVERIGNSPUNISHMENT/Bot10 must register IDs, assign lesson homes and recompute coverage.",
+    "JUDGEMAN retains independent acceptance."
+  ]
+}

@@ -1,0 +1,343 @@
+:root {
+  --void: #080707;
+  --base: #100d0d;
+  --surface: #181313;
+  --surface-raised: #231918;
+  --structure: #463532;
+  --text: #f1e7dc;
+  --secondary: #c0ada6;
+  --quiet: #a38e86;
+  --electric: #e7796e;
+  --cyan: var(--electric);
+  --signal: #ef8b80;
+  --bone: #e3d6c8;
+  --terminal-oxide: #a83e35;
+  --terminal-warm: #ebc99c;
+  --terminal-field: repeating-linear-gradient(0deg, #0003 0 1px, transparent 1px 4px),
+    radial-gradient(ellipse at 50% 25%, #1b1110, #080707 70%);
+  color: var(--text);
+  background: var(--void);
+  color-scheme: dark;
+}
+
+#root :is(.chapter-grid, .lesson-grid-view, .skull-challenge, .lesson-view, .challenge-loading, .app-shell) {
+  background: var(--terminal-field);
+  color: var(--text);
+}
+
+#root :is(.chapter-grid, .lesson-grid-view, .skull-challenge, .lesson-view, .challenge-loading) {
+  animation: archive-enter 170ms ease-out both;
+}
+
+@keyframes archive-enter {
+  from { opacity: .72; transform: translateY(3px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#root :is(.chapter-header, .lesson-grid-copy) h1 {
+  color: var(--text);
+  text-shadow: none;
+  font: 700 clamp(2rem, 5.6vw, 4.7rem)/1.05 var(--display);
+  letter-spacing: -.035em;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+#root :is(.chapter-header, .lesson-grid-copy) h1 {
+  border-block-end: 1px solid var(--structure);
+  padding-block-end: .3em;
+}
+
+#root :is(.chapter-title, .lesson-title, .chapter-locked-badge, .muscular-lesson-status, .interface-code) {
+  font-family: var(--mono);
+  text-transform: uppercase;
+}
+#root :is(.chapter-subtitle, .muscular-lesson-status, .chapter-locked-badge) { color: var(--secondary); }
+#root :is(.chapter-button, .lesson-button, .chapter-back, .lesson-grid-back, .lesson-back) {
+  color: var(--text);
+  background: var(--base);
+  border: 1px solid var(--structure);
+  border-radius: 0;
+  box-shadow: none;
+  text-shadow: none;
+}
+#root :is(.chapter-active, .lesson-button:not(:disabled)) { border-inline-start: 3px solid var(--terminal-oxide); }
+#root :is(.chapter-active, .lesson-button:not(:disabled)):is(:hover, :focus-visible) {
+  color: var(--text);
+  background: var(--surface-raised);
+  border-color: var(--signal);
+  transform: none;
+}
+#root :is(.chapter-locked, .lesson-button:disabled) { opacity: 1; background: #100e0e; color: var(--secondary); }
+#root :is(.chapter-active, .lesson-button) > svg { color: var(--signal); }
+#root .interface-code { color: var(--quiet); }
+
+#root .skull-challenge {
+  --hud-cyan: var(--signal);
+  --hud-line: var(--structure);
+  --hud-amber: var(--terminal-warm);
+}
+#root :is(.challenge-main-canvas, .challenge-preview-canvas, .model-stage) {
+  background: radial-gradient(ellipse at 50% 35%, #241716, transparent 68%),
+    linear-gradient(90deg, #b5796811 1px, transparent 1px),
+    linear-gradient(#b5796811 1px, transparent 1px), var(--void);
+  background-size: auto, 48px 48px, 48px 48px, auto;
+}
+#root .muscular-challenge .model-stage { background: transparent; }
+#root .challenge-scene-glow {
+  background: transparent;
+  border: 1px solid #b96d5455;
+  border-radius: 0;
+  box-shadow: none;
+}
+#root .challenge-scene-glow::after {
+  inset: -7px;
+  border: 1px solid #ac5448;
+  border-radius: 0;
+  clip-path: polygon(0 0, 16% 0, 16% 2%, 2% 2%, 2% 16%, 0 16%, 0 0,
+    100% 100%, 84% 100%, 84% 98%, 98% 98%, 98% 84%, 100% 84%, 100% 100%);
+  transform: none;
+}
+#root :is(.challenge-preview-view, .challenge-answer-card, .challenge-complete-card,
+  .challenge-stage-card, .completion-results, .learn-structure-card, .learn-preview, .structure-feedback,
+  .viewport, .model-render-fallback, .model-status, .challenge-render-error, .challenge-congrats,
+  .challenge-view-heading, .kilo-muscular-source, .kilo-muscular-diagram, .model-filter-empty) {
+  color: var(--text);
+  background: var(--base);
+  border-color: var(--structure);
+  border-radius: 0;
+  box-shadow: none;
+}
+#root .muscular-challenge .viewport { background: transparent; }
+#root :is(.challenge-answer-card, .challenge-complete-card) { border-block-start: 2px solid var(--terminal-oxide); }
+#root :is(.challenge-answer-card h2, .challenge-complete-card h2, .completion-header h2) {
+  color: var(--text);
+  font-family: var(--display);
+  text-shadow: none;
+}
+#root :is(.challenge-kicker, .lesson-kicker, .viewport-kicker, .completion-phase, .learn-preview-label) {
+  color: var(--signal);
+  background: none;
+  clip-path: none;
+  padding-inline: 0;
+  font: 500 .73rem/1.4 var(--mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+#root :is(.challenge-preview-view .challenge-view-caption, .challenge-view-caption,
+  .challenge-hint-row, .challenge-answer-label, .challenge-answer-instruction, .challenge-attribution,
+  .challenge-complete-summary, .viewport-footer, .viewport-caption, .viewport-hint, .challenge-keyboard-note,
+  .muscular-typing-example, .learn-structure-description, .lesson-description, .completion-stat-label,
+  .structure-feedback-text, .challenge-model-count, .challenge-model-status, .muscular-side-fact-card dd) {
+  color: var(--secondary);
+  border-color: var(--structure);
+}
+#root :is(.challenge-preview-view .challenge-view-caption, .challenge-model-count, .challenge-model-status) { background: var(--base); }
+#root :is(.challenge-attribution a, .muscular-fact-sources a, .kilo-muscular-source) {
+  color: var(--secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#root :is(.challenge-input-wrap, .viewport input, .viewport select) {
+  border-color: #65504a;
+  background: #080606;
+  color: var(--text);
+  border-radius: 0;
+  box-shadow: none;
+}
+#root .challenge-input-wrap:focus-within { border-color: var(--signal); box-shadow: 0 0 0 1px var(--signal); }
+#root .challenge-input-wrap input { color: var(--text); font-family: var(--mono); }
+#root .challenge-input-wrap input::placeholder { color: var(--quiet); }
+#root :is(.challenge-submit-button, .primary-button, .challenge-action-button) {
+  background: var(--terminal-oxide);
+  color: #fff2e8;
+  border: 1px solid #b96257;
+  border-radius: 0;
+  box-shadow: none;
+}
+#root :is(.challenge-back-button, .challenge-return-button, .tool-button, .keyboard-key,
+  .structure-feedback-dismiss, .lesson-phase-step, .viewport-layer-switch button) {
+  background: var(--surface);
+  color: var(--text);
+  border-color: var(--structure);
+  border-radius: 0;
+  box-shadow: none;
+  font-family: var(--mono);
+}
+#root :is(.challenge-back-button, .challenge-return-button, .primary-button, .tool-button, .keyboard-key, .challenge-submit-button):hover:not(:disabled) {
+  background: #66322c;
+  color: var(--text);
+  border-color: var(--signal);
+}
+#root :is(.keyboard-key.keyboard-key-pressed, .keyboard-key:active, .tool-button[aria-pressed='true']) {
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--base);
+}
+#root :is(.feedback-correct, .structure-feedback.is-correct .structure-feedback-status, .structure-feedback.is-correct .structure-feedback-icon,
+  .challenge-complete-icon, .completion-icon, .completion-stat-value) { color: var(--terminal-warm); }
+#root :is(.feedback-incorrect, .feedback-empty, .structure-feedback.is-incorrect .structure-feedback-status,
+  .structure-feedback.is-incorrect .structure-feedback-icon) { color: var(--signal); }
+#root :is(.has-correct-answer .challenge-input-wrap, .structure-feedback.is-correct) { border-color: #8f7359; }
+#root :is(.has-incorrect-answer .challenge-input-wrap, .structure-feedback.is-incorrect) { border-color: var(--signal); }
+#root :is(.challenge-complete-icon, .completion-icon, .challenge-question-mark, .structure-feedback-icon) {
+  background: var(--surface);
+  border-color: var(--structure);
+  border-radius: 0;
+}
+#root :is(.challenge-progress-segment, .lesson-phase-step) { background: var(--structure); box-shadow: none; }
+#root :is(.challenge-progress-segment.is-current, .lesson-phase-step.is-current) { background: var(--terminal-oxide); }
+#root .challenge-progress-segment.is-complete { background: var(--terminal-warm); }
+#root :is(.challenge-progress-segment.is-incorrect, .challenge-target-swatch, .challenge-preview-swatch) {
+  background: var(--signal);
+  box-shadow: none;
+  border-radius: 0;
+}
+#root :is(.scan-sweep, .scan-ring, .scan-horizon, .scan-vignette) { display: none; }
+#root .challenge-reveal { background: radial-gradient(ellipse, #211413de, transparent 78%); }
+#root .challenge-reveal span { color: var(--terminal-warm); text-shadow: none; }
+#root .challenge-finish-overlay { background: radial-gradient(ellipse, #aa654118, transparent 64%); }
+#root .challenge-loading {
+  min-height: 100svh;
+  display: grid;
+  place-content: center;
+  gap: 1rem;
+  font: 500 .85rem/1.5 var(--mono);
+}
+#root .challenge-loading::before {
+  content: '';
+  height: 2px;
+  background: linear-gradient(90deg, var(--structure) 70%, var(--terminal-oxide) 70%);
+  animation: archive-loading 900ms ease-in-out infinite alternate;
+}
+@keyframes archive-loading { to { opacity: .45; } }
+
+#root :is(button, a, select):focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  #root :is(.chapter-grid, .lesson-grid-view, .skull-challenge, .lesson-view, .challenge-loading),
+  #root .challenge-loading::before { animation: none; }
+}
+
+/* Archive registers share the opening's oxide rule and tabular readout. */
+.archive-register {
+  display: block;
+  margin-block-end: .7rem;
+  color: var(--signal);
+  font: 400 .72rem/1.2 var(--mono);
+  letter-spacing: .15em;
+  text-transform: uppercase;
+}
+.archive-register [lang] { color: var(--secondary); }
+.archive-row-id { color: var(--quiet); font: .68rem/1 var(--mono); }
+#root .chapter-header { border-block-end: 0; }
+#root :is(.chapter-buttons, .lesson-list) {
+  gap: 0;
+  border-block-start: 1px solid var(--structure);
+}
+#root .chapter-buttons { grid-template-columns: minmax(0, 1fr); }
+#root :is(.chapter-button, .lesson-button) {
+  display: grid;
+  grid-template-columns: 2.3rem minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .6rem;
+  min-height: 49px;
+  padding: .7rem 1rem;
+  border: 0;
+  border-block-end: 1px solid var(--structure);
+  background: #100d0db3;
+}
+#root .chapter-active { min-height: 65px; }
+#root :is(.chapter-active, .lesson-button:not(:disabled)) {
+  border-inline-start: 2px solid var(--terminal-oxide);
+}
+#root .chapter-active .chapter-title { font: 500 clamp(.9rem, 2vw, 1.2rem)/1.1 var(--mono); }
+#root .chapter-locked .chapter-title { color: var(--secondary); }
+#root :is(.chapter-active, .lesson-button:not(:disabled)):is(:hover, :focus-visible) .archive-row-id { color: var(--signal); }
+#root .lesson-list { width: 100%; }
+#root .lesson-button > :is(svg, .muscular-lesson-status) { justify-self: end; text-align: right; }
+#root .lesson-title { overflow-wrap: anywhere; }
+
+#root .challenge-scene-glow { border-color: transparent; }
+#root .challenge-answer-card .challenge-kicker {
+  margin-block-end: .65rem;
+  padding-block-end: .35rem;
+  border-block-end: 1px solid #5d322d;
+}
+#root .challenge-answer-card .challenge-input-wrap:focus-within { border-color: #c37d70; box-shadow: none; }
+#root .challenge-answer-card .challenge-input-wrap::before {
+  content: '>';
+  align-self: center;
+  padding-inline-start: .65rem;
+  color: var(--signal);
+  font: 500 .85rem var(--mono);
+}
+#root .challenge-answer-card .keyboard-key { font-size: max(.65rem, 10px); }
+#root .muscular-side-fact-card dt {
+  color: var(--signal);
+  font: 500 .68rem/1.4 var(--mono);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+#root .muscular-results {
+  max-width: 43rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+}
+#root .muscular-results h2 { padding-block-end: .65rem; border-block-end: 1px solid var(--structure); }
+
+@media (max-width: 560px) {
+  #root :is(.chapter-button, .lesson-button) { grid-template-columns: 1.55rem minmax(0, 1fr) auto; padding-inline: .6rem; }
+  #root .lesson-list { grid-template-columns: minmax(0, 1fr); }
+  #root .chapter-title { line-height: 1.2; }
+}
+
+#root :is(.view-controls, .viewport-footer, .viewport-top, .scene-mode-indicator, .asset-status) {
+  color: var(--secondary);
+  background: var(--base);
+  border-color: var(--structure);
+  border-radius: 0;
+  box-shadow: none;
+  clip-path: none;
+}
+#root .view-controls button {
+  color: var(--text);
+  border-radius: 0;
+}
+#root .view-controls button:is(:hover, .active, [aria-pressed='true']) {
+  color: var(--signal);
+  border-color: #97554a;
+  background: var(--surface-raised);
+}
+#root .control-divider { background: var(--structure); }
+#root :is(.orbit-indicator, .viewport-crumb-sep, .live-dot) { color: var(--signal); }
+#root .live-dot { background: var(--signal); box-shadow: none; }
+#root .scan-corners span { border-color: #b06151; }
+#root :is(.viewport-caption a, .viewport-caption span:last-child, .model-label) { color: var(--secondary); }
+
+@media (max-width: 560px) {
+  #root .view-controls {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: calc(100% - 16px);
+    justify-content: flex-end;
+  }
+  #root .view-controls button { width: 35px; min-height: 40px; }
+}
+
+#root .viewport::before, #root .viewport::after { border-color: #a15849; }
+#root .bodyparts-label span { background: var(--terminal-oxide); }
+#root :is(.structure-feedback-status, .challenge-complete-summary, .completion-stat-label) {
+  font-family: var(--mono);
+}
+
+#root :is(.lesson-header, .challenge-loading) { border-color: var(--structure); }
+#root .lesson-header { background: var(--base); }
+#root .muscular-review-screen .lesson-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  padding-block-start: clamp(2rem, 10vh, 6rem);
+}
+#root .muscular-review-screen .muscular-results { width: min(100%, 43rem); }
+#root .muscular-results > p { font-family: var(--mono); color: var(--secondary); }
+#root .challenge-loading::before { min-width: 13rem; }

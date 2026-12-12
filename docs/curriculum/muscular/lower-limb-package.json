@@ -1,0 +1,982 @@
+{
+  "id": "axiom-lower-limb-muscular-package",
+  "version": "1.0.0",
+  "acknowledgment": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "generated": "2026-11-27",
+  "owner": "Bot 7 / AXIOM",
+  "basisSha": "6b4114e439f5afe0b8e941ffa504b0e7b4ded9dd",
+  "bot1EvidenceSha256": "5fdb8a9f00a2a5e693f832136c7db3a91060734668541bfd343d7512876da6f1",
+  "packageRegion": "Lower limb",
+  "lessonIds": [
+    "muscular-leg"
+  ],
+  "deliveryStatus": "proposed-pending-Bot10-coverage-registration",
+  "runtimeContract": {
+    "challengeType": "identification",
+    "learnAndTestOnly": true,
+    "noAdvancedAssessment": true,
+    "noAlternateMasteryMechanic": true,
+    "factsAreFeedbackOnly": true
+  },
+  "contentRules": [
+    "A structure enters Learn/Test only when canonical identity, sourced facts and registered geometry all resolve.",
+    "Unresolved or unsourced identities remain in the canonical ledger and are not added as targets.",
+    "One canonical identity has exactly one lesson home; cross-region muscles are facts references only.",
+    "Left and right identities remain distinct; no alias collapse; no invented synonyms."
+  ],
+  "learningOrder": [
+    {
+      "lessonId": "muscular-intro",
+      "prerequisite": null
+    },
+    {
+      "lessonId": "muscular-upper-torso",
+      "prerequisite": [
+        "muscular-intro"
+      ]
+    },
+    {
+      "lessonId": "muscular-rotator-cuff",
+      "prerequisite": [
+        "muscular-intro"
+      ]
+    },
+    {
+      "lessonId": "muscular-arm",
+      "prerequisite": [
+        "muscular-rotator-cuff"
+      ]
+    },
+    {
+      "lessonId": "muscular-abdominal-wall",
+      "prerequisite": [
+        "muscular-intro"
+      ]
+    },
+    {
+      "lessonId": "muscular-leg",
+      "prerequisite": [
+        "muscular-intro"
+      ],
+      "gated": true
+    }
+  ],
+  "counts": {
+    "canonicalGroups": 6,
+    "structures": 8,
+    "sourcedFacts": 40
+  },
+  "structures": [
+    {
+      "canonicalId": "axiom:muscle:gluteus-maximus",
+      "bot1Key": "gluteus-maximus",
+      "name": "Gluteus maximus",
+      "synonyms": [
+        "Gluteus maximus muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma22314",
+        "ta2Id": 2598,
+        "fmaInstanceIds": {
+          "left": null,
+          "right": null
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:gluteus-maximus:left",
+        "anatomy:muscle:gluteus-maximus:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:gluteus-maximus:left",
+        "right": "anatomy:muscle:gluteus-maximus:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Leg",
+      "lessonId": "muscular-leg",
+      "lessonOrder": 5,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Superficial muscle of the posterior hip.",
+          "sourceIds": [
+            "ACCESSMEDICINE-GLUTEAL",
+            "NYCU-GLUTEAL-DISSECTION"
+          ]
+        },
+        "origin": {
+          "text": "Posterior ilium, dorsal sacrum and coccyx, and sacrotuberous ligament.",
+          "sourceIds": [
+            "ACCESSMEDICINE-GLUTEAL"
+          ]
+        },
+        "insertion": {
+          "text": "Iliotibial tract and gluteal tuberosity of the femur.",
+          "sourceIds": [
+            "ACCESSMEDICINE-GLUTEAL",
+            "NYCU-GLUTEAL-DISSECTION"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Extends the hip",
+            "Laterally rotates the thigh"
+          ],
+          "sourceIds": [
+            "ACCESSMEDICINE-GLUTEAL"
+          ]
+        },
+        "innervation": {
+          "text": "Inferior gluteal nerve.",
+          "sourceIds": [
+            "ACCESSMEDICINE-GLUTEAL"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gluteus-maximus:left",
+          "targetId": "anatomy:muscle:gluteus-maximus:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gluteus-maximus:right",
+          "targetId": "anatomy:muscle:gluteus-maximus:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ACCESSMEDICINE-GLUTEAL",
+          "title": "AccessMedicine gluteal region teaching reference",
+          "publisher": "McGraw-Hill AccessMedicine",
+          "url": "https://accessmedicine.mhmedical.com/content.aspx?bookId=2478&sectionId=202021783"
+        },
+        {
+          "id": "NYCU-GLUTEAL-DISSECTION",
+          "title": "Gluteal region dissection guide",
+          "publisher": "National Yang Ming Chiao Tung University",
+          "url": "https://cflu.lab.nycu.edu.tw/HumDissection_Class24_CFLu.pdf"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:gluteus-medius",
+      "bot1Key": "gluteus-medius",
+      "name": "Gluteus medius",
+      "synonyms": [
+        "Gluteus medius muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma22315",
+        "ta2Id": 2599,
+        "fmaInstanceIds": {
+          "left": null,
+          "right": null
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:gluteus-medius:left",
+        "anatomy:muscle:gluteus-medius:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:gluteus-medius:left",
+        "right": "anatomy:muscle:gluteus-medius:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Leg",
+      "lessonId": "muscular-leg",
+      "lessonOrder": 5,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Lateral hip, partly covered by gluteus maximus.",
+          "sourceIds": [
+            "PMC10378667"
+          ]
+        },
+        "origin": {
+          "text": "Outer surface of the ilium between the posterior and anterior gluteal lines.",
+          "sourceIds": [
+            "ACCESSMEDICINE-GLUTEAL"
+          ]
+        },
+        "insertion": {
+          "text": "Lateral and superoposterior facets of the greater trochanter.",
+          "sourceIds": [
+            "PMC4555602"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Abducts the hip",
+            "Stabilizes the pelvis when standing on one leg"
+          ],
+          "sourceIds": [
+            "ACCESSMEDICINE-GLUTEAL"
+          ]
+        },
+        "innervation": {
+          "text": "Superior gluteal nerve.",
+          "sourceIds": [
+            "PMC10378667"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gluteus-medius:left",
+          "targetId": "anatomy:muscle:gluteus-medius:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gluteus-medius:right",
+          "targetId": "anatomy:muscle:gluteus-medius:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PMC10378667",
+          "title": "PubMed Central record 10378667",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10378667/"
+        },
+        {
+          "id": "ACCESSMEDICINE-GLUTEAL",
+          "title": "AccessMedicine gluteal region teaching reference",
+          "publisher": "McGraw-Hill AccessMedicine",
+          "url": "https://accessmedicine.mhmedical.com/content.aspx?bookId=2478&sectionId=202021783"
+        },
+        {
+          "id": "PMC4555602",
+          "title": "PubMed Central record 4555602",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4555602/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:gluteus-minimus",
+      "bot1Key": "gluteus-minimus",
+      "name": "Gluteus minimus",
+      "synonyms": [
+        "Gluteus minimus muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma22317",
+        "ta2Id": 2600,
+        "fmaInstanceIds": {
+          "left": null,
+          "right": null
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:gluteus-minimus:left",
+        "anatomy:muscle:gluteus-minimus:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:gluteus-minimus:left",
+        "right": "anatomy:muscle:gluteus-minimus:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Leg",
+      "lessonId": "muscular-leg",
+      "lessonOrder": 5,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Deep lateral hip, beneath gluteus medius.",
+          "sourceIds": [
+            "PMC10378667"
+          ]
+        },
+        "origin": {
+          "text": "Outer surface of the ilium between the anterior and inferior gluteal lines.",
+          "sourceIds": [
+            "ACCESSMEDICINE-GLUTEAL"
+          ]
+        },
+        "insertion": {
+          "text": "Anterior facet of the greater trochanter.",
+          "sourceIds": [
+            "PMC4555602"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Abducts the hip",
+            "Assists medial rotation of the thigh",
+            "Stabilizes the pelvis when standing on one leg"
+          ],
+          "sourceIds": [
+            "ACCESSMEDICINE-GLUTEAL"
+          ]
+        },
+        "innervation": {
+          "text": "Superior gluteal nerve.",
+          "sourceIds": [
+            "PMC10378667"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gluteus-minimus:left",
+          "targetId": "anatomy:muscle:gluteus-minimus:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gluteus-minimus:right",
+          "targetId": "anatomy:muscle:gluteus-minimus:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PMC10378667",
+          "title": "PubMed Central record 10378667",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10378667/"
+        },
+        {
+          "id": "ACCESSMEDICINE-GLUTEAL",
+          "title": "AccessMedicine gluteal region teaching reference",
+          "publisher": "McGraw-Hill AccessMedicine",
+          "url": "https://accessmedicine.mhmedical.com/content.aspx?bookId=2478&sectionId=202021783"
+        },
+        {
+          "id": "PMC4555602",
+          "title": "PubMed Central record 4555602",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4555602/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:gastrocnemius",
+      "bot1Key": "gastrocnemius",
+      "name": "Gastrocnemius",
+      "synonyms": [
+        "Gastrocnemius muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma22541",
+        "ta2Id": 2657,
+        "fmaInstanceIds": {
+          "left": "FMA:22557",
+          "right": "FMA:22556"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:gastrocnemius:left",
+        "anatomy:muscle:gastrocnemius:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:gastrocnemius:left",
+        "right": "anatomy:muscle:gastrocnemius:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Leg",
+      "lessonId": "muscular-leg",
+      "lessonOrder": 5,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Superficial posterior compartment of the leg. The two usual heads form the superficial calf.",
+          "sourceIds": [
+            "PUBMED-37846245"
+          ]
+        },
+        "origin": {
+          "text": "The medial and lateral heads arise from the medial and lateral femoral condyles, respectively.",
+          "sourceIds": [
+            "PUBMED-37846245"
+          ]
+        },
+        "insertion": {
+          "text": "Calcaneal tuberosity through the calcaneal (Achilles) tendon.",
+          "sourceIds": [
+            "PUBMED-25274919"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Plantarflexes the foot at the ankle",
+            "Assists knee flexion"
+          ],
+          "sourceIds": [
+            "PUBMED-39577118",
+            "PUBMED-2292604"
+          ]
+        },
+        "innervation": {
+          "text": "Tibial nerve.",
+          "sourceIds": [
+            "PUBMED-36183935"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gastrocnemius:left",
+          "targetId": "anatomy:muscle:gastrocnemius:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gastrocnemius:right",
+          "targetId": "anatomy:muscle:gastrocnemius:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PUBMED-37846245",
+          "title": "PubMed record 37846245",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37846245/"
+        },
+        {
+          "id": "PUBMED-25274919",
+          "title": "PubMed record 25274919",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25274919/"
+        },
+        {
+          "id": "PUBMED-39577118",
+          "title": "PubMed record 39577118",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39577118/"
+        },
+        {
+          "id": "PUBMED-2292604",
+          "title": "PubMed record 2292604",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2292604/"
+        },
+        {
+          "id": "PUBMED-36183935",
+          "title": "PubMed record 36183935",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36183935/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:gastrocnemius:medial",
+      "bot1Key": "gastrocnemius",
+      "name": "Medial head of gastrocnemius",
+      "synonyms": [
+        "Gastrocnemius medial head",
+        "Medial gastrocnemius"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2659,
+        "fmaInstanceIds": {
+          "left": "FMA:45958",
+          "right": "FMA:45957"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:gastrocnemius:medial:left",
+        "anatomy:muscle:gastrocnemius:medial:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:gastrocnemius:medial:left",
+        "right": "anatomy:muscle:gastrocnemius:medial:right"
+      },
+      "parentId": "axiom:muscle:gastrocnemius",
+      "subdivisionRole": "selectable-head",
+      "curriculumRegion": "Leg",
+      "lessonId": "muscular-leg",
+      "lessonOrder": 5,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Medial side of the superficial calf below the knee.",
+          "sourceIds": [
+            "PUBMED-37846245"
+          ]
+        },
+        "origin": {
+          "text": "Medial condyle of the femur.",
+          "sourceIds": [
+            "PUBMED-37846245"
+          ]
+        },
+        "insertion": {
+          "text": "Calcaneal tuberosity via the calcaneal (Achilles) tendon. A dissection series traced its fibers across the inferior facet.",
+          "sourceIds": [
+            "PUBMED-25274919"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Plantarflexes the foot at the ankle",
+            "Assists knee flexion"
+          ],
+          "sourceIds": [
+            "PUBMED-39577118",
+            "PUBMED-2292604"
+          ]
+        },
+        "innervation": {
+          "text": "Muscular branch of the tibial nerve to the medial head.",
+          "sourceIds": [
+            "PUBMED-36183935"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gastrocnemius:medial:left",
+          "targetId": "anatomy:muscle:gastrocnemius:medial:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gastrocnemius:medial:right",
+          "targetId": "anatomy:muscle:gastrocnemius:medial:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:gastrocnemius:medial:left",
+          "targetId": "axiom:muscle:gastrocnemius"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:gastrocnemius:medial:right",
+          "targetId": "axiom:muscle:gastrocnemius"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PUBMED-37846245",
+          "title": "PubMed record 37846245",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37846245/"
+        },
+        {
+          "id": "PUBMED-25274919",
+          "title": "PubMed record 25274919",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25274919/"
+        },
+        {
+          "id": "PUBMED-39577118",
+          "title": "PubMed record 39577118",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39577118/"
+        },
+        {
+          "id": "PUBMED-2292604",
+          "title": "PubMed record 2292604",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2292604/"
+        },
+        {
+          "id": "PUBMED-36183935",
+          "title": "PubMed record 36183935",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36183935/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:gastrocnemius:lateral",
+      "bot1Key": "gastrocnemius",
+      "name": "Lateral head of gastrocnemius",
+      "synonyms": [
+        "Gastrocnemius lateral head",
+        "Lateral gastrocnemius"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2658,
+        "fmaInstanceIds": {
+          "left": "FMA:45961",
+          "right": "FMA:45960"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:gastrocnemius:lateral:left",
+        "anatomy:muscle:gastrocnemius:lateral:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:gastrocnemius:lateral:left",
+        "right": "anatomy:muscle:gastrocnemius:lateral:right"
+      },
+      "parentId": "axiom:muscle:gastrocnemius",
+      "subdivisionRole": "selectable-head",
+      "curriculumRegion": "Leg",
+      "lessonId": "muscular-leg",
+      "lessonOrder": 5,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Lateral side of the superficial calf below the knee.",
+          "sourceIds": [
+            "PUBMED-37846245"
+          ]
+        },
+        "origin": {
+          "text": "Lateral condyle of the femur.",
+          "sourceIds": [
+            "PUBMED-37846245"
+          ]
+        },
+        "insertion": {
+          "text": "Calcaneal tuberosity via the calcaneal (Achilles) tendon. A dissection series traced its fibers to the lateral side of the middle facet.",
+          "sourceIds": [
+            "PUBMED-25274919"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Plantarflexes the foot at the ankle",
+            "Assists knee flexion"
+          ],
+          "sourceIds": [
+            "PUBMED-39577118",
+            "PUBMED-2292604"
+          ]
+        },
+        "innervation": {
+          "text": "Muscular branch of the tibial nerve to the lateral head.",
+          "sourceIds": [
+            "PUBMED-36183935"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gastrocnemius:lateral:left",
+          "targetId": "anatomy:muscle:gastrocnemius:lateral:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:gastrocnemius:lateral:right",
+          "targetId": "anatomy:muscle:gastrocnemius:lateral:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:gastrocnemius:lateral:left",
+          "targetId": "axiom:muscle:gastrocnemius"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:gastrocnemius:lateral:right",
+          "targetId": "axiom:muscle:gastrocnemius"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PUBMED-37846245",
+          "title": "PubMed record 37846245",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37846245/"
+        },
+        {
+          "id": "PUBMED-25274919",
+          "title": "PubMed record 25274919",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25274919/"
+        },
+        {
+          "id": "PUBMED-39577118",
+          "title": "PubMed record 39577118",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39577118/"
+        },
+        {
+          "id": "PUBMED-2292604",
+          "title": "PubMed record 2292604",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/2292604/"
+        },
+        {
+          "id": "PUBMED-36183935",
+          "title": "PubMed record 36183935",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36183935/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:soleus",
+      "bot1Key": "soleus",
+      "name": "Soleus",
+      "synonyms": [
+        "Soleus muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma22542",
+        "ta2Id": 2660,
+        "fmaInstanceIds": {
+          "left": "FMA:22559",
+          "right": "FMA:22558"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:soleus:left",
+        "anatomy:muscle:soleus:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:soleus:left",
+        "right": "anatomy:muscle:soleus:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Leg",
+      "lessonId": "muscular-leg",
+      "lessonOrder": 5,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Superficial posterior compartment of the leg, deep to the gastrocnemius.",
+          "sourceIds": [
+            "PMC5910694"
+          ]
+        },
+        "origin": {
+          "text": "Proximal posterior fibula, soleal line and medial border of the tibia, and the tendinous arch spanning the proximal attachments.",
+          "sourceIds": [
+            "PMC5910694",
+            "RSNA-RG-210133"
+          ]
+        },
+        "insertion": {
+          "text": "Calcaneal tuberosity via the calcaneal (Achilles) tendon.",
+          "sourceIds": [
+            "PUBMED-25274919"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Plantarflexes the foot at the ankle"
+          ],
+          "sourceIds": [
+            "PUBMED-39577118"
+          ]
+        },
+        "innervation": {
+          "text": "Tibial nerve.",
+          "sourceIds": [
+            "PUBMED-36183935"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:soleus:left",
+          "targetId": "anatomy:muscle:soleus:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:soleus:right",
+          "targetId": "anatomy:muscle:soleus:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PMC5910694",
+          "title": "PubMed Central record 5910694",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5910694/"
+        },
+        {
+          "id": "RSNA-RG-210133",
+          "title": "Radiographics review, doi 10.1148/rg.210133",
+          "publisher": "RSNA",
+          "url": "https://pubs.rsna.org/radiology/doi/full/10.1148/rg.210133"
+        },
+        {
+          "id": "PUBMED-25274919",
+          "title": "PubMed record 25274919",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25274919/"
+        },
+        {
+          "id": "PUBMED-39577118",
+          "title": "PubMed record 39577118",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39577118/"
+        },
+        {
+          "id": "PUBMED-36183935",
+          "title": "PubMed record 36183935",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36183935/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:tibialis-anterior",
+      "bot1Key": "tibialis-anterior",
+      "name": "Tibialis anterior",
+      "synonyms": [
+        "Tibialis anterior muscle",
+        "Anterior tibial muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma22532",
+        "ta2Id": 2644,
+        "fmaInstanceIds": {
+          "left": "FMA:22545",
+          "right": "FMA:22544"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:tibialis-anterior:left",
+        "anatomy:muscle:tibialis-anterior:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:tibialis-anterior:left",
+        "right": "anatomy:muscle:tibialis-anterior:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Leg",
+      "lessonId": "muscular-leg",
+      "lessonOrder": 5,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Anterior compartment of the leg, alongside the tibia.",
+          "sourceIds": [
+            "PUBMED-30733832"
+          ]
+        },
+        "origin": {
+          "text": "Lateral condyle and upper lateral shaft of the tibia, and the adjacent anterior surface of the interosseous membrane.",
+          "sourceIds": [
+            "PUBMED-30733832"
+          ]
+        },
+        "insertion": {
+          "text": "Typically the medial cuneiform and base of the first metatarsal. The tendon may attach only to the medial cuneiform.",
+          "sourceIds": [
+            "PUBMED-30733832"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Dorsiflexes the foot at the ankle",
+            "Assists inversion of the foot"
+          ],
+          "sourceIds": [
+            "PUBMED-10521650",
+            "PUBMED-19019375"
+          ]
+        },
+        "innervation": {
+          "text": "Deep fibular nerve, also called the deep peroneal nerve.",
+          "sourceIds": [
+            "PUBMED-27206542"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:tibialis-anterior:left",
+          "targetId": "anatomy:muscle:tibialis-anterior:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:tibialis-anterior:right",
+          "targetId": "anatomy:muscle:tibialis-anterior:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PUBMED-30733832",
+          "title": "PubMed record 30733832",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30733832/"
+        },
+        {
+          "id": "PUBMED-10521650",
+          "title": "PubMed record 10521650",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10521650/"
+        },
+        {
+          "id": "PUBMED-19019375",
+          "title": "PubMed record 19019375",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19019375/"
+        },
+        {
+          "id": "PUBMED-27206542",
+          "title": "PubMed record 27206542",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27206542/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    }
+  ],
+  "preservedOutsidePackages": []
+}

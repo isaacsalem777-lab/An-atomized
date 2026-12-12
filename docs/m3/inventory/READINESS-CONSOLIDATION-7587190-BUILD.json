@@ -1,0 +1,42 @@
+{
+  "id": "bot10-readiness-consolidation-7587190-build-evidence",
+  "generatedAt": "2026-11-27T12:22:50-08:00",
+  "directiveAcknowledgement": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "productBasisSha": "75871902919183558bb65afa51e7fee4409f4e92",
+  "builtAtHead": "98a65b83c6cf899cc18d169c5d7a4e3ba39f740e",
+  "branch": "bot10/readiness-consolidation-7587190",
+  "worktree": "research-inputs/worktrees/bot10-readiness-consolidation-7587190",
+  "commands": {
+    "build": "npm run build",
+    "budgetAudit": "npm run audit:static-budget",
+    "indexSha": "node -e \"...read dist/index.html, sha256, extract built entry...\""
+  },
+  "build": {
+    "result": "pass",
+    "modulesTransformed": 2280,
+    "notes": "tsc -b then vite build; no errors, no server, no port binding, no browser"
+  },
+  "indexHtml": {
+    "path": "dist/index.html",
+    "sha256": "C9D1EE18A61CD05A9D8052AE29941F080EF9E90459412DA9FB03F6C83F806700"
+  },
+  "entryJs": {
+    "path": "dist/assets/index-Dp_mBYgX.js",
+    "url": "/assets/index-Dp_mBYgX.js",
+    "bytes": 1112994,
+    "sha256": "2529b241dbf8ce4dea47a0bfb27b35c8cd95428b85242b50be6cd8b2a13465e8"
+  },
+  "budgetAudit": {
+    "status": "unconstrained",
+    "warnings": [],
+    "distBytes": 142575431,
+    "entryJsBytes": 1112994,
+    "muscularGlbBytes": 91167560,
+    "muscularGlbTriangles": 1302104
+  },
+  "served": false,
+  "portBound": false,
+  "browserUsed": false,
+  "acceptanceClaimed": false,
+  "note": "Bot10 built the exact product basis locally only. JUDGEMAN must still verify the exact served tree and record its own START asset hashes; this evidence does not substitute independent acceptance."
+}

@@ -1,0 +1,395 @@
+.gesture-toggle-button {
+  position: absolute;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 5px 10px;
+  border: 1px solid #4e7a91;
+  background: #081723dd;
+  color: #d6eaf4;
+  font: 600 10px/1 var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+.gesture-toggle-button:hover {
+  border-color: #79d8ee;
+  background: #102a3d;
+  color: #ffffff;
+}
+
+.gesture-toggle-button.is-active {
+  border-color: #8be9ff;
+  background: #123347ee;
+  color: #8be9ff;
+  box-shadow: 0 0 12px rgba(139, 233, 255, 0.22);
+}
+
+.gesture-toggle--top-left {
+  top: 12px;
+  left: 12px;
+}
+
+.gesture-toggle--view-controls {
+  right: 16px;
+  bottom: 78px;
+}
+
+.gesture-cursor-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.gesture-cursor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  margin-top: -12px;
+  margin-left: -12px;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  will-change: transform;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85));
+}
+
+.gesture-cursor-ring {
+  position: absolute;
+  inset: 0;
+  transform: rotate(-90deg);
+}
+
+.gesture-cursor-ring-track {
+  fill: none;
+  stroke: rgba(226, 232, 238, 0.42);
+  stroke-width: 1.4;
+  transition: stroke 0.12s ease, stroke-width 0.12s ease;
+}
+
+.gesture-cursor-ring-progress {
+  fill: none;
+  stroke: rgba(244, 248, 252, 0.96);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.gesture-cursor-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(235, 240, 245, 0.85);
+  box-shadow: 0 0 0 1px rgba(8, 16, 26, 0.8);
+}
+
+.gesture-cursor--idle .gesture-cursor-ring-track {
+  stroke: rgba(206, 214, 222, 0.28);
+}
+
+.gesture-cursor--idle .gesture-cursor-dot {
+  background: rgba(206, 214, 222, 0.48);
+}
+
+.gesture-cursor--pointing .gesture-cursor-ring-track {
+  stroke: rgba(235, 240, 245, 0.72);
+}
+
+.gesture-cursor--hovering .gesture-cursor-ring-track,
+.gesture-cursor--dwell .gesture-cursor-ring-track {
+  stroke: rgba(246, 249, 252, 0.92);
+  stroke-width: 1.8;
+}
+
+.gesture-cursor--confirmed {
+  animation: gesture-cursor-confirm 0.24s ease-out;
+}
+
+.gesture-cursor--confirmed .gesture-cursor-ring-track {
+  stroke: #ffffff;
+  stroke-width: 2.4;
+}
+
+@keyframes gesture-cursor-confirm {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.72;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.gesture-pinch-marker {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  margin-left: -4px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(236, 242, 247, 0.92);
+  background: rgba(15, 25, 38, 0.72);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
+  pointer-events: none;
+}
+
+.gesture-tracker-panel {
+  position: absolute;
+  z-index: 4;
+  left: 12px;
+  bottom: 12px;
+  width: 192px;
+  border: 1px solid rgba(196, 212, 226, 0.28);
+  background: rgba(8, 14, 22, 0.86);
+  backdrop-filter: blur(6px);
+  color: #dde5ed;
+  font: 500 10px/1.3 var(--mono);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+
+.gesture-tracker-panel.is-collapsed {
+  width: auto;
+  min-width: 150px;
+}
+
+.gesture-tracker-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  border-bottom: 1px solid rgba(196, 212, 226, 0.16);
+}
+
+.gesture-tracker-panel.is-collapsed .gesture-tracker-header {
+  border-bottom: 0;
+}
+
+.gesture-tracker-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: #e4ebf2;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gesture-tracker-dot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #98a8b8;
+}
+
+.gesture-tracker-dot.is-pointing,
+.gesture-tracker-dot.is-dwell,
+.gesture-tracker-dot.is-rotating,
+.gesture-tracker-dot.is-panning,
+.gesture-tracker-dot.is-zooming,
+.gesture-tracker-dot.is-two-hand,
+.gesture-tracker-dot.is-portal-pan,
+.gesture-tracker-dot.is-camera-reset,
+.gesture-tracker-dot.is-temple-zoom {
+  background: #edf3f8;
+  box-shadow: 0 0 6px rgba(237, 243, 248, 0.75);
+}
+
+.gesture-tracker-dot.is-interrupted,
+.gesture-tracker-dot.is-camera-error {
+  background: #ff9a92;
+}
+
+.gesture-tracker-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.gesture-tracker-icon-btn {
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #bcc9d6;
+  cursor: pointer;
+}
+
+.gesture-tracker-icon-btn:hover {
+  border-color: rgba(196, 212, 226, 0.3);
+  color: #ffffff;
+}
+
+.gesture-tracker-body {
+  padding: 6px;
+  display: grid;
+  gap: 5px;
+}
+
+.gesture-tracker-stage {
+  position: relative;
+  width: 178px;
+  height: 114px;
+  overflow: hidden;
+  border: 1px solid rgba(196, 212, 226, 0.16);
+  background: rgba(5, 10, 16, 0.9);
+}
+
+.gesture-tracker-preview,
+.gesture-tracker-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.gesture-tracker-preview {
+  object-fit: cover;
+  opacity: 0.36;
+}
+
+.gesture-tracker-preview.is-mirrored {
+  transform: scaleX(-1);
+}
+
+.gesture-tracker-empty,
+.gesture-resume-button {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 8px;
+  text-align: center;
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  color: #9baab8;
+}
+
+.gesture-resume-button {
+  border: 0;
+  background: rgba(8, 15, 24, 0.85);
+  color: #e4eff7;
+  cursor: pointer;
+}
+
+.gesture-resume-button:hover {
+  color: #ffffff;
+  background: rgba(16, 36, 54, 0.92);
+}
+
+.gesture-tracker-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  color: #93a3b3;
+  font-size: 9px;
+  letter-spacing: 0.06em;
+}
+
+.gesture-tracker-notice {
+  display: grid;
+  gap: 2px;
+  padding: 5px 6px;
+  border-left: 2px solid #9db0c2;
+  background: rgba(18, 28, 40, 0.92);
+  font-size: 9px;
+  line-height: 1.35;
+}
+
+.gesture-tracker-notice.is-insufficient {
+  border-left-color: #ff9a92;
+  color: #ffc2bd;
+}
+
+.gesture-tracker-notice.is-dim {
+  border-left-color: #f0cf88;
+  color: #f5dfb0;
+}
+
+@media (max-width: 600px) {
+  .gesture-tracker-panel {
+    width: 158px;
+    left: 8px;
+    bottom: 8px;
+  }
+
+  .gesture-tracker-stage {
+    width: 144px;
+    height: 92px;
+  }
+
+  .gesture-toggle--view-controls {
+    right: 8px;
+    bottom: 62px;
+  }
+
+  .gesture-toggle--top-left {
+    top: 8px;
+    left: 8px;
+  }
+}
+
+/* Keep camera controls in the same instrument palette as the viewer. */
+.gesture-toggle-button,
+.gesture-tracker-panel,
+.gesture-tracker-stage,
+.gesture-resume-button {
+  color: var(--text);
+  border-color: var(--structure);
+  background: var(--base);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.gesture-toggle-button:is(:hover, .is-active),
+.gesture-resume-button:hover {
+  border-color: var(--signal);
+  background: var(--surface-raised);
+  color: var(--signal);
+  box-shadow: none;
+}
+
+.gesture-tracker-header { border-color: var(--structure); }
+.gesture-tracker-status { color: var(--text); }
+.gesture-tracker-meta,
+.gesture-tracker-empty,
+.gesture-tracker-icon-btn { color: var(--secondary); }
+
+.gesture-tracker-notice {
+  background: var(--surface);
+  border-color: var(--signal);
+}
+
+.gesture-toggle-button:focus-visible,
+.gesture-tracker-panel button:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gesture-toggle-button,
+  .gesture-cursor,
+  .gesture-cursor * {
+    animation: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,22 @@
+# Mastication inventory reconciliation
+
+This provisional slice covers the four core muscles in FIPAT TA2's **masticatory muscles** group and retains six standard subdivisions. It contains 20 side-specific identities: eight whole muscles, eight pterygoid heads, and four masseter parts. The group heading is classification metadata. Standard names and parentage follow TA2 2.07, Part 2, pp. 76–77. [Official FIPAT terminology](https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf#page=77)
+
+| Whole muscle | TA2 whole and subdivision terms | Exact FMA whole term · left · right | Pinned source geometry on each side |
+| --- | --- | --- | --- |
+| Masseter | 2105 whole, 2106 superficial part, 2107 deep part | FMA:48996 · FMA:48998 · FMA:48997 | 1,404- and 994-triangle part nodes. Whole is an aggregate candidate using those two nodes. |
+| Temporalis | 2108 whole | FMA:49006 · FMA:49008 · FMA:49007 | One whole node with 10,260 triangles. |
+| Lateral pterygoid | 2109 whole, 2110 superior head, 2111 inferior head | FMA:49015 · FMA:49017 · FMA:49016 | 226- and 326-triangle head nodes. Whole is an aggregate candidate using those two nodes. |
+| Medial pterygoid | 2113 whole, 2114 deep head, 2115 superficial head | FMA:49011 · FMA:49013 · FMA:49012 | One 496-triangle whole node. Both named heads on both sides still need independent geometry. |
+
+The Bot1 draft had placeholder FMA values for masseter and temporalis and omitted both pterygoids from its cranial array. The attached JSON records exact OLS4 preferred-label matches for all core whole terms and for the masseter parts and lateral pterygoid heads. FMA uses *upper* and *lower* for the latter; the canonical subdivisions use *superior* and *inferior*. The two medial pterygoid head terms are defined in TA2; no exact matching FMA terms were verified for them. [EMBL-EBI FMA listing](https://www.ebi.ac.uk/ols4/ontologies/fma)
+
+The pinned Z-Anatomy FBX hash matches the source fingerprint in Bot2’s `10db7d3:scripts/zanatomy-fbx-inventory.json`. Twelve source meshes fall under the masticatory group. The twelve independent node candidates and four aggregate parent candidates represent sixteen candidate identities, with no runtime bindings or visual anatomical QA as of this slice. Exact node paths, triangle counts, and pre-alignment lateral bounds are in [mastication.json](mastication.json). Each left-side source node has positive X bounds and its right counterpart has negative bounds in that inventory. The bounds support the labels but still require visual comparison to the mapped skull and mandibular attachment sites. Masseteric fascia appears elsewhere in the FBX hierarchy and is nonmuscular. [Pinned source model](https://github.com/LluisV/Z-Anatomy/blob/2477e1b6caf97d7174762b5eec6cf1c80db64eed/Resources/Models/FBX/MuscularSystem100.fbx)
+
+## Discrepancies to retain
+
+- **Masseter.** The superficial and deep divisions are named parts in TA2. Cadaver and imaging studies describe a distinct deep coronoid division; retain it as a scope and mapping question. The FBX has no distinctly named coronoid node, so assess whether the existing deep node includes it before validating any whole-muscle aggregate. [Basel anatomical study](https://edoc.unibas.ch/entities/publication/007113eb-0906-4616-8be0-92b4f1b700fe) · [Follow-up dissection and imaging study](https://pubmed.ncbi.nlm.nih.gov/41685828/)
+- **Lateral pterygoid.** TA2 defines two standard heads. Cadaver data describe arrangement and head-count variation. Keep these variants separate from the standard head IDs. [Cadaver observations](https://pmc.ncbi.nlm.nih.gov/articles/PMC11676357/)
+- **Pterygoideus proprius.** TA2 term 2112 appears parenthesized and points to Endnote 305. It is recorded here as an anatomical variant pending scope review, with no distinct pinned-source node identified. It is not a synonym of a standard lateral pterygoid head. [FIPAT Endnote 305](https://cdn.dal.ca/content/dam/dalhousie/pdf/library/FIPAT/TA2/FIPAT-TA2-Part-2.pdf) · [Primary anatomical description](https://digital.library.adelaide.edu.au/items/17e48f1e-98e3-4756-a1b0-cde330e1c19e)
+
+The next runtime batch requires skull-reference alignment, independent inspection of both sides and the aggregate boundaries, and reviewed location, origin, insertion, action, and innervation for each integrated ID. Keep the four medial pterygoid head gaps explicit during that work.

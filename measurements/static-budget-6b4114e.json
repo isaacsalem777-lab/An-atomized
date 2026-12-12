@@ -1,0 +1,1142 @@
+{
+  "tool": "audit-static-budget",
+  "toolVersion": "1.0.0",
+  "target": {
+    "root": "research-inputs/worktrees/an-atomized-terminal/m3-head-neck-integration",
+    "headSha": "6b4114e439f5afe0b8e941ffa504b0e7b4ded9dd",
+    "branch": "codex/an-atomized-terminal"
+  },
+  "totals": {
+    "distBytes": 79234667,
+    "entryJsBytes": 937751,
+    "muscularGlbBytes": 70249616,
+    "muscularGlbTriangles": 1006798
+  },
+  "budgets": [],
+  "status": "unconstrained",
+  "warnings": [],
+  "entryJs": {
+    "path": "dist/assets/index-CAlL9LdK.js",
+    "bytes": 937751,
+    "sha256": "88597261513622e2a234b9a8b62066aaf472b42ee65e6077b4ec1f7d525096bd"
+  },
+  "distFiles": [
+    {
+      "path": "dist/assets/anatomy/bodyparts3d/skeleton-3.0/manifest.json",
+      "bytes": 175745,
+      "sha256": "3fb4742a9b516036f1c733c1a303ff3807fbc06d1da5fbc158f17893b68b87ad"
+    },
+    {
+      "path": "dist/assets/anatomy/bodyparts3d/skeleton-3.0/ORGANUI-LICENSE.txt",
+      "bytes": 1098,
+      "sha256": "feef039f609da7529f2f4bf819e2a1e410d4f4a99725346b09955285426eb56b"
+    },
+    {
+      "path": "dist/assets/anatomy/bodyparts3d/skeleton-3.0/README.md",
+      "bytes": 2503,
+      "sha256": "8331c9005756119e912060e48be94317a76c30b5ee6ef61e28e962db0748f67a"
+    },
+    {
+      "path": "dist/assets/anatomy/bodyparts3d/skeleton-3.0/selected-parts.tsv",
+      "bytes": 24297,
+      "sha256": "3b6f43ffa043a101112d5d7d0720b13ccf6e567714cbc960ac19454f9aebdd44"
+    },
+    {
+      "path": "dist/assets/anatomy/bodyparts3d/skeleton-3.0/skeleton.glb",
+      "bytes": 5221116,
+      "sha256": "c68b05d97d70c4d33363bf71d9885c191eb25f61a82dbba935a726ddd8e60ac8"
+    },
+    {
+      "path": "dist/assets/anatomy/bodyparts3d/skeleton-3.0/UPSTREAM-ATTRIBUTION.md",
+      "bytes": 1758,
+      "sha256": "092b40eccb3e8939a7a1ca63520e5ed73dae8ca438cea3b14a15f6ea49181850"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/BP3D4-LICENSE-NOTICE.md",
+      "bytes": 1277,
+      "sha256": "cdf4b7c63138660aae18cfffd477556fae9d2ad87c5ccc7a48a5d4dfd57b1ef1"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/breathing-muscles.glb",
+      "bytes": 2799648,
+      "sha256": "a571a84267354daba4a339246aa88484217a1fde326778d9fd0526b3631063ad"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/breathing-muscles.manifest.json",
+      "bytes": 2476,
+      "sha256": "91a1b52ea07f679b59008c8a64f809cbd970616fe3ea66ecae0e1753a3084a1d"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/component-nodes.json",
+      "bytes": 7472,
+      "sha256": "2a9244015ad47e3c22738c9f79aff8bc1aa362517895d99aabf2909bce458e62"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/deep-chest-wall.glb",
+      "bytes": 242324,
+      "sha256": "e560ceebdf4e4c7716e8a569ef7cd24df600282fd56fa32ac0b63ea3a7a53bce"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/deep-chest-wall.manifest.json",
+      "bytes": 3273,
+      "sha256": "77cf455f5ba5e60627ec58db61939b2d32807a45ec07d72fbe85c3f763af3e5c"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/deep-neck-flexors.glb",
+      "bytes": 1194680,
+      "sha256": "6b118cb4e20f81d7708a191e6998073cfa9ae19e1b677338a08a95c4e3828ff3"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/deep-neck-flexors.manifest.json",
+      "bytes": 4496,
+      "sha256": "697e115b8a6102d95d72209946b79fd285c29d1cd1bc0dff2a83a0ab658b5f2e"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/eye-movement.glb",
+      "bytes": 1271592,
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/eye-movement.manifest.json",
+      "bytes": 10039,
+      "sha256": "146bf90efbe33b6933cec8d9c87acc0ca8aa4d5f8c5ef7935d938f38c2a1d152"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/eyelid-muscles.glb",
+      "bytes": 466928,
+      "sha256": "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/eyelid-muscles.manifest.json",
+      "bytes": 8649,
+      "sha256": "a9e638c8ed68e06e00a7b53772740d707daa656204d2f456f994860a2e58ae28"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "bytes": 945928,
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/face-and-posterior-neck.manifest.json",
+      "bytes": 10461,
+      "sha256": "da7404dbe0d3a6a9fbd4dede959042a0d229a52a4370cb4a1ee962c524a3a493"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/facial-expression.glb",
+      "bytes": 308988,
+      "sha256": "c7e1db17cd4ffb997c0edc3f800277e9427125a5169dfdb2edb6006f0fbbd6f3"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/facial-expression.manifest.json",
+      "bytes": 6088,
+      "sha256": "9e35aea9246938dd4031a52c5157d48d9f92dfb67a37a5589158a20ec1a19b7b"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/gastrocnemius.glb",
+      "bytes": 1640536,
+      "sha256": "8185c4bf29d64fbc786d3dabed7ba133d7b8f267acdf62c4481c3857048154d7"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/gastrocnemius.manifest.json",
+      "bytes": 8656,
+      "sha256": "7717e7eafa608da0bd3abeb7af5431834f7c4fe4a52e731cf35804081ea09bfc"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/gluteal-muscles.glb",
+      "bytes": 2128912,
+      "sha256": "76a2f9211f5e0316f6f1c52ee538a5ccb601dceaccd3ffe5b310efcc101bfe6c"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/gluteal-muscles.manifest.json",
+      "bytes": 6031,
+      "sha256": "cf603746cb8c4cfcfea163f694e45a58b737dbf0d93fb2a2cbf0c94fcc83c39e"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "bytes": 5979652,
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/head-neck-batch-1.manifest.json",
+      "bytes": 82738,
+      "sha256": "97a181ba209eb2456826fbedce0b712cc3d8b629a2c8e72f8002e9f428663a1e"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/hyoid-muscles.glb",
+      "bytes": 804736,
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/hyoid-muscles.manifest.json",
+      "bytes": 9715,
+      "sha256": "b94209af2fa97f623e052108049853744a6b99beff63d6ecfbdc5bbec80a8b98"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/jaw-muscles.glb",
+      "bytes": 1982452,
+      "sha256": "e67fd5524204ad3c8059a8cb43d66a5156b768f9bcd92ba173c91eef26e31fb4"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/jaw-muscles.manifest.json",
+      "bytes": 17250,
+      "sha256": "11cbc05d5f25c182a99a82ce01cc429b8287c1f94ed0b4f7237e5bf704507065"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/lateral-neck-muscles.glb",
+      "bytes": 1408852,
+      "sha256": "2adbc1849f8b09c669c165de91bfefc9be53746552ee01d63f867dc648f92234"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/lateral-neck-muscles.manifest.json",
+      "bytes": 7312,
+      "sha256": "1af7c5d605ca46fcd9581b90c21406c706acd396cb13d3febfc0d537a84785f3"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/lip-closure.glb",
+      "bytes": 271872,
+      "sha256": "257cb078719ecd27b114381c050a62343af43ef95cebb44dcf764f7e3f1a3987"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/lip-closure.manifest.json",
+      "bytes": 2712,
+      "sha256": "02d5d7945b2fbdccfbe6eb460c54b168fbde671abdd5826836abaa20b80ac799"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/lower-face-expression.glb",
+      "bytes": 295200,
+      "sha256": "1f0b84be4a8e655bb74f3723e42bcba5ff3058e69bb88b6f676bfc1d91440b39"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/lower-face-expression.manifest.json",
+      "bytes": 6228,
+      "sha256": "f0c0f766f23d01493fc9390e89a42b214d967ba935db725bd58f3ed7ca7054a9"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/lower-leg-muscles.glb",
+      "bytes": 1486420,
+      "sha256": "62d2f440c593ae446b36beb2a2b11a775ae331edac555542a713d2e603ec8d28"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/lower-leg-muscles.manifest.json",
+      "bytes": 4694,
+      "sha256": "b42b7c80edcf9160c33e39c05ca9ebce71867be4dc6f1dbf4a43689e172963b1"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/LUCGRN3-CREDITS.md",
+      "bytes": 2303,
+      "sha256": "4de962201bf17b73f7edcf5b3746201865ca2d474d420e4f089eb20927daad64"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/LUCGRN3-LICENSE-SLICER.txt",
+      "bytes": 10713,
+      "sha256": "ac662670cd066734150a2bc8302319abf95734d745484fd92af6bea26b3be2e1"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/LUCGRN3-LICENSE.txt",
+      "bytes": 306,
+      "sha256": "2081639eb43bb730917783663515cc7d9419dc155a8b4a4e90ce2952253beda7"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+      "bytes": 5514676,
+      "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch1.manifest.json",
+      "bytes": 32319,
+      "sha256": "fa26b2e22a27a007b8b9fc1e54b113a9ca286a342a7a80848b390d95ec645d0f"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch2.glb",
+      "bytes": 468400,
+      "sha256": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch2.manifest.json",
+      "bytes": 6106,
+      "sha256": "b6f56682ba91d74c1c85957bda11f1f1446c9fde6438bb1389f0e7af5fa4c028"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch3.glb",
+      "bytes": 1248588,
+      "sha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch3.manifest.json",
+      "bytes": 11603,
+      "sha256": "25f8088f4ea2be4d1ecd11bb717c932558fc109c4e1b4ec0aeda8442a4bee564"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+      "bytes": 39864,
+      "sha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch4.manifest.json",
+      "bytes": 13771,
+      "sha256": "89c678ddceccf6c771350f4c458ddfe0e4ffa83435addae86c01fffab01c2e0f"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch5.glb",
+      "bytes": 764804,
+      "sha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch5.manifest.json",
+      "bytes": 33120,
+      "sha256": "ded39c8486383d801f9be32b2b92dc006f0551ecdad50c68e2162ea5ac98f905"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch6.glb",
+      "bytes": 3476852,
+      "sha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/m3-head-neck-batch6.manifest.json",
+      "bytes": 8635,
+      "sha256": "ba670e48fb86e6ebd2bc0a2e268c02ced4e3e3961bc2180766a9cb14c1c02970"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/manifest.json",
+      "bytes": 14952,
+      "sha256": "36f24229eb73ac8cb7a331354bd1ee9d6615882e1decfd052332a5b83a51ce44"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/muscular.glb",
+      "bytes": 21973952,
+      "sha256": "41a1fc31c14101c5ffb03a7927c9fdc021686208b681bddb64c84ca72c305f10"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/pectoralis-parts.glb",
+      "bytes": 808180,
+      "sha256": "a98c563a8c62df3dda15fdce30ac481b5409dc5748c01a62b0771515a298b463"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/pectoralis-parts.manifest.json",
+      "bytes": 6959,
+      "sha256": "98ad90d7949930dbef9071f0837bc07afff9c8ad4e90d2e1b2c4a39bfe872930"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/shoulder-back-parts.glb",
+      "bytes": 3550104,
+      "sha256": "b35d105e188ef4041826a7fe3bd102f0e6cd812e53126ca0c2da0180c1a640c5"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/shoulder-back-parts.manifest.json",
+      "bytes": 11488,
+      "sha256": "770c0cfa7f279e2f930fb90a7d0d2a6b31be3c2f91effa99e943b883b51f123a"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+      "bytes": 835424,
+      "sha256": "49f244d12c73a770c3e3e678ebcfb6376d9e6be2b8374f70f4d2781777801d62"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/suboccipital-posterior-neck.manifest.json",
+      "bytes": 12391,
+      "sha256": "f057807771e4bffd5c766d9a5f98b07021632f55a51a535db71391627bb0b009"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/superficial-face-and-neck.glb",
+      "bytes": 1049984,
+      "sha256": "3600f8f55e01034bcd22614b0714c457c41cb7174e354306a0680cc0761bf3fa"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/superficial-face-and-neck.manifest.json",
+      "bytes": 5830,
+      "sha256": "d369f0f7b7d4b8e4e46d38be279a421e23ace79eb3b040a0bc64f78706bad621"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/swallowing-muscles.glb",
+      "bytes": 2394996,
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/swallowing-muscles.manifest.json",
+      "bytes": 9645,
+      "sha256": "57a03af44308b17a4e5155f62dcccda6f7b9395e72cdad1e46f0699a982a779e"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/tongue-and-pharynx.glb",
+      "bytes": 2113916,
+      "sha256": "1e885875bc50bab179b819c43b67e56a39ec5b57ded6fd7de9104c9edc7cd8fb"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/tongue-and-pharynx.manifest.json",
+      "bytes": 5901,
+      "sha256": "56c2d120b198d32e29f877183a21a96cc12042edd2d9bc700b44e8fd0dc32387"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/transverse-arytenoid.glb",
+      "bytes": 132344,
+      "sha256": "e657313e26c4925da7dfaae385671a1b2abc9bbae8e12704d9959c1c619519c3"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/transverse-arytenoid.manifest.json",
+      "bytes": 2589,
+      "sha256": "e8316996f4f866d1533b0fbb03b6c65e38bd0d51cd2f5c5d85b9f3781170c104"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/upper-arm-heads.glb",
+      "bytes": 2337064,
+      "sha256": "8556c81f49b9d93280c73a523903ae81456b980a5cb362be515888d0c0533929"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/upper-arm-heads.manifest.json",
+      "bytes": 10077,
+      "sha256": "8e09cc216632b6d06b75828a839ac886c64533808a8ef23289719b7e5c004ea2"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/upper-eyelid-elevation.glb",
+      "bytes": 311748,
+      "sha256": "f854d9a9aa41657dd70492742c7d35330839daf10709491fbfb3d6290f084cd9"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/upper-eyelid-elevation.manifest.json",
+      "bytes": 3408,
+      "sha256": "3981e815a9868e9bb3071797bd07ad0134ed8c0b4e2fff1bfd710776a843a4c3"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/UPSTREAM-ATTRIBUTION.md",
+      "bytes": 4367,
+      "sha256": "646797d367b623859292c2166add2324512c9f2173730db34ccb46e0cf58a817"
+    },
+    {
+      "path": "dist/assets/anatomy/muscular/UPSTREAM-LICENSE.txt",
+      "bytes": 1514,
+      "sha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693"
+    },
+    {
+      "path": "dist/assets/curriculum/category-bone.svg",
+      "bytes": 616,
+      "sha256": "0d47fc6f0ec25f9b3443b775eb13ddbe77f682231ec52b665e3ac9e7399ac40a"
+    },
+    {
+      "path": "dist/assets/curriculum/category-cartilage.svg",
+      "bytes": 678,
+      "sha256": "3c0bd95fab9cacc6e50531888225026b045b3d478bb4b1dae5a16e2ff9bb3c93"
+    },
+    {
+      "path": "dist/assets/curriculum/category-disc.svg",
+      "bytes": 641,
+      "sha256": "56b375ba4c35e9c44ef7aacd9c04e7785124d95c6e6342516208c8922ac51528"
+    },
+    {
+      "path": "dist/assets/curriculum/category-nerve.svg",
+      "bytes": 749,
+      "sha256": "47c368fa47ac83e47313cfde2db7469fb2c9ab05b082c87a30e6fd1d260775a4"
+    },
+    {
+      "path": "dist/assets/curriculum/category-organ.svg",
+      "bytes": 626,
+      "sha256": "2010f4a17dea196b345caa82325e206128640579a928a9b2c376286248ebe344"
+    },
+    {
+      "path": "dist/assets/curriculum/category-vessel.svg",
+      "bytes": 652,
+      "sha256": "877a0912267727ab17f36bc8e72354c9562d59a6bb06cdeda92e68626a47516a"
+    },
+    {
+      "path": "dist/assets/curriculum/chapter-01-skeleton.svg",
+      "bytes": 1543,
+      "sha256": "5bbf2df560f4d225d7b4634547690adce3de179fedfba9ece659a2464f84f32f"
+    },
+    {
+      "path": "dist/assets/curriculum/chapter-02-muscular-system.svg",
+      "bytes": 1497,
+      "sha256": "d7f6eb8a4b7f7a7d9b64edf879ee8753b02dece4d106d5db144e318f8b8d3cf2"
+    },
+    {
+      "path": "dist/assets/curriculum/chapter-03-nervous-system.svg",
+      "bytes": 1570,
+      "sha256": "18cd27380201e11980298f744123656acc89bd1e9c41f422b2984fca05250981"
+    },
+    {
+      "path": "dist/assets/curriculum/chapter-04-circulatory-system.svg",
+      "bytes": 1518,
+      "sha256": "b67051334f2731795b6d4f449c23254b3c578c83cc8f2a1225814db8cb06cb9f"
+    },
+    {
+      "path": "dist/assets/curriculum/chapter-05-respiratory-system.svg",
+      "bytes": 1513,
+      "sha256": "827fc039abe2ebf997f078e570bce3d3db812433e18f1fbda648258c2e4362c7"
+    },
+    {
+      "path": "dist/assets/curriculum/chapter-06-digestive-system.svg",
+      "bytes": 1469,
+      "sha256": "c20ffa8e53d25f361c801af40324a1a74d0bf4d3deb3c4364269108e8eea10cf"
+    },
+    {
+      "path": "dist/assets/curriculum/chapter-07-endocrine-system.svg",
+      "bytes": 1508,
+      "sha256": "e8ee1e008ca9f3f12637afece55be5329fb1c0a1f4092e90caced8a849276f61"
+    },
+    {
+      "path": "dist/assets/curriculum/chapter-08-lymphatic-system.svg",
+      "bytes": 1526,
+      "sha256": "f3797b0adf5fa34f4feb5b986e7c1310b2713565737e44b1fe9381780543c972"
+    },
+    {
+      "path": "dist/assets/curriculum/chapter-09-urinary-system.svg",
+      "bytes": 1490,
+      "sha256": "adb5137d5cd252f6615e127d1fd99aa9cc1b4fe579132f57a496c64d5c651b25"
+    },
+    {
+      "path": "dist/assets/curriculum/chapter-10-reproductive-system.svg",
+      "bytes": 1506,
+      "sha256": "c148c949d25477a0abb5df6e068652a0b67f6fdfadfbf8776823997bce36955b"
+    },
+    {
+      "path": "dist/assets/curriculum/completion-seal.svg",
+      "bytes": 1224,
+      "sha256": "3ab49031d735c001daf94d0e4d728d40e1792f8e8908ecc886085506ee5ae1d4"
+    },
+    {
+      "path": "dist/assets/curriculum/curriculum-icons.svg",
+      "bytes": 22734,
+      "sha256": "10d8ceba1f702b459aea7bc26469989773532023c9b98bf473496a381309fd72"
+    },
+    {
+      "path": "dist/assets/curriculum/identity-01-skeleton.svg",
+      "bytes": 3919,
+      "sha256": "7e3f9c4fa45c71d32a138e864bbcc546fb06eb1eb47bb97bbe1fa08cea3ee4a1"
+    },
+    {
+      "path": "dist/assets/curriculum/identity-02-muscular-system.svg",
+      "bytes": 3858,
+      "sha256": "0bc4a6ba6476a6be9bca0a33aa5f5f98ab1e70aea5a4f12d623fb1d275485ce4"
+    },
+    {
+      "path": "dist/assets/curriculum/identity-03-nervous-system.svg",
+      "bytes": 3928,
+      "sha256": "01f7a010f911b25b2ac7d6ecd007efdf7e515efa6487359c2cd0c4b945f90d40"
+    },
+    {
+      "path": "dist/assets/curriculum/identity-04-circulatory-system.svg",
+      "bytes": 3877,
+      "sha256": "1246b9e73675132a1097c03dd4053257c20f7bc01b21e8ca0067dcbf8315a21c"
+    },
+    {
+      "path": "dist/assets/curriculum/identity-05-respiratory-system.svg",
+      "bytes": 3864,
+      "sha256": "e21b7d6ccde75b544a95af2b86a885aa4f68b17ec3516c16acd2271a8e204551"
+    },
+    {
+      "path": "dist/assets/curriculum/identity-06-digestive-system.svg",
+      "bytes": 3825,
+      "sha256": "10da25c40d9bfa1b85efe43124ea8fb249ddc585334727e03095a127a8aeae55"
+    },
+    {
+      "path": "dist/assets/curriculum/identity-07-endocrine-system.svg",
+      "bytes": 3859,
+      "sha256": "efec348fac84b05baaddd159ebc2bf4421cdadb21b87986ee46b283e4b010b36"
+    },
+    {
+      "path": "dist/assets/curriculum/identity-08-lymphatic-system.svg",
+      "bytes": 3884,
+      "sha256": "03eb1f8b962c864fe862ee6ae9ab3c69590f641d819a1ebb4db472bf74fc0a19"
+    },
+    {
+      "path": "dist/assets/curriculum/identity-09-urinary-system.svg",
+      "bytes": 3845,
+      "sha256": "c8b1901a621195ec262cdbf6ba230c2ca479ecf88ca0d8f909b3e5d04530ff18"
+    },
+    {
+      "path": "dist/assets/curriculum/identity-10-reproductive-system.svg",
+      "bytes": 3859,
+      "sha256": "2334419691add0cf0241b110e8c1243bfdcc044e033579d15aaea78a61c723a1"
+    },
+    {
+      "path": "dist/assets/curriculum/MUSCULAR_GRAPHICS_HANDOFF.md",
+      "bytes": 10440,
+      "sha256": "be21685178e67dba6e81d83dccd6a749c15a937629a8dc852d3b76fcc364add3"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular-asset-manifest.json",
+      "bytes": 17221,
+      "sha256": "1b9b139c4b25e8901f98db14e9ad6fb00ea4e30c59a2aecaeb4d63cdcdcfad85"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/actin-myosin.svg",
+      "bytes": 6970,
+      "sha256": "0170a93eda0ccd527ce2224053ce3a4a0b1e8b6b8328f54d0d97cc130f65cbd0"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/atp-in-contraction.svg",
+      "bytes": 7260,
+      "sha256": "f0808ab2fbd8141f5a3d64e7f2e33d1d144d08bf33a24647fc8e3a0a147b79cd"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/attachment-diagram.svg",
+      "bytes": 5514,
+      "sha256": "bdcacb366a58076dd56d9d3348d5c9c3391048687863d823d641b5d6b48a79a8"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/crossbridge-cycle.svg",
+      "bytes": 9708,
+      "sha256": "2783a3ee542eb8bbf025b60dcd820b8a55fbba820f6739b8934f384790c9248a"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/excitation-contraction-coupling.svg",
+      "bytes": 8520,
+      "sha256": "3d64080ec0af45b85c17e9fa03d164ed49c8bd6c0ebf3ca914c1d064c70f85d3"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/joint-actions.svg",
+      "bytes": 6316,
+      "sha256": "f4961646b2aa95e0ede36fc1c3717c96a88ef2cd15c3ae5a1b6ce4ca69a3fb9f"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/motor-unit-organization.svg",
+      "bytes": 6421,
+      "sha256": "e342859df1b7bb2973adee41b924779f46b1d4116aa7ee8156f157ef135120bd"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/movement-diagram.svg",
+      "bytes": 6140,
+      "sha256": "c854cb7ffdab13421c75f5096029337a51641ee684d8c0a4a34d37f425cc8ebe"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/muscle-contraction.svg",
+      "bytes": 5187,
+      "sha256": "595e7f7bf0bc240238dd04f3b44ac9b152d1a5be43c7e14f35c9e237aa5e43c7"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/muscle-hierarchy.svg",
+      "bytes": 6988,
+      "sha256": "5bccc3ceeb477fcfbba0f1be2cd1fd0fdd37a020a8490c32e8d2ae71176e1582"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/neuromuscular-junction.svg",
+      "bytes": 5560,
+      "sha256": "a99db63368da13b196ec0aea148666d257fc41d0a3ba98d40de0f615d2b0d282"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/origins-insertions.svg",
+      "bytes": 7553,
+      "sha256": "c12e5bc1d89691fcdc810cd80c600e1a121f9607383507ea2fbf8a53d0d6e118"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/rotator-cuff-anatomy.svg",
+      "bytes": 5853,
+      "sha256": "aeee93caf0c36b092faec4c53403a7333b661e5a5a00451febfa48b5383903ce"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/sarcomere-organization.svg",
+      "bytes": 7176,
+      "sha256": "05a1de51666b8e5c20d417e421d0897c01a29258dadd4b37f7718d2f6ded0ca8"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/shoulder-anterior.svg",
+      "bytes": 6295,
+      "sha256": "6bde9896f03674be24572ec481a2a98585848b456a5faf833a5d818083955171"
+    },
+    {
+      "path": "dist/assets/curriculum/muscular/shoulder-posterior.svg",
+      "bytes": 6311,
+      "sha256": "9331c0c4c5411e8a406736fea00b03ef45ee9477c4b15897b929b5cb91d7b9fb"
+    },
+    {
+      "path": "dist/assets/curriculum/phase-challenge.svg",
+      "bytes": 705,
+      "sha256": "ca145d256c4c4c88fa40c7ebddc0ab68e11f1f4f65593b19827d493e0ce12af2"
+    },
+    {
+      "path": "dist/assets/curriculum/phase-learn.svg",
+      "bytes": 608,
+      "sha256": "55995e273a211d6ba088caf702711cb98d815cc1c179912605a2eb5c484be5de"
+    },
+    {
+      "path": "dist/assets/curriculum/phase-practice.svg",
+      "bytes": 644,
+      "sha256": "352ee52e2a875f893d9920e5ca3386f72bcad814f14e5dd9b652805e8d0935e0"
+    },
+    {
+      "path": "dist/assets/curriculum/phase-review.svg",
+      "bytes": 575,
+      "sha256": "7d23fd6f664d191d9462f72a715820f4ac18e45ad5e7ecc4d9892c6c31c00b69"
+    },
+    {
+      "path": "dist/assets/curriculum/preview-muscular-mobile.png",
+      "bytes": 149524,
+      "sha256": "4c91c231553a2a1d3258810decd52e86543e0c42a2652d24f5ee67ab3abe52ca"
+    },
+    {
+      "path": "dist/assets/curriculum/preview-muscular-mobile.svg",
+      "bytes": 9654,
+      "sha256": "da23c7f07dd54e5ae91f0442216d3e51a2bd5308397230247dd04db6f59424e0"
+    },
+    {
+      "path": "dist/assets/curriculum/preview-muscular.png",
+      "bytes": 393514,
+      "sha256": "582fc1b373eceb57bef8fd9b42ea6c7b5920c1b2d084f56a1669f69dfae11d38"
+    },
+    {
+      "path": "dist/assets/curriculum/preview-muscular.svg",
+      "bytes": 10799,
+      "sha256": "dd174fccccf726970b8dc20cbe7d9eb2e4f3ba26257f5a572391cd6befcb8a73"
+    },
+    {
+      "path": "dist/assets/curriculum/preview.png",
+      "bytes": 182762,
+      "sha256": "399c00e660edaa374f65f9f355bcea6b257e1d1614d3c15c649a4cbd4e42ee5c"
+    },
+    {
+      "path": "dist/assets/curriculum/preview.svg",
+      "bytes": 63498,
+      "sha256": "ee5693bfbc65857ab3fe9c834223e6510d26b6bedb0172cb559119827bb39f21"
+    },
+    {
+      "path": "dist/assets/curriculum/progress-active.svg",
+      "bytes": 692,
+      "sha256": "1836cf5f723b0e643ae0fc2425dd282fa781cac11b9c15d99b88b942cf7f9063"
+    },
+    {
+      "path": "dist/assets/curriculum/progress-available.svg",
+      "bytes": 611,
+      "sha256": "ff6c1f31ad5d645c7d812ad33859fcd216e0ca0fae2e220bfe49d4d9cd9c6120"
+    },
+    {
+      "path": "dist/assets/curriculum/progress-complete.svg",
+      "bytes": 639,
+      "sha256": "d140b5d44ba50929928d74055ae69951661421492fbfeca632cd6fb8990d7e78"
+    },
+    {
+      "path": "dist/assets/curriculum/progress-locked.svg",
+      "bytes": 670,
+      "sha256": "645ff33f2bd0ada3a6533699fa7495b5347aacc4bbcd62f3c818ff40605160d6"
+    },
+    {
+      "path": "dist/assets/curriculum/progress-mastered.svg",
+      "bytes": 658,
+      "sha256": "066770c369acd5f2d96066339461cf28a693c1c84876b765419a8e6ed3218ebc"
+    },
+    {
+      "path": "dist/assets/curriculum/progress-track.svg",
+      "bytes": 1285,
+      "sha256": "a050013c05e7cdac1a8b92f4159bc24fe04e6519dfada7f0a2ce45ebf5f19a80"
+    },
+    {
+      "path": "dist/assets/curriculum/USAGE.md",
+      "bytes": 4000,
+      "sha256": "13d736fc2df2fdd707881397e7e660228b8f8715b52841ccd52d6260afd83e08"
+    },
+    {
+      "path": "dist/assets/index-CAlL9LdK.js",
+      "bytes": 937751,
+      "sha256": "88597261513622e2a234b9a8b62066aaf472b42ee65e6077b4ec1f7d525096bd"
+    },
+    {
+      "path": "dist/assets/index-Cj8QnSJJ.css",
+      "bytes": 92292,
+      "sha256": "a4709d3919775799d0fb042e4484d32bf16ee2ac04131d987a6f92307b4a93a8"
+    },
+    {
+      "path": "dist/assets/muscularCurriculum-DGyASTGd.js",
+      "bytes": 33772,
+      "sha256": "3ca6d82474e00aa21166a13f2f7d796491514db71759862ac578f947385a780a"
+    },
+    {
+      "path": "dist/assets/MuscularLesson-BrGglEf7.css",
+      "bytes": 3772,
+      "sha256": "72ba831e659d562354f8d5c8261f3f7286fb488783a30fd250abe3fba7ac2128"
+    },
+    {
+      "path": "dist/assets/MuscularLesson-BSyEllcb.js",
+      "bytes": 26943,
+      "sha256": "6d951cade6b354cb8a7334fe3214f6a600eb01c05dcd8ddadb8e91ea5a3bc98f"
+    },
+    {
+      "path": "dist/assets/MuscularLessonList-DqzAk9st.js",
+      "bytes": 1628,
+      "sha256": "76ae07f1028a2e2fd2b0a312c66719268f68450b1a6d0ab0c31b6219f3a9418d"
+    },
+    {
+      "path": "dist/assets/MuscularLessonView-Dt_pIYPV.js",
+      "bytes": 23431,
+      "sha256": "3422a800772f8a5de214581286ca8315e5cd45f943c1ad03ad5172eb093ad309"
+    },
+    {
+      "path": "dist/assets/OnScreenKeyboard-BKxmH4nT.js",
+      "bytes": 932096,
+      "sha256": "852dd405b878afe167faf35f0ec4afd17edc54041ae1fba961d9b52d59697152"
+    },
+    {
+      "path": "dist/assets/SkullChallenge-CqrQedxx.js",
+      "bytes": 27007,
+      "sha256": "f65f4e3620bffca68551b08fc0dff542a62652f0cfc2db9dd6004931f5c1aeff"
+    },
+    {
+      "path": "dist/assets/SkullChallenge-DwUA7Poq.css",
+      "bytes": 2020,
+      "sha256": "5892fde66644b239a5921055d812c7f9994295b95d555649b7efe099cd3cc53c"
+    },
+    {
+      "path": "dist/assets/visual/ASSET_MANIFEST.md",
+      "bytes": 3485,
+      "sha256": "86088369c6b00df5bf3e17dd68ceb653019ce7051b5e246d3f1c1680d72a4134"
+    },
+    {
+      "path": "dist/assets/visual/backgrounds/atmosphere-veil.svg",
+      "bytes": 1649,
+      "sha256": "d58ea47de5737b28cebe650861083c10e91c26c3a5141b0c3001a547b84cb303"
+    },
+    {
+      "path": "dist/assets/visual/overlays/scanline-grid.svg",
+      "bytes": 776,
+      "sha256": "5ff2ef5ac064a9f0c1c5a4b50b932df9b5946b841ed4f7cc5cbf4c12dfb35d1a"
+    },
+    {
+      "path": "dist/assets/visual/overlays/vignette-glow.svg",
+      "bytes": 666,
+      "sha256": "41778614aa07da48422d51d147f2612631734ee595910fd83b69d8a80ca9486d"
+    },
+    {
+      "path": "dist/assets/visual/panels/hud-frame.svg",
+      "bytes": 1172,
+      "sha256": "6355ac742fddf8b904530ca3d78152f21dba48c265e156f7081d7e64da173e0c"
+    },
+    {
+      "path": "dist/assets/visual/panels/reticle-ring.svg",
+      "bytes": 1042,
+      "sha256": "1d7dfbfe0e73bde5f2b2d6526b781d3274551d60a1c679e0a5a7c72fd4ba2e4e"
+    },
+    {
+      "path": "dist/assets/visual/textures/panel-frost.svg",
+      "bytes": 887,
+      "sha256": "589e7b16882a553c1018341b0f050d335b1cfe0cae09b0f776eab5ce9a307ac1"
+    },
+    {
+      "path": "dist/assets/visual/title-skull.webp",
+      "bytes": 21602,
+      "sha256": "7a05ab4815cf3fb82e14e277ee96b05b90b23c7d5ea0263ce1e94ce76660aa46"
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 930,
+      "sha256": "595c5d9665330b5a88dd851ba499f1d0baee81a506c4f1cadee2a7f436819b4c"
+    }
+  ],
+  "muscularGlbFiles": [
+    {
+      "name": "breathing-muscles.glb",
+      "bytes": 2799648,
+      "sha256": "a571a84267354daba4a339246aa88484217a1fde326778d9fd0526b3631063ad",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 38868
+    },
+    {
+      "name": "deep-chest-wall.glb",
+      "bytes": 242324,
+      "sha256": "e560ceebdf4e4c7716e8a569ef7cd24df600282fd56fa32ac0b63ea3a7a53bce",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 2,
+      "primitives": 2,
+      "triangles": 3340
+    },
+    {
+      "name": "deep-neck-flexors.glb",
+      "bytes": 1194680,
+      "sha256": "6b118cb4e20f81d7708a191e6998073cfa9ae19e1b677338a08a95c4e3828ff3",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 16548
+    },
+    {
+      "name": "eye-movement.glb",
+      "bytes": 1271592,
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 12,
+      "primitives": 12,
+      "triangles": 17540
+    },
+    {
+      "name": "eyelid-muscles.glb",
+      "bytes": 466928,
+      "sha256": "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 6440
+    },
+    {
+      "name": "face-and-posterior-neck.glb",
+      "bytes": 945928,
+      "sha256": "a23feef3843d3150a0bc6cb80c82748ca82d33119adbf7fe86dac5ec98a15c07",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 12,
+      "primitives": 12,
+      "triangles": 13016
+    },
+    {
+      "name": "facial-expression.glb",
+      "bytes": 308988,
+      "sha256": "c7e1db17cd4ffb997c0edc3f800277e9427125a5169dfdb2edb6006f0fbbd6f3",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 6,
+      "primitives": 6,
+      "triangles": 4228
+    },
+    {
+      "name": "gastrocnemius.glb",
+      "bytes": 1640536,
+      "sha256": "8185c4bf29d64fbc786d3dabed7ba133d7b8f267acdf62c4481c3857048154d7",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 22740
+    },
+    {
+      "name": "gluteal-muscles.glb",
+      "bytes": 2128912,
+      "sha256": "76a2f9211f5e0316f6f1c52ee538a5ccb601dceaccd3ffe5b310efcc101bfe6c",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 6,
+      "primitives": 6,
+      "triangles": 29504
+    },
+    {
+      "name": "head-neck-batch-1.glb",
+      "bytes": 5979652,
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 34,
+      "primitives": 34,
+      "triangles": 82712
+    },
+    {
+      "name": "hyoid-muscles.glb",
+      "bytes": 804736,
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 12,
+      "primitives": 12,
+      "triangles": 11056
+    },
+    {
+      "name": "jaw-muscles.glb",
+      "bytes": 1982452,
+      "sha256": "e67fd5524204ad3c8059a8cb43d66a5156b768f9bcd92ba173c91eef26e31fb4",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 12,
+      "primitives": 12,
+      "triangles": 27412
+    },
+    {
+      "name": "lateral-neck-muscles.glb",
+      "bytes": 1408852,
+      "sha256": "2adbc1849f8b09c669c165de91bfefc9be53746552ee01d63f867dc648f92234",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 8,
+      "primitives": 8,
+      "triangles": 19484
+    },
+    {
+      "name": "lip-closure.glb",
+      "bytes": 271872,
+      "sha256": "257cb078719ecd27b114381c050a62343af43ef95cebb44dcf764f7e3f1a3987",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 3760
+    },
+    {
+      "name": "lower-face-expression.glb",
+      "bytes": 295200,
+      "sha256": "1f0b84be4a8e655bb74f3723e42bcba5ff3058e69bb88b6f676bfc1d91440b39",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 6,
+      "primitives": 6,
+      "triangles": 4036
+    },
+    {
+      "name": "lower-leg-muscles.glb",
+      "bytes": 1486420,
+      "sha256": "62d2f440c593ae446b36beb2a2b11a775ae331edac555542a713d2e603ec8d28",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 20600
+    },
+    {
+      "name": "m3-head-neck-batch1.glb",
+      "bytes": 5514676,
+      "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 22,
+      "primitives": 22,
+      "triangles": 76372
+    },
+    {
+      "name": "m3-head-neck-batch2.glb",
+      "bytes": 468400,
+      "sha256": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 2,
+      "primitives": 2,
+      "triangles": 6480
+    },
+    {
+      "name": "m3-head-neck-batch3.glb",
+      "bytes": 1248588,
+      "sha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 17296
+    },
+    {
+      "name": "m3-head-neck-batch4.glb",
+      "bytes": 39864,
+      "sha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 6,
+      "primitives": 6,
+      "triangles": 2068
+    },
+    {
+      "name": "m3-head-neck-batch5.glb",
+      "bytes": 764804,
+      "sha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 18,
+      "primitives": 18,
+      "triangles": 46588
+    },
+    {
+      "name": "m3-head-neck-batch6.glb",
+      "bytes": 3476852,
+      "sha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 4,
+      "primitives": 4,
+      "triangles": 44512
+    },
+    {
+      "name": "muscular.glb",
+      "bytes": 21973952,
+      "sha256": "41a1fc31c14101c5ffb03a7927c9fdc021686208b681bddb64c84ca72c305f10",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 26,
+      "primitives": 26,
+      "triangles": 304936
+    },
+    {
+      "name": "pectoralis-parts.glb",
+      "bytes": 808180,
+      "sha256": "a98c563a8c62df3dda15fdce30ac481b5409dc5748c01a62b0771515a298b463",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 6,
+      "primitives": 6,
+      "triangles": 11160
+    },
+    {
+      "name": "shoulder-back-parts.glb",
+      "bytes": 3550104,
+      "sha256": "b35d105e188ef4041826a7fe3bd102f0e6cd812e53126ca0c2da0180c1a640c5",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 12,
+      "primitives": 12,
+      "triangles": 49184
+    },
+    {
+      "name": "suboccipital-posterior-neck.glb",
+      "bytes": 835424,
+      "sha256": "49f244d12c73a770c3e3e678ebcfb6376d9e6be2b8374f70f4d2781777801d62",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 14,
+      "primitives": 14,
+      "triangles": 11460
+    },
+    {
+      "name": "superficial-face-and-neck.glb",
+      "bytes": 1049984,
+      "sha256": "3600f8f55e01034bcd22614b0714c457c41cb7174e354306a0680cc0761bf3fa",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 6,
+      "primitives": 6,
+      "triangles": 14520
+    },
+    {
+      "name": "swallowing-muscles.glb",
+      "bytes": 2394996,
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 10,
+      "primitives": 10,
+      "triangles": 33160
+    },
+    {
+      "name": "tongue-and-pharynx.glb",
+      "bytes": 2113916,
+      "sha256": "1e885875bc50bab179b819c43b67e56a39ec5b57ded6fd7de9104c9edc7cd8fb",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 6,
+      "primitives": 6,
+      "triangles": 29296
+    },
+    {
+      "name": "transverse-arytenoid.glb",
+      "bytes": 132344,
+      "sha256": "e657313e26c4925da7dfaae385671a1b2abc9bbae8e12704d9959c1c619519c3",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 1,
+      "primitives": 1,
+      "triangles": 1822
+    },
+    {
+      "name": "upper-arm-heads.glb",
+      "bytes": 2337064,
+      "sha256": "8556c81f49b9d93280c73a523903ae81456b980a5cb362be515888d0c0533929",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 10,
+      "primitives": 10,
+      "triangles": 32356
+    },
+    {
+      "name": "upper-eyelid-elevation.glb",
+      "bytes": 311748,
+      "sha256": "f854d9a9aa41657dd70492742c7d35330839daf10709491fbfb3d6290f084cd9",
+      "gltfVersion": "2.0",
+      "generator": "THREE.GLTFExporter r170",
+      "meshes": 2,
+      "primitives": 2,
+      "triangles": 4304
+    }
+  ]
+}

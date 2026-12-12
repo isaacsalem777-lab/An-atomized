@@ -1,0 +1,133 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed; M3 pectoralis-parts bundle 1.0.0",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original pectoralis major part separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+  "readiness": "runtime-ready",
+  "coverage": {
+    "required": 6,
+    "available": 6,
+    "planned": 0
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "bytes": 808180,
+    "sha256": "a98c563a8c62df3dda15fdce30ac481b5409dc5748c01a62b0771515a298b463"
+  },
+  "meshes": [
+    {
+      "assetId": "m3-muscular:pectoralis-major:clavicular:left",
+      "structureId": "anatomy:muscle:pectoralis-major:clavicular:left",
+      "sourceMeshId": "z-anatomy:muscular:pectoralis-major:clavicular:left",
+      "subdivisionOf": "anatomy:muscle:pectoralis-major:left",
+      "sourceNodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Pectoralis_major_muscleg/Clavicular_head_of_pectoralis_major_musclel",
+      "nodePath": "pectoralis-major-clavicular-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/pectoralis-parts.glb",
+      "laterality": "left",
+      "triangles": 850,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a98c563a8c62df3dda15fdce30ac481b5409dc5748c01a62b0771515a298b463",
+      "sourceNode": "Clavicular_head_of_pectoralis_major_musclel"
+    },
+    {
+      "assetId": "m3-muscular:pectoralis-major:clavicular:right",
+      "structureId": "anatomy:muscle:pectoralis-major:clavicular:right",
+      "sourceMeshId": "z-anatomy:muscular:pectoralis-major:clavicular:right",
+      "subdivisionOf": "anatomy:muscle:pectoralis-major:right",
+      "sourceNodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Pectoralis_major_muscleg/Clavicular_head_of_pectoralis_major_muscler",
+      "nodePath": "pectoralis-major-clavicular-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/pectoralis-parts.glb",
+      "laterality": "right",
+      "triangles": 850,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a98c563a8c62df3dda15fdce30ac481b5409dc5748c01a62b0771515a298b463",
+      "sourceNode": "Clavicular_head_of_pectoralis_major_muscler"
+    },
+    {
+      "assetId": "m3-muscular:pectoralis-major:sternocostal:left",
+      "structureId": "anatomy:muscle:pectoralis-major:sternocostal:left",
+      "sourceMeshId": "z-anatomy:muscular:pectoralis-major:sternocostal:left",
+      "subdivisionOf": "anatomy:muscle:pectoralis-major:left",
+      "sourceNodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Pectoralis_major_muscleg/Sternocostal_head_of_pectoralis_major_musclel",
+      "nodePath": "pectoralis-major-sternocostal-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/pectoralis-parts.glb",
+      "laterality": "left",
+      "triangles": 3222,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a98c563a8c62df3dda15fdce30ac481b5409dc5748c01a62b0771515a298b463",
+      "sourceNode": "Sternocostal_head_of_pectoralis_major_musclel"
+    },
+    {
+      "assetId": "m3-muscular:pectoralis-major:sternocostal:right",
+      "structureId": "anatomy:muscle:pectoralis-major:sternocostal:right",
+      "sourceMeshId": "z-anatomy:muscular:pectoralis-major:sternocostal:right",
+      "subdivisionOf": "anatomy:muscle:pectoralis-major:right",
+      "sourceNodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Pectoralis_major_muscleg/Sternocostal_head_of_pectoralis_major_muscler",
+      "nodePath": "pectoralis-major-sternocostal-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/pectoralis-parts.glb",
+      "laterality": "right",
+      "triangles": 3222,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a98c563a8c62df3dda15fdce30ac481b5409dc5748c01a62b0771515a298b463",
+      "sourceNode": "Sternocostal_head_of_pectoralis_major_muscler"
+    },
+    {
+      "assetId": "m3-muscular:pectoralis-major:abdominal:left",
+      "structureId": "anatomy:muscle:pectoralis-major:abdominal:left",
+      "sourceMeshId": "z-anatomy:muscular:pectoralis-major:abdominal:left",
+      "subdivisionOf": "anatomy:muscle:pectoralis-major:left",
+      "sourceNodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Pectoralis_major_muscleg/(Abdominal_part_of_pectoralis_major_muscle)l",
+      "nodePath": "pectoralis-major-abdominal-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/pectoralis-parts.glb",
+      "laterality": "left",
+      "triangles": 1508,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a98c563a8c62df3dda15fdce30ac481b5409dc5748c01a62b0771515a298b463",
+      "sourceNode": "(Abdominal_part_of_pectoralis_major_muscle)l"
+    },
+    {
+      "assetId": "m3-muscular:pectoralis-major:abdominal:right",
+      "structureId": "anatomy:muscle:pectoralis-major:abdominal:right",
+      "sourceMeshId": "z-anatomy:muscular:pectoralis-major:abdominal:right",
+      "subdivisionOf": "anatomy:muscle:pectoralis-major:right",
+      "sourceNodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Pectoralis_major_muscleg/(Abdominal_part_of_pectoralis_major_muscle)r",
+      "nodePath": "pectoralis-major-abdominal-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/pectoralis-parts.glb",
+      "laterality": "right",
+      "triangles": 1508,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "a98c563a8c62df3dda15fdce30ac481b5409dc5748c01a62b0771515a298b463",
+      "sourceNode": "(Abdominal_part_of_pectoralis_major_muscle)r"
+    }
+  ]
+}

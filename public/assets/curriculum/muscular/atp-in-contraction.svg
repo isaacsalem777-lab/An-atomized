@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="atp-title atp-desc">
+  <title id="atp-title">ATP roles in contraction and relaxation</title>
+  <desc id="atp-desc">Schematic separating three ATP roles in skeletal muscle: ATP binding detaches myosin from actin, ATP hydrolysis re-cocks the myosin head, and ATP powers SERCA calcium reuptake into the sarcoplasmic reticulum for relaxation. Calcium is the trigger, not the energy source.</desc>
+  <rect width="960" height="560" fill="#060A10"/>
+  <g opacity=".24" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960M0 540h960"/>
+    <path d="M80 0v560M160 0v560M240 0v560M320 0v560M400 0v560M480 0v560M560 0v560M640 0v560M720 0v560M800 0v560M880 0v560"/>
+  </g>
+  <path d="M40 34h880" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="70" font-family="Space Grotesk, Manrope, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#D8DCD5">ATP · THREE DISTINCT ROLES</text>
+  <text x="920" y="66" text-anchor="end" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#8CA7BE">AN-ATOMIZED / MUSCULAR SYSTEM</text>
+  <text x="40" y="101" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#F2A33C">Ca²⁺ TRIGGERS EXPOSURE OF ACTIN SITES · ATP SUPPLIES DETACHMENT, RE-COCKING, AND Ca²⁺ CLEARANCE</text>
+
+  <!-- three role cards -->
+  <g>
+    <path d="M40 122h280v258H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M340 122h280v258H340Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M640 122h280v258H640Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+
+    <g font-family="DM Mono, monospace" font-size="11" letter-spacing="1.2" fill="#4ED7E5">
+      <text x="56" y="150">01 DETACH</text>
+      <text x="356" y="150">02 RE-COCK</text>
+      <text x="656" y="150">03 RELAX</text>
+    </g>
+
+    <!-- card 1 -->
+    <path d="M70 206h220" stroke="#D8DCD5" stroke-width="2"/>
+    <g fill="#D8DCD5">
+      <circle cx="80" cy="206" r="4"/><circle cx="104" cy="206" r="4"/><circle cx="128" cy="206" r="4"/><circle cx="152" cy="206" r="4"/>
+      <circle cx="176" cy="206" r="4"/><circle cx="200" cy="206" r="4"/><circle cx="224" cy="206" r="4"/><circle cx="248" cy="206" r="4"/><circle cx="272" cy="206" r="4"/>
+    </g>
+    <path d="M168 250v-30l-18-14" fill="none" stroke="#4ED7E5" stroke-width="4" stroke-linecap="square" opacity=".55"/>
+    <rect x="184" y="196" width="42" height="16" fill="#456EFF"/>
+    <text x="205" y="208" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#D8DCD5">ATP</text>
+    <path d="M226 232h34m-9-6 9 6-9 6" fill="none" stroke="#F2A33C" stroke-width="1.6"/>
+    <text x="58" y="286" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#D8DCD5">ATP binds myosin and lowers its affinity for actin.</text>
+    <text x="58" y="310" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#8CA7BE">No ATP → crossbridges remain locked: rigor.</text>
+    <text x="58" y="352" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1" fill="#456EFF">BINDING EVENT, NOT HYDROLYSIS</text>
+
+    <!-- card 2 -->
+    <path d="M370 206h220" stroke="#D8DCD5" stroke-width="2"/>
+    <g fill="#D8DCD5">
+      <circle cx="380" cy="206" r="4"/><circle cx="404" cy="206" r="4"/><circle cx="428" cy="206" r="4"/><circle cx="452" cy="206" r="4"/>
+      <circle cx="476" cy="206" r="4"/><circle cx="500" cy="206" r="4"/><circle cx="524" cy="206" r="4"/><circle cx="548" cy="206" r="4"/><circle cx="572" cy="206" r="4"/>
+    </g>
+    <path d="M480 250v-30l18-14" fill="none" stroke="#4ED7E5" stroke-width="4" stroke-linecap="square"/>
+    <rect x="492" y="192" width="42" height="16" fill="#456EFF"/>
+    <text x="513" y="204" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#D8DCD5">ATP</text>
+    <path d="M548 226a22 22 0 1 0 0-34" fill="none" stroke="#F2A33C" stroke-width="1.5"/>
+    <path d="M544 186l8 6-8 6" fill="none" stroke="#F2A33C" stroke-width="1.5"/>
+    <text x="358" y="286" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#D8DCD5">Hydrolysis converts ATP to ADP·Pi.</text>
+    <text x="358" y="310" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#8CA7BE">Energy stored in the re-cocked head.</text>
+    <text x="358" y="352" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1" fill="#456EFF">POWER STROKE LATER RELEASES Pi</text>
+
+    <!-- card 3: SR pump -->
+    <path d="M672 246h236v52H672Z" fill="#101D2D" stroke="#4ED7E5" stroke-width="2"/>
+    <path d="M690 268h200" stroke="#456EFF" stroke-width="2"/>
+    <path d="M748 246v-36h120v36" fill="none" stroke="#8CA7BE" stroke-width="1.4"/>
+    <g fill="#F2A33C">
+      <circle cx="780" cy="218" r="4"/><circle cx="812" cy="222" r="4"/><circle cx="844" cy="216" r="4"/>
+    </g>
+    <path d="M780 232v18m32-16v16m32-18v18" fill="none" stroke="#F2A33C" stroke-width="1.5"/>
+    <rect x="756" y="256" width="68" height="18" fill="#456EFF"/>
+    <text x="790" y="269" text-anchor="middle" font-family="DM Mono, monospace" font-size="9" fill="#D8DCD5">SERCA + ATP</text>
+    <text x="656" y="180" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1" fill="#4ED7E5">SR LUMEN</text>
+    <text x="656" y="318" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1" fill="#8CA7BE">CYTOSOL</text>
+    <text x="656" y="342" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#D8DCD5">ATP powers SERCA pumping Ca²⁺ back into SR.</text>
+    <text x="656" y="366" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#8CA7BE">Troponin releases Ca²⁺; tropomyosin re-shields actin.</text>
+  </g>
+
+  <!-- bottom sequence -->
+  <path d="M40 404h880" stroke="#1E3850" stroke-width="1"/>
+  <text x="40" y="432" font-family="DM Mono, monospace" font-size="11" letter-spacing="2" fill="#4ED7E5">EVENT SEQUENCE</text>
+  <g font-family="DM Mono, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">
+    <text x="40" y="464">STIMULUS</text>
+    <text x="222" y="464">Ca²⁺ RELEASE</text>
+    <text x="410" y="464">CROSSBRIDGES</text>
+    <text x="612" y="464">SIGNAL ENDS</text>
+    <text x="804" y="464">RELAXATION</text>
+  </g>
+  <g fill="none" stroke="#4ED7E5" stroke-width="1.4">
+    <path d="M142 460h58m-8-5 8 5-8 5M344 460h44m-8-5 8 5-8 5M548 460h42m-8-5 8 5-8 5M754 460h30m-8-5 8 5-8 5"/>
+  </g>
+  <text x="40" y="496" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#D8DCD5">Contraction and relaxation both consume ATP, but they use it in different molecular processes.</text>
+  <text x="40" y="520" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#8CA7BE">Ca²⁺ is a transient signal; it does not supply the mechanical energy for the power stroke.</text>
+  <text x="40" y="546" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.1" fill="#8CA7BE">SOURCES: S1, S3, S5, S12, S29 · Original AN-ATOMIZED educational artwork · Not for clinical use</text>
+</svg>

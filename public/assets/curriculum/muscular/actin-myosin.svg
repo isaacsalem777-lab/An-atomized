@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="asset-title asset-desc">
+  <title id="asset-title">Actin and myosin filaments</title>
+  <desc id="asset-desc">Original AN-ATOMIZED diagram of thin actin filament with tropomyosin and troponin, thick myosin filament, and the calcium- and ATP-dependent crossbridge cycle.</desc>
+  <rect width="960" height="520" fill="#060A10"/>
+  <g opacity=".24" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960"/>
+    <path d="M80 0v520M160 0v520M240 0v520M320 0v520M400 0v520M480 0v520M560 0v520M640 0v520M720 0v520M800 0v520M880 0v520"/>
+  </g>
+  <path d="M40 34h880" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="70" font-family="Space Grotesk, Manrope, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#D8DCD5">ACTIN + MYOSIN</text>
+  <text x="920" y="66" text-anchor="end" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#8CA7BE">AN-ATOMIZED / MUSCULAR SYSTEM</text>
+
+  <!-- thin filament panel -->
+  <path d="M40 104h410v268H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="60" y="134" font-family="DM Mono, monospace" font-size="13" letter-spacing="1.8" fill="#D8DCD5">THIN FILAMENT</text>
+  <text x="60" y="154" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#8CA7BE">F-actin: polymer of G-actin monomers</text>
+  <g fill="none" stroke="#D8DCD5" stroke-width="1.6">
+    <path d="M70 216q30-26 60 0t60 0 60 0 60 0 60 0 60 0"/>
+    <path d="M70 258q30 26 60 0t60 0 60 0 60 0 60 0 60 0"/>
+  </g>
+  <g fill="#D8DCD5">
+    <circle cx="70" cy="216" r="5"/><circle cx="100" cy="204" r="5"/><circle cx="130" cy="216" r="5"/><circle cx="160" cy="228" r="5"/><circle cx="190" cy="216" r="5"/><circle cx="220" cy="204" r="5"/><circle cx="250" cy="216" r="5"/><circle cx="280" cy="228" r="5"/><circle cx="310" cy="216" r="5"/><circle cx="340" cy="204" r="5"/><circle cx="370" cy="216" r="5"/><circle cx="400" cy="228" r="5"/>
+    <circle cx="70" cy="258" r="5"/><circle cx="100" cy="270" r="5"/><circle cx="130" cy="258" r="5"/><circle cx="160" cy="246" r="5"/><circle cx="190" cy="258" r="5"/><circle cx="220" cy="270" r="5"/><circle cx="250" cy="258" r="5"/><circle cx="280" cy="246" r="5"/><circle cx="310" cy="258" r="5"/><circle cx="340" cy="270" r="5"/><circle cx="370" cy="258" r="5"/><circle cx="400" cy="246" r="5"/>
+  </g>
+  <path d="M68 238q34 10 68 0t68 0 68 0 68 0 68 0 68 0" fill="none" stroke="#4ED7E5" stroke-width="2.2"/>
+  <g fill="#F2A33C">
+    <path d="M106 234h14v10h-14Z"/><path d="M196 234h14v10h-14Z"/><path d="M286 234h14v10h-14Z"/><path d="M376 234h14v10h-14Z"/>
+  </g>
+  <g fill="none" stroke="#8CA7BE" stroke-width="1">
+    <path d="M113 246v22m90-22v22m90-22v22m90-22v22"/>
+  </g>
+  <g font-family="DM Mono, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE" text-anchor="middle">
+    <text x="113" y="282">TROPONIN</text><text x="203" y="282">TROPONIN</text><text x="293" y="282">TROPONIN</text><text x="383" y="282">TROPONIN</text>
+  </g>
+  <g fill="none" stroke="#4ED7E5" stroke-width="1"><path d="M60 238v-18h-8"/></g>
+  <text x="60" y="212" font-family="DM Mono, monospace" font-size="10" fill="#4ED7E5">TROPOMYOSIN</text>
+  <text x="60" y="350" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#8CA7BE">Tropomyosin shields sites; Ca²⁺ binds troponin to shift it.</text>
+
+  <!-- thick filament panel -->
+  <path d="M510 104h410v268H510Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="530" y="134" font-family="DM Mono, monospace" font-size="13" letter-spacing="1.8" fill="#4ED7E5">THICK FILAMENT</text>
+  <text x="530" y="154" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#8CA7BE">myosin II: bundled tails, projecting heads</text>
+  <path d="M550 234h330" stroke="#4ED7E5" stroke-width="10" stroke-linecap="square"/>
+  <g fill="none" stroke="#4ED7E5" stroke-width="3" stroke-linecap="square">
+    <path d="M570 230l-14-24M604 230l-14-24M638 230l-14-24M752 230l14-24M786 230l14-24M820 230l14-24"/>
+    <path d="M570 238l-14 24M604 238l-14 24M638 238l-14 24M752 238l14 24M786 238l14 24M820 238l14 24"/>
+  </g>
+  <g fill="#F2A33C">
+    <circle cx="556" cy="206" r="3.5"/><circle cx="590" cy="206" r="3.5"/><circle cx="624" cy="206" r="3.5"/><circle cx="766" cy="206" r="3.5"/><circle cx="800" cy="206" r="3.5"/><circle cx="834" cy="206" r="3.5"/>
+    <circle cx="556" cy="262" r="3.5"/><circle cx="590" cy="262" r="3.5"/><circle cx="624" cy="262" r="3.5"/><circle cx="766" cy="262" r="3.5"/><circle cx="800" cy="262" r="3.5"/><circle cx="834" cy="262" r="3.5"/>
+  </g>
+  <g fill="none" stroke="#8CA7BE" stroke-width="1">
+    <path d="M556 200v-18h-18m280 18v18h18"/>
+  </g>
+  <g font-family="DM Mono, monospace" font-size="10" letter-spacing="1" fill="#8CA7BE">
+    <text x="520" y="176">HEAD (CROSSBRIDGE)</text>
+    <text x="715" y="176" text-anchor="middle" fill="#456EFF">BARE ZONE</text>
+    <text x="820" y="290" text-anchor="end">TAIL (BUNDLED)</text>
+  </g>
+  <text x="530" y="350" font-family="Manrope, system-ui, sans-serif" font-size="11" fill="#8CA7BE">Heads bind exposed actin; ATP detaches, hydrolysis re-cocks.</text>
+
+  <!-- crossbridge cycle -->
+  <path d="M40 392h880" stroke="#1E3850" stroke-width="1"/>
+  <text x="40" y="418" font-family="DM Mono, monospace" font-size="12" letter-spacing="2.2" fill="#4ED7E5">CROSSBRIDGE CYCLE · Ca²⁺ + ATP REQUIRED</text>
+  <g>
+    <path d="M40 436h196v56H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M268 436h196v56H268Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M496 436h196v56H496Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M724 436h196v56H724Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <g font-family="DM Mono, monospace" font-size="11" letter-spacing="1" fill="#F2A33C">
+      <text x="56" y="456">01 ATTACH</text><text x="284" y="456">02 POWER STROKE</text><text x="512" y="456">03 DETACH</text><text x="740" y="456">04 RE-COCK</text>
+    </g>
+    <g font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#8CA7BE">
+      <text x="56" y="478">Ca²⁺ moves troponin / tropomyosin</text>
+      <text x="284" y="478">Pi release powers stroke to M line</text>
+      <text x="512" y="478">ATP binding detaches head</text>
+      <text x="740" y="478">ATP hydrolysis re-cocks head</text>
+    </g>
+    <g fill="none" stroke="#F2A33C" stroke-width="1.4">
+      <path d="M238 464h26m-8-5 8 5-8 5M466 464h26m-8-5 8 5-8 5M694 464h26m-8-5 8 5-8 5"/>
+    </g>
+  </g>
+  <text x="40" y="510" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.2" fill="#8CA7BE">SOURCES: S1, S3, S5, S10–S12 · Verified crossbridge labels · Original AN-ATOMIZED artwork</text>
+</svg>

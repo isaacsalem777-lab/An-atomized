@@ -1,0 +1,2108 @@
+{
+  "generatedBy": "scripts/build-head-neck-mesh-associations.mjs",
+  "purpose": "Read-only Bot10 integration-ready MeshAssociation handoff for Bot2 head/neck geometry. Not a runtime edit, lesson registration, or coverage claim.",
+  "shapeReference": "Bot10 integration/bot10-visual-overhaul @ e03d321fff2f3ee2d2e0d6ee6566c6539b008556, src/data/anatomy.ts MeshAssociation",
+  "targetShape": [
+    "id",
+    "source",
+    "sourceMeshId",
+    "format",
+    "url"
+  ],
+  "counts": {
+    "entries": 56,
+    "bundles": 6,
+    "duplicateStructureIds": 0,
+    "duplicateAssociationIds": 0
+  },
+  "deduplicationNote": "Kilo delivered spinalis capitis left/right in suboccipital-posterior-neck.glb; Bot2 Batch 1 also contains those two nodes. Kilo also delivered BP3D palate/pharynx nodes that overlap six Batch 5 targets and an unpaired uvular node that is not a substitute for the required bilateral IDs. The duplicates are recorded in the reconciliation report. Bot10 must choose one candidate before registration; this handoff does not silently merge or remove any geometry.",
+  "nonClaims": [
+    "No Bot10 checkout file was edited.",
+    "No lesson, runtime structure, or curriculum registry entry was added.",
+    "No coverage percentage or production freeze is claimed."
+  ],
+  "entries": [
+    {
+      "structureId": "anatomy:muscle:splenius-capitis:left",
+      "association": {
+        "id": "m3-head-neck-batch1:splenius-capitis--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "splenius-capitis--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 5262,
+        "laterality": "left",
+        "runtimeGeometrySha256": "5440522cdbbc4779a37903a622fa7be6c69636559e5babbe6ac8625dd98995d7",
+        "sourceNodeNames": [
+          "Splenius_capitis_musclel"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_musclel"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:splenius-capitis:right",
+      "association": {
+        "id": "m3-head-neck-batch1:splenius-capitis--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "splenius-capitis--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 5262,
+        "laterality": "right",
+        "runtimeGeometrySha256": "e27a89a0083a6f268e6c5bca0b9a40a39270201b5095c9948b51246f16eb0454",
+        "sourceNodeNames": [
+          "Splenius_capitis_muscler"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_muscler"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:splenius-cervicis:left",
+      "association": {
+        "id": "m3-head-neck-batch1:splenius-cervicis--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "splenius-cervicis--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 4314,
+        "laterality": "left",
+        "runtimeGeometrySha256": "c1e6c531dcefdb559a0126f6d6f3ddc8bfc7b7dde8df5524ffdab8efac6e88ce",
+        "sourceNodeNames": [
+          "Splenius_colli_musclel"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_colli_musclel"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:splenius-cervicis:right",
+      "association": {
+        "id": "m3-head-neck-batch1:splenius-cervicis--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "splenius-cervicis--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 4314,
+        "laterality": "right",
+        "runtimeGeometrySha256": "7da007a9f9639debeff0e15c8463e89cc72a5d49684a07f26cd743e90ed3446d",
+        "sourceNodeNames": [
+          "Splenius_colli_muscler"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_colli_muscler"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:depressor-septi-nasi:left",
+      "association": {
+        "id": "m3-head-neck-batch1:depressor-septi-nasi--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "depressor-septi-nasi--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 276,
+        "laterality": "left",
+        "runtimeGeometrySha256": "58258ffb6c4c207e1815efe968871ba814172a2bcdb8dacb67553c159c950e01",
+        "sourceNodeNames": [
+          "Depressor_septi_nasil"
+        ],
+        "sourceNodePaths": [
+          "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasil"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:depressor-septi-nasi:right",
+      "association": {
+        "id": "m3-head-neck-batch1:depressor-septi-nasi--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "depressor-septi-nasi--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 276,
+        "laterality": "right",
+        "runtimeGeometrySha256": "e94c8ec585f17610a011b11b7a321fbbe7c2ac9bdb4960bf1ea129a6764916a9",
+        "sourceNodeNames": [
+          "Depressor_septi_nasir"
+        ],
+        "sourceNodePaths": [
+          "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasir"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:palatopharyngeus:left",
+      "association": {
+        "id": "m3-head-neck-batch1:palatopharyngeus--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "palatopharyngeus--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 15282,
+        "laterality": "left",
+        "runtimeGeometrySha256": "1b301f76dbc10413b1eea2a52eb49b15006ea25bd8eb0f137d7baca7615fbcab",
+        "sourceNodeNames": [
+          "Palatopharyngeus_musclel"
+        ],
+        "sourceNodePaths": [
+          "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_musclel"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:palatopharyngeus:right",
+      "association": {
+        "id": "m3-head-neck-batch1:palatopharyngeus--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "palatopharyngeus--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 15282,
+        "laterality": "right",
+        "runtimeGeometrySha256": "595a9cb794d055a24b5500806ff019a2e250e57fd4b926d5383616e1b3777774",
+        "sourceNodeNames": [
+          "Palatopharyngeus_muscler"
+        ],
+        "sourceNodePaths": [
+          "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_muscler"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:posterior-cricoarytenoid:left",
+      "association": {
+        "id": "m3-head-neck-batch1:posterior-cricoarytenoid--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "posterior-cricoarytenoid--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 1812,
+        "laterality": "left",
+        "runtimeGeometrySha256": "f9077325d75d0229c6070458e3e62e14d4923b65a92f8026f41a18e537628193",
+        "sourceNodeNames": [
+          "Posterior_crico-arytenoid_musclel"
+        ],
+        "sourceNodePaths": [
+          "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Posterior_crico-arytenoid_musclel"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:posterior-cricoarytenoid:right",
+      "association": {
+        "id": "m3-head-neck-batch1:posterior-cricoarytenoid--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "posterior-cricoarytenoid--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 1812,
+        "laterality": "right",
+        "runtimeGeometrySha256": "ccaacc336c44d0c31763790976a1b7f026980fe280c566bf23597f986c180232",
+        "sourceNodeNames": [
+          "Posterior_crico-arytenoid_muscler"
+        ],
+        "sourceNodePaths": [
+          "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Posterior_crico-arytenoid_muscler"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:lateral-cricoarytenoid:left",
+      "association": {
+        "id": "m3-head-neck-batch1:lateral-cricoarytenoid--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "lateral-cricoarytenoid--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 1624,
+        "laterality": "left",
+        "runtimeGeometrySha256": "7cefe246dd5b36db219f82f77583d9c18ea9eeb91b5b4e5dcb67aad0979b20bb",
+        "sourceNodeNames": [
+          "Lateral_crico-arytenoid_musclel"
+        ],
+        "sourceNodePaths": [
+          "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Lateral_crico-arytenoid_musclel"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:lateral-cricoarytenoid:right",
+      "association": {
+        "id": "m3-head-neck-batch1:lateral-cricoarytenoid--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "lateral-cricoarytenoid--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 1624,
+        "laterality": "right",
+        "runtimeGeometrySha256": "e7ef596861601b73a0bb14f6177b472a6b4e17788345ab55b162030d38e13a8e",
+        "sourceNodeNames": [
+          "Lateral_crico-arytenoid_muscler"
+        ],
+        "sourceNodePaths": [
+          "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Lateral_crico-arytenoid_muscler"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:iliocostalis-cervicis:left",
+      "association": {
+        "id": "m3-head-neck-batch1:iliocostalis-cervicis--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "iliocostalis-cervicis--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 2050,
+        "laterality": "left",
+        "runtimeGeometrySha256": "ac56372799d8104fd2684d88041f0768b0fa32279ae78280f4216527c2303929",
+        "sourceNodeNames": [
+          "Iliocostalis_colli_muscle"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_colli_muscle"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:iliocostalis-cervicis:right",
+      "association": {
+        "id": "m3-head-neck-batch1:iliocostalis-cervicis--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "iliocostalis-cervicis--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 2050,
+        "laterality": "right",
+        "runtimeGeometrySha256": "458b53fe8c787bc7e0310fff333b52d02f291843fb8841e26938921a6db76a67",
+        "sourceNodeNames": [
+          "Iliocostalis_colli_muscler"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_colli_muscler"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:longissimus-cervicis:left",
+      "association": {
+        "id": "m3-head-neck-batch1:longissimus-cervicis--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "longissimus-cervicis--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 1826,
+        "laterality": "left",
+        "runtimeGeometrySha256": "cfb48f16fe2a5335664270ca9518641d6ed2d8c492591d902f5e4f70986186ff",
+        "sourceNodeNames": [
+          "Longissimus_colli_musclel"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_colli_musclel"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:longissimus-cervicis:right",
+      "association": {
+        "id": "m3-head-neck-batch1:longissimus-cervicis--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "longissimus-cervicis--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 1826,
+        "laterality": "right",
+        "runtimeGeometrySha256": "2a3913e5f8ef15f2a53563614e9b886185ec3831cc4bfa7b8d7296eae2684f28",
+        "sourceNodeNames": [
+          "Longissimus_colli_muscler"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_colli_muscler"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:spinalis-capitis:left",
+      "association": {
+        "id": "m3-head-neck-batch1:spinalis-capitis--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "spinalis-capitis--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 2560,
+        "laterality": "left",
+        "runtimeGeometrySha256": "580f3db1610fe050f48149b4b0e95aad690c75604107ba466102dd5ecd829950",
+        "sourceNodeNames": [
+          "Spinalis_capitis_musclel"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_musclel"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:spinalis-capitis:right",
+      "association": {
+        "id": "m3-head-neck-batch1:spinalis-capitis--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "spinalis-capitis--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 2560,
+        "laterality": "right",
+        "runtimeGeometrySha256": "899fd3a8e8e3ec26db762e856e21cbefee65904a3f9a9b64436df5af24143311",
+        "sourceNodeNames": [
+          "Spinalis_capitis_muscler"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_muscler"
+        ],
+        "classification": "exact-name"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:spinalis-cervicis:left",
+      "association": {
+        "id": "m3-head-neck-batch1:spinalis-cervicis--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "spinalis-cervicis--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 596,
+        "laterality": "left",
+        "runtimeGeometrySha256": "a509c1b9173588253f9921a3278e82173496f5c6262e09add4d507c21ac88089",
+        "sourceNodeNames": [
+          "Spinalis_colli_musclel"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_colli_musclel"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:spinalis-cervicis:right",
+      "association": {
+        "id": "m3-head-neck-batch1:spinalis-cervicis--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "spinalis-cervicis--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 596,
+        "laterality": "right",
+        "runtimeGeometrySha256": "6c0f9be7f86780c97078b39fa895a004cfc9ff22e4e87e86298e4cd0a1246c7f",
+        "sourceNodeNames": [
+          "Spinalis_colli_muscler"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_colli_muscler"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:semispinalis-cervicis:left",
+      "association": {
+        "id": "m3-head-neck-batch1:semispinalis-cervicis--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "semispinalis-cervicis--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 2584,
+        "laterality": "left",
+        "runtimeGeometrySha256": "d9873283f24beeae011ab7ce98d9da26638d61f7aafaa0eb6fd1dfe57348e611",
+        "sourceNodeNames": [
+          "Semispinalis_colli_musclel"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_colli_musclel"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:semispinalis-cervicis:right",
+      "association": {
+        "id": "m3-head-neck-batch1:semispinalis-cervicis--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "semispinalis-cervicis--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb"
+      },
+      "bundle": "m3-head-neck-batch1",
+      "readiness": "geometry-candidate-batch-1",
+      "geometry": {
+        "glbBytes": 5514676,
+        "glbSha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "triangles": 2584,
+        "laterality": "right",
+        "runtimeGeometrySha256": "5a11801b9fe2e88b05819c041ee51a9f883bf785fe23f2f2dc91d545a8f3077d",
+        "sourceNodeNames": [
+          "Semispinalis_colli_muscler"
+        ],
+        "sourceNodePaths": [
+          "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_colli_muscler"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:cricothyroid:left",
+      "association": {
+        "id": "m3-head-neck-batch2:cricothyroid--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "cricothyroid--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch2.glb"
+      },
+      "bundle": "m3-head-neck-batch2",
+      "readiness": "geometry-candidate-batch-2",
+      "geometry": {
+        "glbBytes": 468400,
+        "glbSha256": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7",
+        "triangles": 3240,
+        "laterality": "left",
+        "runtimeGeometrySha256": "aabe87cc22e96b5843b4c69d7af311379d98c905de912ebf3050cc79ccae205e",
+        "sourceNodeNames": [
+          "Oblique_part_of_cricothyroid_musclel",
+          "Straight_part_of_cricothyroid_musclel"
+        ],
+        "sourceNodePaths": [
+          "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_musclel",
+          "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_musclel"
+        ],
+        "classification": "whole-muscle-from-true-named-parts"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the named oblique and straight parts of cricothyroid, merged each true part pair into its whole bilateral muscle identity, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:cricothyroid:right",
+      "association": {
+        "id": "m3-head-neck-batch2:cricothyroid--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "cricothyroid--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch2.glb"
+      },
+      "bundle": "m3-head-neck-batch2",
+      "readiness": "geometry-candidate-batch-2",
+      "geometry": {
+        "glbBytes": 468400,
+        "glbSha256": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7",
+        "triangles": 3240,
+        "laterality": "right",
+        "runtimeGeometrySha256": "d3ceb6412564d3716431d427d546536f8aced0443558ad5d9e4427728032e38a",
+        "sourceNodeNames": [
+          "Oblique_part_of_cricothyroid_muscler",
+          "Straight_part_of_cricothyroid_muscler"
+        ],
+        "sourceNodePaths": [
+          "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_muscler",
+          "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_muscler"
+        ],
+        "classification": "whole-muscle-from-true-named-parts"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the named oblique and straight parts of cricothyroid, merged each true part pair into its whole bilateral muscle identity, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:occipitofrontalis:left",
+      "association": {
+        "id": "m3-head-neck-batch3:occipitofrontalis--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "occipitofrontalis--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch3.glb"
+      },
+      "bundle": "m3-head-neck-batch3",
+      "readiness": "geometry-candidate-batch-3",
+      "geometry": {
+        "glbBytes": 1248588,
+        "glbSha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+        "triangles": 8476,
+        "laterality": "left",
+        "runtimeGeometrySha256": "db51b77387dcf5531f85ceb5f07920d5c52fd8221e126c0f2cbc011e6dd199f9",
+        "sourceNodeNames": [
+          "Frontalis_musclel",
+          "Occipitalis_musclel"
+        ],
+        "sourceNodePaths": [
+          "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_musclel",
+          "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_musclel"
+        ],
+        "classification": "whole-muscle-from-true-named-parts"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the exact Frontalis and Occipitalis bellies and the levator nasolabialis source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, mirrored substitute, arbitrary partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:occipitofrontalis:right",
+      "association": {
+        "id": "m3-head-neck-batch3:occipitofrontalis--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "occipitofrontalis--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch3.glb"
+      },
+      "bundle": "m3-head-neck-batch3",
+      "readiness": "geometry-candidate-batch-3",
+      "geometry": {
+        "glbBytes": 1248588,
+        "glbSha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+        "triangles": 8476,
+        "laterality": "right",
+        "runtimeGeometrySha256": "20dec2954f64cc812bd9f48d00263fb6c0079fcf9860ebbd4bf6ff626ce8f260",
+        "sourceNodeNames": [
+          "Frontalis_muscler",
+          "Occipitalis_muscler"
+        ],
+        "sourceNodePaths": [
+          "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_muscler",
+          "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_muscler"
+        ],
+        "classification": "whole-muscle-from-true-named-parts"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the exact Frontalis and Occipitalis bellies and the levator nasolabialis source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, mirrored substitute, arbitrary partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:left",
+      "association": {
+        "id": "m3-head-neck-batch3:levator-labii-superioris-alaeque-nasi--left",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "levator-labii-superioris-alaeque-nasi--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch3.glb"
+      },
+      "bundle": "m3-head-neck-batch3",
+      "readiness": "geometry-candidate-batch-3",
+      "geometry": {
+        "glbBytes": 1248588,
+        "glbSha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+        "triangles": 172,
+        "laterality": "left",
+        "runtimeGeometrySha256": "b2dec7394467d39cc5b1c27213fe7171c7a147f41b0eeb4d19b17a68572e0285",
+        "sourceNodeNames": [
+          "Levator_nasolabialisl"
+        ],
+        "sourceNodePaths": [
+          "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisl"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the exact Frontalis and Occipitalis bellies and the levator nasolabialis source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, mirrored substitute, arbitrary partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:right",
+      "association": {
+        "id": "m3-head-neck-batch3:levator-labii-superioris-alaeque-nasi--right",
+        "source": "Z-Anatomy MuscularSystem100 (PC-Version)",
+        "sourceMeshId": "levator-labii-superioris-alaeque-nasi--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch3.glb"
+      },
+      "bundle": "m3-head-neck-batch3",
+      "readiness": "geometry-candidate-batch-3",
+      "geometry": {
+        "glbBytes": 1248588,
+        "glbSha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+        "triangles": 172,
+        "laterality": "right",
+        "runtimeGeometrySha256": "6fb5ab4cc86abeb2440af43a91d1a15cbb72c533c4f1b9a6b7cae0b82ff81432",
+        "sourceNodeNames": [
+          "Levator_nasolabialisr"
+        ],
+        "sourceNodePaths": [
+          "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisr"
+        ],
+        "classification": "terminology-alias"
+      },
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "licenseId": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the exact Frontalis and Occipitalis bellies and the levator nasolabialis source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, mirrored substitute, arbitrary partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:auricularis-anterior:left",
+      "association": {
+        "id": "m3-head-neck-batch4:auricularis-anterior--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "auricularis-anterior--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb"
+      },
+      "bundle": "m3-head-neck-batch4",
+      "readiness": "geometry-candidate-batch-4",
+      "geometry": {
+        "glbBytes": 39864,
+        "glbSha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+        "triangles": 326,
+        "laterality": "left",
+        "runtimeGeometrySha256": "0924a6fa390db92ab4a79a2fa770e321ff78716bb2fcbefeccba83bf21915dac",
+        "sourceNodeNames": [
+          "ta2-2089.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "licenseId": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:auricularis-anterior:right",
+      "association": {
+        "id": "m3-head-neck-batch4:auricularis-anterior--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "auricularis-anterior--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb"
+      },
+      "bundle": "m3-head-neck-batch4",
+      "readiness": "geometry-candidate-batch-4",
+      "geometry": {
+        "glbBytes": 39864,
+        "glbSha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+        "triangles": 326,
+        "laterality": "right",
+        "runtimeGeometrySha256": "ad0ebca37f3f92dc02cec8842690cdebf83735d337e668ef2aa30f27f33c98db",
+        "sourceNodeNames": [
+          "ta2-2089.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "licenseId": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:auricularis-superior:left",
+      "association": {
+        "id": "m3-head-neck-batch4:auricularis-superior--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "auricularis-superior--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb"
+      },
+      "bundle": "m3-head-neck-batch4",
+      "readiness": "geometry-candidate-batch-4",
+      "geometry": {
+        "glbBytes": 39864,
+        "glbSha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+        "triangles": 408,
+        "laterality": "left",
+        "runtimeGeometrySha256": "afda97badc83a848141761d8d85b062786da1c26d1201ac3c7b7cd90a49874c6",
+        "sourceNodeNames": [
+          "ta2-2090.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "licenseId": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:auricularis-superior:right",
+      "association": {
+        "id": "m3-head-neck-batch4:auricularis-superior--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "auricularis-superior--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb"
+      },
+      "bundle": "m3-head-neck-batch4",
+      "readiness": "geometry-candidate-batch-4",
+      "geometry": {
+        "glbBytes": 39864,
+        "glbSha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+        "triangles": 408,
+        "laterality": "right",
+        "runtimeGeometrySha256": "6f98089f45882484b795f0afba0e67ad4ea09d32716136f8091ac1ba27def5eb",
+        "sourceNodeNames": [
+          "ta2-2090.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "licenseId": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:auricularis-posterior:left",
+      "association": {
+        "id": "m3-head-neck-batch4:auricularis-posterior--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "auricularis-posterior--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb"
+      },
+      "bundle": "m3-head-neck-batch4",
+      "readiness": "geometry-candidate-batch-4",
+      "geometry": {
+        "glbBytes": 39864,
+        "glbSha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+        "triangles": 300,
+        "laterality": "left",
+        "runtimeGeometrySha256": "c83b6c2733ebde36e740fcce9850f21fd95f45c64aaa7b9b5634ab5f064977ea",
+        "sourceNodeNames": [
+          "ta2-2091.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "licenseId": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:auricularis-posterior:right",
+      "association": {
+        "id": "m3-head-neck-batch4:auricularis-posterior--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "auricularis-posterior--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb"
+      },
+      "bundle": "m3-head-neck-batch4",
+      "readiness": "geometry-candidate-batch-4",
+      "geometry": {
+        "glbBytes": 39864,
+        "glbSha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+        "triangles": 300,
+        "laterality": "right",
+        "runtimeGeometrySha256": "f1f1753ae00b33b4b50519881009ec955077493f5410820077a7d84112c789a2",
+        "sourceNodeNames": [
+          "ta2-2091.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "licenseId": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:styloglossus:left",
+      "association": {
+        "id": "m3-head-neck-batch5:styloglossus--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "styloglossus--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 5490,
+        "laterality": "left",
+        "runtimeGeometrySha256": "058a5102b2de62b2dd553139b29d9c6593e2b0a28d6c215da5bf49f486651149",
+        "sourceNodeNames": [
+          "ta2-2121.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-crosswalk"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:styloglossus:right",
+      "association": {
+        "id": "m3-head-neck-batch5:styloglossus--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "styloglossus--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 5490,
+        "laterality": "right",
+        "runtimeGeometrySha256": "20f526f263791fa1fa92e3bf88e558aa68caed1b40eb3c080b9c6ee9864271b3",
+        "sourceNodeNames": [
+          "ta2-2121.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-crosswalk"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:palatoglossus:left",
+      "association": {
+        "id": "m3-head-neck-batch5:palatoglossus--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "palatoglossus--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 300,
+        "laterality": "left",
+        "runtimeGeometrySha256": "8f7cfa8d177fb8647c942c07a06f38e8f2b359fcbcb831b3e50b01742ac9c933",
+        "sourceNodeNames": [
+          "ta2-2131.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-crosswalk"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:palatoglossus:right",
+      "association": {
+        "id": "m3-head-neck-batch5:palatoglossus--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "palatoglossus--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 300,
+        "laterality": "right",
+        "runtimeGeometrySha256": "86ab4d9346da7c90aa02d35774a8761eed0727f903b8ff9af5cfae20e698da1b",
+        "sourceNodeNames": [
+          "ta2-2131.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-crosswalk"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:semispinalis-capitis:left",
+      "association": {
+        "id": "m3-head-neck-batch5:semispinalis-capitis--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "semispinalis-capitis--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 7476,
+        "laterality": "left",
+        "runtimeGeometrySha256": "30212de543d0a57404d4937165d7344f5bb9f453f32f317bd52d84c7319350f0",
+        "sourceNodeNames": [
+          "ta2-2283.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-crosswalk"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:semispinalis-capitis:right",
+      "association": {
+        "id": "m3-head-neck-batch5:semispinalis-capitis--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "semispinalis-capitis--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 7476,
+        "laterality": "right",
+        "runtimeGeometrySha256": "d9e409ee6413fa415ac62c2eeb2c47dd9d8e403835e58c3e9746a04ccb911e7b",
+        "sourceNodeNames": [
+          "ta2-2283.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-crosswalk"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:tensor-tympani:left",
+      "association": {
+        "id": "m3-head-neck-batch5:tensor-tympani--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "tensor-tympani--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 968,
+        "laterality": "left",
+        "runtimeGeometrySha256": "416989081fc118575be8e71b53ef32be4ee8d5dd813ea05336754ad63cee5ad8",
+        "sourceNodeNames": [
+          "ta2-2102.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:tensor-tympani:right",
+      "association": {
+        "id": "m3-head-neck-batch5:tensor-tympani--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "tensor-tympani--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 968,
+        "laterality": "right",
+        "runtimeGeometrySha256": "cdbdf4ccd7566f88b4a655994e58400174208c11a6ee61957e993f411f3ecb77",
+        "sourceNodeNames": [
+          "ta2-2102.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:stapedius:left",
+      "association": {
+        "id": "m3-head-neck-batch5:stapedius--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "stapedius--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 464,
+        "laterality": "left",
+        "runtimeGeometrySha256": "0059b3bb90d3e27987fce23c464565c96dfd52a1eba974e7aaeca49f74b4a6ce",
+        "sourceNodeNames": [
+          "ta2-2103.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:stapedius:right",
+      "association": {
+        "id": "m3-head-neck-batch5:stapedius--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "stapedius--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 464,
+        "laterality": "right",
+        "runtimeGeometrySha256": "b1ecb0736e0922a45a930a7190cc0066cb7ca2c57e132043d5460b7b132d2029",
+        "sourceNodeNames": [
+          "ta2-2103.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:levator-veli-palatini:left",
+      "association": {
+        "id": "m3-head-neck-batch5:levator-veli-palatini--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "levator-veli-palatini--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 3140,
+        "laterality": "left",
+        "runtimeGeometrySha256": "92bd376d52364385e8fee3fb361e9e07e98d64a75d2ad40b4a843776a47b0240",
+        "sourceNodeNames": [
+          "ta2-2128.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:levator-veli-palatini:right",
+      "association": {
+        "id": "m3-head-neck-batch5:levator-veli-palatini--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "levator-veli-palatini--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 3140,
+        "laterality": "right",
+        "runtimeGeometrySha256": "b3e7719a410b37ec4a474726edbf92a8450dcdf0ee90138e240a1119dd11c30b",
+        "sourceNodeNames": [
+          "ta2-2128.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:tensor-veli-palatini:left",
+      "association": {
+        "id": "m3-head-neck-batch5:tensor-veli-palatini--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "tensor-veli-palatini--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 3604,
+        "laterality": "left",
+        "runtimeGeometrySha256": "3ed70ba5882b4f0244fd3be9287c7589f9305f33fde4fad264c9babad9573558",
+        "sourceNodeNames": [
+          "ta2-2129.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:tensor-veli-palatini:right",
+      "association": {
+        "id": "m3-head-neck-batch5:tensor-veli-palatini--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "tensor-veli-palatini--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 3604,
+        "laterality": "right",
+        "runtimeGeometrySha256": "fdadf740da5c7a596e4e9d8547bf4f1dab00f4a19ff531566929108ac41881db",
+        "sourceNodeNames": [
+          "ta2-2129.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:uvular-muscle:left",
+      "association": {
+        "id": "m3-head-neck-batch5:uvular-muscle--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "uvular-muscle--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 440,
+        "laterality": "left",
+        "runtimeGeometrySha256": "5bb445b3413c12961538b0696a7a3378f3dec733e124396de1bc54d1199bdea7",
+        "sourceNodeNames": [
+          "ta2-2130.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:uvular-muscle:right",
+      "association": {
+        "id": "m3-head-neck-batch5:uvular-muscle--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "uvular-muscle--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 440,
+        "laterality": "right",
+        "runtimeGeometrySha256": "f7aa4b699bbbacdb2ed868e05e041e19604793a7720ef17d62083dbed140641e",
+        "sourceNodeNames": [
+          "ta2-2130.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:salpingopharyngeus:left",
+      "association": {
+        "id": "m3-head-neck-batch5:salpingopharyngeus--left",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "salpingopharyngeus--left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 1412,
+        "laterality": "left",
+        "runtimeGeometrySha256": "9a9a0d000bcea05996c0ccf0fdd7cad105b6cceb691421bb04eaf5f363abaf1d",
+        "sourceNodeNames": [
+          "ta2-2191.l"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:salpingopharyngeus:right",
+      "association": {
+        "id": "m3-head-neck-batch5:salpingopharyngeus--right",
+        "source": "lucgrn3/anatomy-models",
+        "sourceMeshId": "salpingopharyngeus--right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch5.glb"
+      },
+      "bundle": "m3-head-neck-batch5",
+      "readiness": "geometry-candidate-batch-5",
+      "geometry": {
+        "glbBytes": 764804,
+        "glbSha256": "898c1d59585920e1dd1f6d6089c528bfa0db58efc3a5bfa1afc8f02961977b91",
+        "triangles": 1412,
+        "laterality": "right",
+        "runtimeGeometrySha256": "f59095803ccfebf79c54f6ea1fe135e039cc184f50483462fbe2284ac47492e5",
+        "sourceNodeNames": [
+          "ta2-2191.r"
+        ],
+        "sourceNodePaths": [],
+        "classification": "whole-muscle-node-terminology-id"
+      },
+      "license": {
+        "id": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "licenseId": "mixed-per-source-node; upstream bundle CC-BY-SA-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json. Batch 5 retains each exact node credit: CC BY-SA 4.0 modelled nodes, BodyParts3D CC BY-SA 2.1 Japan nodes, and Open Anatomy nodes under the 3D Slicer License. All upstream notices are retained in LUCGRN3-CREDITS.md, LUCGRN3-LICENSE.txt and LUCGRN3-LICENSE-SLICER.txt. Bot2 baked only a uniform center-scale registration into BodyParts3D skeleton coordinates and assigned a viewer-neutral material. No group node, label-only structure, arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:oblique-arytenoid:left",
+      "association": {
+        "id": "m3-head-neck-batch6:anatomy_muscle_oblique_arytenoid_left",
+        "source": "BodyParts3D 4.0 (IS-A tree, 99% reduction)",
+        "sourceMeshId": "anatomy_muscle_oblique_arytenoid_left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch6.glb"
+      },
+      "bundle": "m3-head-neck-batch6",
+      "readiness": "geometry-candidate-batch-6",
+      "geometry": {
+        "glbBytes": 3476852,
+        "glbSha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+        "triangles": 6304,
+        "laterality": "left",
+        "runtimeGeometrySha256": "b627ca0fa79619c77498d8c82b79099145ec11cbacc2f554340a8bc409160adc",
+        "sourceNodeNames": [
+          "left oblique arytenoid"
+        ],
+        "sourceNodePaths": [],
+        "classification": "bp3d-exact-side-labelled-whole-muscle"
+      },
+      "license": {
+        "id": "CC BY 4.0",
+        "licenseId": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0. doi:10.1093/nar/gkn613. Legacy OBJ headers retain the CC BY-SA 2.1 Japan notice; see BP3D4-LICENSE-NOTICE.md."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:oblique-arytenoid:right",
+      "association": {
+        "id": "m3-head-neck-batch6:anatomy_muscle_oblique_arytenoid_right",
+        "source": "BodyParts3D 4.0 (IS-A tree, 99% reduction)",
+        "sourceMeshId": "anatomy_muscle_oblique_arytenoid_right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch6.glb"
+      },
+      "bundle": "m3-head-neck-batch6",
+      "readiness": "geometry-candidate-batch-6",
+      "geometry": {
+        "glbBytes": 3476852,
+        "glbSha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+        "triangles": 6084,
+        "laterality": "right",
+        "runtimeGeometrySha256": "a2fda91454875bb20223fe395cb47a97f5392a12e9a726e409935d576bcb758a",
+        "sourceNodeNames": [
+          "right oblique arytenoid"
+        ],
+        "sourceNodePaths": [],
+        "classification": "bp3d-exact-side-labelled-whole-muscle"
+      },
+      "license": {
+        "id": "CC BY 4.0",
+        "licenseId": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0. doi:10.1093/nar/gkn613. Legacy OBJ headers retain the CC BY-SA 2.1 Japan notice; see BP3D4-LICENSE-NOTICE.md."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:thyroarytenoid:left",
+      "association": {
+        "id": "m3-head-neck-batch6:anatomy_muscle_thyroarytenoid_left",
+        "source": "BodyParts3D 4.0 (IS-A tree, 99% reduction)",
+        "sourceMeshId": "anatomy_muscle_thyroarytenoid_left",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch6.glb"
+      },
+      "bundle": "m3-head-neck-batch6",
+      "readiness": "geometry-candidate-batch-6",
+      "geometry": {
+        "glbBytes": 3476852,
+        "glbSha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+        "triangles": 15382,
+        "laterality": "left",
+        "runtimeGeometrySha256": "2e8965279d728503e164e696ee1de61e14ef328329b8d9c80b5818b1e1b0a7c5",
+        "sourceNodeNames": [
+          "left thyro-arytenoid element 1",
+          "left thyro-arytenoid element 2"
+        ],
+        "sourceNodePaths": [],
+        "classification": "bp3d-exact-side-labelled-whole-muscle"
+      },
+      "license": {
+        "id": "CC BY 4.0",
+        "licenseId": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0. doi:10.1093/nar/gkn613. Legacy OBJ headers retain the CC BY-SA 2.1 Japan notice; see BP3D4-LICENSE-NOTICE.md."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    },
+    {
+      "structureId": "anatomy:muscle:thyroarytenoid:right",
+      "association": {
+        "id": "m3-head-neck-batch6:anatomy_muscle_thyroarytenoid_right",
+        "source": "BodyParts3D 4.0 (IS-A tree, 99% reduction)",
+        "sourceMeshId": "anatomy_muscle_thyroarytenoid_right",
+        "format": "glb",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch6.glb"
+      },
+      "bundle": "m3-head-neck-batch6",
+      "readiness": "geometry-candidate-batch-6",
+      "geometry": {
+        "glbBytes": 3476852,
+        "glbSha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+        "triangles": 16742,
+        "laterality": "right",
+        "runtimeGeometrySha256": "0efa345e1c0fa0f4b82a56d58d1f63dc6aa61dc6ac02da52fdc07fa00c7248f4",
+        "sourceNodeNames": [
+          "right thyro-arytenoid element 1",
+          "right thyro-arytenoid element 2"
+        ],
+        "sourceNodePaths": [],
+        "classification": "bp3d-exact-side-labelled-whole-muscle"
+      },
+      "license": {
+        "id": "CC BY 4.0",
+        "licenseId": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0. doi:10.1093/nar/gkn613. Legacy OBJ headers retain the CC BY-SA 2.1 Japan notice; see BP3D4-LICENSE-NOTICE.md."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot2 supplies extraction-ready mesh associations only. Runtime registration, lesson registration, and coverage claims remain owned and gated by Bot10/owner review."
+      }
+    }
+  ]
+}

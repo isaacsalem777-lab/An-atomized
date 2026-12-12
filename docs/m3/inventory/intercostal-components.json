@@ -1,0 +1,1856 @@
+{
+  "sourceSha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+  "skeletonSha256": "c68b05d97d70c4d33363bf71d9885c191eb25f61a82dbba935a726ddd8e60ac8",
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "weldResolution": 0.00001,
+  "ribEvidence": "sampled-muscle-points-to-exact-rib-triangles-candidates-only",
+  "ribSampling": {
+    "fragmentTriangleLimit": 22,
+    "fragmentMethod": "all-triangle-centroids",
+    "otherMethod": "every-23rd-triangle-first-vertex"
+  },
+  "audit": [
+    {
+      "node": "External_intercostal_musclesl",
+      "triangles": 41409,
+      "components": [
+        {
+          "triangles": 4768,
+          "min": [
+            3.44986920669474,
+            129.30014764911402,
+            -6.998344864855683
+          ],
+          "max": [
+            12.145608098888456,
+            140.9519095269811,
+            8.922261835333035
+          ],
+          "ribSampleCount": 208,
+          "nearestRibCandidates": [
+            {
+              "level": 3,
+              "lowerDecile": 0.001975
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.012259
+            },
+            {
+              "level": 2,
+              "lowerDecile": 0.058386
+            }
+          ]
+        },
+        {
+          "triangles": 4674,
+          "min": [
+            3.8663454923978664,
+            125.99865356053462,
+            -8.05995767879829
+          ],
+          "max": [
+            13.03851661083866,
+            138.5197153027612,
+            9.492574125130426
+          ],
+          "ribSampleCount": 204,
+          "nearestRibCandidates": [
+            {
+              "level": 4,
+              "lowerDecile": 0.002825
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.006508
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.058989
+            }
+          ]
+        },
+        {
+          "triangles": 4666,
+          "min": [
+            3.7534162955494565,
+            122.52612021463416,
+            -9.208518425608199
+          ],
+          "max": [
+            13.672821426880617,
+            135.53199541904337,
+            9.721517999877687
+          ],
+          "ribSampleCount": 203,
+          "nearestRibCandidates": [
+            {
+              "level": 5,
+              "lowerDecile": 0.002907
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.008822
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.066439
+            }
+          ]
+        },
+        {
+          "triangles": 4600,
+          "min": [
+            3.806090038509458,
+            115.30617941929779,
+            -9.762166977888366
+          ],
+          "max": [
+            14.034194335254881,
+            129.75810488918654,
+            6.4865406703054695
+          ],
+          "ribSampleCount": 200,
+          "nearestRibCandidates": [
+            {
+              "level": 7,
+              "lowerDecile": 0.00171
+            },
+            {
+              "level": 8,
+              "lowerDecile": 0.008583
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.073078
+            }
+          ]
+        },
+        {
+          "triangles": 4281,
+          "min": [
+            3.4603551539831034,
+            111.79413379063965,
+            -9.60014945536873
+          ],
+          "max": [
+            13.622269609306237,
+            126.78730068467902,
+            4.063942141084558
+          ],
+          "ribSampleCount": 187,
+          "nearestRibCandidates": [
+            {
+              "level": 8,
+              "lowerDecile": 0.002347
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.007591
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.073869
+            }
+          ]
+        },
+        {
+          "triangles": 4132,
+          "min": [
+            3.99443475834177,
+            119.19905616629966,
+            -9.760338829829102
+          ],
+          "max": [
+            14.095068559871084,
+            132.87038555668175,
+            8.157902226895793
+          ],
+          "ribSampleCount": 180,
+          "nearestRibCandidates": [
+            {
+              "level": 6,
+              "lowerDecile": 0.002622
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.003967
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.068192
+            }
+          ]
+        },
+        {
+          "triangles": 3430,
+          "min": [
+            2.9247064573273427,
+            132.84642542565882,
+            -5.78647462928498
+          ],
+          "max": [
+            10.959294135410936,
+            142.86382680104876,
+            6.873789467157456
+          ],
+          "ribSampleCount": 150,
+          "nearestRibCandidates": [
+            {
+              "level": 2,
+              "lowerDecile": 0.003557
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.010642
+            },
+            {
+              "level": 1,
+              "lowerDecile": 0.052121
+            }
+          ]
+        },
+        {
+          "triangles": 3340,
+          "min": [
+            2.9097136537687422,
+            108.90906049372384,
+            -9.042208857375003
+          ],
+          "max": [
+            13.322004128724336,
+            124.05097892810626,
+            2.128753058276886
+          ],
+          "ribSampleCount": 146,
+          "nearestRibCandidates": [
+            {
+              "level": 9,
+              "lowerDecile": 0.002859
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.00608
+            },
+            {
+              "level": 8,
+              "lowerDecile": 0.071485
+            }
+          ]
+        },
+        {
+          "triangles": 3088,
+          "min": [
+            3.1349007501437773,
+            106.94066032985481,
+            -8.39720863138254
+          ],
+          "max": [
+            12.832892131699442,
+            120.99016650977886,
+            -0.16101421031268748
+          ],
+          "ribSampleCount": 135,
+          "nearestRibCandidates": [
+            {
+              "level": 10,
+              "lowerDecile": 0.003804
+            },
+            {
+              "level": 11,
+              "lowerDecile": 0.009338
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.069205
+            }
+          ]
+        },
+        {
+          "triangles": 2316,
+          "min": [
+            3.041736453797407,
+            135.9148003257194,
+            -3.594945602340979
+          ],
+          "max": [
+            8.656280057374776,
+            144.1628891347077,
+            5.702405354990976
+          ],
+          "ribSampleCount": 101,
+          "nearestRibCandidates": [
+            {
+              "level": 1,
+              "lowerDecile": 0.002655
+            },
+            {
+              "level": 2,
+              "lowerDecile": 0.012701
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.075835
+            }
+          ]
+        },
+        {
+          "triangles": 2114,
+          "min": [
+            3.232403519636385,
+            107.48662813103287,
+            -7.8870597471402375
+          ],
+          "max": [
+            9.394940361081604,
+            117.16197058634853,
+            -4.6132552854047
+          ],
+          "ribSampleCount": 92,
+          "nearestRibCandidates": [
+            {
+              "level": 11,
+              "lowerDecile": 0.003132
+            },
+            {
+              "level": 12,
+              "lowerDecile": 0.005798
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.063964
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Innermost_intercostal_musclesl",
+      "triangles": 38254,
+      "components": [
+        {
+          "triangles": 6632,
+          "min": [
+            6.570498742617587,
+            115.56692681364348,
+            -9.006796788589435
+          ],
+          "max": [
+            13.332048815370271,
+            128.06944698090967,
+            7.505130089256975
+          ],
+          "ribSampleCount": 289,
+          "nearestRibCandidates": [
+            {
+              "level": 7,
+              "lowerDecile": 0.00422
+            },
+            {
+              "level": 8,
+              "lowerDecile": 0.011648
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.069884
+            }
+          ]
+        },
+        {
+          "triangles": 5476,
+          "min": [
+            7.222145157786325,
+            122.72143772353863,
+            -8.720945141029324
+          ],
+          "max": [
+            13.229446309647592,
+            134.04609219934355,
+            9.685707317574716
+          ],
+          "ribSampleCount": 239,
+          "nearestRibCandidates": [
+            {
+              "level": 5,
+              "lowerDecile": 0.002582
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.006942
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.060491
+            }
+          ]
+        },
+        {
+          "triangles": 5018,
+          "min": [
+            6.499338618805028,
+            119.15744265976728,
+            -9.054573081098276
+          ],
+          "max": [
+            13.510072432012382,
+            131.12703462468775,
+            8.864059796232409
+          ],
+          "ribSampleCount": 219,
+          "nearestRibCandidates": [
+            {
+              "level": 6,
+              "lowerDecile": 0.001941
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.007686
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.065731
+            }
+          ]
+        },
+        {
+          "triangles": 4870,
+          "min": [
+            5.778084035785197,
+            109.76820342436775,
+            -8.58024543619811
+          ],
+          "max": [
+            12.903581006282222,
+            120.82133649804028,
+            2.802873084122191
+          ],
+          "ribSampleCount": 212,
+          "nearestRibCandidates": [
+            {
+              "level": 9,
+              "lowerDecile": 0.002294
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.016769
+            },
+            {
+              "level": 8,
+              "lowerDecile": 0.065888
+            }
+          ]
+        },
+        {
+          "triangles": 4176,
+          "min": [
+            6.005302905519288,
+            112.52218751262005,
+            -9.027772938471506
+          ],
+          "max": [
+            13.018225885603155,
+            124.36590445529711,
+            5.252397086846131
+          ],
+          "ribSampleCount": 182,
+          "nearestRibCandidates": [
+            {
+              "level": 8,
+              "lowerDecile": 0.003399
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.014754
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.070159
+            }
+          ]
+        },
+        {
+          "triangles": 3876,
+          "min": [
+            6.315203104543671,
+            125.80027631148448,
+            -7.386278175228543
+          ],
+          "max": [
+            12.367967793017083,
+            137.0006540629745,
+            9.139091674979214
+          ],
+          "ribSampleCount": 169,
+          "nearestRibCandidates": [
+            {
+              "level": 4,
+              "lowerDecile": 0.002644
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.005212
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.062531
+            }
+          ]
+        },
+        {
+          "triangles": 3510,
+          "min": [
+            5.885319498856595,
+            129.69348553271496,
+            -6.002948536728104
+          ],
+          "max": [
+            11.600309549798151,
+            138.96908697307595,
+            7.630657432806748
+          ],
+          "ribSampleCount": 153,
+          "nearestRibCandidates": [
+            {
+              "level": 3,
+              "lowerDecile": 0.004709
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.005091
+            },
+            {
+              "level": 2,
+              "lowerDecile": 0.071064
+            }
+          ]
+        },
+        {
+          "triangles": 2662,
+          "min": [
+            4.32033880472682,
+            132.4689274463303,
+            -4.152890647097905
+          ],
+          "max": [
+            10.266774439838086,
+            140.884699765374,
+            6.260672826055571
+          ],
+          "ribSampleCount": 116,
+          "nearestRibCandidates": [
+            {
+              "level": 3,
+              "lowerDecile": 0.000803
+            },
+            {
+              "level": 2,
+              "lowerDecile": 0.004695
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.072195
+            }
+          ]
+        },
+        {
+          "triangles": 2034,
+          "min": [
+            5.287311676849537,
+            108.40289493806716,
+            -7.885990526867307
+          ],
+          "max": [
+            12.4025105478243,
+            117.93353568843342,
+            -0.30146879924108516
+          ],
+          "ribSampleCount": 89,
+          "nearestRibCandidates": [
+            {
+              "level": 10,
+              "lowerDecile": 0.009751
+            },
+            {
+              "level": 11,
+              "lowerDecile": 0.016949
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.059592
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "External_intercostal_musclesr",
+      "triangles": 41409,
+      "components": [
+        {
+          "triangles": 4768,
+          "min": [
+            -12.145607355022598,
+            129.30015862600905,
+            -6.998337478804894
+          ],
+          "max": [
+            -3.4498684628288823,
+            140.9519181980838,
+            8.92226511929187
+          ],
+          "ribSampleCount": 208,
+          "nearestRibCandidates": [
+            {
+              "level": 3,
+              "lowerDecile": 0.001739
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.012158
+            },
+            {
+              "level": 2,
+              "lowerDecile": 0.056606
+            }
+          ]
+        },
+        {
+          "triangles": 4674,
+          "min": [
+            -13.038515866972801,
+            125.99866530687282,
+            -8.059950152932633
+          ],
+          "max": [
+            -3.8663447485320086,
+            138.51972458730674,
+            9.492577171794585
+          ],
+          "ribSampleCount": 204,
+          "nearestRibCandidates": [
+            {
+              "level": 4,
+              "lowerDecile": 0.002886
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.006388
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.059365
+            }
+          ]
+        },
+        {
+          "triangles": 4666,
+          "min": [
+            -13.67282068301476,
+            122.52613278031995,
+            -9.208510719876891
+          ],
+          "max": [
+            -3.7534155516835987,
+            135.53200544060547,
+            9.721520877643393
+          ],
+          "ribSampleCount": 203,
+          "nearestRibCandidates": [
+            {
+              "level": 5,
+              "lowerDecile": 0.003168
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.008135
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.066391
+            }
+          ]
+        },
+        {
+          "triangles": 4600,
+          "min": [
+            -14.034193591389023,
+            115.3061938091798,
+            -9.762159310266096
+          ],
+          "max": [
+            -3.8060892946436002,
+            129.75811630580654,
+            6.486544089853037
+          ],
+          "ribSampleCount": 200,
+          "nearestRibCandidates": [
+            {
+              "level": 7,
+              "lowerDecile": 0.001909
+            },
+            {
+              "level": 8,
+              "lowerDecile": 0.008259
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.073127
+            }
+          ]
+        },
+        {
+          "triangles": 4281,
+          "min": [
+            -13.622268865440379,
+            111.79414910440698,
+            -9.600141926375803
+          ],
+          "max": [
+            -3.4603544101172456,
+            126.78731281040257,
+            4.063946122800192
+          ],
+          "ribSampleCount": 187,
+          "nearestRibCandidates": [
+            {
+              "level": 8,
+              "lowerDecile": 0.002515
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.00731
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.073149
+            }
+          ]
+        },
+        {
+          "triangles": 4132,
+          "min": [
+            -14.095067816005226,
+            119.19906957492101,
+            -9.76033104451307
+          ],
+          "max": [
+            -3.994434014475912,
+            132.87039623910536,
+            8.157905371700737
+          ],
+          "ribSampleCount": 180,
+          "nearestRibCandidates": [
+            {
+              "level": 6,
+              "lowerDecile": 0.002167
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.003195
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.068151
+            }
+          ]
+        },
+        {
+          "triangles": 3430,
+          "min": [
+            -10.959293391545078,
+            132.8464356216888,
+            -5.786467463356447
+          ],
+          "max": [
+            -2.924705713461485,
+            142.8638349658095,
+            6.873793352499803
+          ],
+          "ribSampleCount": 150,
+          "nearestRibCandidates": [
+            {
+              "level": 2,
+              "lowerDecile": 0.002442
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.010166
+            },
+            {
+              "level": 1,
+              "lowerDecile": 0.051284
+            }
+          ]
+        },
+        {
+          "triangles": 3340,
+          "min": [
+            -13.322003384858478,
+            108.90907654847419,
+            -9.042201560779665
+          ],
+          "max": [
+            -2.9097129099028844,
+            124.05099166720576,
+            2.128757314623199
+          ],
+          "ribSampleCount": 146,
+          "nearestRibCandidates": [
+            {
+              "level": 9,
+              "lowerDecile": 0.002442
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.005595
+            },
+            {
+              "level": 11,
+              "lowerDecile": 0.070059
+            }
+          ]
+        },
+        {
+          "triangles": 3088,
+          "min": [
+            -12.832891387833584,
+            106.94067692692917,
+            -8.397201573779455
+          ],
+          "max": [
+            -3.1349000062779195,
+            120.9901799629089,
+            -0.16100946826081852
+          ],
+          "ribSampleCount": 135,
+          "nearestRibCandidates": [
+            {
+              "level": 10,
+              "lowerDecile": 0.003517
+            },
+            {
+              "level": 11,
+              "lowerDecile": 0.008815
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.070325
+            }
+          ]
+        },
+        {
+          "triangles": 2316,
+          "min": [
+            -8.656279313508918,
+            135.91480982869177,
+            -3.594938890316315
+          ],
+          "max": [
+            -3.041735709931549,
+            144.16289695563364,
+            5.702409623760731
+          ],
+          "ribSampleCount": 101,
+          "nearestRibCandidates": [
+            {
+              "level": 1,
+              "lowerDecile": 0.002803
+            },
+            {
+              "level": 2,
+              "lowerDecile": 0.012303
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.07609
+            }
+          ]
+        },
+        {
+          "triangles": 2114,
+          "min": [
+            -9.394939617215746,
+            107.48664474074772,
+            -7.887052927248671
+          ],
+          "max": [
+            -3.2324027757705274,
+            117.16198495089128,
+            -4.613249467359299
+          ],
+          "ribSampleCount": 92,
+          "nearestRibCandidates": [
+            {
+              "level": 11,
+              "lowerDecile": 0.004292
+            },
+            {
+              "level": 12,
+              "lowerDecile": 0.005853
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.065659
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Internal_intercostal_musclesr",
+      "triangles": 40184,
+      "components": [
+        {
+          "triangles": 5686,
+          "min": [
+            -13.316091907860276,
+            122.47357246649038,
+            -8.878070696032948
+          ],
+          "max": [
+            -2.03448201826939,
+            133.6812730927575,
+            11.210963137722851
+          ],
+          "ribSampleCount": 248,
+          "nearestRibCandidates": [
+            {
+              "level": 5,
+              "lowerDecile": 0.003075
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.010067
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.066916
+            }
+          ]
+        },
+        {
+          "triangles": 5619,
+          "min": [
+            -13.511685483927867,
+            114.69164507478547,
+            -9.39657119086766
+          ],
+          "max": [
+            -6.22039446622727,
+            127.79215460759318,
+            10.405225003806091
+          ],
+          "ribSampleCount": 245,
+          "nearestRibCandidates": [
+            {
+              "level": 7,
+              "lowerDecile": 0.002937
+            },
+            {
+              "level": 8,
+              "lowerDecile": 0.0113
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.077136
+            }
+          ]
+        },
+        {
+          "triangles": 5024,
+          "min": [
+            -12.53673862780247,
+            125.85155947318749,
+            -7.362368359202962
+          ],
+          "max": [
+            -1.9306700970332944,
+            136.78254578288116,
+            10.267124529683484
+          ],
+          "ribSampleCount": 219,
+          "nearestRibCandidates": [
+            {
+              "level": 4,
+              "lowerDecile": 0.003761
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.009026
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.064042
+            }
+          ]
+        },
+        {
+          "triangles": 4664,
+          "min": [
+            -13.90174163791158,
+            118.80091915831873,
+            -9.198907451238258
+          ],
+          "max": [
+            -4.67126972543111,
+            130.87265616164186,
+            10.884122010068097
+          ],
+          "ribSampleCount": 203,
+          "nearestRibCandidates": [
+            {
+              "level": 6,
+              "lowerDecile": 0.001784
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.010221
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.067436
+            }
+          ]
+        },
+        {
+          "triangles": 4259,
+          "min": [
+            -11.955611027711853,
+            129.25037410341486,
+            -6.059564043855259
+          ],
+          "max": [
+            -1.735882860062821,
+            138.79874829831556,
+            9.324606172531402
+          ],
+          "ribSampleCount": 186,
+          "nearestRibCandidates": [
+            {
+              "level": 3,
+              "lowerDecile": 0.005018
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.009101
+            },
+            {
+              "level": 2,
+              "lowerDecile": 0.073202
+            }
+          ]
+        },
+        {
+          "triangles": 4058,
+          "min": [
+            -13.163386295786353,
+            107.78852556013969,
+            -8.705269094745423
+          ],
+          "max": [
+            -6.354117116244452,
+            120.55330785659623,
+            6.980003669273217
+          ],
+          "ribSampleCount": 177,
+          "nearestRibCandidates": [
+            {
+              "level": 9,
+              "lowerDecile": 0.002645
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.015919
+            },
+            {
+              "level": 8,
+              "lowerDecile": 0.075742
+            }
+          ]
+        },
+        {
+          "triangles": 3718,
+          "min": [
+            -13.188718456457888,
+            110.99065374216126,
+            -9.187065313956246
+          ],
+          "max": [
+            -6.375851577756637,
+            124.22296246580092,
+            9.2310132465791
+          ],
+          "ribSampleCount": 162,
+          "nearestRibCandidates": [
+            {
+              "level": 8,
+              "lowerDecile": 0.002871
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.014111
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.076855
+            }
+          ]
+        },
+        {
+          "triangles": 2902,
+          "min": [
+            -12.45839223263258,
+            108.13667301678484,
+            -7.775567970511004
+          ],
+          "max": [
+            -5.907261087704675,
+            117.2783400949,
+            -0.20965320365387452
+          ],
+          "ribSampleCount": 127,
+          "nearestRibCandidates": [
+            {
+              "level": 10,
+              "lowerDecile": 0.007492
+            },
+            {
+              "level": 11,
+              "lowerDecile": 0.014873
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.064536
+            }
+          ]
+        },
+        {
+          "triangles": 2400,
+          "min": [
+            -10.432311629463964,
+            132.6152209875595,
+            -3.8925410641058162
+          ],
+          "max": [
+            -1.337857937482923,
+            140.78711099606073,
+            8.350729099082448
+          ],
+          "ribSampleCount": 105,
+          "nearestRibCandidates": [
+            {
+              "level": 2,
+              "lowerDecile": 0.007598
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.009918
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.081302
+            }
+          ]
+        },
+        {
+          "triangles": 1844,
+          "min": [
+            -9.999933883677242,
+            108.61259199753755,
+            -7.321430582570395
+          ],
+          "max": [
+            -3.276344065611781,
+            115.41474411316938,
+            -4.234157790424172
+          ],
+          "ribSampleCount": 81,
+          "nearestRibCandidates": [
+            {
+              "level": 12,
+              "lowerDecile": 0.015635
+            },
+            {
+              "level": 11,
+              "lowerDecile": 0.017984
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.070875
+            }
+          ]
+        },
+        {
+          "triangles": 8,
+          "min": [
+            -9.209335640062982,
+            119.29357149175685,
+            9.269325430734701
+          ],
+          "max": [
+            -9.079105263488131,
+            119.40380689625106,
+            9.354019876642148
+          ],
+          "ribSampleCount": 8,
+          "nearestRibCandidates": [
+            {
+              "level": 6,
+              "lowerDecile": 0.037498
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.06214
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.118638
+            }
+          ]
+        },
+        {
+          "triangles": 2,
+          "min": [
+            -9.208580151179197,
+            135.14897073779005,
+            -6.816336338047962
+          ],
+          "max": [
+            -9.189463358066488,
+            135.1656905799604,
+            -6.800811567705309
+          ],
+          "ribSampleCount": 2,
+          "nearestRibCandidates": [
+            {
+              "level": 5,
+              "lowerDecile": 0.026953
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.028142
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.088697
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Innermost_intercostal_musclesr",
+      "triangles": 38254,
+      "components": [
+        {
+          "triangles": 6632,
+          "min": [
+            -13.332048071504413,
+            115.56694065418992,
+            -9.006788804152917
+          ],
+          "max": [
+            -6.570497998751729,
+            128.06945829839373,
+            7.505133803072571
+          ],
+          "ribSampleCount": 289,
+          "nearestRibCandidates": [
+            {
+              "level": 7,
+              "lowerDecile": 0.00487
+            },
+            {
+              "level": 8,
+              "lowerDecile": 0.012659
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.07072
+            }
+          ]
+        },
+        {
+          "triangles": 5476,
+          "min": [
+            -13.229445565781734,
+            122.72144976043012,
+            -8.720937074457211
+          ],
+          "max": [
+            -7.222144413920467,
+            134.04610207034273,
+            9.685710729791726
+          ],
+          "ribSampleCount": 239,
+          "nearestRibCandidates": [
+            {
+              "level": 5,
+              "lowerDecile": 0.003139
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.007061
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.059564
+            }
+          ]
+        },
+        {
+          "triangles": 5018,
+          "min": [
+            -13.510071688146525,
+            119.15745557681629,
+            -9.054564983480885
+          ],
+          "max": [
+            -6.499337874939171,
+            131.12704521693075,
+            8.864063295331455
+          ],
+          "ribSampleCount": 219,
+          "nearestRibCandidates": [
+            {
+              "level": 6,
+              "lowerDecile": 0.002395
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.008188
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.066246
+            }
+          ]
+        },
+        {
+          "triangles": 4870,
+          "min": [
+            -12.903580262416364,
+            109.76821880416163,
+            -8.58023778069688
+          ],
+          "max": [
+            -5.778083291919339,
+            120.82134953560158,
+            2.8028777284466035
+          ],
+          "ribSampleCount": 212,
+          "nearestRibCandidates": [
+            {
+              "level": 9,
+              "lowerDecile": 0.003414
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.017582
+            },
+            {
+              "level": 8,
+              "lowerDecile": 0.066543
+            }
+          ]
+        },
+        {
+          "triangles": 4176,
+          "min": [
+            -13.018225141737297,
+            112.52220217145562,
+            -9.027765061265582
+          ],
+          "max": [
+            -6.005302161653431,
+            124.36591665948396,
+            5.252401256125075
+          ],
+          "ribSampleCount": 182,
+          "nearestRibCandidates": [
+            {
+              "level": 8,
+              "lowerDecile": 0.004324
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.016194
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.070788
+            }
+          ]
+        },
+        {
+          "triangles": 3876,
+          "min": [
+            -12.367967049151225,
+            125.80028760367063,
+            -7.386270355842402
+          ],
+          "max": [
+            -6.315202360677813,
+            137.0006631831677,
+            9.1390952780308
+          ],
+          "ribSampleCount": 169,
+          "nearestRibCandidates": [
+            {
+              "level": 4,
+              "lowerDecile": 0.002162
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.006106
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.062247
+            }
+          ]
+        },
+        {
+          "triangles": 3510,
+          "min": [
+            -11.600308805932293,
+            129.6934959458333,
+            -6.002940952124032
+          ],
+          "max": [
+            -5.885318754990737,
+            138.9690955700675,
+            7.630661524117583
+          ],
+          "ribSampleCount": 153,
+          "nearestRibCandidates": [
+            {
+              "level": 3,
+              "lowerDecile": 0.003637
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.005347
+            },
+            {
+              "level": 2,
+              "lowerDecile": 0.070004
+            }
+          ]
+        },
+        {
+          "triangles": 2662,
+          "min": [
+            -10.266773695972228,
+            132.46893724798505,
+            -4.15288344935078
+          ],
+          "max": [
+            -4.320338060860962,
+            140.88470783905365,
+            6.26067738449603
+          ],
+          "ribSampleCount": 116,
+          "nearestRibCandidates": [
+            {
+              "level": 3,
+              "lowerDecile": 0.001254
+            },
+            {
+              "level": 2,
+              "lowerDecile": 0.00306
+            },
+            {
+              "level": 1,
+              "lowerDecile": 0.070889
+            }
+          ]
+        },
+        {
+          "triangles": 2034,
+          "min": [
+            -12.402509803958441,
+            108.40291071201236,
+            -7.885983130782021
+          ],
+          "max": [
+            -5.287310932983679,
+            117.93354939143808,
+            -0.3014634742308995
+          ],
+          "ribSampleCount": 89,
+          "nearestRibCandidates": [
+            {
+              "level": 10,
+              "lowerDecile": 0.011706
+            },
+            {
+              "level": 11,
+              "lowerDecile": 0.018073
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.060291
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "Internal_intercostal_musclesl",
+      "triangles": 40184,
+      "components": [
+        {
+          "triangles": 5686,
+          "min": [
+            2.034482762135248,
+            122.47356064777821,
+            -8.878077679062756
+          ],
+          "max": [
+            13.316092651726134,
+            133.68126335613437,
+            11.21096122781041
+          ],
+          "ribSampleCount": 248,
+          "nearestRibCandidates": [
+            {
+              "level": 5,
+              "lowerDecile": 0.003439
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.010245
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.067972
+            }
+          ]
+        },
+        {
+          "triangles": 5619,
+          "min": [
+            6.220395210093128,
+            114.69163133604953,
+            -9.396578135490325
+          ],
+          "max": [
+            13.511686227793724,
+            127.79214343591073,
+            10.405223100773533
+          ],
+          "ribSampleCount": 245,
+          "nearestRibCandidates": [
+            {
+              "level": 7,
+              "lowerDecile": 0.003145
+            },
+            {
+              "level": 8,
+              "lowerDecile": 0.011171
+            },
+            {
+              "level": 6,
+              "lowerDecile": 0.076216
+            }
+          ]
+        },
+        {
+          "triangles": 5024,
+          "min": [
+            1.9306708408991522,
+            125.85154843973115,
+            -7.362375076165421
+          ],
+          "max": [
+            12.536739371668327,
+            136.78253683886462,
+            10.267122280692275
+          ],
+          "ribSampleCount": 219,
+          "nearestRibCandidates": [
+            {
+              "level": 4,
+              "lowerDecile": 0.00416
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.009169
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.064283
+            }
+          ]
+        },
+        {
+          "triangles": 4664,
+          "min": [
+            4.671270469296968,
+            118.80090645053345,
+            -9.198914461031576
+          ],
+          "max": [
+            13.901742381777439,
+            130.87264573137617,
+            10.884120125990846
+          ],
+          "ribSampleCount": 203,
+          "nearestRibCandidates": [
+            {
+              "level": 6,
+              "lowerDecile": 0.002245
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.010096
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.067394
+            }
+          ]
+        },
+        {
+          "triangles": 4259,
+          "min": [
+            1.735883603928679,
+            129.25036385766455,
+            -6.059570527295462
+          ],
+          "max": [
+            11.955611771577711,
+            138.79873989015059,
+            9.324603594151643
+          ],
+          "ribSampleCount": 186,
+          "nearestRibCandidates": [
+            {
+              "level": 3,
+              "lowerDecile": 0.004837
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.010447
+            },
+            {
+              "level": 2,
+              "lowerDecile": 0.074754
+            }
+          ]
+        },
+        {
+          "triangles": 4058,
+          "min": [
+            6.35411786011031,
+            107.78851008207788,
+            -8.705275657834608
+          ],
+          "max": [
+            13.16338703965221,
+            120.55329498009768,
+            6.980001187989541
+          ],
+          "ribSampleCount": 177,
+          "nearestRibCandidates": [
+            {
+              "level": 9,
+              "lowerDecile": 0.002125
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.01523
+            },
+            {
+              "level": 8,
+              "lowerDecile": 0.07555
+            }
+          ]
+        },
+        {
+          "triangles": 3718,
+          "min": [
+            6.375852321622495,
+            110.99063907472274,
+            -9.187072111435779
+          ],
+          "max": [
+            13.188719200323746,
+            124.2229504470641,
+            9.23101119427808
+          ],
+          "ribSampleCount": 162,
+          "nearestRibCandidates": [
+            {
+              "level": 8,
+              "lowerDecile": 0.001903
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.01407
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.076769
+            }
+          ]
+        },
+        {
+          "triangles": 2902,
+          "min": [
+            5.9072618315705325,
+            108.13665741826942,
+            -7.775574210809442
+          ],
+          "max": [
+            12.458392976498438,
+            117.27832646509063,
+            -0.2096573820105886
+          ],
+          "ribSampleCount": 127,
+          "nearestRibCandidates": [
+            {
+              "level": 10,
+              "lowerDecile": 0.005164
+            },
+            {
+              "level": 11,
+              "lowerDecile": 0.01447
+            },
+            {
+              "level": 9,
+              "lowerDecile": 0.063746
+            }
+          ]
+        },
+        {
+          "triangles": 2400,
+          "min": [
+            1.3378586813487807,
+            132.61521152016698,
+            -3.892547087860657
+          ],
+          "max": [
+            10.432312373329822,
+            140.78710313150862,
+            8.350726208800099
+          ],
+          "ribSampleCount": 105,
+          "nearestRibCandidates": [
+            {
+              "level": 2,
+              "lowerDecile": 0.007747
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.010566
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.080822
+            }
+          ]
+        },
+        {
+          "triangles": 1844,
+          "min": [
+            3.2763448094776386,
+            108.61257638455989,
+            -7.32143665037756
+          ],
+          "max": [
+            9.9999346275431,
+            115.41473005627196,
+            -4.234162945372269
+          ],
+          "ribSampleCount": 81,
+          "nearestRibCandidates": [
+            {
+              "level": 12,
+              "lowerDecile": 0.015608
+            },
+            {
+              "level": 11,
+              "lowerDecile": 0.016383
+            },
+            {
+              "level": 10,
+              "lowerDecile": 0.068862
+            }
+          ]
+        },
+        {
+          "triangles": 8,
+          "min": [
+            9.079106007353989,
+            119.2935588837106,
+            9.26932318809499
+          ],
+          "max": [
+            9.20933638392884,
+            119.40379431639207,
+            9.354017651789453
+          ],
+          "ribSampleCount": 8,
+          "nearestRibCandidates": [
+            {
+              "level": 6,
+              "lowerDecile": 0.037089
+            },
+            {
+              "level": 7,
+              "lowerDecile": 0.060878
+            },
+            {
+              "level": 5,
+              "lowerDecile": 0.118968
+            }
+          ]
+        },
+        {
+          "triangles": 2,
+          "min": [
+            9.189464101932346,
+            135.14896139915191,
+            -6.816342920327648
+          ],
+          "max": [
+            9.208580895045055,
+            135.1656812448151,
+            -6.800818145752136
+          ],
+          "ribSampleCount": 2,
+          "nearestRibCandidates": [
+            {
+              "level": 5,
+              "lowerDecile": 0.026496
+            },
+            {
+              "level": 4,
+              "lowerDecile": 0.02663
+            },
+            {
+              "level": 3,
+              "lowerDecile": 0.088054
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

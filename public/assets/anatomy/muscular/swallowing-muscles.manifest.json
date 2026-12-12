@@ -1,0 +1,189 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed; M3 swallowing-muscles bundle 1.0.0",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original swallowing muscle separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+  "readiness": "runtime-ready",
+  "coverage": {
+    "required": 10,
+    "available": 10,
+    "planned": 0
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "bytes": 2394996,
+    "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df"
+  },
+  "meshes": [
+    {
+      "assetId": "m3-muscular:digastric:left",
+      "structureId": "anatomy:muscle:digastric:left",
+      "sourceMeshId": "z-anatomy:muscular:digastric:left",
+      "sourceNodePaths": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Digastric_muscleg/Anterior_belly_of_digastric_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Digastric_muscleg/Posterior_belly_of_digastric_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Digastric_muscleg/Intermediate_tendon_of_digastric_musclel"
+      ],
+      "nodePath": "digastric-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "laterality": "left",
+      "triangles": 1896,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df"
+    },
+    {
+      "assetId": "m3-muscular:digastric:right",
+      "structureId": "anatomy:muscle:digastric:right",
+      "sourceMeshId": "z-anatomy:muscular:digastric:right",
+      "sourceNodePaths": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Digastric_muscleg/Anterior_belly_of_digastric_muscler",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Digastric_muscleg/Posterior_belly_of_digastric_muscler",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Digastric_muscleg/Intermediate_tendon_of_digastric_muscler"
+      ],
+      "nodePath": "digastric-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "laterality": "right",
+      "triangles": 1896,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df"
+    },
+    {
+      "assetId": "m3-muscular:omohyoid:left",
+      "structureId": "anatomy:muscle:omohyoid:left",
+      "sourceMeshId": "z-anatomy:muscular:omohyoid:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Infrahyoid_musclesg/Omohyoid_musclel",
+      "nodePath": "omohyoid-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "laterality": "left",
+      "triangles": 2706,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df",
+      "sourceNode": "Omohyoid_musclel"
+    },
+    {
+      "assetId": "m3-muscular:omohyoid:right",
+      "structureId": "anatomy:muscle:omohyoid:right",
+      "sourceMeshId": "z-anatomy:muscular:omohyoid:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Infrahyoid_musclesg/Omohyoid_muscler",
+      "nodePath": "omohyoid-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "laterality": "right",
+      "triangles": 2706,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df",
+      "sourceNode": "Omohyoid_muscler"
+    },
+    {
+      "assetId": "m3-muscular:superior-pharyngeal-constrictor:left",
+      "structureId": "anatomy:muscle:superior-pharyngeal-constrictor:left",
+      "sourceMeshId": "z-anatomy:muscular:superior-pharyngeal-constrictor:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Pharyngeal_musclesg/Superior_pharyngeal_constrictorl",
+      "nodePath": "superior-pharyngeal-constrictor-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "laterality": "left",
+      "triangles": 5334,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df",
+      "sourceNode": "Superior_pharyngeal_constrictorl"
+    },
+    {
+      "assetId": "m3-muscular:superior-pharyngeal-constrictor:right",
+      "structureId": "anatomy:muscle:superior-pharyngeal-constrictor:right",
+      "sourceMeshId": "z-anatomy:muscular:superior-pharyngeal-constrictor:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Pharyngeal_musclesg/Superior_pharyngeal_constrictorr",
+      "nodePath": "superior-pharyngeal-constrictor-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "laterality": "right",
+      "triangles": 5334,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df",
+      "sourceNode": "Superior_pharyngeal_constrictorr"
+    },
+    {
+      "assetId": "m3-muscular:middle-pharyngeal-constrictor:left",
+      "structureId": "anatomy:muscle:middle-pharyngeal-constrictor:left",
+      "sourceMeshId": "z-anatomy:muscular:middle-pharyngeal-constrictor:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Pharyngeal_musclesg/Middle_pharyngeal_constrictorl",
+      "nodePath": "middle-pharyngeal-constrictor-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "laterality": "left",
+      "triangles": 2948,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df",
+      "sourceNode": "Middle_pharyngeal_constrictorl"
+    },
+    {
+      "assetId": "m3-muscular:middle-pharyngeal-constrictor:right",
+      "structureId": "anatomy:muscle:middle-pharyngeal-constrictor:right",
+      "sourceMeshId": "z-anatomy:muscular:middle-pharyngeal-constrictor:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Pharyngeal_musclesg/Middle_pharyngeal_constrictorr",
+      "nodePath": "middle-pharyngeal-constrictor-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "laterality": "right",
+      "triangles": 2948,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df",
+      "sourceNode": "Middle_pharyngeal_constrictorr"
+    },
+    {
+      "assetId": "m3-muscular:inferior-pharyngeal-constrictor:left",
+      "structureId": "anatomy:muscle:inferior-pharyngeal-constrictor:left",
+      "sourceMeshId": "z-anatomy:muscular:inferior-pharyngeal-constrictor:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Pharyngeal_musclesg/Inferior_pharyngeal_constrictorl",
+      "nodePath": "inferior-pharyngeal-constrictor-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "laterality": "left",
+      "triangles": 3696,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df",
+      "sourceNode": "Inferior_pharyngeal_constrictorl"
+    },
+    {
+      "assetId": "m3-muscular:inferior-pharyngeal-constrictor:right",
+      "structureId": "anatomy:muscle:inferior-pharyngeal-constrictor:right",
+      "sourceMeshId": "z-anatomy:muscular:inferior-pharyngeal-constrictor:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Pharyngeal_musclesg/Inferior_pharyngeal_constrictorr",
+      "nodePath": "inferior-pharyngeal-constrictor-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "laterality": "right",
+      "triangles": 3696,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "50fd950ddbebc0b2f4960678129c3a23cacc66485a677a12243044282f4976df",
+      "sourceNode": "Inferior_pharyngeal_constrictorr"
+    }
+  ]
+}

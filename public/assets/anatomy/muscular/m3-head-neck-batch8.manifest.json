@@ -1,0 +1,234 @@
+{
+  "dataset": "lucgrn3/anatomy-models",
+  "assetId": "m3-head-neck-batch8",
+  "version": "1.0.0",
+  "generatedBy": "scripts/build-head-neck-batch8.mjs",
+  "purpose": "Bot2 technical-inspection geometry for transversus menti; not an approved runtime manifest.",
+  "readiness": "technical-inspection-pending-owner-reconciliation",
+  "retrieved": "2026-11-26",
+  "license": "CC-BY-SA-4.0",
+  "licenseId": "lucgrn3-cc-by-sa-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "licenseFile": "LUCGRN3-LICENSE.txt",
+  "creditsFile": "LUCGRN3-BATCH8-CREDITS.md",
+  "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 8 extracts the exact independently named licensed whole node ta2-2077.m, bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. The upstream per-node record credits this band as an authored model joining the depressores anguli oris; that notice is retained verbatim in LUCGRN3-BATCH8-CREDITS.md. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH8-CREDITS.md. The single continuous node was not split into left/right halves. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+  "upstreamProject": "https://github.com/lucgrn3/anatomy-models",
+  "source": {
+    "url": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/muscles.glb",
+    "sha256": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981",
+    "bytes": 3951324,
+    "indexUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/index.json",
+    "indexSha256": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19",
+    "creditsUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/credits.json",
+    "creditsSha256": "eae07727e53559ff4584bb10aa1955af78ebf11b8530edaaca21c28178a3116a",
+    "licenseUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/LICENSE",
+    "licenseSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69"
+  },
+  "evidence": {
+    "sourceMappingSha256": "46675b5fcce8f9a7c2f679f3a8f0d46abf49631c4d0bed2631741f022571509a",
+    "coverageSha256": "9b4ff718374f70829f488238d4657d6d2670714548f73a8b7a0cd57a288a644c",
+    "licenseFileSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69",
+    "creditsFileSha256": "26ffeda13775ac2f40339f0765ccd1d086531f8ebd738cfc8a3ef3d8059fef8f"
+  },
+  "classificationEvidence": {
+    "owner": "CYBERPSYCO ACOLYTE with AXIOM coordination",
+    "decisionCommit": "ee6b70c2892c34428d71a43f3941d2b173ac93e8",
+    "decisionDocument": "research-inputs/worktrees/m3-hn-bot1-facial/docs/m3/inventory/TRANSVERSUS-MENTI-CLASSIFICATION.md",
+    "workforceLines": "WORKFORCE.md:82, 89-95",
+    "canonicalId": "anatomy:muscle:transversus-menti:unpaired",
+    "retiredRequiredIds": [
+      "anatomy:muscle:transversus-menti:left",
+      "anatomy:muscle:transversus-menti:right"
+    ],
+    "basis": "One continuous superficial band runs between the left and right depressor anguli oris across the chin. FMA side-specific classes are ontology instances retained only for migration/source notes; they do not justify two selectable muscles.",
+    "denominatorEffectAt7b1228f": {
+      "before": 219,
+      "after": 218,
+      "delta": -1,
+      "integratedBefore": 176,
+      "integratedAfterInventoryCorrectionOnly": 176,
+      "openBefore": 43,
+      "openAfterInventoryCorrectionOnly": 42
+    },
+    "bot2Status": "classification accepted from owner evidence; runtime inventory reconciliation and asset registration are owned by SOVERIGNSPUNISHMENT/Bot10"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full muscles.glb mesh bounds to BodyParts3D skeleton bounds",
+    "orientation": "source +Y up/+Z anterior maps to target +Y up/+Z anterior; no axis swap or rotation",
+    "sourceAxes": [
+      "+Y up",
+      "+Z anterior",
+      "metres"
+    ],
+    "targetAxes": [
+      "+Y up",
+      "+Z anterior",
+      "BodyParts3D skeleton metres"
+    ],
+    "scale": 2.4143591570303786,
+    "sourceCenter": [
+      0,
+      0.85724162993,
+      -0.0007934570000000113
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "translation": [
+      0,
+      -2.0698017125784784,
+      0.0019636868138652635
+    ],
+    "matrixRowMajor": [
+      [
+        2.4143591570303786,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2.4143591570303786,
+        0,
+        -2.0698017125784784
+      ],
+      [
+        0,
+        0,
+        2.4143591570303786,
+        0.0019636868138652635
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "technicalInspection": {
+    "owner": "SOVERIGNSPUNISHMENT (Bot10)",
+    "status": "pending-owner-inventory-reconciliation",
+    "method": "mean of vertices within 15% of the mesh X range; lower X = left depressor anguli oris side, upper X = right depressor anguli oris side",
+    "note": "The single whole node crosses the midline. It is not split into left/right halves. Runtime registration and coverage changes are not performed by Bot2."
+  },
+  "runtime": {
+    "url": "/assets/anatomy/muscular/m3-head-neck-batch8.glb",
+    "bytes": 6384,
+    "sha256": "0b0aeaebffb3f64b74a1479c81ba8e06b2015805fabeec7ef2e3d86f9767065f"
+  },
+  "validation": {
+    "expectedMeshes": 1,
+    "expectedTriangles": 300,
+    "acceptedM2SourceOverlap": [],
+    "nonFinitePositions": 0,
+    "syntheticSubstitute": false,
+    "authoredWholeNodeSource": true,
+    "arbitraryPartition": false,
+    "mirroredSubstitute": false,
+    "duplicateDeliveredIds": [],
+    "sourceNodeCount": 1
+  },
+  "meshes": [
+    {
+      "structureId": "anatomy:muscle:transversus-menti:unpaired",
+      "assetId": "m3-head-neck:transversus-menti--unpaired",
+      "nodeName": "transversus-menti--unpaired",
+      "sourceNodeName": "ta2-2077.m",
+      "sourceLoaderNodeName": "ta2-2077m",
+      "sourceTa2": "2077",
+      "sourceCredit": {
+        "source": "ours",
+        "licence": "CC BY-SA 4.0",
+        "modified": "modelled: transverse band under the chin joining the depressores anguli oris; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      },
+      "classification": "continuous-midline-authoured-whole-node-terminology-id",
+      "anatomyBasis": "TA2 2077 and the Bot1.2/AXIOM classification support one unpaired continuous midline band. The licensed dataset exposes one independently named whole node ta2-2077.m, credited as a transverse band under the chin joining the depressores anguli oris.",
+      "laterality": "unpaired",
+      "triangles": 300,
+      "vertices": 152,
+      "sourceGeometrySha256": "24e18b3745315143fbe3d911d7f2d0c229cbfc00e606fa2123d242bb531153c5",
+      "geometrySha256": "8e48812e9c7482e51d02fad601e1f6aa73dd1197d55dc3c7f3467a7cd484cea7",
+      "boundsMin": [
+        -0.03671586140990257,
+        1.5384745597839355,
+        0.1708023101091385
+      ],
+      "boundsMax": [
+        0.038714442402124405,
+        1.5511475801467896,
+        0.202816441655159
+      ],
+      "sourceAttachmentLandmarks": {
+        "method": "mean of vertices within 15% of the mesh X range; lower X = left depressor anguli oris side, upper X = right depressor anguli oris side",
+        "fraction": 0.15,
+        "axis": "X",
+        "xRange": [
+          -0.015207290649414062,
+          0.016035079956054688
+        ],
+        "cuts": [
+          -0.01052093505859375,
+          0.011348724365234375
+        ],
+        "crossesMidline": true,
+        "leftVertexCount": 27,
+        "rightVertexCount": 27,
+        "left": [
+          -0.01319369563349971,
+          1.497246636284722,
+          0.07271858497902199
+        ],
+        "right": [
+          0.013841911598488136,
+          1.4980016637731481,
+          0.0732574462890625
+        ]
+      },
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "lucgrn3-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "8e48812e9c7482e51d02fad601e1f6aa73dd1197d55dc3c7f3467a7cd484cea7",
+      "runtimeTriangles": 300,
+      "runtimeBoundsMin": [
+        -0.03671586140990257,
+        1.5384745597839355,
+        0.1708023101091385
+      ],
+      "runtimeBoundsMax": [
+        0.038714442402124405,
+        1.5511475801467896,
+        0.202816441655159
+      ],
+      "runtimeCenterX": 0.0009992904961109161,
+      "runtimeAttachmentLandmarks": {
+        "method": "mean of vertices within 15% of the mesh X range; lower X = left depressor anguli oris side, upper X = right depressor anguli oris side",
+        "fraction": 0.15,
+        "axis": "X",
+        "xRange": [
+          -0.03671586140990257,
+          0.038714442402124405
+        ],
+        "cuts": [
+          -0.02540131583809853,
+          0.02739989683032036
+        ],
+        "crossesMidline": true,
+        "leftVertexCount": 27,
+        "rightVertexCount": 27,
+        "left": [
+          -0.03185431976561193,
+          1.5450894170337253,
+          0.17753246923287708
+        ],
+        "right": [
+          0.033419345884963314,
+          1.546912316922788,
+          0.1788334725079713
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Bot2 asset provenance hashes are computed from the upstream raw bytes.
+# Keep this license file byte-stable on Windows checkouts (core.autocrlf=true).
+public/assets/anatomy/muscular/UPSTREAM-LICENSE.txt text eol=lf

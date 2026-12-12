@@ -1,0 +1,71 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed; M3 extensor-pollicis-longus-muscle bundle 1.0.0",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original extensor pollicis longus muscle mesh separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+  "readiness": "runtime-ready",
+  "coverage": {
+    "required": 2,
+    "available": 2,
+    "planned": 0
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "bytes": 232552,
+    "sha256": "64657b13ecd31e4b46fa089ad6f6e6ee09b423632992e6758312207e8dd92622"
+  },
+  "meshes": [
+    {
+      "assetId": "m3-muscular:extensor-pollicis-longus:left",
+      "structureId": "anatomy:muscle:extensor-pollicis-longus:left",
+      "sourceMeshId": "z-anatomy:muscular:extensor-pollicis-longus:left",
+      "sourceNodePath": "Muscular_system_of_upper_limbg/Muscles_of_upper_limbg/Posterior_compartment_of_forearmg/Deep_part_of_posterior_compartment_of_forearmg/Extensor_pollicis_longusl",
+      "nodePath": "extensor-pollicis-longus-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/extensor-pollicis-longus-muscle.glb",
+      "laterality": "left",
+      "triangles": 1602,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "64657b13ecd31e4b46fa089ad6f6e6ee09b423632992e6758312207e8dd92622",
+      "sourceNode": "Extensor_pollicis_longusl"
+    },
+    {
+      "assetId": "m3-muscular:extensor-pollicis-longus:right",
+      "structureId": "anatomy:muscle:extensor-pollicis-longus:right",
+      "sourceMeshId": "z-anatomy:muscular:extensor-pollicis-longus:right",
+      "sourceNodePath": "Muscular_system_of_upper_limbg/Muscles_of_upper_limbg/Posterior_compartment_of_forearmg/Deep_part_of_posterior_compartment_of_forearmg/Extensor_pollicis_longusr",
+      "nodePath": "extensor-pollicis-longus-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/extensor-pollicis-longus-muscle.glb",
+      "laterality": "right",
+      "triangles": 1602,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "64657b13ecd31e4b46fa089ad6f6e6ee09b423632992e6758312207e8dd92622",
+      "sourceNode": "Extensor_pollicis_longusr"
+    }
+  ]
+}

@@ -1,0 +1,4279 @@
+{
+  "bundle": "m3-head-neck-batch1",
+  "generatedBy": "scripts/build-head-neck-batch1-records.mjs",
+  "count": 22,
+  "geometrySha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+  "sourceReferenceCount": 33,
+  "records": [
+    {
+      "id": "anatomy:muscle:splenius-capitis:left",
+      "name": "Splenius capitis left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2273",
+        "fma": "22653",
+        "ta98": "A04.3.02.103",
+        "aliases": [
+          "splenius capitis muscle",
+          "musculus splenius capitis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Posterior neck; dorsal spinotransverse/splenius muscle, deep to sternocleidomastoid."
+          ],
+          "references": [
+            {
+              "id": "ta2-2273",
+              "title": "TA2: musculus splenius capitis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2273",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-capitis-muscle-1541082700",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-splenius-muscles",
+              "title": "Splenius muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-muscles-1541082692",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Lower nuchal ligament and upper thoracic/cervicothoracic spinous processes; sources differ: C7–T6 (IMAIOS) vs C7–T3 (Kenhub)."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-capitis-muscle-1541082700",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Mastoid process and occipital bone just below the lateral third of the superior nuchal line."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-capitis-muscle-1541082700",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Bilateral: extends head/neck",
+            "Unilateral: ipsilateral lateral flexion and rotation of head/neck"
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-capitis-muscle-1541082700",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Upper cervical posterior rami; reported as C3–C4 by IMAIOS and C2–C3 by Kenhub."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-capitis-muscle-1541082700",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Splenius_capitis_musclel",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_musclel",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "splenius-capitis--left",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "left",
+          "triangles": 5262
+        }
+      ],
+      "notes": [
+        "Source segmental levels and upper cervical rami differ between IMAIOS and Kenhub; both are retained rather than silently normalized."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:splenius-capitis:right",
+      "name": "Splenius capitis right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2273",
+        "fma": "22653",
+        "ta98": "A04.3.02.103",
+        "aliases": [
+          "splenius capitis muscle",
+          "musculus splenius capitis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Posterior neck; dorsal spinotransverse/splenius muscle, deep to sternocleidomastoid."
+          ],
+          "references": [
+            {
+              "id": "ta2-2273",
+              "title": "TA2: musculus splenius capitis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2273",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-capitis-muscle-1541082700",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-splenius-muscles",
+              "title": "Splenius muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-muscles-1541082692",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Lower nuchal ligament and upper thoracic/cervicothoracic spinous processes; sources differ: C7–T6 (IMAIOS) vs C7–T3 (Kenhub)."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-capitis-muscle-1541082700",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Mastoid process and occipital bone just below the lateral third of the superior nuchal line."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-capitis-muscle-1541082700",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Bilateral: extends head/neck",
+            "Unilateral: ipsilateral lateral flexion and rotation of head/neck"
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-capitis-muscle-1541082700",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Upper cervical posterior rami; reported as C3–C4 by IMAIOS and C2–C3 by Kenhub."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-capitis-muscle-1541082700",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-capitis",
+              "title": "Splenius capitis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-capitis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Splenius_capitis_muscler",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_muscler",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "splenius-capitis--right",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "right",
+          "triangles": 5262
+        }
+      ],
+      "notes": [
+        "Source segmental levels and upper cervical rami differ between IMAIOS and Kenhub; both are retained rather than silently normalized."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:splenius-cervicis:left",
+      "name": "Splenius cervicis left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "identifiers": {
+        "ta2": "2274",
+        "fma": "22681",
+        "ta98": "A04.3.02.104",
+        "aliases": [
+          "splenius colli muscle",
+          "musculus splenius colli",
+          "splenius cervicis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Posterolateral neck; splenius group of dorsal/epaxial muscles."
+          ],
+          "references": [
+            {
+              "id": "ta2-2274",
+              "title": "TA2: musculus splenius colli",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2274",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-splenius-colli",
+              "title": "Splenius colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-colli-muscle-1541082724",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-splenius-muscles",
+              "title": "Splenius muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-muscles-1541082692",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-cervicis",
+              "title": "Splenius cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Spinous processes of T3–T6."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-colli",
+              "title": "Splenius colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-colli-muscle-1541082724",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-cervicis",
+              "title": "Splenius cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Posterior tubercles of transverse processes of C1–C3."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-colli",
+              "title": "Splenius colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-colli-muscle-1541082724",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-cervicis",
+              "title": "Splenius cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Unilateral: ipsilateral lateral flexion and rotation of neck",
+            "Bilateral: extension of neck"
+          ],
+          "references": [
+            {
+              "id": "kenhub-splenius-cervicis",
+              "title": "Splenius cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Lower cervical posterior rami; IMAIOS gives C5–C6, Kenhub gives lateral branches of posterior rami of lower cervical spinal nerves."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-colli",
+              "title": "Splenius colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-colli-muscle-1541082724",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-cervicis",
+              "title": "Splenius cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Splenius_colli_musclel",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_colli_musclel",
+        "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+        "confidence": "M"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "splenius-cervicis--left",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "left",
+          "triangles": 4314
+        }
+      ],
+      "notes": [
+        "TA2 uses splenius colli; cervicis is the accepted English equivalent. Source nodes use Splenius_colli_muscle."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:splenius-cervicis:right",
+      "name": "Splenius cervicis right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "identifiers": {
+        "ta2": "2274",
+        "fma": "22681",
+        "ta98": "A04.3.02.104",
+        "aliases": [
+          "splenius colli muscle",
+          "musculus splenius colli",
+          "splenius cervicis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Posterolateral neck; splenius group of dorsal/epaxial muscles."
+          ],
+          "references": [
+            {
+              "id": "ta2-2274",
+              "title": "TA2: musculus splenius colli",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2274",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-splenius-colli",
+              "title": "Splenius colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-colli-muscle-1541082724",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-splenius-muscles",
+              "title": "Splenius muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-muscles-1541082692",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-cervicis",
+              "title": "Splenius cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Spinous processes of T3–T6."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-colli",
+              "title": "Splenius colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-colli-muscle-1541082724",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-cervicis",
+              "title": "Splenius cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Posterior tubercles of transverse processes of C1–C3."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-colli",
+              "title": "Splenius colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-colli-muscle-1541082724",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-cervicis",
+              "title": "Splenius cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Unilateral: ipsilateral lateral flexion and rotation of neck",
+            "Bilateral: extension of neck"
+          ],
+          "references": [
+            {
+              "id": "kenhub-splenius-cervicis",
+              "title": "Splenius cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Lower cervical posterior rami; IMAIOS gives C5–C6, Kenhub gives lateral branches of posterior rami of lower cervical spinal nerves."
+          ],
+          "references": [
+            {
+              "id": "imaios-splenius-colli",
+              "title": "Splenius colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/splenius-colli-muscle-1541082724",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-splenius-cervicis",
+              "title": "Splenius cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/splenius-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Splenius_colli_muscler",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_colli_muscler",
+        "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+        "confidence": "M"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "splenius-cervicis--right",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "right",
+          "triangles": 4314
+        }
+      ],
+      "notes": [
+        "TA2 uses splenius colli; cervicis is the accepted English equivalent. Source nodes use Splenius_colli_muscle."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:depressor-septi-nasi:left",
+      "name": "Depressor septi nasi left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2065",
+        "fma": "46777",
+        "ta98": "A04.1.03.017",
+        "aliases": [
+          "depressor septi nasi",
+          "depressor septi nasi muscle",
+          "musculus depressor septi nasi"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Paired facial expression muscle of the nasal region."
+          ],
+          "references": [
+            {
+              "id": "ta2-2065",
+              "title": "TA2: musculus depressor septi nasi",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2065",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-depressor-septi-nasi",
+              "title": "Depressor septi nasi",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/depressor-septi-nasi-1541081624",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Incisive fossa of the maxilla."
+          ],
+          "references": [
+            {
+              "id": "imaios-depressor-septi-nasi",
+              "title": "Depressor septi nasi",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/depressor-septi-nasi-1541081624",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Lower part of nasal septum and ala; lower nasal septal cartilage."
+          ],
+          "references": [
+            {
+              "id": "imaios-depressor-septi-nasi",
+              "title": "Depressor septi nasi",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/depressor-septi-nasi-1541081624",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Depresses nasal septum/tip of nose",
+            "Opens or widens nostrils"
+          ],
+          "references": [
+            {
+              "id": "imaios-depressor-septi-nasi",
+              "title": "Depressor septi nasi",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/depressor-septi-nasi-1541081624",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Buccal branch of the facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "imaios-depressor-septi-nasi",
+              "title": "Depressor septi nasi",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/depressor-septi-nasi-1541081624",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Depressor_septi_nasil",
+        "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasil",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "depressor-septi-nasi--left",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "left",
+          "triangles": 276
+        }
+      ],
+      "notes": [
+        "TA2 lists origo nasalis musculi orbicularis oris as a related term, not a safe alias."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:depressor-septi-nasi:right",
+      "name": "Depressor septi nasi right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2065",
+        "fma": "46777",
+        "ta98": "A04.1.03.017",
+        "aliases": [
+          "depressor septi nasi",
+          "depressor septi nasi muscle",
+          "musculus depressor septi nasi"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Paired facial expression muscle of the nasal region."
+          ],
+          "references": [
+            {
+              "id": "ta2-2065",
+              "title": "TA2: musculus depressor septi nasi",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2065",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-depressor-septi-nasi",
+              "title": "Depressor septi nasi",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/depressor-septi-nasi-1541081624",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Incisive fossa of the maxilla."
+          ],
+          "references": [
+            {
+              "id": "imaios-depressor-septi-nasi",
+              "title": "Depressor septi nasi",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/depressor-septi-nasi-1541081624",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Lower part of nasal septum and ala; lower nasal septal cartilage."
+          ],
+          "references": [
+            {
+              "id": "imaios-depressor-septi-nasi",
+              "title": "Depressor septi nasi",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/depressor-septi-nasi-1541081624",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Depresses nasal septum/tip of nose",
+            "Opens or widens nostrils"
+          ],
+          "references": [
+            {
+              "id": "imaios-depressor-septi-nasi",
+              "title": "Depressor septi nasi",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/depressor-septi-nasi-1541081624",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Buccal branch of the facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "imaios-depressor-septi-nasi",
+              "title": "Depressor septi nasi",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/depressor-septi-nasi-1541081624",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Depressor_septi_nasir",
+        "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasir",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "depressor-septi-nasi--right",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "right",
+          "triangles": 276
+        }
+      ],
+      "notes": [
+        "TA2 lists origo nasalis musculi orbicularis oris as a related term, not a safe alias."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:palatopharyngeus:left",
+      "name": "Palatopharyngeus left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2132",
+        "fma": "46666",
+        "ta98": "A05.3.01.108",
+        "aliases": [
+          "palatopharyngeus muscle",
+          "musculus palatopharyngeus",
+          "musculus pharyngopalatinus"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Soft-palate/pharyngeal muscle; posterior pillar of fauces (palatopharyngeal arch)."
+          ],
+          "references": [
+            {
+              "id": "ta2-2132",
+              "title": "TA2: musculus palatopharyngeus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2132",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-palatopharyngeus",
+              "title": "Palatopharyngeus muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/palatopharyngeus-muscle-1541082768",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Superior surface of palatine aponeurosis and posterior margin of hard palate."
+          ],
+          "references": [
+            {
+              "id": "imaios-palatopharyngeus",
+              "title": "Palatopharyngeus muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/palatopharyngeus-muscle-1541082768",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Posterior border of thyroid cartilage and pharyngeal wall; blends with salpingopharyngeus and stylopharyngeus."
+          ],
+          "references": [
+            {
+              "id": "imaios-palatopharyngeus",
+              "title": "Palatopharyngeus muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/palatopharyngeus-muscle-1541082768",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Elevates pharynx and larynx",
+            "Depresses soft palate / narrows oropharyngeal isthmus",
+            "StatPearls abstract: tenses the soft palate and draws the pharynx anteriorly"
+          ],
+          "references": [
+            {
+              "id": "imaios-palatopharyngeus",
+              "title": "Palatopharyngeus muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/palatopharyngeus-muscle-1541082768",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "pubmed-32491749",
+              "title": "Palatopharyngeus action abstract",
+              "publisher": "StatPearls / PubMed",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/32491749/",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Pharyngeal branch of vagus nerve (CN X) via pharyngeal plexus; cranial accessory contribution noted."
+          ],
+          "references": [
+            {
+              "id": "imaios-palatopharyngeus",
+              "title": "Palatopharyngeus muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/palatopharyngeus-muscle-1541082768",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Palatopharyngeus_musclel",
+        "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_musclel",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "palatopharyngeus--left",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "left",
+          "triangles": 15282
+        }
+      ],
+      "notes": [
+        "Action emphasis differs between IMAIOS and the StatPearls abstract; both are retained."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:palatopharyngeus:right",
+      "name": "Palatopharyngeus right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2132",
+        "fma": "46666",
+        "ta98": "A05.3.01.108",
+        "aliases": [
+          "palatopharyngeus muscle",
+          "musculus palatopharyngeus",
+          "musculus pharyngopalatinus"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Soft-palate/pharyngeal muscle; posterior pillar of fauces (palatopharyngeal arch)."
+          ],
+          "references": [
+            {
+              "id": "ta2-2132",
+              "title": "TA2: musculus palatopharyngeus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2132",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-palatopharyngeus",
+              "title": "Palatopharyngeus muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/palatopharyngeus-muscle-1541082768",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Superior surface of palatine aponeurosis and posterior margin of hard palate."
+          ],
+          "references": [
+            {
+              "id": "imaios-palatopharyngeus",
+              "title": "Palatopharyngeus muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/palatopharyngeus-muscle-1541082768",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Posterior border of thyroid cartilage and pharyngeal wall; blends with salpingopharyngeus and stylopharyngeus."
+          ],
+          "references": [
+            {
+              "id": "imaios-palatopharyngeus",
+              "title": "Palatopharyngeus muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/palatopharyngeus-muscle-1541082768",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Elevates pharynx and larynx",
+            "Depresses soft palate / narrows oropharyngeal isthmus",
+            "StatPearls abstract: tenses the soft palate and draws the pharynx anteriorly"
+          ],
+          "references": [
+            {
+              "id": "imaios-palatopharyngeus",
+              "title": "Palatopharyngeus muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/palatopharyngeus-muscle-1541082768",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "pubmed-32491749",
+              "title": "Palatopharyngeus action abstract",
+              "publisher": "StatPearls / PubMed",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/32491749/",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Pharyngeal branch of vagus nerve (CN X) via pharyngeal plexus; cranial accessory contribution noted."
+          ],
+          "references": [
+            {
+              "id": "imaios-palatopharyngeus",
+              "title": "Palatopharyngeus muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/palatopharyngeus-muscle-1541082768",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Palatopharyngeus_muscler",
+        "path": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_muscler",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "palatopharyngeus--right",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "right",
+          "triangles": 15282
+        }
+      ],
+      "notes": [
+        "Action emphasis differs between IMAIOS and the StatPearls abstract; both are retained."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:posterior-cricoarytenoid:left",
+      "name": "Posterior cricoarytenoid left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2196",
+        "fma": "46576",
+        "ta98": "A06.2.08.007",
+        "aliases": [
+          "posterior cricoarytenoid muscle",
+          "musculus cricoarytenoideus posterior",
+          "musculus cricoarytaenoideus dorsalis",
+          "posterior crico-arytenoid muscle"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Intrinsic laryngeal muscle on the posterior cricoid–arytenoid complex."
+          ],
+          "references": [
+            {
+              "id": "ta2-2196",
+              "title": "TA2: musculus cricoarytenoideus posterior",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2196",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-posterior-cricoarytenoid",
+              "title": "Posterior cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/posterior-cricoarytentoid-muscle-1541081808",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Posterior surface/lamina of cricoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "imaios-posterior-cricoarytenoid",
+              "title": "Posterior cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/posterior-cricoarytentoid-muscle-1541081808",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Muscular process of arytenoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "imaios-posterior-cricoarytenoid",
+              "title": "Posterior cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/posterior-cricoarytentoid-muscle-1541081808",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Abducts vocal folds",
+            "Laterally rotates arytenoid cartilages",
+            "Opens rima glottidis"
+          ],
+          "references": [
+            {
+              "id": "imaios-posterior-cricoarytenoid",
+              "title": "Posterior cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/posterior-cricoarytentoid-muscle-1541081808",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Recurrent laryngeal nerve/branch of vagus nerve (CN X)."
+          ],
+          "references": [
+            {
+              "id": "imaios-posterior-cricoarytenoid",
+              "title": "Posterior cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/posterior-cricoarytentoid-muscle-1541081808",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Posterior_crico-arytenoid_musclel",
+        "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Posterior_crico-arytenoid_musclel",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "posterior-cricoarytenoid--left",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "left",
+          "triangles": 1812
+        }
+      ],
+      "notes": [
+        "TA2 en_US string contains the typo \"posterior cricoarytentoid muscle\"; the typo is not used as a display name."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:posterior-cricoarytenoid:right",
+      "name": "Posterior cricoarytenoid right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2196",
+        "fma": "46576",
+        "ta98": "A06.2.08.007",
+        "aliases": [
+          "posterior cricoarytenoid muscle",
+          "musculus cricoarytenoideus posterior",
+          "musculus cricoarytaenoideus dorsalis",
+          "posterior crico-arytenoid muscle"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Intrinsic laryngeal muscle on the posterior cricoid–arytenoid complex."
+          ],
+          "references": [
+            {
+              "id": "ta2-2196",
+              "title": "TA2: musculus cricoarytenoideus posterior",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2196",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-posterior-cricoarytenoid",
+              "title": "Posterior cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/posterior-cricoarytentoid-muscle-1541081808",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Posterior surface/lamina of cricoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "imaios-posterior-cricoarytenoid",
+              "title": "Posterior cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/posterior-cricoarytentoid-muscle-1541081808",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Muscular process of arytenoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "imaios-posterior-cricoarytenoid",
+              "title": "Posterior cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/posterior-cricoarytentoid-muscle-1541081808",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Abducts vocal folds",
+            "Laterally rotates arytenoid cartilages",
+            "Opens rima glottidis"
+          ],
+          "references": [
+            {
+              "id": "imaios-posterior-cricoarytenoid",
+              "title": "Posterior cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/posterior-cricoarytentoid-muscle-1541081808",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Recurrent laryngeal nerve/branch of vagus nerve (CN X)."
+          ],
+          "references": [
+            {
+              "id": "imaios-posterior-cricoarytenoid",
+              "title": "Posterior cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/posterior-cricoarytentoid-muscle-1541081808",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Posterior_crico-arytenoid_muscler",
+        "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Posterior_crico-arytenoid_muscler",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "posterior-cricoarytenoid--right",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "right",
+          "triangles": 1812
+        }
+      ],
+      "notes": [
+        "TA2 en_US string contains the typo \"posterior cricoarytentoid muscle\"; the typo is not used as a display name."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:lateral-cricoarytenoid:left",
+      "name": "Lateral cricoarytenoid left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2198",
+        "fma": "46579",
+        "ta98": "A06.2.08.008",
+        "aliases": [
+          "lateral cricoarytenoid muscle",
+          "musculus cricoarytaenoideus lateralis",
+          "lateral crico-arytenoid muscle"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Intrinsic laryngeal muscle on lateral cricoid arch–arytenoid complex."
+          ],
+          "references": [
+            {
+              "id": "ta2-2198",
+              "title": "TA2: musculus cricoarytenoideus lateralis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2198",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-lateral-cricoarytenoid",
+              "title": "Lateral cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/lateral-cricoarytenoid-muscle-1541081840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Lateral part / upper border of the arch of cricoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "imaios-lateral-cricoarytenoid",
+              "title": "Lateral cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/lateral-cricoarytenoid-muscle-1541081840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Muscular process of arytenoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "imaios-lateral-cricoarytenoid",
+              "title": "Lateral cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/lateral-cricoarytenoid-muscle-1541081840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Adducts vocal folds",
+            "Medially rotates arytenoid cartilages",
+            "Closes rima glottidis"
+          ],
+          "references": [
+            {
+              "id": "imaios-lateral-cricoarytenoid",
+              "title": "Lateral cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/lateral-cricoarytenoid-muscle-1541081840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Recurrent laryngeal nerve/branch of vagus nerve (CN X)."
+          ],
+          "references": [
+            {
+              "id": "imaios-lateral-cricoarytenoid",
+              "title": "Lateral cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/lateral-cricoarytenoid-muscle-1541081840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Lateral_crico-arytenoid_musclel",
+        "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Lateral_crico-arytenoid_musclel",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "lateral-cricoarytenoid--left",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "left",
+          "triangles": 1624
+        }
+      ],
+      "notes": [
+        "TA2 Latin string contains a spelling error; the reviewed alias above is used instead."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:lateral-cricoarytenoid:right",
+      "name": "Lateral cricoarytenoid right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2198",
+        "fma": "46579",
+        "ta98": "A06.2.08.008",
+        "aliases": [
+          "lateral cricoarytenoid muscle",
+          "musculus cricoarytaenoideus lateralis",
+          "lateral crico-arytenoid muscle"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Intrinsic laryngeal muscle on lateral cricoid arch–arytenoid complex."
+          ],
+          "references": [
+            {
+              "id": "ta2-2198",
+              "title": "TA2: musculus cricoarytenoideus lateralis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2198",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-lateral-cricoarytenoid",
+              "title": "Lateral cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/lateral-cricoarytenoid-muscle-1541081840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Lateral part / upper border of the arch of cricoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "imaios-lateral-cricoarytenoid",
+              "title": "Lateral cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/lateral-cricoarytenoid-muscle-1541081840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Muscular process of arytenoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "imaios-lateral-cricoarytenoid",
+              "title": "Lateral cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/lateral-cricoarytenoid-muscle-1541081840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Adducts vocal folds",
+            "Medially rotates arytenoid cartilages",
+            "Closes rima glottidis"
+          ],
+          "references": [
+            {
+              "id": "imaios-lateral-cricoarytenoid",
+              "title": "Lateral cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/lateral-cricoarytenoid-muscle-1541081840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Recurrent laryngeal nerve/branch of vagus nerve (CN X)."
+          ],
+          "references": [
+            {
+              "id": "imaios-lateral-cricoarytenoid",
+              "title": "Lateral cricoarytenoid muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/lateral-cricoarytenoid-muscle-1541081840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Lateral_crico-arytenoid_muscler",
+        "path": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Lateral_crico-arytenoid_muscler",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "lateral-cricoarytenoid--right",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "right",
+          "triangles": 1624
+        }
+      ],
+      "notes": [
+        "TA2 Latin string contains a spelling error; the reviewed alias above is used instead."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:iliocostalis-cervicis:left",
+      "name": "Iliocostalis cervicis left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "identifiers": {
+        "ta2": "2261",
+        "fma": "22704",
+        "ta98": "A04.3.02.112",
+        "aliases": [
+          "iliocostalis colli muscle",
+          "cervicalis ascendens"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Most lateral erector-spinae column; cervical part in upper thoracic/cervical region."
+          ],
+          "references": [
+            {
+              "id": "ta2-2261",
+              "title": "TA2: musculus iliocostalis colli",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2261",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-iliocostalis-colli",
+              "title": "Iliocostalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-colli-muscle-1541082840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-iliocostalis-muscles",
+              "title": "Iliocostalis muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-muscles-1541082712",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Angles of ribs 3–6."
+          ],
+          "references": [
+            {
+              "id": "imaios-iliocostalis-colli",
+              "title": "Iliocostalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-colli-muscle-1541082840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Posterior tubercles of transverse processes of C4–C6."
+          ],
+          "references": [
+            {
+              "id": "imaios-iliocostalis-colli",
+              "title": "Iliocostalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-colli-muscle-1541082840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Extends cervical spine",
+            "Laterally flexes cervical spine"
+          ],
+          "references": [
+            {
+              "id": "imaios-iliocostalis-muscles",
+              "title": "Iliocostalis muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-muscles-1541082712",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Segmental dorsal rami of spinal nerves at corresponding levels."
+          ],
+          "references": [
+            {
+              "id": "imaios-iliocostalis-muscles",
+              "title": "Iliocostalis muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-muscles-1541082712",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Iliocostalis_colli_muscle",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_colli_muscle",
+        "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+        "confidence": "M"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "iliocostalis-cervicis--left",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "left",
+          "triangles": 2050
+        }
+      ],
+      "notes": [
+        "TA2 uses iliocostalis colli. The unsuffixed left source node Iliocostalis_colli_muscle is spatially verified as left; the r node is right."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:iliocostalis-cervicis:right",
+      "name": "Iliocostalis cervicis right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "identifiers": {
+        "ta2": "2261",
+        "fma": "22704",
+        "ta98": "A04.3.02.112",
+        "aliases": [
+          "iliocostalis colli muscle",
+          "cervicalis ascendens"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Most lateral erector-spinae column; cervical part in upper thoracic/cervical region."
+          ],
+          "references": [
+            {
+              "id": "ta2-2261",
+              "title": "TA2: musculus iliocostalis colli",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2261",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-iliocostalis-colli",
+              "title": "Iliocostalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-colli-muscle-1541082840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-iliocostalis-muscles",
+              "title": "Iliocostalis muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-muscles-1541082712",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Angles of ribs 3–6."
+          ],
+          "references": [
+            {
+              "id": "imaios-iliocostalis-colli",
+              "title": "Iliocostalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-colli-muscle-1541082840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Posterior tubercles of transverse processes of C4–C6."
+          ],
+          "references": [
+            {
+              "id": "imaios-iliocostalis-colli",
+              "title": "Iliocostalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-colli-muscle-1541082840",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Extends cervical spine",
+            "Laterally flexes cervical spine"
+          ],
+          "references": [
+            {
+              "id": "imaios-iliocostalis-muscles",
+              "title": "Iliocostalis muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-muscles-1541082712",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Segmental dorsal rami of spinal nerves at corresponding levels."
+          ],
+          "references": [
+            {
+              "id": "imaios-iliocostalis-muscles",
+              "title": "Iliocostalis muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/iliocostalis-muscles-1541082712",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Iliocostalis_colli_muscler",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_colli_muscler",
+        "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+        "confidence": "M"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "iliocostalis-cervicis--right",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "right",
+          "triangles": 2050
+        }
+      ],
+      "notes": [
+        "TA2 uses iliocostalis colli. The unsuffixed left source node Iliocostalis_colli_muscle is spatially verified as left; the r node is right."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:longissimus-cervicis:left",
+      "name": "Longissimus cervicis left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "identifiers": {
+        "ta2": "2265",
+        "fma": "22711",
+        "ta98": "A04.3.02.113",
+        "aliases": [
+          "longissimus colli muscle",
+          "longissimus cervicis",
+          "transversalis cervicis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Intermediate erector-spinae column; thoracic-to-cervical part, medial to longissimus thoracis."
+          ],
+          "references": [
+            {
+              "id": "ta2-2265",
+              "title": "TA2: musculus longissimus colli",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2265",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-longissimus-colli",
+              "title": "Longissimus colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-colli-muscle-1541082968",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-longissimus-muscles",
+              "title": "Longissimus muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-muscles-1541082864",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Upper thoracic transverse processes; sources list T6–T1 (individual page) or T1–T5 (group page)."
+          ],
+          "references": [
+            {
+              "id": "imaios-longissimus-colli",
+              "title": "Longissimus colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-colli-muscle-1541082968",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-longissimus-muscles",
+              "title": "Longissimus muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-muscles-1541082864",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Posterior tubercles of cervical transverse processes, mainly C2–C6; one summary also lists C7–C2."
+          ],
+          "references": [
+            {
+              "id": "imaios-longissimus-colli",
+              "title": "Longissimus colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-colli-muscle-1541082968",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-longissimus-muscles",
+              "title": "Longissimus muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-muscles-1541082864",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Extension of spine",
+            "Lateral flexion of spine"
+          ],
+          "references": [
+            {
+              "id": "imaios-longissimus-muscles",
+              "title": "Longissimus muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-muscles-1541082864",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Posterior branches/rami of spinal nerves."
+          ],
+          "references": [
+            {
+              "id": "imaios-longissimus-colli",
+              "title": "Longissimus colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-colli-muscle-1541082968",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-longissimus-muscles",
+              "title": "Longissimus muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-muscles-1541082864",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Longissimus_colli_musclel",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_colli_musclel",
+        "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+        "confidence": "M"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "longissimus-cervicis--left",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "left",
+          "triangles": 1826
+        }
+      ],
+      "notes": [
+        "TA2 uses longissimus colli; segmental ranges differ between IMAIOS pages."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:longissimus-cervicis:right",
+      "name": "Longissimus cervicis right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "identifiers": {
+        "ta2": "2265",
+        "fma": "22711",
+        "ta98": "A04.3.02.113",
+        "aliases": [
+          "longissimus colli muscle",
+          "longissimus cervicis",
+          "transversalis cervicis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Intermediate erector-spinae column; thoracic-to-cervical part, medial to longissimus thoracis."
+          ],
+          "references": [
+            {
+              "id": "ta2-2265",
+              "title": "TA2: musculus longissimus colli",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2265",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-longissimus-colli",
+              "title": "Longissimus colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-colli-muscle-1541082968",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-longissimus-muscles",
+              "title": "Longissimus muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-muscles-1541082864",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Upper thoracic transverse processes; sources list T6–T1 (individual page) or T1–T5 (group page)."
+          ],
+          "references": [
+            {
+              "id": "imaios-longissimus-colli",
+              "title": "Longissimus colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-colli-muscle-1541082968",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-longissimus-muscles",
+              "title": "Longissimus muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-muscles-1541082864",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Posterior tubercles of cervical transverse processes, mainly C2–C6; one summary also lists C7–C2."
+          ],
+          "references": [
+            {
+              "id": "imaios-longissimus-colli",
+              "title": "Longissimus colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-colli-muscle-1541082968",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-longissimus-muscles",
+              "title": "Longissimus muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-muscles-1541082864",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Extension of spine",
+            "Lateral flexion of spine"
+          ],
+          "references": [
+            {
+              "id": "imaios-longissimus-muscles",
+              "title": "Longissimus muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-muscles-1541082864",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Posterior branches/rami of spinal nerves."
+          ],
+          "references": [
+            {
+              "id": "imaios-longissimus-colli",
+              "title": "Longissimus colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-colli-muscle-1541082968",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-longissimus-muscles",
+              "title": "Longissimus muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/longissimus-muscles-1541082864",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Longissimus_colli_muscler",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_colli_muscler",
+        "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+        "confidence": "M"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "longissimus-cervicis--right",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "right",
+          "triangles": 1826
+        }
+      ],
+      "notes": [
+        "TA2 uses longissimus colli; segmental ranges differ between IMAIOS pages."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:spinalis-capitis:left",
+      "name": "Spinalis capitis left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2270",
+        "fma": "22775",
+        "ta98": null,
+        "aliases": [
+          "spinalis capitis muscle",
+          "musculus spinalis capitis",
+          "biventer cervicis",
+          "musculus transversooccipitalis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Medial erector-spinae/upper cervical–occipital region; often inseparable from semispinalis capitis."
+          ],
+          "references": [
+            {
+              "id": "ta2-2270",
+              "title": "TA2: musculus spinalis capitis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2270",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-spinalis-capitis",
+              "title": "Spinalis capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-capitis-muscle-1541083120",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Cervical vertebrae at group level; no separate origin given on the cited individual entry."
+          ],
+          "references": [
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Occipital bone at group level; no separate insertion given on the cited individual entry."
+          ],
+          "references": [
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "No separately documented action; erector-spinae group extends vertebral column"
+          ],
+          "references": [
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "No separate nerve documented; spinalis group is listed as posterior branch of spinal nerve."
+          ],
+          "references": [
+            {
+              "id": "imaios-spinalis-muscles",
+              "title": "Spinalis muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-muscles-1541083000",
+              "supports": [
+                "location",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Spinalis_capitis_musclel",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_musclel",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "spinalis-capitis--left",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "left",
+          "triangles": 2560
+        }
+      ],
+      "notes": [
+        "LOW CONFIDENCE: TA2 says it is generally the most medial part of semispinalis capitis and may be a separate entity; IMAIOS says usually inseparably connected; a peer-reviewed case report describes an accessory variant. Do not present as an unambiguous separate muscle.",
+        "This ID is also present in Kilo's delivered suboccipital/posterior-neck bundle; do not extract again."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:spinalis-capitis:right",
+      "name": "Spinalis capitis right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "exact-name",
+      "identifiers": {
+        "ta2": "2270",
+        "fma": "22775",
+        "ta98": null,
+        "aliases": [
+          "spinalis capitis muscle",
+          "musculus spinalis capitis",
+          "biventer cervicis",
+          "musculus transversooccipitalis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Medial erector-spinae/upper cervical–occipital region; often inseparable from semispinalis capitis."
+          ],
+          "references": [
+            {
+              "id": "ta2-2270",
+              "title": "TA2: musculus spinalis capitis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2270",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-spinalis-capitis",
+              "title": "Spinalis capitis muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-capitis-muscle-1541083120",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Cervical vertebrae at group level; no separate origin given on the cited individual entry."
+          ],
+          "references": [
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Occipital bone at group level; no separate insertion given on the cited individual entry."
+          ],
+          "references": [
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "No separately documented action; erector-spinae group extends vertebral column"
+          ],
+          "references": [
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "No separate nerve documented; spinalis group is listed as posterior branch of spinal nerve."
+          ],
+          "references": [
+            {
+              "id": "imaios-spinalis-muscles",
+              "title": "Spinalis muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-muscles-1541083000",
+              "supports": [
+                "location",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Spinalis_capitis_muscler",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_muscler",
+        "note": "Exact source node name and requested laterality are both verified in the pinned FBX inventory.",
+        "confidence": "H"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "spinalis-capitis--right",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "right",
+          "triangles": 2560
+        }
+      ],
+      "notes": [
+        "LOW CONFIDENCE: TA2 says it is generally the most medial part of semispinalis capitis and may be a separate entity; IMAIOS says usually inseparably connected; a peer-reviewed case report describes an accessory variant. Do not present as an unambiguous separate muscle.",
+        "This ID is also present in Kilo's delivered suboccipital/posterior-neck bundle; do not extract again."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:spinalis-cervicis:left",
+      "name": "Spinalis cervicis left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "identifiers": {
+        "ta2": "2269",
+        "fma": null,
+        "ta98": null,
+        "aliases": [
+          "spinalis colli muscle",
+          "musculus spinalis colli",
+          "spinalis cervicis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Medial erector-spinae cervical/upper thoracic region; described as inconstant by IMAIOS."
+          ],
+          "references": [
+            {
+              "id": "ta2-2269",
+              "title": "TA2: musculus spinalis colli",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2269",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-spinalis-colli",
+              "title": "Spinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-colli-muscle-1541083096",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Lower ligamentum nuchae, C7 spinous process, sometimes T1–T2 spinous processes."
+          ],
+          "references": [
+            {
+              "id": "imaios-spinalis-colli",
+              "title": "Spinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-colli-muscle-1541083096",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Spinous process of axis (C2), occasionally the two vertebrae below (C3–C4)."
+          ],
+          "references": [
+            {
+              "id": "imaios-spinalis-colli",
+              "title": "Spinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-colli-muscle-1541083096",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "No separately documented action; erector-spinae group extends vertebral column"
+          ],
+          "references": [
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "No separate nerve documented; spinalis group is listed as posterior branch of spinal nerve."
+          ],
+          "references": [
+            {
+              "id": "imaios-spinalis-muscles",
+              "title": "Spinalis muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-muscles-1541083000",
+              "supports": [
+                "location",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Spinalis_colli_musclel",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_colli_musclel",
+        "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+        "confidence": "M"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "spinalis-cervicis--left",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "left",
+          "triangles": 596
+        }
+      ],
+      "notes": [
+        "LOW CONFIDENCE: IMAIOS calls spinalis colli an inconstant muscle while TA2 lists it as accepted. No side-specific FMA ID verified."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:spinalis-cervicis:right",
+      "name": "Spinalis cervicis right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "identifiers": {
+        "ta2": "2269",
+        "fma": null,
+        "ta98": null,
+        "aliases": [
+          "spinalis colli muscle",
+          "musculus spinalis colli",
+          "spinalis cervicis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Medial erector-spinae cervical/upper thoracic region; described as inconstant by IMAIOS."
+          ],
+          "references": [
+            {
+              "id": "ta2-2269",
+              "title": "TA2: musculus spinalis colli",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2269",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-spinalis-colli",
+              "title": "Spinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-colli-muscle-1541083096",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Lower ligamentum nuchae, C7 spinous process, sometimes T1–T2 spinous processes."
+          ],
+          "references": [
+            {
+              "id": "imaios-spinalis-colli",
+              "title": "Spinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-colli-muscle-1541083096",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Spinous process of axis (C2), occasionally the two vertebrae below (C3–C4)."
+          ],
+          "references": [
+            {
+              "id": "imaios-spinalis-colli",
+              "title": "Spinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-colli-muscle-1541083096",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "No separately documented action; erector-spinae group extends vertebral column"
+          ],
+          "references": [
+            {
+              "id": "imaios-erector-spinae",
+              "title": "Erector spinae",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/erector-spinae-1541083104",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "No separate nerve documented; spinalis group is listed as posterior branch of spinal nerve."
+          ],
+          "references": [
+            {
+              "id": "imaios-spinalis-muscles",
+              "title": "Spinalis muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/spinalis-muscles-1541083000",
+              "supports": [
+                "location",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Spinalis_colli_muscler",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_colli_muscler",
+        "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+        "confidence": "M"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "spinalis-cervicis--right",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "right",
+          "triangles": 596
+        }
+      ],
+      "notes": [
+        "LOW CONFIDENCE: IMAIOS calls spinalis colli an inconstant muscle while TA2 lists it as accepted. No side-specific FMA ID verified."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-cervicis:left",
+      "name": "Semispinalis cervicis left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "identifiers": {
+        "ta2": "2282",
+        "fma": "22829",
+        "ta98": "A04.3.02.207",
+        "aliases": [
+          "semispinalis colli muscle",
+          "musculus semispinalis colli",
+          "semispinalis cervicis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Transversospinalis muscle of upper thoracic/cervical back, deep to semispinalis capitis."
+          ],
+          "references": [
+            {
+              "id": "ta2-2282",
+              "title": "TA2: musculus semispinalis colli",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2282",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-semispinalis-colli",
+              "title": "Semispinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/semispinalis-colli-muscle-1541082980",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-transversospinal-muscles",
+              "title": "Transversospinal muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/transversospinal-muscles-1541082732",
+              "supports": [
+                "location",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-semispinalis-cervicis",
+              "title": "Semispinalis cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Transverse processes of upper five or six thoracic vertebrae; Kenhub specifies T1–T6."
+          ],
+          "references": [
+            {
+              "id": "imaios-semispinalis-colli",
+              "title": "Semispinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/semispinalis-colli-muscle-1541082980",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-semispinalis-cervicis",
+              "title": "Semispinalis cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Cervical spinous processes from axis (C2) to C5."
+          ],
+          "references": [
+            {
+              "id": "imaios-semispinalis-colli",
+              "title": "Semispinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/semispinalis-colli-muscle-1541082980",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-semispinalis-cervicis",
+              "title": "Semispinalis cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Bilateral: extends head, cervical spine and thoracic spine",
+            "Unilateral: ipsilateral lateral flexion and contralateral rotation"
+          ],
+          "references": [
+            {
+              "id": "kenhub-semispinalis-cervicis",
+              "title": "Semispinalis cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-transversospinal-muscles",
+              "title": "Transversospinal muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/transversospinal-muscles-1541082732",
+              "supports": [
+                "location",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Medial branches of posterior rami of spinal nerves."
+          ],
+          "references": [
+            {
+              "id": "kenhub-semispinalis-cervicis",
+              "title": "Semispinalis cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Semispinalis_colli_musclel",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_colli_musclel",
+        "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+        "confidence": "M"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "semispinalis-cervicis--left",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "left",
+          "triangles": 2584
+        }
+      ],
+      "notes": [
+        "TA2 uses semispinalis colli; no side-specific FMA instance IDs were verified."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-cervicis:right",
+      "name": "Semispinalis cervicis right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "terminology-alias",
+      "identifiers": {
+        "ta2": "2282",
+        "fma": "22829",
+        "ta98": "A04.3.02.207",
+        "aliases": [
+          "semispinalis colli muscle",
+          "musculus semispinalis colli",
+          "semispinalis cervicis"
+        ],
+        "sideSpecificFma": null
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Transversospinalis muscle of upper thoracic/cervical back, deep to semispinalis capitis."
+          ],
+          "references": [
+            {
+              "id": "ta2-2282",
+              "title": "TA2: musculus semispinalis colli",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2282",
+              "supports": [
+                "location",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-semispinalis-colli",
+              "title": "Semispinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/semispinalis-colli-muscle-1541082980",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-transversospinal-muscles",
+              "title": "Transversospinal muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/transversospinal-muscles-1541082732",
+              "supports": [
+                "location",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-semispinalis-cervicis",
+              "title": "Semispinalis cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Transverse processes of upper five or six thoracic vertebrae; Kenhub specifies T1–T6."
+          ],
+          "references": [
+            {
+              "id": "imaios-semispinalis-colli",
+              "title": "Semispinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/semispinalis-colli-muscle-1541082980",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-semispinalis-cervicis",
+              "title": "Semispinalis cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Cervical spinous processes from axis (C2) to C5."
+          ],
+          "references": [
+            {
+              "id": "imaios-semispinalis-colli",
+              "title": "Semispinalis colli muscle",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/semispinalis-colli-muscle-1541082980",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "kenhub-semispinalis-cervicis",
+              "title": "Semispinalis cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Bilateral: extends head, cervical spine and thoracic spine",
+            "Unilateral: ipsilateral lateral flexion and contralateral rotation"
+          ],
+          "references": [
+            {
+              "id": "kenhub-semispinalis-cervicis",
+              "title": "Semispinalis cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-transversospinal-muscles",
+              "title": "Transversospinal muscles",
+              "publisher": "IMAIOS e-Anatomy",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/transversospinal-muscles-1541082732",
+              "supports": [
+                "location",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Medial branches of posterior rami of spinal nerves."
+          ],
+          "references": [
+            {
+              "id": "kenhub-semispinalis-cervicis",
+              "title": "Semispinalis cervicis muscle",
+              "publisher": "Kenhub",
+              "url": "https://www.kenhub.com/en/library/anatomy/semispinalis-cervicis-muscle",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceNode": {
+        "name": "Semispinalis_colli_muscler",
+        "path": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_colli_muscler",
+        "note": "Source uses colli where the target register uses cervicis. The match is anatomical, not string-exact, and needs owner terminology acknowledgement before runtime registration.",
+        "confidence": "M"
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+          "node": "semispinalis-cervicis--right",
+          "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+          "laterality": "right",
+          "triangles": 2584
+        }
+      ],
+      "notes": [
+        "TA2 uses semispinalis colli; no side-specific FMA instance IDs were verified."
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted individually named source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Bot10 owns runtime integration. This record is evidence and an extraction-ready mapping, not a coverage claim."
+      }
+    }
+  ]
+}

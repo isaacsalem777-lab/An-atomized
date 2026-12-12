@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Chapter 05 Respiratory System emblem</title>
+  <desc id="asset-desc">Original angular curriculum emblem for Respiratory System.</desc>
+  <g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 10v20M32 30 20 38 16 52M32 30 44 38 48 52"/>
+  <path d="M20 38 12 42 14 54 25 56 26 44Z"/>
+  <path d="M44 38 52 42 50 54 39 56 38 44Z"/>
+  <path d="M24 44 18 48m22-4 6 4" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M26 22h12" stroke="#F2A33C" stroke-width="2"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">05</text>
+  </g>
+</svg>

@@ -1,0 +1,1734 @@
+{
+  "id": "axiom-upper-limb-muscular-package",
+  "version": "1.0.0",
+  "acknowledgment": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "generated": "2026-11-27",
+  "owner": "Bot 7 / AXIOM",
+  "basisSha": "6b4114e439f5afe0b8e941ffa504b0e7b4ded9dd",
+  "bot1EvidenceSha256": "5fdb8a9f00a2a5e693f832136c7db3a91060734668541bfd343d7512876da6f1",
+  "packageRegion": "Upper limb",
+  "lessonIds": [
+    "muscular-rotator-cuff",
+    "muscular-arm"
+  ],
+  "deliveryStatus": "ready-for-Bot10-staging",
+  "runtimeContract": {
+    "challengeType": "identification",
+    "learnAndTestOnly": true,
+    "noAdvancedAssessment": true,
+    "noAlternateMasteryMechanic": true,
+    "factsAreFeedbackOnly": true
+  },
+  "contentRules": [
+    "A structure enters Learn/Test only when canonical identity, sourced facts and registered geometry all resolve.",
+    "Unresolved or unsourced identities remain in the canonical ledger and are not added as targets.",
+    "One canonical identity has exactly one lesson home; cross-region muscles are facts references only.",
+    "Left and right identities remain distinct; no alias collapse; no invented synonyms."
+  ],
+  "learningOrder": [
+    {
+      "lessonId": "muscular-intro",
+      "prerequisite": null
+    },
+    {
+      "lessonId": "muscular-upper-torso",
+      "prerequisite": [
+        "muscular-intro"
+      ]
+    },
+    {
+      "lessonId": "muscular-rotator-cuff",
+      "prerequisite": [
+        "muscular-intro"
+      ]
+    },
+    {
+      "lessonId": "muscular-arm",
+      "prerequisite": [
+        "muscular-rotator-cuff"
+      ]
+    },
+    {
+      "lessonId": "muscular-abdominal-wall",
+      "prerequisite": [
+        "muscular-intro"
+      ]
+    },
+    {
+      "lessonId": "muscular-leg",
+      "prerequisite": [
+        "muscular-intro"
+      ],
+      "gated": true
+    }
+  ],
+  "counts": {
+    "canonicalGroups": 7,
+    "structures": 15,
+    "sourcedFacts": 75
+  },
+  "structures": [
+    {
+      "canonicalId": "axiom:muscle:deltoid",
+      "bot1Key": "deltoid",
+      "name": "Deltoid",
+      "synonyms": [
+        "Deltoid muscle",
+        "Deltoideus",
+        "Delt"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma32521",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma32543",
+          "right": "fma32542"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:deltoid:left",
+        "anatomy:muscle:deltoid:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:deltoid:left",
+        "right": "anatomy:muscle:deltoid:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-arm",
+      "lessonOrder": 3,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Thick triangular cap over the glenohumeral joint, superficial to the joint and mirroring the trapezius distal insertion.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S5"
+          ]
+        },
+        "origin": {
+          "text": "Lateral third of the clavicle, superior acromion, and spine of the scapula.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S5"
+          ]
+        },
+        "insertion": {
+          "text": "Deltoid tuberosity of the humerus.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S5"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Abduction of the arm after about 15 degrees",
+            "Stabilization of the glenohumeral joint",
+            "Anterior part flexes and medially rotates",
+            "Middle part abducts",
+            "Posterior part extends and laterally rotates"
+          ],
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S5"
+          ]
+        },
+        "innervation": {
+          "text": "Axillary nerve, anterior and posterior branches, C5–C6.",
+          "sourceIds": [
+            "ANATOMY-S5"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:deltoid:left",
+          "targetId": "anatomy:muscle:deltoid:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:deltoid:right",
+          "targetId": "anatomy:muscle:deltoid:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S2",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+        },
+        {
+          "id": "ANATOMY-S5",
+          "title": "StatPearls, Anatomy, Shoulder and Upper Limb, Deltoid Muscle",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537056/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:deltoid:clavicular",
+      "bot1Key": "deltoid",
+      "name": "Clavicular part of deltoid",
+      "synonyms": [
+        "Anterior deltoid",
+        "Clavicular deltoid"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2453,
+        "fmaInstanceIds": null,
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:deltoid:clavicular:left",
+        "anatomy:muscle:deltoid:clavicular:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:deltoid:clavicular:left",
+        "right": "anatomy:muscle:deltoid:clavicular:right"
+      },
+      "parentId": "axiom:muscle:deltoid",
+      "subdivisionRole": "selectable-part",
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-arm",
+      "lessonOrder": 3,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Front of the shoulder, below the lateral clavicle.",
+          "sourceIds": [
+            "PMC11064717"
+          ]
+        },
+        "origin": {
+          "text": "Lateral third of the clavicle.",
+          "sourceIds": [
+            "PMC11064717"
+          ]
+        },
+        "insertion": {
+          "text": "Deltoid tuberosity region on the lateral humerus. The exact tendon footprint varies.",
+          "sourceIds": [
+            "PMC11064717"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Assists shoulder flexion",
+            "Assists shoulder abduction"
+          ],
+          "sourceIds": [
+            "PUBMED-18691376"
+          ]
+        },
+        "innervation": {
+          "text": "Anterior branch of the axillary nerve.",
+          "sourceIds": [
+            "PUBMED-24902102"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:deltoid:clavicular:left",
+          "targetId": "anatomy:muscle:deltoid:clavicular:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:deltoid:clavicular:right",
+          "targetId": "anatomy:muscle:deltoid:clavicular:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:deltoid:clavicular:left",
+          "targetId": "axiom:muscle:deltoid"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:deltoid:clavicular:right",
+          "targetId": "axiom:muscle:deltoid"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PMC11064717",
+          "title": "PubMed Central record 11064717",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11064717/"
+        },
+        {
+          "id": "PUBMED-18691376",
+          "title": "PubMed record 18691376",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18691376/"
+        },
+        {
+          "id": "PUBMED-24902102",
+          "title": "PubMed record 24902102",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24902102/"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:deltoid:acromial",
+      "bot1Key": "deltoid",
+      "name": "Acromial part of deltoid",
+      "synonyms": [
+        "Middle deltoid",
+        "Lateral deltoid",
+        "Acromial deltoid"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2454,
+        "fmaInstanceIds": null,
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:deltoid:acromial:left",
+        "anatomy:muscle:deltoid:acromial:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:deltoid:acromial:left",
+        "right": "anatomy:muscle:deltoid:acromial:right"
+      },
+      "parentId": "axiom:muscle:deltoid",
+      "subdivisionRole": "selectable-part",
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-arm",
+      "lessonOrder": 3,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Lateral shoulder, below the acromion.",
+          "sourceIds": [
+            "PMC11064717"
+          ]
+        },
+        "origin": {
+          "text": "Lateral aspect of the acromion of the scapula.",
+          "sourceIds": [
+            "PMC11064717"
+          ]
+        },
+        "insertion": {
+          "text": "Deltoid tuberosity region on the lateral humerus. The exact tendon footprint varies.",
+          "sourceIds": [
+            "PMC11064717"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Abducts the arm at the shoulder"
+          ],
+          "sourceIds": [
+            "PUBMED-18691376"
+          ]
+        },
+        "innervation": {
+          "text": "Anterior branch of the axillary nerve.",
+          "sourceIds": [
+            "PUBMED-24902102"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:deltoid:acromial:left",
+          "targetId": "anatomy:muscle:deltoid:acromial:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:deltoid:acromial:right",
+          "targetId": "anatomy:muscle:deltoid:acromial:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:deltoid:acromial:left",
+          "targetId": "axiom:muscle:deltoid"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:deltoid:acromial:right",
+          "targetId": "axiom:muscle:deltoid"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PMC11064717",
+          "title": "PubMed Central record 11064717",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11064717/"
+        },
+        {
+          "id": "PUBMED-18691376",
+          "title": "PubMed record 18691376",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18691376/"
+        },
+        {
+          "id": "PUBMED-24902102",
+          "title": "PubMed record 24902102",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24902102/"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:deltoid:scapular-spinal",
+      "bot1Key": "deltoid",
+      "name": "Scapular spinal part of deltoid",
+      "synonyms": [
+        "Posterior deltoid",
+        "Spinal part of deltoid",
+        "Spinal deltoid"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2455,
+        "fmaInstanceIds": null,
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:deltoid:scapular-spinal:left",
+        "anatomy:muscle:deltoid:scapular-spinal:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:deltoid:scapular-spinal:left",
+        "right": "anatomy:muscle:deltoid:scapular-spinal:right"
+      },
+      "parentId": "axiom:muscle:deltoid",
+      "subdivisionRole": "selectable-part",
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-arm",
+      "lessonOrder": 3,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Back of the shoulder, below the scapular spine.",
+          "sourceIds": [
+            "PMC11064717"
+          ]
+        },
+        "origin": {
+          "text": "Spine of the scapula.",
+          "sourceIds": [
+            "PMC11064717"
+          ]
+        },
+        "insertion": {
+          "text": "Deltoid tuberosity region on the lateral humerus. The exact tendon footprint varies.",
+          "sourceIds": [
+            "PMC11064717"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Assists shoulder extension"
+          ],
+          "sourceIds": [
+            "PUBMED-18691376"
+          ]
+        },
+        "innervation": {
+          "text": "Posterior branch of the axillary nerve, sometimes with anterior-branch contributions.",
+          "sourceIds": [
+            "PUBMED-24902102"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:deltoid:scapular-spinal:left",
+          "targetId": "anatomy:muscle:deltoid:scapular-spinal:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:deltoid:scapular-spinal:right",
+          "targetId": "anatomy:muscle:deltoid:scapular-spinal:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:deltoid:scapular-spinal:left",
+          "targetId": "axiom:muscle:deltoid"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:deltoid:scapular-spinal:right",
+          "targetId": "axiom:muscle:deltoid"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PMC11064717",
+          "title": "PubMed Central record 11064717",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11064717/"
+        },
+        {
+          "id": "PUBMED-18691376",
+          "title": "PubMed record 18691376",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18691376/"
+        },
+        {
+          "id": "PUBMED-24902102",
+          "title": "PubMed record 24902102",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24902102/"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:supraspinatus",
+      "bot1Key": "supraspinatus",
+      "name": "Supraspinatus",
+      "synonyms": [
+        "Supraspinatus muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma9629",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma32545",
+          "right": "fma32544"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:supraspinatus:left",
+        "anatomy:muscle:supraspinatus:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:supraspinatus:left",
+        "right": "anatomy:muscle:supraspinatus:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-rotator-cuff",
+      "lessonOrder": 2,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Supraspinous fossa superior to the scapular spine, deep to trapezius; a rotator cuff muscle.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "origin": {
+          "text": "Supraspinous fossa.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "insertion": {
+          "text": "Superior facet of the greater tubercle of the humerus.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Initiates abduction from 0–15 degrees",
+            "Compresses and stabilizes the humeral head",
+            "Assists deltoid"
+          ],
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "innervation": {
+          "text": "Suprascapular nerve, C5–C6.",
+          "sourceIds": [
+            "ANATOMY-S7"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:supraspinatus:left",
+          "targetId": "anatomy:muscle:supraspinatus:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:supraspinatus:right",
+          "targetId": "anatomy:muscle:supraspinatus:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S2",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+        },
+        {
+          "id": "ANATOMY-S7",
+          "title": "StatPearls, Anatomy, Rotator Cuff",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK441844/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:infraspinatus",
+      "bot1Key": "infraspinatus",
+      "name": "Infraspinatus",
+      "synonyms": [
+        "Infraspinatus muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma32546",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma32548",
+          "right": "fma32547"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:infraspinatus:left",
+        "anatomy:muscle:infraspinatus:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:infraspinatus:left",
+        "right": "anatomy:muscle:infraspinatus:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-rotator-cuff",
+      "lessonOrder": 2,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Infraspinous fossa inferior to the scapular spine; a rotator cuff muscle.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "origin": {
+          "text": "Infraspinous fossa.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "insertion": {
+          "text": "Greater tubercle of the humerus inferior to supraspinatus.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Lateral (external) rotation of the humerus",
+            "Glenohumeral joint stabilization"
+          ],
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "innervation": {
+          "text": "Suprascapular nerve, C5–C6.",
+          "sourceIds": [
+            "ANATOMY-S7"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:infraspinatus:left",
+          "targetId": "anatomy:muscle:infraspinatus:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:infraspinatus:right",
+          "targetId": "anatomy:muscle:infraspinatus:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S2",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+        },
+        {
+          "id": "ANATOMY-S7",
+          "title": "StatPearls, Anatomy, Rotator Cuff",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK441844/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:teres-minor",
+      "bot1Key": "teres-minor",
+      "name": "Teres minor",
+      "synonyms": [
+        "Teres minor muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma32550",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma32554",
+          "right": "fma32553"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:teres-minor:left",
+        "anatomy:muscle:teres-minor:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:teres-minor:left",
+        "right": "anatomy:muscle:teres-minor:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-rotator-cuff",
+      "lessonOrder": 2,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Narrow muscle on the lateral border of the posterior scapula, deep to deltoid; a rotator cuff muscle, distinct from teres major.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "origin": {
+          "text": "Lateral border of the scapula inferior to the infraglenoid tubercle.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "insertion": {
+          "text": "Greater tubercle of the humerus inferior to infraspinatus.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Lateral rotation",
+            "Weak extension",
+            "Glenohumeral joint stabilization"
+          ],
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "innervation": {
+          "text": "Axillary nerve, C5–C6.",
+          "sourceIds": [
+            "ANATOMY-S7"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:teres-minor:left",
+          "targetId": "anatomy:muscle:teres-minor:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:teres-minor:right",
+          "targetId": "anatomy:muscle:teres-minor:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S2",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+        },
+        {
+          "id": "ANATOMY-S7",
+          "title": "StatPearls, Anatomy, Rotator Cuff",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK441844/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:subscapularis",
+      "bot1Key": "subscapularis",
+      "name": "Subscapularis",
+      "synonyms": [
+        "Subscapularis muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma13413",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma13415",
+          "right": "fma13414"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:subscapularis:left",
+        "anatomy:muscle:subscapularis:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:subscapularis:left",
+        "right": "anatomy:muscle:subscapularis:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-rotator-cuff",
+      "lessonOrder": 2,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Anterior scapular surface in the subscapular fossa and posterior wall of the axilla; the deepest rotator cuff muscle.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "origin": {
+          "text": "Subscapular fossa.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "insertion": {
+          "text": "Lesser tubercle of the humerus.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Medial (internal) rotation of the humerus",
+            "Humeral head stabilization",
+            "Resistance to anterior dislocation"
+          ],
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S7"
+          ]
+        },
+        "innervation": {
+          "text": "Upper and lower subscapular nerves, posterior cord, C5–C7.",
+          "sourceIds": [
+            "ANATOMY-S7"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:subscapularis:left",
+          "targetId": "anatomy:muscle:subscapularis:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:subscapularis:right",
+          "targetId": "anatomy:muscle:subscapularis:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S2",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+        },
+        {
+          "id": "ANATOMY-S7",
+          "title": "StatPearls, Anatomy, Rotator Cuff",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK441844/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:biceps-brachii",
+      "bot1Key": "biceps-brachii",
+      "name": "Biceps brachii",
+      "synonyms": [
+        "Biceps",
+        "biceps brachii muscle",
+        "caput longum/breve"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma37670",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma37672",
+          "right": "fma37671"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:biceps-brachii:left",
+        "anatomy:muscle:biceps-brachii:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:biceps-brachii:left",
+        "right": "anatomy:muscle:biceps-brachii:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-arm",
+      "lessonOrder": 3,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Anterior flexor compartment of the arm; crosses the shoulder and elbow with two proximal tendons.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S9"
+          ]
+        },
+        "origin": {
+          "text": "Long head: supraglenoid tubercle and superior glenoid labrum. Short head: coracoid process.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S9"
+          ]
+        },
+        "insertion": {
+          "text": "Radial tuberosity and bicipital aponeurosis to the medial forearm fascia.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S9"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Forearm supination",
+            "Elbow flexion",
+            "Weak shoulder flexion"
+          ],
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S9"
+          ]
+        },
+        "innervation": {
+          "text": "Musculocutaneous nerve, lateral cord, C5–C6.",
+          "sourceIds": [
+            "ANATOMY-S9"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:biceps-brachii:left",
+          "targetId": "anatomy:muscle:biceps-brachii:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:biceps-brachii:right",
+          "targetId": "anatomy:muscle:biceps-brachii:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S2",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+        },
+        {
+          "id": "ANATOMY-S9",
+          "title": "StatPearls, Anatomy, Shoulder and Upper Limb, Biceps Muscle",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK519538/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:biceps-brachii:long",
+      "bot1Key": "biceps-brachii",
+      "name": "Long head of biceps brachii",
+      "synonyms": [
+        "Biceps brachii long head",
+        "Long head of biceps"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2465,
+        "fmaInstanceIds": {
+          "left": "FMA:37687",
+          "right": "FMA:37686"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:biceps-brachii:long:left",
+        "anatomy:muscle:biceps-brachii:long:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:biceps-brachii:long:left",
+        "right": "anatomy:muscle:biceps-brachii:long:right"
+      },
+      "parentId": "axiom:muscle:biceps-brachii",
+      "subdivisionRole": "selectable-head",
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-arm",
+      "lessonOrder": 3,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Anterior compartment of the upper arm.",
+          "sourceIds": [
+            "PUBMED-38446211"
+          ]
+        },
+        "origin": {
+          "text": "Supraglenoid tubercle of the scapula and adjacent superior glenoid labrum.",
+          "sourceIds": [
+            "PUBMED-7983126"
+          ]
+        },
+        "insertion": {
+          "text": "Radial tuberosity.",
+          "sourceIds": [
+            "PUBMED-21698491"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Flexes the elbow",
+            "Supinates the forearm"
+          ],
+          "sourceIds": [
+            "PUBMED-38446211"
+          ]
+        },
+        "innervation": {
+          "text": "Musculocutaneous nerve.",
+          "sourceIds": [
+            "PUBMED-15768419"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:biceps-brachii:long:left",
+          "targetId": "anatomy:muscle:biceps-brachii:long:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:biceps-brachii:long:right",
+          "targetId": "anatomy:muscle:biceps-brachii:long:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:biceps-brachii:long:left",
+          "targetId": "axiom:muscle:biceps-brachii"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:biceps-brachii:long:right",
+          "targetId": "axiom:muscle:biceps-brachii"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PUBMED-38446211",
+          "title": "PubMed record 38446211",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38446211/"
+        },
+        {
+          "id": "PUBMED-7983126",
+          "title": "PubMed record 7983126",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/7983126/"
+        },
+        {
+          "id": "PUBMED-21698491",
+          "title": "PubMed record 21698491",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21698491/"
+        },
+        {
+          "id": "PUBMED-15768419",
+          "title": "PubMed record 15768419",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15768419/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:biceps-brachii:short",
+      "bot1Key": "biceps-brachii",
+      "name": "Short head of biceps brachii",
+      "synonyms": [
+        "Biceps brachii short head",
+        "Short head of biceps"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2466,
+        "fmaInstanceIds": {
+          "left": "FMA:37685",
+          "right": "FMA:37684"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:biceps-brachii:short:left",
+        "anatomy:muscle:biceps-brachii:short:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:biceps-brachii:short:left",
+        "right": "anatomy:muscle:biceps-brachii:short:right"
+      },
+      "parentId": "axiom:muscle:biceps-brachii",
+      "subdivisionRole": "selectable-head",
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-arm",
+      "lessonOrder": 3,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Anterior compartment of the upper arm.",
+          "sourceIds": [
+            "PUBMED-38446211"
+          ]
+        },
+        "origin": {
+          "text": "Tip of the coracoid process of the scapula.",
+          "sourceIds": [
+            "PUBMED-20532007"
+          ]
+        },
+        "insertion": {
+          "text": "Radial tuberosity.",
+          "sourceIds": [
+            "PUBMED-21698491"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Flexes the elbow",
+            "Supinates the forearm"
+          ],
+          "sourceIds": [
+            "PUBMED-38446211"
+          ]
+        },
+        "innervation": {
+          "text": "Musculocutaneous nerve.",
+          "sourceIds": [
+            "PUBMED-15768419"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:biceps-brachii:short:left",
+          "targetId": "anatomy:muscle:biceps-brachii:short:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:biceps-brachii:short:right",
+          "targetId": "anatomy:muscle:biceps-brachii:short:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:biceps-brachii:short:left",
+          "targetId": "axiom:muscle:biceps-brachii"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:biceps-brachii:short:right",
+          "targetId": "axiom:muscle:biceps-brachii"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PUBMED-38446211",
+          "title": "PubMed record 38446211",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38446211/"
+        },
+        {
+          "id": "PUBMED-20532007",
+          "title": "PubMed record 20532007",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20532007/"
+        },
+        {
+          "id": "PUBMED-21698491",
+          "title": "PubMed record 21698491",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21698491/"
+        },
+        {
+          "id": "PUBMED-15768419",
+          "title": "PubMed record 15768419",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/15768419/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:triceps-brachii",
+      "bot1Key": "triceps-brachii",
+      "name": "Triceps brachii",
+      "synonyms": [
+        "Triceps",
+        "triceps brachii muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma37688",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma37690",
+          "right": "fma37689"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:triceps-brachii:left",
+        "anatomy:muscle:triceps-brachii:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:triceps-brachii:left",
+        "right": "anatomy:muscle:triceps-brachii:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-arm",
+      "lessonOrder": 3,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Posterior extensor compartment of the arm; the radial groove lies between the lateral and medial heads.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S10"
+          ]
+        },
+        "origin": {
+          "text": "Long head: infraglenoid tubercle. Lateral head: posterior humerus superior to the radial groove. Medial head: posterior humerus inferior to the radial groove and intermuscular septum.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S10"
+          ]
+        },
+        "insertion": {
+          "text": "Olecranon of the ulna.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S10"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Forearm extension at the elbow",
+            "Long head assists shoulder extension and adduction and stabilizes the humeral head"
+          ],
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S10"
+          ]
+        },
+        "innervation": {
+          "text": "Radial nerve, C6–C8.",
+          "sourceIds": [
+            "ANATOMY-S10"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:triceps-brachii:left",
+          "targetId": "anatomy:muscle:triceps-brachii:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:triceps-brachii:right",
+          "targetId": "anatomy:muscle:triceps-brachii:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S2",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+        },
+        {
+          "id": "ANATOMY-S10",
+          "title": "StatPearls, Anatomy, Shoulder and Upper Limb, Triceps Muscle",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK536996/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:triceps-brachii:long",
+      "bot1Key": "triceps-brachii",
+      "name": "Long head of triceps brachii",
+      "synonyms": [
+        "Triceps brachii long head",
+        "Long head of triceps"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2472,
+        "fmaInstanceIds": {
+          "left": "FMA:37700",
+          "right": "FMA:37699"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:triceps-brachii:long:left",
+        "anatomy:muscle:triceps-brachii:long:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:triceps-brachii:long:left",
+        "right": "anatomy:muscle:triceps-brachii:long:right"
+      },
+      "parentId": "axiom:muscle:triceps-brachii",
+      "subdivisionRole": "selectable-head",
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-arm",
+      "lessonOrder": 3,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Posterior compartment of the upper arm.",
+          "sourceIds": [
+            "PMC7709896"
+          ]
+        },
+        "origin": {
+          "text": "Infraglenoid tubercle of the scapula, with attachments to the adjacent shoulder joint capsule and glenoid labrum.",
+          "sourceIds": [
+            "PMC7709896",
+            "PUBMED-30976729"
+          ]
+        },
+        "insertion": {
+          "text": "Olecranon of the ulna.",
+          "sourceIds": [
+            "PUBMED-31993688"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Extends the elbow",
+            "Assists with extension and adduction at the shoulder"
+          ],
+          "sourceIds": [
+            "PMC6136322"
+          ]
+        },
+        "innervation": {
+          "text": "Primarily the radial nerve. Axillary nerve contributions have been documented in some specimens.",
+          "sourceIds": [
+            "PUBMED-30483020",
+            "PUBMED-29418118"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:triceps-brachii:long:left",
+          "targetId": "anatomy:muscle:triceps-brachii:long:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:triceps-brachii:long:right",
+          "targetId": "anatomy:muscle:triceps-brachii:long:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:triceps-brachii:long:left",
+          "targetId": "axiom:muscle:triceps-brachii"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:triceps-brachii:long:right",
+          "targetId": "axiom:muscle:triceps-brachii"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PMC7709896",
+          "title": "PubMed Central record 7709896",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7709896/"
+        },
+        {
+          "id": "PUBMED-30976729",
+          "title": "PubMed record 30976729",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30976729/"
+        },
+        {
+          "id": "PUBMED-31993688",
+          "title": "PubMed record 31993688",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31993688/"
+        },
+        {
+          "id": "PMC6136322",
+          "title": "PubMed Central record 6136322",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6136322/"
+        },
+        {
+          "id": "PUBMED-30483020",
+          "title": "PubMed record 30483020",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30483020/"
+        },
+        {
+          "id": "PUBMED-29418118",
+          "title": "PubMed record 29418118",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29418118/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:triceps-brachii:lateral",
+      "bot1Key": "triceps-brachii",
+      "name": "Lateral head of triceps brachii",
+      "synonyms": [
+        "Triceps brachii lateral head",
+        "Lateral head of triceps"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2473,
+        "fmaInstanceIds": {
+          "left": "FMA:37698",
+          "right": "FMA:37697"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:triceps-brachii:lateral:left",
+        "anatomy:muscle:triceps-brachii:lateral:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:triceps-brachii:lateral:left",
+        "right": "anatomy:muscle:triceps-brachii:lateral:right"
+      },
+      "parentId": "axiom:muscle:triceps-brachii",
+      "subdivisionRole": "selectable-head",
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-arm",
+      "lessonOrder": 3,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Posterior compartment of the upper arm.",
+          "sourceIds": [
+            "PMC7709896"
+          ]
+        },
+        "origin": {
+          "text": "Back of the humerus above and lateral to the radial groove.",
+          "sourceIds": [
+            "PMC7709896"
+          ]
+        },
+        "insertion": {
+          "text": "Olecranon of the ulna.",
+          "sourceIds": [
+            "PUBMED-31993688"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Extends the elbow"
+          ],
+          "sourceIds": [
+            "PMC6136322"
+          ]
+        },
+        "innervation": {
+          "text": "Radial nerve.",
+          "sourceIds": [
+            "PUBMED-30483020"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:triceps-brachii:lateral:left",
+          "targetId": "anatomy:muscle:triceps-brachii:lateral:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:triceps-brachii:lateral:right",
+          "targetId": "anatomy:muscle:triceps-brachii:lateral:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:triceps-brachii:lateral:left",
+          "targetId": "axiom:muscle:triceps-brachii"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:triceps-brachii:lateral:right",
+          "targetId": "axiom:muscle:triceps-brachii"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PMC7709896",
+          "title": "PubMed Central record 7709896",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7709896/"
+        },
+        {
+          "id": "PUBMED-31993688",
+          "title": "PubMed record 31993688",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31993688/"
+        },
+        {
+          "id": "PMC6136322",
+          "title": "PubMed Central record 6136322",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6136322/"
+        },
+        {
+          "id": "PUBMED-30483020",
+          "title": "PubMed record 30483020",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30483020/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:triceps-brachii:medial",
+      "bot1Key": "triceps-brachii",
+      "name": "Medial head of triceps brachii",
+      "synonyms": [
+        "Triceps brachii medial head",
+        "Medial head of triceps"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2474,
+        "fmaInstanceIds": {
+          "left": "FMA:37696",
+          "right": "FMA:37695"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:triceps-brachii:medial:left",
+        "anatomy:muscle:triceps-brachii:medial:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:triceps-brachii:medial:left",
+        "right": "anatomy:muscle:triceps-brachii:medial:right"
+      },
+      "parentId": "axiom:muscle:triceps-brachii",
+      "subdivisionRole": "selectable-head",
+      "curriculumRegion": "Arm",
+      "lessonId": "muscular-arm",
+      "lessonOrder": 3,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Posterior compartment of the upper arm.",
+          "sourceIds": [
+            "PMC7709896"
+          ]
+        },
+        "origin": {
+          "text": "Back of the humerus below the radial groove, with contributions from the intermuscular septa.",
+          "sourceIds": [
+            "PMC7709896"
+          ]
+        },
+        "insertion": {
+          "text": "Olecranon of the ulna.",
+          "sourceIds": [
+            "PUBMED-31993688"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Extends the elbow"
+          ],
+          "sourceIds": [
+            "PMC6136322"
+          ]
+        },
+        "innervation": {
+          "text": "Radial nerve.",
+          "sourceIds": [
+            "PUBMED-30483020"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:triceps-brachii:medial:left",
+          "targetId": "anatomy:muscle:triceps-brachii:medial:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:triceps-brachii:medial:right",
+          "targetId": "anatomy:muscle:triceps-brachii:medial:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:triceps-brachii:medial:left",
+          "targetId": "axiom:muscle:triceps-brachii"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:triceps-brachii:medial:right",
+          "targetId": "axiom:muscle:triceps-brachii"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PMC7709896",
+          "title": "PubMed Central record 7709896",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7709896/"
+        },
+        {
+          "id": "PUBMED-31993688",
+          "title": "PubMed record 31993688",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31993688/"
+        },
+        {
+          "id": "PMC6136322",
+          "title": "PubMed Central record 6136322",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6136322/"
+        },
+        {
+          "id": "PUBMED-30483020",
+          "title": "PubMed record 30483020",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30483020/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    }
+  ],
+  "preservedOutsidePackages": []
+}

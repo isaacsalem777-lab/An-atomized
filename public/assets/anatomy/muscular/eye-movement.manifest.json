@@ -1,0 +1,211 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed; M3 eye-movement bundle 1.0.0",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original extraocular muscle separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+  "readiness": "runtime-ready",
+  "coverage": {
+    "required": 12,
+    "available": 12,
+    "planned": 0
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "bytes": 1271592,
+    "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e"
+  },
+  "meshes": [
+    {
+      "assetId": "m3-muscular:inferior-rectus:left",
+      "structureId": "anatomy:muscle:inferior-rectus:left",
+      "sourceMeshId": "z-anatomy:muscular:inferior-rectus:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Inferior_rectus_musclel",
+      "nodePath": "inferior-rectus-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "left",
+      "triangles": 1736,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Inferior_rectus_musclel"
+    },
+    {
+      "assetId": "m3-muscular:inferior-rectus:right",
+      "structureId": "anatomy:muscle:inferior-rectus:right",
+      "sourceMeshId": "z-anatomy:muscular:inferior-rectus:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Inferior_rectus_muscler",
+      "nodePath": "inferior-rectus-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "right",
+      "triangles": 1736,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Inferior_rectus_muscler"
+    },
+    {
+      "assetId": "m3-muscular:superior-rectus:left",
+      "structureId": "anatomy:muscle:superior-rectus:left",
+      "sourceMeshId": "z-anatomy:muscular:superior-rectus:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Superior_rectus_musclel",
+      "nodePath": "superior-rectus-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "left",
+      "triangles": 1284,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Superior_rectus_musclel"
+    },
+    {
+      "assetId": "m3-muscular:superior-rectus:right",
+      "structureId": "anatomy:muscle:superior-rectus:right",
+      "sourceMeshId": "z-anatomy:muscular:superior-rectus:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Superior_rectus_muscler",
+      "nodePath": "superior-rectus-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "right",
+      "triangles": 1284,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Superior_rectus_muscler"
+    },
+    {
+      "assetId": "m3-muscular:medial-rectus:left",
+      "structureId": "anatomy:muscle:medial-rectus:left",
+      "sourceMeshId": "z-anatomy:muscular:medial-rectus:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Medial_rectus_musclel",
+      "nodePath": "medial-rectus-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "left",
+      "triangles": 1252,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Medial_rectus_musclel"
+    },
+    {
+      "assetId": "m3-muscular:medial-rectus:right",
+      "structureId": "anatomy:muscle:medial-rectus:right",
+      "sourceMeshId": "z-anatomy:muscular:medial-rectus:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Medial_rectus_muscler",
+      "nodePath": "medial-rectus-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "right",
+      "triangles": 1252,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Medial_rectus_muscler"
+    },
+    {
+      "assetId": "m3-muscular:lateral-rectus:left",
+      "structureId": "anatomy:muscle:lateral-rectus:left",
+      "sourceMeshId": "z-anatomy:muscular:lateral-rectus:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Lateral_rectus_musclel",
+      "nodePath": "lateral-rectus-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "left",
+      "triangles": 1600,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Lateral_rectus_musclel"
+    },
+    {
+      "assetId": "m3-muscular:lateral-rectus:right",
+      "structureId": "anatomy:muscle:lateral-rectus:right",
+      "sourceMeshId": "z-anatomy:muscular:lateral-rectus:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Lateral_rectus_muscler",
+      "nodePath": "lateral-rectus-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "right",
+      "triangles": 1600,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Lateral_rectus_muscler"
+    },
+    {
+      "assetId": "m3-muscular:superior-oblique:left",
+      "structureId": "anatomy:muscle:superior-oblique:left",
+      "sourceMeshId": "z-anatomy:muscular:superior-oblique:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Superior_oblique_musclel",
+      "nodePath": "superior-oblique-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "left",
+      "triangles": 1750,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Superior_oblique_musclel"
+    },
+    {
+      "assetId": "m3-muscular:superior-oblique:right",
+      "structureId": "anatomy:muscle:superior-oblique:right",
+      "sourceMeshId": "z-anatomy:muscular:superior-oblique:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Superior_oblique_muscler",
+      "nodePath": "superior-oblique-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "right",
+      "triangles": 1750,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Superior_oblique_muscler"
+    },
+    {
+      "assetId": "m3-muscular:inferior-oblique:left",
+      "structureId": "anatomy:muscle:inferior-oblique:left",
+      "sourceMeshId": "z-anatomy:muscular:inferior-oblique:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Inferior_oblique_musclel",
+      "nodePath": "inferior-oblique-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "left",
+      "triangles": 1148,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Inferior_oblique_musclel"
+    },
+    {
+      "assetId": "m3-muscular:inferior-oblique:right",
+      "structureId": "anatomy:muscle:inferior-oblique:right",
+      "sourceMeshId": "z-anatomy:muscular:inferior-oblique:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Extra-ocular_musclesg/Inferior_oblique_muscler",
+      "nodePath": "inferior-oblique-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eye-movement.glb",
+      "laterality": "right",
+      "triangles": 1148,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "2b32ba603806bdb98c91b1918212a1b6027e2aa700d065068fda14319ddaee7e",
+      "sourceNode": "Inferior_oblique_muscler"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Chapter 01 Skeleton emblem</title>
+  <desc id="asset-desc">Original angular curriculum emblem for Skeleton.</desc>
+  <g style="color:#D8DCD5">
+    <path d="M64 4 116 26v52L64 124 12 78V26Z" fill="#08111C" stroke="#1E3850" stroke-width="2"/>
+    <path d="M64 14 106 33v40L64 111 22 73V33Z" fill="none" stroke="#4ED7E5" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M64 22 98 38v32L64 101 30 70V38Z" fill="#101D2D" fill-opacity=".72" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+    <g transform="translate(32 32)"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M21 23 26 14H38L43 23 41 37 35 42V50H29V42L23 37Z"/>
+  <path d="M26 30 31 27 36 30 31 35Z" fill="#4ED7E5" stroke="none"/>
+  <path d="M25 45v5m5-5v5m5-5v5" stroke="#F2A33C" stroke-width="1.6"/>
+  <path d="M18 18 14 14m32 4 4-4" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="M32 8v4" stroke="#F2A33C" stroke-width="2"/>
+</g></g>
+    <path d="M64 0v8m0 112v8M6 64h8m100 0h8" stroke="#F2A33C" stroke-width="2"/>
+    <path d="M24 17h12m40 0h12M24 111h12m40 0h12" stroke="#4ED7E5" stroke-opacity=".7" stroke-width="1.2"/>
+    <text x="64" y="112" text-anchor="middle" font-family="DM Mono, Consolas, monospace" font-size="9" letter-spacing="2" fill="#F2A33C">01</text>
+  </g>
+</svg>

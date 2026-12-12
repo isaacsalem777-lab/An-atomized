@@ -1,0 +1,2224 @@
+{
+  "bundle": "m3-head-neck-batch4",
+  "generatedBy": "scripts/build-head-neck-batch4-records.mjs",
+  "count": 6,
+  "geometrySha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+  "unsupportedFieldCount": 0,
+  "unsupportedFields": [],
+  "records": [
+    {
+      "id": "anatomy:muscle:auricularis-anterior:left",
+      "name": "Auricularis anterior left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "whole-muscle-node-terminology-id",
+      "identifiers": {
+        "ta2": "2089",
+        "ta98": "A04.1.03.020",
+        "fma": "46856",
+        "latin": "m. auricularis anterior",
+        "sideSpecificFma": "48960",
+        "aliases": [
+          "anterior auricular muscle",
+          "musculus auricularis anterior"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Bilateral extrinsic auricular muscle anterior to the auricle."
+          ],
+          "references": [
+            {
+              "id": "ta2-2089",
+              "title": "TA2: musculus auricularis anterior",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2089",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.020",
+              "title": "IFAA TA98 entity A04.1.03.020: m. auricularis anterior",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.020%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Lateral edge of the galea/epicranial aponeurosis; temporal fascia is also described."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Spine of the helix / anterior auricular margin."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Draws the auricle forward and slightly elevates it; extrinsic auricular movements are rudimentary in humans."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-extrinsic-auricular",
+              "title": "Extrinsic auricular muscles",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/extrinsic-auricular-muscles/22558",
+              "supports": [
+                "location",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Temporal branch of the facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "sourceVariation": {
+          "values": [
+            "Some broad quick-reference lists also include the posterior auricular nerve; the more specific cited sources support the temporal branch as the core innervation."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "sourceMapping": {
+          "values": [
+            "Current coverage matrix DR-031 TA2 2089 identifies auricularis anterior muscle. The licensed dataset exposes one named whole-muscle node ta2-2089.l for the left side."
+          ],
+          "references": [
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Bilateral identities, TA2/TA98/FMA IDs, and field-level facts were independently verified. Functional magnitude and innervation wording vary by source and are retained as notes."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+          "node": "auricularis-anterior--left",
+          "sha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "ta2-2089.l"
+          ],
+          "sourceNodePaths": [],
+          "triangles": 326,
+          "sourceCredit": {
+            "source": "ours",
+            "licence": "CC BY-SA 4.0",
+            "modified": "modelled: fan from the temporal fascia to the spine of the helix; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    },
+    {
+      "id": "anatomy:muscle:auricularis-anterior:right",
+      "name": "Auricularis anterior right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "whole-muscle-node-terminology-id",
+      "identifiers": {
+        "ta2": "2089",
+        "ta98": "A04.1.03.020",
+        "fma": "46856",
+        "latin": "m. auricularis anterior",
+        "sideSpecificFma": "48959",
+        "aliases": [
+          "anterior auricular muscle",
+          "musculus auricularis anterior"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Bilateral extrinsic auricular muscle anterior to the auricle."
+          ],
+          "references": [
+            {
+              "id": "ta2-2089",
+              "title": "TA2: musculus auricularis anterior",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2089",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.020",
+              "title": "IFAA TA98 entity A04.1.03.020: m. auricularis anterior",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.020%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Lateral edge of the galea/epicranial aponeurosis; temporal fascia is also described."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Spine of the helix / anterior auricular margin."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Draws the auricle forward and slightly elevates it; extrinsic auricular movements are rudimentary in humans."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-extrinsic-auricular",
+              "title": "Extrinsic auricular muscles",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/extrinsic-auricular-muscles/22558",
+              "supports": [
+                "location",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Temporal branch of the facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "sourceVariation": {
+          "values": [
+            "Some broad quick-reference lists also include the posterior auricular nerve; the more specific cited sources support the temporal branch as the core innervation."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-anterior-muscle/23524",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-anterior",
+              "title": "Auricularis anterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-anterior-muscle-1541081868",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "sourceMapping": {
+          "values": [
+            "Current coverage matrix DR-031 TA2 2089 identifies auricularis anterior muscle. The licensed dataset exposes one named whole-muscle node ta2-2089.r for the right side."
+          ],
+          "references": [
+            {
+              "id": "fma-46856",
+              "title": "FMA: auricularis anterior (right FMA:48959, left FMA:48960)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46856",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Bilateral identities, TA2/TA98/FMA IDs, and field-level facts were independently verified. Functional magnitude and innervation wording vary by source and are retained as notes."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+          "node": "auricularis-anterior--right",
+          "sha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "ta2-2089.r"
+          ],
+          "sourceNodePaths": [],
+          "triangles": 326,
+          "sourceCredit": {
+            "source": "ours",
+            "licence": "CC BY-SA 4.0",
+            "modified": "modelled: fan from the temporal fascia to the spine of the helix; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    },
+    {
+      "id": "anatomy:muscle:auricularis-superior:left",
+      "name": "Auricularis superior left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "whole-muscle-node-terminology-id",
+      "identifiers": {
+        "ta2": "2090",
+        "ta98": "A04.1.03.021",
+        "fma": "46855",
+        "latin": "m. auricularis superior",
+        "sideSpecificFma": "48958",
+        "aliases": [
+          "superior auricular muscle",
+          "musculus auricularis superior"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Bilateral extrinsic auricular muscle above the auricle in the temporal/parietal scalp."
+          ],
+          "references": [
+            {
+              "id": "ta2-2090",
+              "title": "TA2: musculus auricularis superior",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2090",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.021",
+              "title": "IFAA TA98 entity A04.1.03.021: m. auricularis superior",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.021%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Epicranial aponeurosis/galea over the temporal region; temporal fascia is also described."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Upper cranial surface of the auricle."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Elevates the auricle; retraction is also described by Netter-based references. Movements are rudimentary in humans."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-extrinsic-auricular",
+              "title": "Extrinsic auricular muscles",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/extrinsic-auricular-muscles/22558",
+              "supports": [
+                "location",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Temporal branch of the facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "sourceVariation": {
+          "values": [
+            "Some broad quick-reference lists also include the posterior auricular nerve; the more specific cited sources support the temporal branch as the core innervation."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "sourceMapping": {
+          "values": [
+            "Current coverage matrix DR-031 TA2 2090 identifies auricularis superior muscle. The licensed dataset exposes one named whole-muscle node ta2-2090.l for the left side."
+          ],
+          "references": [
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Bilateral identities, TA2/TA98/FMA IDs, and field-level facts were independently verified. Functional magnitude and innervation wording vary by source and are retained as notes."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+          "node": "auricularis-superior--left",
+          "sha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "ta2-2090.l"
+          ],
+          "sourceNodePaths": [],
+          "triangles": 408,
+          "sourceCredit": {
+            "source": "ours",
+            "licence": "CC BY-SA 4.0",
+            "modified": "modelled: fan from the epicranial aponeurosis to the cranial surface of the auricle; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    },
+    {
+      "id": "anatomy:muscle:auricularis-superior:right",
+      "name": "Auricularis superior right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "whole-muscle-node-terminology-id",
+      "identifiers": {
+        "ta2": "2090",
+        "ta98": "A04.1.03.021",
+        "fma": "46855",
+        "latin": "m. auricularis superior",
+        "sideSpecificFma": "48957",
+        "aliases": [
+          "superior auricular muscle",
+          "musculus auricularis superior"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Bilateral extrinsic auricular muscle above the auricle in the temporal/parietal scalp."
+          ],
+          "references": [
+            {
+              "id": "ta2-2090",
+              "title": "TA2: musculus auricularis superior",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2090",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.021",
+              "title": "IFAA TA98 entity A04.1.03.021: m. auricularis superior",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.021%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Epicranial aponeurosis/galea over the temporal region; temporal fascia is also described."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Upper cranial surface of the auricle."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Elevates the auricle; retraction is also described by Netter-based references. Movements are rudimentary in humans."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-extrinsic-auricular",
+              "title": "Extrinsic auricular muscles",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/extrinsic-auricular-muscles/22558",
+              "supports": [
+                "location",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Temporal branch of the facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "sourceVariation": {
+          "values": [
+            "Some broad quick-reference lists also include the posterior auricular nerve; the more specific cited sources support the temporal branch as the core innervation."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-superior-muscle/19126",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-superior",
+              "title": "Auricularis superior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-superior-muscle-1541081892",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "sourceMapping": {
+          "values": [
+            "Current coverage matrix DR-031 TA2 2090 identifies auricularis superior muscle. The licensed dataset exposes one named whole-muscle node ta2-2090.r for the right side."
+          ],
+          "references": [
+            {
+              "id": "fma-46855",
+              "title": "FMA: auricularis superior (right FMA:48957, left FMA:48958)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46855",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Bilateral identities, TA2/TA98/FMA IDs, and field-level facts were independently verified. Functional magnitude and innervation wording vary by source and are retained as notes."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+          "node": "auricularis-superior--right",
+          "sha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "ta2-2090.r"
+          ],
+          "sourceNodePaths": [],
+          "triangles": 408,
+          "sourceCredit": {
+            "source": "ours",
+            "licence": "CC BY-SA 4.0",
+            "modified": "modelled: fan from the epicranial aponeurosis to the cranial surface of the auricle; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    },
+    {
+      "id": "anatomy:muscle:auricularis-posterior:left",
+      "name": "Auricularis posterior left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "whole-muscle-node-terminology-id",
+      "identifiers": {
+        "ta2": "2091",
+        "ta98": "A04.1.03.022",
+        "fma": "46857",
+        "latin": "m. auricularis posterior",
+        "sideSpecificFma": "48962",
+        "aliases": [
+          "posterior auricular muscle",
+          "musculus auricularis posterior"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Bilateral extrinsic auricular muscle posterior to the auricle over the mastoid region."
+          ],
+          "references": [
+            {
+              "id": "ta2-2091",
+              "title": "TA2: musculus auricularis posterior",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2091",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.022",
+              "title": "IFAA TA98 entity A04.1.03.022: m. auricularis posterior",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.022%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Mastoid process / mastoid part of the temporal bone."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Lower cranial surface of the auricle at the conchal eminence / posterior cartilaginous concha."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Retracts the auricle backward; elevation is also described. Movements are rudimentary in humans."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-extrinsic-auricular",
+              "title": "Extrinsic auricular muscles",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/extrinsic-auricular-muscles/22558",
+              "supports": [
+                "location",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Posterior auricular branch of the facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "sourceVariation": {
+          "values": [
+            "Some broad quick-reference lists also mention temporal branches; the more specific cited sources support the posterior auricular branch as the core innervation."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "sourceMapping": {
+          "values": [
+            "Current coverage matrix DR-031 TA2 2091 identifies auricularis posterior muscle. The licensed dataset exposes one named whole-muscle node ta2-2091.l for the left side."
+          ],
+          "references": [
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Bilateral identities, TA2/TA98/FMA IDs, and field-level facts were independently verified. Functional magnitude and innervation wording vary by source and are retained as notes."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+          "node": "auricularis-posterior--left",
+          "sha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "ta2-2091.l"
+          ],
+          "sourceNodePaths": [],
+          "triangles": 300,
+          "sourceCredit": {
+            "source": "ours",
+            "licence": "CC BY-SA 4.0",
+            "modified": "modelled: strap from the mastoid process to the ponticulus of the concha; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    },
+    {
+      "id": "anatomy:muscle:auricularis-posterior:right",
+      "name": "Auricularis posterior right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "whole-muscle-node-terminology-id",
+      "identifiers": {
+        "ta2": "2091",
+        "ta98": "A04.1.03.022",
+        "fma": "46857",
+        "latin": "m. auricularis posterior",
+        "sideSpecificFma": "48961",
+        "aliases": [
+          "posterior auricular muscle",
+          "musculus auricularis posterior"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Bilateral extrinsic auricular muscle posterior to the auricle over the mastoid region."
+          ],
+          "references": [
+            {
+              "id": "ta2-2091",
+              "title": "TA2: musculus auricularis posterior",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2091",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.022",
+              "title": "IFAA TA98 entity A04.1.03.022: m. auricularis posterior",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.022%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Mastoid process / mastoid part of the temporal bone."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Lower cranial surface of the auricle at the conchal eminence / posterior cartilaginous concha."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Retracts the auricle backward; elevation is also described. Movements are rudimentary in humans."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "elsevier-extrinsic-auricular",
+              "title": "Extrinsic auricular muscles",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/extrinsic-auricular-muscles/22558",
+              "supports": [
+                "location",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Posterior auricular branch of the facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "sourceVariation": {
+          "values": [
+            "Some broad quick-reference lists also mention temporal branches; the more specific cited sources support the posterior auricular branch as the core innervation."
+          ],
+          "references": [
+            {
+              "id": "elsevier-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "Elsevier / Complete Anatomy",
+              "url": "https://www.elsevier.com/resources/anatomy/muscular-system/muscles-of-head/auricularis-posterior-muscle/22262",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "imaios-auricularis-posterior",
+              "title": "Auricularis posterior muscle",
+              "publisher": "IMAIOS e-Anatomy (Gray)",
+              "url": "https://www.imaios.com/en/e-anatomy/anatomical-structures/auricularis-posterior-muscle-1541081900",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "sourceMapping": {
+          "values": [
+            "Current coverage matrix DR-031 TA2 2091 identifies auricularis posterior muscle. The licensed dataset exposes one named whole-muscle node ta2-2091.r for the right side."
+          ],
+          "references": [
+            {
+              "id": "fma-46857",
+              "title": "FMA: auricularis posterior (right FMA:48961, left FMA:48962)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46857",
+              "supports": [
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Bilateral identities, TA2/TA98/FMA IDs, and field-level facts were independently verified. Functional magnitude and innervation wording vary by source and are retained as notes."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+          "node": "auricularis-posterior--right",
+          "sha256": "24798b7b352f6b2ef5c1e5147332d731e4f806d27462ff7fb72de8d42ce438b8",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "ta2-2091.r"
+          ],
+          "sourceNodePaths": [],
+          "triangles": 300,
+          "sourceCredit": {
+            "source": "ours",
+            "licence": "CC BY-SA 4.0",
+            "modified": "modelled: strap from the mastoid process to the ponticulus of the concha; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 4 extracts the exact licensed whole-muscle nodes ta2-2089.l/r, ta2-2090.l/r and ta2-2091.l/r, baked a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-CREDITS.md. No arbitrary partition, mirrored substitute, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    }
+  ]
+}

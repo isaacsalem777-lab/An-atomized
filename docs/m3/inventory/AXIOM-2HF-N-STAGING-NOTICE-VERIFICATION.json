@@ -1,0 +1,118 @@
+{
+  "id": "bot10-axiom-2hfn-staging-notice-verification",
+  "directiveAcknowledgement": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "generatedAt": "2026-11-27T21:01:09.106Z",
+  "axiomRoot": "research-inputs/worktrees/axiom-limb-trunk-order",
+  "expectedCommit": "215be9282aa6592e1d230c06f909e4e2e14f5fa0",
+  "expectedParent": "d3153274eb1c722d687d65695533de8548186292",
+  "observedCommit": "215be9282aa6592e1d230c06f909e4e2e14f5fa0",
+  "observedParent": "d3153274eb1c722d687d65695533de8548186292",
+  "observedBranch": "bot7/limb-trunk-order",
+  "artifactHashes": {
+    "HAND-FOOT-GRANULARITY-DECISION.json": "ea79adcf1dd5f740549014ab33da6e7e7ebf50d6701b2d076c528364d4b11566",
+    "SOURCED-FACTS-INCREMENT-2HF-NUMBERED.json": "419906b940f93a389152462aee68d19695f356885ff914e2c346f7a9dc059396",
+    "MUSCULAR-CURRICULUM-MANIFEST.json": "89a7ad04a74a8894d5ef88014a0be43bf72362efb1639bed6d5277c41b0dd3e7",
+    "HANDOFF-TO-SOVERIGNSPUNISHMENT.md": "9a06f328791304a8ea85321ef4b734a4ba528f8229899057ec176cd0ec58dbd4"
+  },
+  "pass": true,
+  "totals": {
+    "checks": 17,
+    "passed": 17,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "AXIOM stands at the published 2HF-N commit",
+      "pass": true,
+      "detail": "215be9282aa6592e1d230c06f909e4e2e14f5fa0 parent=d3153274eb1c722d687d65695533de8548186292 branch=bot7/limb-trunk-order"
+    },
+    {
+      "name": "AXIOM 2HF-N commit has the stated parent and clean tree",
+      "pass": true,
+      "detail": "parent=d3153274eb1c722d687d65695533de8548186292; status=clean"
+    },
+    {
+      "name": "HAND-FOOT-GRANULARITY-DECISION.json SHA-256 matches the Bot10 delivery",
+      "pass": true,
+      "detail": "ea79adcf1dd5f740549014ab33da6e7e7ebf50d6701b2d076c528364d4b11566"
+    },
+    {
+      "name": "SOURCED-FACTS-INCREMENT-2HF-NUMBERED.json SHA-256 matches the Bot10 delivery",
+      "pass": true,
+      "detail": "419906b940f93a389152462aee68d19695f356885ff914e2c346f7a9dc059396"
+    },
+    {
+      "name": "MUSCULAR-CURRICULUM-MANIFEST.json SHA-256 matches the Bot10 delivery",
+      "pass": true,
+      "detail": "89a7ad04a74a8894d5ef88014a0be43bf72362efb1639bed6d5277c41b0dd3e7"
+    },
+    {
+      "name": "AXIOM handoff records step 10 and the 2HF-N downstream gates",
+      "pass": true,
+      "detail": "step 10 present; no group mesh, synthetic split, mirror or new lesson"
+    },
+    {
+      "name": "Bot1 131-row ledger accounting is unchanged",
+      "pass": true,
+      "detail": "{\"identityRows\":131,\"sourcedRuntimeIntegratedRows\":21,\"sourcedIncrementRows\":89,\"sourcedRows\":110,\"pendingRows\":21}"
+    },
+    {
+      "name": "2HF-N standalone package has 15 records and 30 sided rows",
+      "pass": true,
+      "detail": "counts={\"records\":15,\"sidedIdentityRows\":30,\"factFieldsPerRecord\":5,\"sourceReferences\":5}; records=15; ids=30/30"
+    },
+    {
+      "name": "2HF-N previousCommit pins d315327",
+      "pass": true,
+      "detail": "d3153274eb1c722d687d65695533de8548186292"
+    },
+    {
+      "name": "2HF-N remains outside the 131-row ledger",
+      "pass": true,
+      "detail": "ledgerImpact=outside-131-row-Bot1-ledger; all lessonHome null=true"
+    },
+    {
+      "name": "2HF-N carries five field-cited facts per record",
+      "pass": true,
+      "detail": "factFields=5; sources=5"
+    },
+    {
+      "name": "2HF-N pairs left/right and keeps groups non-selectable",
+      "pass": true,
+      "detail": "15/15 records checked"
+    },
+    {
+      "name": "2HF-N holds palmar interossei and foot lumbricals as source gaps",
+      "pass": true,
+      "detail": "lumbrical-of-foot, palmar-interosseous-of-hand"
+    },
+    {
+      "name": "2HF-N IDs do not overlap the Bot1 ledger",
+      "pass": true,
+      "detail": "0 overlaps"
+    },
+    {
+      "name": "granularity decision accepts 15 numbered families / 30 sided rows",
+      "pass": true,
+      "detail": "accepted=15/30; ledgerUnchanged=true"
+    },
+    {
+      "name": "granularity decision preserves all four downstream gates",
+      "pass": true,
+      "detail": "HEPHESTUS must extract the exact-sided upstream components under the documented registration contract. | SIX-SIDED-PRISM must verify placement and isolated selection. | SOVERIGNSPUNISHMENT/Bot10 must register IDs, assign lesson homes and recompute coverage. | JUDGEMAN retains independent acceptance."
+    },
+    {
+      "name": "manifest indexes 2HF-N under granularityActions, not increments",
+      "pass": true,
+      "detail": "granularityActions=2; increments=7"
+    }
+  ],
+  "bot10Decision": "staging notice recorded; registration, lesson-home assignment and coverage recomputation remain blocked until HEPHESTUS geometry and SIX-SIDED-PRISM placement/selection gates pass",
+  "browserUsed": false,
+  "portBound": false,
+  "axiomWorktreeEdited": false,
+  "identityRegistered": false,
+  "coverageChanged": false,
+  "acceptanceClaimed": false,
+  "mergeOrPush": false
+}

@@ -1,0 +1,121 @@
+{
+  "id": "axiom-muscular-curriculum-manifest",
+  "version": "1.0.0",
+  "acknowledgment": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "generated": "2026-11-27",
+  "owner": "Bot 7 / AXIOM",
+  "basisSha": "6b4114e439f5afe0b8e941ffa504b0e7b4ded9dd",
+  "previousAxiomCommit": "9dbe045dead0badcb7c7bfe855a5bd998dd6f00e",
+  "coordination": {
+    "cyberpsyco": {
+      "role": "Canonical identity and geometry evidence provider",
+      "evidencePath": "research-inputs/worktrees/m3-hn-bot1-facial/docs/m3/inventory/LIMB-HAND-FOOT-TORSO-GEOMETRY-EVIDENCE.json",
+      "evidenceSha256": "5fdb8a9f00a2a5e693f832136c7db3a91060734668541bfd343d7512876da6f1",
+      "identityRowsConsumed": 131,
+      "axiomAction": "Consumed evidence unchanged; did not renumber, merge, hide, or register identities."
+    },
+    "soverignspunish": {
+      "role": "Integration owner and package recipient",
+      "delivery": "Three regional packages plus canonical ledger are ready for staged integration.",
+      "requiredChecks": [
+        "Verify target IDs against the adopted 240-identity basis before registration.",
+        "Do not add geometry-ready-only rows as Learn/Test targets.",
+        "Keep levator scapulae only in the singular head-neck lesson.",
+        "Recompute 176/240 coverage after any registration; AXIOM does not claim a new count."
+      ]
+    }
+  },
+  "scope": {
+    "anatomyDataEdited": false,
+    "uiEdited": false,
+    "runtimeCodeEdited": false,
+    "browserUsed": false,
+    "pushOrMerge": false
+  },
+  "runtimeContract": {
+    "challengeType": "identification",
+    "learnAndTestOnly": true,
+    "factsPresentation": "Facts are shown as sourced feedback after an attempt; they are not separate quiz items.",
+    "forbidden": [
+      "advanced assessment",
+      "alternate mastery mechanic",
+      "mixed cumulative quiz",
+      "spaced-repetition scoring",
+      "unsourced anatomy claim"
+    ]
+  },
+  "contentFields": [
+    "anatomical name",
+    "accepted synonyms",
+    "location",
+    "origin",
+    "insertion",
+    "action",
+    "innervation",
+    "parent/subdivision relationships",
+    "laterality",
+    "source references"
+  ],
+  "learningOrder": [
+    {
+      "lessonId": "muscular-intro",
+      "order": 0
+    },
+    {
+      "lessonId": "muscular-upper-torso",
+      "order": 1
+    },
+    {
+      "lessonId": "muscular-rotator-cuff",
+      "order": 2
+    },
+    {
+      "lessonId": "muscular-arm",
+      "order": 3
+    },
+    {
+      "lessonId": "muscular-abdominal-wall",
+      "order": 4
+    },
+    {
+      "lessonId": "muscular-leg",
+      "order": 5,
+      "gated": true
+    }
+  ],
+  "regionalPlacementDecisions": {
+    "deltoid": "moved from upper-torso to arm",
+    "serratus-anterior": "moved from arm to upper-torso",
+    "pectoralis-major": "kept in upper-torso although Bot1 groups it under arm",
+    "latissimus-dorsi": "kept in upper-torso; arm facts reference only",
+    "trapezius": "kept in upper-torso; cervical fibers are not duplicated into head/neck",
+    "levator-scapulae": "preserved in singular head-neck lesson; excluded from trunk package"
+  },
+  "packages": [
+    {
+      "file": "upper-limb-package.json",
+      "id": "axiom-upper-limb-muscular-package",
+      "region": "Upper limb"
+    },
+    {
+      "file": "trunk-package.json",
+      "id": "axiom-trunk-muscular-package",
+      "region": "Trunk"
+    },
+    {
+      "file": "lower-limb-package.json",
+      "id": "axiom-lower-limb-muscular-package",
+      "region": "Lower limb"
+    }
+  ],
+  "ledger": {
+    "file": "CANONICAL-IDENTITY-LEDGER.json",
+    "rows": 131
+  },
+  "counts": {
+    "packages": 3,
+    "sourcedCanonicalGroups": 21,
+    "sourcedStructures": 36,
+    "unsourcedRows": 110
+  }
+}

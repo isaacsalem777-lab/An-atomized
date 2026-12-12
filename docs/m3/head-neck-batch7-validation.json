@@ -1,0 +1,231 @@
+{
+  "generatedBy": "scripts/validate-head-neck-batch7.mjs",
+  "generatedAt": "2026-11-27T19:00:40.557Z",
+  "assetId": "m3-head-neck-batch7",
+  "glbSha256": "395defe784c539e5d601f7939c07270972e544f5fa43259ff3a6decf43e7f014",
+  "pass": true,
+  "checks": [
+    {
+      "name": "glb bytes",
+      "pass": true,
+      "detail": "12212 vs 12212"
+    },
+    {
+      "name": "glb sha256",
+      "pass": true,
+      "detail": "395defe784c539e5d601f7939c07270972e544f5fa43259ff3a6decf43e7f014"
+    },
+    {
+      "name": "source glb bytes",
+      "pass": true,
+      "detail": "3951324 vs 3951324"
+    },
+    {
+      "name": "source glb sha256",
+      "pass": true,
+      "detail": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981"
+    },
+    {
+      "name": "source index sha256",
+      "pass": true,
+      "detail": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19"
+    },
+    {
+      "name": "source credits sha256",
+      "pass": true,
+      "detail": "eae07727e53559ff4584bb10aa1955af78ebf11b8530edaaca21c28178a3116a"
+    },
+    {
+      "name": "source license sha256",
+      "pass": true,
+      "detail": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69"
+    },
+    {
+      "name": "source license declaration",
+      "pass": true,
+      "detail": "CC BY-SA 4.0"
+    },
+    {
+      "name": "license file",
+      "pass": true,
+      "detail": "LUCGRN3-LICENSE.txt"
+    },
+    {
+      "name": "credits file",
+      "pass": true,
+      "detail": "LUCGRN3-BATCH7-CREDITS.md"
+    },
+    {
+      "name": "source mapping sha256 in manifest",
+      "pass": true,
+      "detail": "f1e3e07f8e1c8b9eeaa0391311f258b52b134162c932936fd304b3165abdaf4f"
+    },
+    {
+      "name": "coverage sha256 in manifest",
+      "pass": true,
+      "detail": "76b6dbad63cd207ed00bf0654db0cd05904d42c8818cc83d1729057a06e10f90"
+    },
+    {
+      "name": "license file sha256 in manifest",
+      "pass": true,
+      "detail": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69"
+    },
+    {
+      "name": "credits file sha256 in manifest",
+      "pass": true,
+      "detail": "4ea26589bace191edcff13c5a1ccfc0c6c8728df2db4a18fed1052a2ef356c35"
+    },
+    {
+      "name": "no accepted M2 source overlap",
+      "pass": true,
+      "detail": "0 overlaps"
+    },
+    {
+      "name": "no duplicate delivered structure IDs",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "source GLB node triangles",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "source geometry hashes",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "exported mesh count",
+      "pass": true,
+      "detail": "2 vs 2"
+    },
+    {
+      "name": "transform documentation",
+      "pass": true,
+      "detail": "scale/translation/axes verified"
+    },
+    {
+      "name": "triangle total",
+      "pass": true,
+      "detail": "600 vs 600"
+    },
+    {
+      "name": "triangle counts per mesh",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "finite positions",
+      "pass": true,
+      "detail": "0 meshes"
+    },
+    {
+      "name": "runtime geometry hashes",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "skeleton bounds containment",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "laterality by aligned centroid",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "required-target source provenance",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "registered attachment landmarks",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "attachment review handoff declared",
+      "pass": true,
+      "detail": "pending-independent-review"
+    },
+    {
+      "name": "manifest overlap field",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "manifest source declarations",
+      "pass": true,
+      "detail": "syntheticSubstitute=false, authoredWholeSlipSource=true, arbitraryPartition=false, mirroredSubstitute=false"
+    },
+    {
+      "name": "manifest source node count",
+      "pass": true,
+      "detail": "2 vs 2"
+    }
+  ],
+  "landmarks": {
+    "anatomy:muscle:depressor-supercilii:left": {
+      "method": "mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow",
+      "fraction": 0.15,
+      "axis": "Y",
+      "yRange": [
+        1.7907562255859375,
+        1.8355538845062256
+      ],
+      "cuts": [
+        1.7974758744239807,
+        1.8288342356681824
+      ],
+      "rimVertexCount": 28,
+      "browVertexCount": 27,
+      "rim": [
+        0.025719227136245793,
+        1.7932403002466473,
+        0.19476356942738804
+      ],
+      "brow": [
+        0.02946490897900528,
+        1.833119719116776,
+        0.21640024085839588
+      ]
+    },
+    "anatomy:muscle:depressor-supercilii:right": {
+      "method": "mean of vertices within 15% of the mesh Y range; lower Y = medial orbital rim, upper Y = medial eyebrow",
+      "fraction": 0.15,
+      "axis": "Y",
+      "yRange": [
+        1.7907562255859375,
+        1.8355538845062256
+      ],
+      "cuts": [
+        1.7974758744239807,
+        1.8288342356681824
+      ],
+      "rimVertexCount": 28,
+      "browVertexCount": 27,
+      "rim": [
+        -0.02571486881268876,
+        1.7932508247239247,
+        0.19476488551923204
+      ],
+      "brow": [
+        -0.029464994246761002,
+        1.833119719116776,
+        0.21640024085839588
+      ]
+    }
+  },
+  "totals": {
+    "meshes": 2,
+    "triangles": 600,
+    "failedChecks": 0
+  },
+  "nonClaims": [
+    "This validates geometry extraction, licensing evidence, provenance, registered endpoint reproducibility, and deduplication only.",
+    "It does not establish the anatomical correctness of either attachment, approve lesson registration, runtime integration, or curriculum coverage.",
+    "Independent attachment verification remains pending with SIX-SIDED-PRISM."
+  ]
+}

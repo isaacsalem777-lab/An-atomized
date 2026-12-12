@@ -1,0 +1,2154 @@
+{
+  "bundle": "m3-head-neck-batch6",
+  "generatedBy": "scripts/build-head-neck-batch6-records.mjs",
+  "count": 4,
+  "geometrySha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+  "unsupportedFieldCount": 0,
+  "unsupportedFields": [],
+  "records": [
+    {
+      "id": "anatomy:muscle:oblique-arytenoid:left",
+      "name": "Oblique arytenoid left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "bp3d-exact-side-labelled-whole-muscle",
+      "identifiers": {
+        "ta2": "2203",
+        "fma": "46583",
+        "latin": "musculus arytenoideus obliquus",
+        "ta2Parts": {
+          "aryepiglotticPart": "2204"
+        },
+        "aliases": [
+          "oblique arytenoid muscle",
+          "musculus arytaenoideus obliquus",
+          "pars obliqua musculi arytaenoidei",
+          "musculus aryepiglotticus (part)"
+        ],
+        "sideSpecificFma": "46585"
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Paired intrinsic laryngeal muscle crossing the dorsal arytenoid region from one arytenoid cartilage toward the opposite side; the ary-epiglottic part continues into the aryepiglottic fold."
+          ],
+          "references": [
+            {
+              "id": "ta2-2203",
+              "title": "TA2: musculus arytenoideus obliquus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2203",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545231",
+              "title": "Anatomy, Head and Neck: Larynx Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545231/",
+              "supports": [
+                "location",
+                "innervation",
+                "pairedMuscleList"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46585",
+              "title": "FMA: Left oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46585",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Apex of the arytenoid cartilage (StatPearls laryngeal-muscle chapter).",
+            "Dorsal aspect of one arytenoid cartilage, with fibres passing toward the opposite arytenoid (StatPearls recurrent-laryngeal-nerve chapter)."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46585",
+              "title": "FMA: Left oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46585",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Aryepiglottic fold via the ary-epiglottic part.",
+            "Dorsal aspect of the opposite arytenoid cartilage in the crossing-fibre description."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46585",
+              "title": "FMA: Left oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46585",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Approximates/adducts the arytenoid cartilages and assists closure of the laryngeal inlet by pulling the epiglottis posteriorly and inferiorly."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46585",
+              "title": "FMA: Left oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46585",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Recurrent laryngeal nerve, a branch of the vagus nerve (CN X); the external branch of the superior laryngeal nerve supplies cricothyroid, not this muscle."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545231",
+              "title": "Anatomy, Head and Neck: Larynx Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545231/",
+              "supports": [
+                "location",
+                "innervation",
+                "pairedMuscleList"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46585",
+              "title": "FMA: Left oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46585",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "crossedMidline": {
+          "values": [
+            "The mesh crosses the midline. BP3D side-labelled concepts and FMA left/right instances establish laterality; a centroid-side threshold is not used."
+          ],
+          "references": [
+            {
+              "id": "fma-46585",
+              "title": "FMA: Left oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46585",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46584",
+              "title": "FMA: Right oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46584",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "partTaxonomy": {
+          "values": [
+            "TA2 2204 is the ary-epiglottic part of the oblique arytenoid and is not the whole muscle. The pinned Z-Anatomy FBX exposes only that part, so Batch 6 uses BP3D whole-muscle nodes instead."
+          ],
+          "references": [
+            {
+              "id": "ta2-part2-archived",
+              "title": "FIPAT Terminologia Anatomica 2, Part 2 (archived official PDF)",
+              "publisher": "FIPAT / Internet Archive",
+              "url": "https://web.archive.org/web/20201008175920id_/https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2203",
+              "title": "TA2: musculus arytenoideus obliquus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2203",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "actionCaveat": {
+          "values": [
+            "Sources describe the crossing arytenoid-adduction mechanism and coordinated inlet closure; an isolated action attributable only to this muscle was not asserted."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Terminology, side-specific FMA identity and field-level facts were independently verified. Batch 6 geometry is a BP3D 4.0 candidate pack only; no lesson coverage is claimed. Thyroarytenoid retains its earlier requires-approval owner caveat."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch6.glb",
+          "node": "anatomy_muscle_oblique_arytenoid_left",
+          "sha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "left oblique arytenoid"
+          ],
+          "sourceObjs": [
+            {
+              "obj": "FJ2780.obj",
+              "sha256": "9ad13a6a95301607fa5968e68ae47efc458ebc67f9582f6fc0861672b7b4de17"
+            }
+          ],
+          "sourceConceptName": "left oblique arytenoid",
+          "crossingMidline": true,
+          "triangles": 6304,
+          "runtimeGeometrySha256": "b627ca0fa79619c77498d8c82b79099145ec11cbacc2f554340a8bc409160adc",
+          "anatomyBasis": "BodyParts3D 4.0 side-labelled whole-muscle concept; oblique arytenoid fibres cross the midline, so laterality is taken from the source concept label and the mesh was checked for integrity, head placement and skeleton containment."
+        }
+      ],
+      "license": {
+        "id": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0. doi:10.1093/nar/gkn613. Legacy OBJ headers retain the CC BY-SA 2.1 Japan notice; see BP3D4-LICENSE-NOTICE.md.",
+        "files": [
+          "BP3D4-LICENSE-NOTICE.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    },
+    {
+      "id": "anatomy:muscle:oblique-arytenoid:right",
+      "name": "Oblique arytenoid right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "bp3d-exact-side-labelled-whole-muscle",
+      "identifiers": {
+        "ta2": "2203",
+        "fma": "46583",
+        "latin": "musculus arytenoideus obliquus",
+        "ta2Parts": {
+          "aryepiglotticPart": "2204"
+        },
+        "aliases": [
+          "oblique arytenoid muscle",
+          "musculus arytaenoideus obliquus",
+          "pars obliqua musculi arytaenoidei",
+          "musculus aryepiglotticus (part)"
+        ],
+        "sideSpecificFma": "46584"
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Paired intrinsic laryngeal muscle crossing the dorsal arytenoid region from one arytenoid cartilage toward the opposite side; the ary-epiglottic part continues into the aryepiglottic fold."
+          ],
+          "references": [
+            {
+              "id": "ta2-2203",
+              "title": "TA2: musculus arytenoideus obliquus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2203",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545231",
+              "title": "Anatomy, Head and Neck: Larynx Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545231/",
+              "supports": [
+                "location",
+                "innervation",
+                "pairedMuscleList"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46584",
+              "title": "FMA: Right oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46584",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Apex of the arytenoid cartilage (StatPearls laryngeal-muscle chapter).",
+            "Dorsal aspect of one arytenoid cartilage, with fibres passing toward the opposite arytenoid (StatPearls recurrent-laryngeal-nerve chapter)."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46584",
+              "title": "FMA: Right oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46584",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Aryepiglottic fold via the ary-epiglottic part.",
+            "Dorsal aspect of the opposite arytenoid cartilage in the crossing-fibre description."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46584",
+              "title": "FMA: Right oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46584",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Approximates/adducts the arytenoid cartilages and assists closure of the laryngeal inlet by pulling the epiglottis posteriorly and inferiorly."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46584",
+              "title": "FMA: Right oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46584",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Recurrent laryngeal nerve, a branch of the vagus nerve (CN X); the external branch of the superior laryngeal nerve supplies cricothyroid, not this muscle."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545231",
+              "title": "Anatomy, Head and Neck: Larynx Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545231/",
+              "supports": [
+                "location",
+                "innervation",
+                "pairedMuscleList"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46583",
+              "title": "FMA: Oblique arytenoid (right FMA:46584, left FMA:46585)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46583",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46584",
+              "title": "FMA: Right oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46584",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "crossedMidline": {
+          "values": [
+            "The mesh crosses the midline. BP3D side-labelled concepts and FMA left/right instances establish laterality; a centroid-side threshold is not used."
+          ],
+          "references": [
+            {
+              "id": "fma-46585",
+              "title": "FMA: Left oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46585",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46584",
+              "title": "FMA: Right oblique arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46584",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "partTaxonomy": {
+          "values": [
+            "TA2 2204 is the ary-epiglottic part of the oblique arytenoid and is not the whole muscle. The pinned Z-Anatomy FBX exposes only that part, so Batch 6 uses BP3D whole-muscle nodes instead."
+          ],
+          "references": [
+            {
+              "id": "ta2-part2-archived",
+              "title": "FIPAT Terminologia Anatomica 2, Part 2 (archived official PDF)",
+              "publisher": "FIPAT / Internet Archive",
+              "url": "https://web.archive.org/web/20201008175920id_/https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2203",
+              "title": "TA2: musculus arytenoideus obliquus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2203",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "actionCaveat": {
+          "values": [
+            "Sources describe the crossing arytenoid-adduction mechanism and coordinated inlet closure; an isolated action attributable only to this muscle was not asserted."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Terminology, side-specific FMA identity and field-level facts were independently verified. Batch 6 geometry is a BP3D 4.0 candidate pack only; no lesson coverage is claimed. Thyroarytenoid retains its earlier requires-approval owner caveat."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch6.glb",
+          "node": "anatomy_muscle_oblique_arytenoid_right",
+          "sha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "right oblique arytenoid"
+          ],
+          "sourceObjs": [
+            {
+              "obj": "FJ2798.obj",
+              "sha256": "706e265f99131c2bde1b61c4bc2cdfab7ae384ed2c84f10c8cbff91a295ca22c"
+            }
+          ],
+          "sourceConceptName": "right oblique arytenoid",
+          "crossingMidline": true,
+          "triangles": 6084,
+          "runtimeGeometrySha256": "a2fda91454875bb20223fe395cb47a97f5392a12e9a726e409935d576bcb758a",
+          "anatomyBasis": "BodyParts3D 4.0 side-labelled whole-muscle concept; oblique arytenoid fibres cross the midline, so laterality is taken from the source concept label and the mesh was checked for integrity, head placement and skeleton containment."
+        }
+      ],
+      "license": {
+        "id": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0. doi:10.1093/nar/gkn613. Legacy OBJ headers retain the CC BY-SA 2.1 Japan notice; see BP3D4-LICENSE-NOTICE.md.",
+        "files": [
+          "BP3D4-LICENSE-NOTICE.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    },
+    {
+      "id": "anatomy:muscle:thyroarytenoid:left",
+      "name": "Thyroarytenoid left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "bp3d-exact-side-labelled-whole-muscle",
+      "identifiers": {
+        "ta2": "2199",
+        "fma": "46588",
+        "latin": "musculus thyroarytenoideus",
+        "ta2Parts": {
+          "externalPart": "2200",
+          "thyroepiglotticPart": "2201",
+          "vocalis": "2202"
+        },
+        "aliases": [
+          "thyro-arytenoid muscle",
+          "musculus thyreoarytenoideus",
+          "musculus thyreoarytaenoideus"
+        ],
+        "sideSpecificFma": "46590"
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Paired intrinsic laryngeal muscle within the vocal fold; its vocalis portion lies alongside the vocal ligament."
+          ],
+          "references": [
+            {
+              "id": "ta2-2199",
+              "title": "TA2: musculus thyroarytenoideus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2199",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545231",
+              "title": "Anatomy, Head and Neck: Larynx Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545231/",
+              "supports": [
+                "location",
+                "innervation",
+                "pairedMuscleList"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46590",
+              "title": "FMA: Left thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46590",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Oblique line of the thyroid cartilage (StatPearls laryngeal-muscle chapter).",
+            "Angle of the thyroid cartilage (StatPearls recurrent-laryngeal-nerve chapter)."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46590",
+              "title": "FMA: Left thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46590",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Anterior surface of the ipsilateral arytenoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46590",
+              "title": "FMA: Left thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46590",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Approximates/adducts the vocal folds and pulls the arytenoid anteriorly, decreasing vocal-ligament tension; the vocalis component shortens the vocal folds."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46590",
+              "title": "FMA: Left thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46590",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Recurrent laryngeal nerve, a branch of the vagus nerve (CN X)."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545231",
+              "title": "Anatomy, Head and Neck: Larynx Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545231/",
+              "supports": [
+                "location",
+                "innervation",
+                "pairedMuscleList"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46590",
+              "title": "FMA: Left thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46590",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "mergedSourceElements": {
+          "values": [
+            "Each BP3D side concept exposes two source OBJ elements. Both true elements for a side are merged into one selectable whole-muscle mesh; no mirror, synthetic substitute, or arbitrary partition is used."
+          ],
+          "references": [
+            {
+              "id": "fma-46590",
+              "title": "FMA: Left thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46590",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46589",
+              "title": "FMA: Right thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46589",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "partTaxonomy": {
+          "values": [
+            "TA2 2200 (external part), 2201 (thyro-epiglottic part) and 2202 (vocalis / vocal part) are named parts of the whole target TA2 2199. The whole-muscle ID is used here."
+          ],
+          "references": [
+            {
+              "id": "ta2-part2-archived",
+              "title": "FIPAT Terminologia Anatomica 2, Part 2 (archived official PDF)",
+              "publisher": "FIPAT / Internet Archive",
+              "url": "https://web.archive.org/web/20201008175920id_/https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2199",
+              "title": "TA2: musculus thyroarytenoideus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2199",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "originConflict": {
+          "values": [
+            "Reviewed StatPearls chapters differ between the oblique line and angle of the thyroid cartilage as the origin. Both sourced descriptions are retained rather than silently forced into one string."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "ownerCaveat": {
+          "values": [
+            "The pinned-geometry index previously marked thyroarytenoid as `requires-approval` because only named parts were available there. Batch 6 supplies BP3D whole-muscle candidates, but the prior owner disposition remains pending acknowledgement before registration."
+          ],
+          "references": [
+            {
+              "id": "ta2-2199",
+              "title": "TA2: musculus thyroarytenoideus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2199",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Terminology, side-specific FMA identity and field-level facts were independently verified. Batch 6 geometry is a BP3D 4.0 candidate pack only; no lesson coverage is claimed. Thyroarytenoid retains its earlier requires-approval owner caveat."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch6.glb",
+          "node": "anatomy_muscle_thyroarytenoid_left",
+          "sha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "left thyro-arytenoid element 1",
+            "left thyro-arytenoid element 2"
+          ],
+          "sourceObjs": [
+            {
+              "obj": "FJ2784.obj",
+              "sha256": "6b0698f8b6a6cb877d3610dc959abe0b9c4691bb6e746fd85c8e523fcebc74a9"
+            },
+            {
+              "obj": "FJ2785.obj",
+              "sha256": "a785608978d62c2c14f2057cfe2606fe183523dbf92fc587801234bc0be41e2a"
+            }
+          ],
+          "sourceConceptName": "left thyro-arytenoid",
+          "crossingMidline": false,
+          "triangles": 15382,
+          "runtimeGeometrySha256": "2e8965279d728503e164e696ee1de61e14ef328329b8d9c80b5818b1e1b0a7c5",
+          "anatomyBasis": "BodyParts3D 4.0 side-labelled whole-muscle concept; both source OBJ elements for that side are merged into one selectable mesh."
+        }
+      ],
+      "license": {
+        "id": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0. doi:10.1093/nar/gkn613. Legacy OBJ headers retain the CC BY-SA 2.1 Japan notice; see BP3D4-LICENSE-NOTICE.md.",
+        "files": [
+          "BP3D4-LICENSE-NOTICE.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    },
+    {
+      "id": "anatomy:muscle:thyroarytenoid:right",
+      "name": "Thyroarytenoid right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "bp3d-exact-side-labelled-whole-muscle",
+      "identifiers": {
+        "ta2": "2199",
+        "fma": "46588",
+        "latin": "musculus thyroarytenoideus",
+        "ta2Parts": {
+          "externalPart": "2200",
+          "thyroepiglotticPart": "2201",
+          "vocalis": "2202"
+        },
+        "aliases": [
+          "thyro-arytenoid muscle",
+          "musculus thyreoarytenoideus",
+          "musculus thyreoarytaenoideus"
+        ],
+        "sideSpecificFma": "46589"
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Paired intrinsic laryngeal muscle within the vocal fold; its vocalis portion lies alongside the vocal ligament."
+          ],
+          "references": [
+            {
+              "id": "ta2-2199",
+              "title": "TA2: musculus thyroarytenoideus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2199",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545231",
+              "title": "Anatomy, Head and Neck: Larynx Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545231/",
+              "supports": [
+                "location",
+                "innervation",
+                "pairedMuscleList"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46589",
+              "title": "FMA: Right thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46589",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Oblique line of the thyroid cartilage (StatPearls laryngeal-muscle chapter).",
+            "Angle of the thyroid cartilage (StatPearls recurrent-laryngeal-nerve chapter)."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46589",
+              "title": "FMA: Right thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46589",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Anterior surface of the ipsilateral arytenoid cartilage."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46589",
+              "title": "FMA: Right thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46589",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Approximates/adducts the vocal folds and pulls the arytenoid anteriorly, decreasing vocal-ligament tension; the vocalis component shortens the vocal folds."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46589",
+              "title": "FMA: Right thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46589",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Recurrent laryngeal nerve, a branch of the vagus nerve (CN X)."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK545231",
+              "title": "Anatomy, Head and Neck: Larynx Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545231/",
+              "supports": [
+                "location",
+                "innervation",
+                "pairedMuscleList"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46589",
+              "title": "FMA: Right thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46589",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "mergedSourceElements": {
+          "values": [
+            "Each BP3D side concept exposes two source OBJ elements. Both true elements for a side are merged into one selectable whole-muscle mesh; no mirror, synthetic substitute, or arbitrary partition is used."
+          ],
+          "references": [
+            {
+              "id": "fma-46590",
+              "title": "FMA: Left thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46590",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46589",
+              "title": "FMA: Right thyro-arytenoid",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46589",
+              "supports": [
+                "identifiers",
+                "laterality",
+                "synonym"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "partTaxonomy": {
+          "values": [
+            "TA2 2200 (external part), 2201 (thyro-epiglottic part) and 2202 (vocalis / vocal part) are named parts of the whole target TA2 2199. The whole-muscle ID is used here."
+          ],
+          "references": [
+            {
+              "id": "ta2-part2-archived",
+              "title": "FIPAT Terminologia Anatomica 2, Part 2 (archived official PDF)",
+              "publisher": "FIPAT / Internet Archive",
+              "url": "https://web.archive.org/web/20201008175920id_/https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2199",
+              "title": "TA2: musculus thyroarytenoideus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2199",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "originConflict": {
+          "values": [
+            "Reviewed StatPearls chapters differ between the oblique line and angle of the thyroid cartilage as the origin. Both sourced descriptions are retained rather than silently forced into one string."
+          ],
+          "references": [
+            {
+              "id": "ncbi-NBK545265",
+              "title": "Anatomy, Head and Neck: Laryngeal Muscles",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK545265/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ncbi-NBK470179",
+              "title": "Anatomy, Head and Neck, Larynx Recurrent Laryngeal Nerve",
+              "publisher": "StatPearls / NCBI Bookshelf",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470179/",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "crossingMidline"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "ownerCaveat": {
+          "values": [
+            "The pinned-geometry index previously marked thyroarytenoid as `requires-approval` because only named parts were available there. Batch 6 supplies BP3D whole-muscle candidates, but the prior owner disposition remains pending acknowledgement before registration."
+          ],
+          "references": [
+            {
+              "id": "ta2-2199",
+              "title": "TA2: musculus thyroarytenoideus",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2199",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "partTaxonomy"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-46588",
+              "title": "FMA: Thyro-arytenoid (right FMA:46589, left FMA:46590)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46588",
+              "supports": [
+                "name",
+                "identifiers",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Terminology, side-specific FMA identity and field-level facts were independently verified. Batch 6 geometry is a BP3D 4.0 candidate pack only; no lesson coverage is claimed. Thyroarytenoid retains its earlier requires-approval owner caveat."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch6.glb",
+          "node": "anatomy_muscle_thyroarytenoid_right",
+          "sha256": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "right thyro-arytenoid element 1",
+            "right thyro-arytenoid element 2"
+          ],
+          "sourceObjs": [
+            {
+              "obj": "FJ2802.obj",
+              "sha256": "68d5990536538ba707bd1b1b967b7ab14266ed74e5f0d1e33230a5922181c322"
+            },
+            {
+              "obj": "FJ2803.obj",
+              "sha256": "fd38f2f5befd554ba19bd4fbab0d0a4ae137a59bb24d3dd0852eb5caa910d3e2"
+            }
+          ],
+          "sourceConceptName": "right thyro-arytenoid",
+          "crossingMidline": false,
+          "triangles": 16742,
+          "runtimeGeometrySha256": "0efa345e1c0fa0f4b82a56d58d1f63dc6aa61dc6ac02da52fdc07fa00c7248f4",
+          "anatomyBasis": "BodyParts3D 4.0 side-labelled whole-muscle concept; both source OBJ elements for that side are merged into one selectable mesh."
+        }
+      ],
+      "license": {
+        "id": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": "BodyParts3D, (c) The Database Center for Life Science, CC BY 4.0. doi:10.1093/nar/gkn613. Legacy OBJ headers retain the CC BY-SA 2.1 Japan notice; see BP3D4-LICENSE-NOTICE.md.",
+        "files": [
+          "BP3D4-LICENSE-NOTICE.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    }
+  ]
+}

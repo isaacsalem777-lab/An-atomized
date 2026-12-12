@@ -1,0 +1,2209 @@
+{
+  "schemaVersion": "m3.bot2.trunk-batch1.manifest/1.0",
+  "generated": "2026-11-27",
+  "directiveAcknowledgement": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "author": "HEPHESTUS / Bot2",
+  "assetId": "m3-trunk-batch1",
+  "status": "geometry-candidate-independent-review-pending",
+  "runtimePath": "/assets/anatomy/muscular/m3-trunk-batch1.glb",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream attribution also requires BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 trunk Batch 1 exports exact named FBX mesh nodes identified by CYBERPSYCO ACOLYTE trunk geometry evidence (81e3394e3a4d8936f9f4f00ec3788b80c3789d1a), bakes the accepted uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "bytes": 37343180,
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "projectUrl": "https://github.com/LluisV/Z-Anatomy",
+    "retrieved": "2026-11-25"
+  },
+  "sourceEvidence": {
+    "worktree": "research-inputs/worktrees/m3-hn-bot1-facial",
+    "commit": "81e3394e3a4d8936f9f4f00ec3788b80c3789d1a",
+    "file": "docs/m3/inventory/TRUNK-GEOMETRY-EVIDENCE.json",
+    "sha256": "a80102a8b3987d406131bc0371c2f449acc491ae3daaa1251bc8c9c7096d1447",
+    "generated": "2026-11-27"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full Z-Anatomy FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceBoundsMin": [
+      -33.539038449525826,
+      0.6449318190969247,
+      -13.111310730363641
+    ],
+    "sourceBoundsMax": [
+      33.53905275464057,
+      170.75752564048608,
+      13.743237803233328
+    ],
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetBoundsMin": [
+      -0.8099575042724609,
+      -2.0529887676239014,
+      -0.3026498854160309
+    ],
+    "targetBoundsMax": [
+      0.8099575042724609,
+      2.0527637004852295,
+      0.30274587869644165
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "translation": [
+      -1.726305467925147e-7,
+      -2.068554519391813,
+      -0.007577941218998163
+    ],
+    "orientation": "source +Y up/+Z anterior maps to target +Y up/+Z anterior; no axis swap or rotation",
+    "matrixRowMajor": [
+      [
+        0.02413549976446772,
+        0,
+        0,
+        -1.726305467925147e-7
+      ],
+      [
+        0,
+        0.02413549976446772,
+        0,
+        -2.068554519391813
+      ],
+      [
+        0,
+        0,
+        0.02413549976446772,
+        -0.007577941218998163
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "bakedIntoVertexPositions": true,
+    "skeletonPath": "public/assets/anatomy/bodyparts3d/skeleton-3.0/skeleton.glb"
+  },
+  "runtime": {
+    "path": "/assets/anatomy/muscular/m3-trunk-batch1.glb",
+    "bytes": 20796532,
+    "sha256": "3d2cf4758cc618d44d41e4219e8cdba26b86b8c04aed202803193b43bc425087"
+  },
+  "validation": {
+    "meshCount": 34,
+    "triangleTotal": 288502,
+    "acceptedM2SourceOverlap": [],
+    "authoredWholeNodeSource": true,
+    "arbitraryPartition": false,
+    "mirroredSubstitute": false,
+    "syntheticSubstitute": false
+  },
+  "reviewGates": {
+    "status": "pending-independent-review",
+    "placementAndSelectionOwner": "SIX-SIDED-PRISM",
+    "integrationOwner": "SOVERIGNSPUNISHMENT (Bot10)",
+    "coverageOwner": "SOVERIGNSPUNISHMENT / coverage owner",
+    "blockers": [
+      "Independent anatomy, placement, and selection review required before runtime registration.",
+      "Runtime registration and playable coverage claims remain blocked until Bot10 integration and review gates pass.",
+      "No candidate modification, lesson wiring, or coverage inventory edit is included in this geometry-only contribution."
+    ]
+  },
+  "evidence": {
+    "sourceMappingPath": "docs/m3/inventory/trunk-batch1-source-mapping.json",
+    "sourceMappingSha256": "0dfb66d4b32dee21fa180aa286eaab0447bbf7e83f7f9ecec0e63f40ccbb8e1d",
+    "originalSourceMappingSha256": "b88cfd167f747e8038797e126e120138b09e5bc930770661e74ee4ba9f2356cb",
+    "coveragePath": "docs/m3/inventory/head-neck-coverage.json",
+    "coverageSha256": "9b4ff718374f70829f488238d4657d6d2670714548f73a8b7a0cd57a288a644c",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693"
+  },
+  "meshes": [
+    {
+      "structureId": "anatomy:muscle:internal-oblique:left",
+      "assetId": "m3-trunk:internal-oblique--left",
+      "nodeName": "internal-oblique--left",
+      "name": "Internal oblique",
+      "fma": "fma13891",
+      "laterality": "left",
+      "authorityRegion": "abdomen",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Internal_abdominal_oblique_musclel",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Internal_abdominal_oblique_musclel",
+          "triangles": 28869,
+          "vertices": 86607,
+          "sourceGeometrySha256": "ca981a1e6eefecd9c3fead209d42963e552444d6a2dce051d670bec2b1f88e64",
+          "geometrySha256": "f900394dd6a3132b9c45646e1535d28d7444bb5db206534a4fb2a3a6d41a0b07",
+          "boundsMin": [
+            0.006952372845262289,
+            -0.017264818772673607,
+            -0.13615064322948456
+          ],
+          "boundsMax": [
+            0.3075350821018219,
+            0.9281460642814636,
+            0.287224680185318
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 28869,
+      "vertices": 86607,
+      "geometrySha256": "f900394dd6a3132b9c45646e1535d28d7444bb5db206534a4fb2a3a6d41a0b07",
+      "boundsMin": [
+        0.006952372845262289,
+        -0.017264818772673607,
+        -0.13615064322948456
+      ],
+      "boundsMax": [
+        0.3075350821018219,
+        0.9281460642814636,
+        0.287224680185318
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "f900394dd6a3132b9c45646e1535d28d7444bb5db206534a4fb2a3a6d41a0b07",
+      "runtimeTriangles": 28869,
+      "runtimeBoundsMin": [
+        0.006952372845262289,
+        -0.017264818772673607,
+        -0.13615064322948456
+      ],
+      "runtimeBoundsMax": [
+        0.3075350821018219,
+        0.9281460642814636,
+        0.287224680185318
+      ],
+      "runtimeSignedCenterX": 0.1572437274735421
+    },
+    {
+      "structureId": "anatomy:muscle:internal-oblique:right",
+      "assetId": "m3-trunk:internal-oblique--right",
+      "nodeName": "internal-oblique--right",
+      "name": "Internal oblique",
+      "fma": "fma13891",
+      "laterality": "right",
+      "authorityRegion": "abdomen",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Internal_abdominal_oblique_muscler",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Internal_abdominal_oblique_muscler",
+          "triangles": 28869,
+          "vertices": 86607,
+          "sourceGeometrySha256": "84509cce0a17f23ef4727f86d60694594725817d2d0beffd5ef5806cd4e98768",
+          "geometrySha256": "4848c693f82fcc6c8cf9bfe5e468097cebb37208eb2f9d16066a5c4ffaff1320",
+          "boundsMin": [
+            -0.30753546953201294,
+            -0.017264267429709435,
+            -0.13615041971206665
+          ],
+          "boundsMax": [
+            -0.0069527518935501575,
+            0.928146243095398,
+            0.28722482919692993
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 28869,
+      "vertices": 86607,
+      "geometrySha256": "4848c693f82fcc6c8cf9bfe5e468097cebb37208eb2f9d16066a5c4ffaff1320",
+      "boundsMin": [
+        -0.30753546953201294,
+        -0.017264267429709435,
+        -0.13615041971206665
+      ],
+      "boundsMax": [
+        -0.0069527518935501575,
+        0.928146243095398,
+        0.28722482919692993
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "4848c693f82fcc6c8cf9bfe5e468097cebb37208eb2f9d16066a5c4ffaff1320",
+      "runtimeTriangles": 28869,
+      "runtimeBoundsMin": [
+        -0.30753546953201294,
+        -0.017264267429709435,
+        -0.13615041971206665
+      ],
+      "runtimeBoundsMax": [
+        -0.0069527518935501575,
+        0.928146243095398,
+        0.28722482919692993
+      ],
+      "runtimeSignedCenterX": 0.15724411071278155
+    },
+    {
+      "structureId": "anatomy:muscle:transversus-abdominis:left",
+      "assetId": "m3-trunk:transversus-abdominis--left",
+      "nodeName": "transversus-abdominis--left",
+      "name": "Transversus abdominis",
+      "fma": "fma15570",
+      "laterality": "left",
+      "authorityRegion": "abdomen",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Transversus_abdominis_musclel",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Transversus_abdominis_musclel",
+          "triangles": 34328,
+          "vertices": 102984,
+          "sourceGeometrySha256": "45e638ced30890e475705b317e2dae702b57f87633d71bad32ed7b01e61c893a",
+          "geometrySha256": "ccdfa7172672591831b472ea00681cd7c98249463b13db9d785b70ae61edd9f5",
+          "boundsMin": [
+            0.008549556136131287,
+            -0.03851062059402466,
+            -0.1604684442281723
+          ],
+          "boundsMax": [
+            0.3210398852825165,
+            0.9778757691383362,
+            0.2436380833387375
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 34328,
+      "vertices": 102984,
+      "geometrySha256": "ccdfa7172672591831b472ea00681cd7c98249463b13db9d785b70ae61edd9f5",
+      "boundsMin": [
+        0.008549556136131287,
+        -0.03851062059402466,
+        -0.1604684442281723
+      ],
+      "boundsMax": [
+        0.3210398852825165,
+        0.9778757691383362,
+        0.2436380833387375
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "ccdfa7172672591831b472ea00681cd7c98249463b13db9d785b70ae61edd9f5",
+      "runtimeTriangles": 34328,
+      "runtimeBoundsMin": [
+        0.008549556136131287,
+        -0.03851062059402466,
+        -0.1604684442281723
+      ],
+      "runtimeBoundsMax": [
+        0.3210398852825165,
+        0.9778757691383362,
+        0.2436380833387375
+      ],
+      "runtimeSignedCenterX": 0.16479472070932388
+    },
+    {
+      "structureId": "anatomy:muscle:transversus-abdominis:right",
+      "assetId": "m3-trunk:transversus-abdominis--right",
+      "nodeName": "transversus-abdominis--right",
+      "name": "Transversus abdominis",
+      "fma": "fma15570",
+      "laterality": "right",
+      "authorityRegion": "abdomen",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Transversus_abdominis_muscler",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Transversus_abdominis_muscler",
+          "triangles": 34328,
+          "vertices": 102984,
+          "sourceGeometrySha256": "491a32b4248f3c6398b399b8ba989a85de0bfe5d9958d43f5d6113b6c25fb604",
+          "geometrySha256": "e5a0cfa1cc9ef66ea1ea1534c238a6e69d6b1a890e5dec2b0256fff669b92803",
+          "boundsMin": [
+            -0.32104024291038513,
+            -0.03851025551557541,
+            -0.160468190908432
+          ],
+          "boundsMax": [
+            -0.008549931459128857,
+            0.9778760075569153,
+            0.24363821744918823
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 34328,
+      "vertices": 102984,
+      "geometrySha256": "e5a0cfa1cc9ef66ea1ea1534c238a6e69d6b1a890e5dec2b0256fff669b92803",
+      "boundsMin": [
+        -0.32104024291038513,
+        -0.03851025551557541,
+        -0.160468190908432
+      ],
+      "boundsMax": [
+        -0.008549931459128857,
+        0.9778760075569153,
+        0.24363821744918823
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "e5a0cfa1cc9ef66ea1ea1534c238a6e69d6b1a890e5dec2b0256fff669b92803",
+      "runtimeTriangles": 34328,
+      "runtimeBoundsMin": [
+        -0.32104024291038513,
+        -0.03851025551557541,
+        -0.160468190908432
+      ],
+      "runtimeBoundsMax": [
+        -0.008549931459128857,
+        0.9778760075569153,
+        0.24363821744918823
+      ],
+      "runtimeSignedCenterX": 0.164795087184757
+    },
+    {
+      "structureId": "anatomy:muscle:quadratus-lumborum:left",
+      "assetId": "m3-trunk:quadratus-lumborum--left",
+      "nodeName": "quadratus-lumborum--left",
+      "name": "Quadratus lumborum",
+      "fma": "fma15569",
+      "laterality": "left",
+      "authorityRegion": "abdomen",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Quadratus_lumborum_musclel",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Quadratus_lumborum_musclel",
+          "triangles": 2832,
+          "vertices": 8496,
+          "sourceGeometrySha256": "cd21e136fe9eab52156d5f5f70a11d30ac7b0c08ac024f01b0be0b198204522b",
+          "geometrySha256": "3c7ad69c9c87013d3a9e473ac49fe6fbb30f4b4b68235c6df6ef5bb414aad0fb",
+          "boundsMin": [
+            0.04271228611469269,
+            0.2011825144290924,
+            -0.1857730746269226
+          ],
+          "boundsMax": [
+            0.16684295237064362,
+            0.6993080973625183,
+            -0.07663355022668839
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 2832,
+      "vertices": 8496,
+      "geometrySha256": "3c7ad69c9c87013d3a9e473ac49fe6fbb30f4b4b68235c6df6ef5bb414aad0fb",
+      "boundsMin": [
+        0.04271228611469269,
+        0.2011825144290924,
+        -0.1857730746269226
+      ],
+      "boundsMax": [
+        0.16684295237064362,
+        0.6993080973625183,
+        -0.07663355022668839
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "3c7ad69c9c87013d3a9e473ac49fe6fbb30f4b4b68235c6df6ef5bb414aad0fb",
+      "runtimeTriangles": 2832,
+      "runtimeBoundsMin": [
+        0.04271228611469269,
+        0.2011825144290924,
+        -0.1857730746269226
+      ],
+      "runtimeBoundsMax": [
+        0.16684295237064362,
+        0.6993080973625183,
+        -0.07663355022668839
+      ],
+      "runtimeSignedCenterX": 0.10477761924266815
+    },
+    {
+      "structureId": "anatomy:muscle:quadratus-lumborum:right",
+      "assetId": "m3-trunk:quadratus-lumborum--right",
+      "nodeName": "quadratus-lumborum--right",
+      "name": "Quadratus lumborum",
+      "fma": "fma15569",
+      "laterality": "right",
+      "authorityRegion": "abdomen",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Quadratus_lumborum_muscler",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Quadratus_lumborum_muscler",
+          "triangles": 2832,
+          "vertices": 8496,
+          "sourceGeometrySha256": "3adaf30d4996ce67c44b81983f6940c2535c5d92587fb27c0f3fc1b7af0ba481",
+          "geometrySha256": "3f4e830f57b7ec09067e0115b0dbcf3140033f16f7d7090c05d6e61e067527bc",
+          "boundsMin": [
+            -0.16684333980083466,
+            0.2011825144290924,
+            -0.1857730895280838
+          ],
+          "boundsMax": [
+            -0.04271267354488373,
+            0.6993080973625183,
+            -0.07663355022668839
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 2832,
+      "vertices": 8496,
+      "geometrySha256": "3f4e830f57b7ec09067e0115b0dbcf3140033f16f7d7090c05d6e61e067527bc",
+      "boundsMin": [
+        -0.16684333980083466,
+        0.2011825144290924,
+        -0.1857730895280838
+      ],
+      "boundsMax": [
+        -0.04271267354488373,
+        0.6993080973625183,
+        -0.07663355022668839
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "3f4e830f57b7ec09067e0115b0dbcf3140033f16f7d7090c05d6e61e067527bc",
+      "runtimeTriangles": 2832,
+      "runtimeBoundsMin": [
+        -0.16684333980083466,
+        0.2011825144290924,
+        -0.1857730895280838
+      ],
+      "runtimeBoundsMax": [
+        -0.04271267354488373,
+        0.6993080973625183,
+        -0.07663355022668839
+      ],
+      "runtimeSignedCenterX": 0.10477800667285919
+    },
+    {
+      "structureId": "anatomy:muscle:psoas-major:left",
+      "assetId": "m3-trunk:psoas-major--left",
+      "nodeName": "psoas-major--left",
+      "name": "Psoas major",
+      "fma": "fma18060",
+      "laterality": "left",
+      "authorityRegion": "abdomen/posterior-wall",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Iliopsoas grouping member; exact left/right FBX meshes are independently selectable. Keep iliacus separate.",
+      "sourceNodes": [
+        {
+          "name": "Psoas_majorl",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Iliopsoas_muscleg/Psoas_majorl",
+          "triangles": 5474,
+          "vertices": 16422,
+          "sourceGeometrySha256": "ddd9f8340def20ed5d1823b8709cfdda7b97e0351f9ec6858e0b8901f4f65c18",
+          "geometrySha256": "642c0d0847ef482ec69dd9916c1478675658fe7b4b5837ef093ceed97655b25d",
+          "boundsMin": [
+            0.019705962389707565,
+            -0.19674552977085114,
+            -0.10665494948625565
+          ],
+          "boundsMax": [
+            0.2606638967990875,
+            0.7202646136283875,
+            0.08180278539657593
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 5474,
+      "vertices": 16422,
+      "geometrySha256": "642c0d0847ef482ec69dd9916c1478675658fe7b4b5837ef093ceed97655b25d",
+      "boundsMin": [
+        0.019705962389707565,
+        -0.19674552977085114,
+        -0.10665494948625565
+      ],
+      "boundsMax": [
+        0.2606638967990875,
+        0.7202646136283875,
+        0.08180278539657593
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "642c0d0847ef482ec69dd9916c1478675658fe7b4b5837ef093ceed97655b25d",
+      "runtimeTriangles": 5474,
+      "runtimeBoundsMin": [
+        0.019705962389707565,
+        -0.19674552977085114,
+        -0.10665494948625565
+      ],
+      "runtimeBoundsMax": [
+        0.2606638967990875,
+        0.7202646136283875,
+        0.08180278539657593
+      ],
+      "runtimeSignedCenterX": 0.14018492959439754
+    },
+    {
+      "structureId": "anatomy:muscle:psoas-major:right",
+      "assetId": "m3-trunk:psoas-major--right",
+      "nodeName": "psoas-major--right",
+      "name": "Psoas major",
+      "fma": "fma18060",
+      "laterality": "right",
+      "authorityRegion": "abdomen/posterior-wall",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Iliopsoas grouping member; exact left/right FBX meshes are independently selectable. Keep iliacus separate.",
+      "sourceNodes": [
+        {
+          "name": "Psoas_majorr",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Iliopsoas_muscleg/Psoas_majorr",
+          "triangles": 5474,
+          "vertices": 16422,
+          "sourceGeometrySha256": "2ecc1a9d9250e8eb135f563452d416574e6fde4789d370056fd8ca2457f1503d",
+          "geometrySha256": "e7f8f1c5dbeb78c72d4391ecdecf9b041069a80e02989923e1d53a679ff9df45",
+          "boundsMin": [
+            -0.26066410541534424,
+            -0.19674570858478546,
+            -0.10665494203567505
+          ],
+          "boundsMax": [
+            -0.019706137478351593,
+            0.7202644348144531,
+            0.08180277049541473
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 5474,
+      "vertices": 16422,
+      "geometrySha256": "e7f8f1c5dbeb78c72d4391ecdecf9b041069a80e02989923e1d53a679ff9df45",
+      "boundsMin": [
+        -0.26066410541534424,
+        -0.19674570858478546,
+        -0.10665494203567505
+      ],
+      "boundsMax": [
+        -0.019706137478351593,
+        0.7202644348144531,
+        0.08180277049541473
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "e7f8f1c5dbeb78c72d4391ecdecf9b041069a80e02989923e1d53a679ff9df45",
+      "runtimeTriangles": 5474,
+      "runtimeBoundsMin": [
+        -0.26066410541534424,
+        -0.19674570858478546,
+        -0.10665494203567505
+      ],
+      "runtimeBoundsMax": [
+        -0.019706137478351593,
+        0.7202644348144531,
+        0.08180277049541473
+      ],
+      "runtimeSignedCenterX": 0.14018512144684792
+    },
+    {
+      "structureId": "anatomy:muscle:iliacus:left",
+      "assetId": "m3-trunk:iliacus--left",
+      "nodeName": "iliacus--left",
+      "name": "Iliacus",
+      "fma": "fma22310",
+      "laterality": "left",
+      "authorityRegion": "abdomen/posterior-wall",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Iliopsoas grouping member; exact left/right FBX meshes are independently selectable. Keep psoas major separate.",
+      "sourceNodes": [
+        {
+          "name": "Iliacus_musclel",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Iliopsoas_muscleg/Iliacus_musclel",
+          "triangles": 4354,
+          "vertices": 13062,
+          "sourceGeometrySha256": "69e5207e1018e679d3f7340c29222ba11dbb93ecb9cebaf1ec07c01f0c1a4cb0",
+          "geometrySha256": "6b694fa32c441293172d5be2c5f915cf8f1174b5b512643448892ca10d04e203",
+          "boundsMin": [
+            0.15106777846813202,
+            -0.20486699044704437,
+            -0.09789425879716873
+          ],
+          "boundsMax": [
+            0.2865690588951111,
+            0.3540709316730499,
+            0.11020347476005554
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 4354,
+      "vertices": 13062,
+      "geometrySha256": "6b694fa32c441293172d5be2c5f915cf8f1174b5b512643448892ca10d04e203",
+      "boundsMin": [
+        0.15106777846813202,
+        -0.20486699044704437,
+        -0.09789425879716873
+      ],
+      "boundsMax": [
+        0.2865690588951111,
+        0.3540709316730499,
+        0.11020347476005554
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "6b694fa32c441293172d5be2c5f915cf8f1174b5b512643448892ca10d04e203",
+      "runtimeTriangles": 4354,
+      "runtimeBoundsMin": [
+        0.15106777846813202,
+        -0.20486699044704437,
+        -0.09789425879716873
+      ],
+      "runtimeBoundsMax": [
+        0.2865690588951111,
+        0.3540709316730499,
+        0.11020347476005554
+      ],
+      "runtimeSignedCenterX": 0.21881841868162155
+    },
+    {
+      "structureId": "anatomy:muscle:iliacus:right",
+      "assetId": "m3-trunk:iliacus--right",
+      "nodeName": "iliacus--right",
+      "name": "Iliacus",
+      "fma": "fma22310",
+      "laterality": "right",
+      "authorityRegion": "abdomen/posterior-wall",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Iliopsoas grouping member; exact left/right FBX meshes are independently selectable. Keep psoas major separate.",
+      "sourceNodes": [
+        {
+          "name": "Iliacus_muscler",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Iliopsoas_muscleg/Iliacus_muscler",
+          "triangles": 4354,
+          "vertices": 13062,
+          "sourceGeometrySha256": "3c77514eef5654532b04b613a6e7c02f1c088a357daa59cf415505905a5a0efc",
+          "geometrySha256": "e67b0da2c697265d38a4c4541d3ec98a373ca311673a6b2d12e505a43f46be56",
+          "boundsMin": [
+            -0.2865692675113678,
+            -0.20486699044704437,
+            -0.09789425134658813
+          ],
+          "boundsMax": [
+            -0.15106798708438873,
+            0.3540709316730499,
+            0.11020347476005554
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 4354,
+      "vertices": 13062,
+      "geometrySha256": "e67b0da2c697265d38a4c4541d3ec98a373ca311673a6b2d12e505a43f46be56",
+      "boundsMin": [
+        -0.2865692675113678,
+        -0.20486699044704437,
+        -0.09789425134658813
+      ],
+      "boundsMax": [
+        -0.15106798708438873,
+        0.3540709316730499,
+        0.11020347476005554
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "e67b0da2c697265d38a4c4541d3ec98a373ca311673a6b2d12e505a43f46be56",
+      "runtimeTriangles": 4354,
+      "runtimeBoundsMin": [
+        -0.2865692675113678,
+        -0.20486699044704437,
+        -0.09789425134658813
+      ],
+      "runtimeBoundsMax": [
+        -0.15106798708438873,
+        0.3540709316730499,
+        0.11020347476005554
+      ],
+      "runtimeSignedCenterX": 0.21881862729787827
+    },
+    {
+      "structureId": "anatomy:muscle:pectoralis-minor:left",
+      "assetId": "m3-trunk:pectoralis-minor--left",
+      "nodeName": "pectoralis-minor--left",
+      "name": "Pectoralis minor",
+      "fma": "fma13109",
+      "laterality": "left",
+      "authorityRegion": "upper-girdle-interface",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Pectoralis_minor_musclel",
+          "nodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Pectoralis_minor_musclel",
+          "triangles": 4142,
+          "vertices": 12426,
+          "sourceGeometrySha256": "6f07c229996c1458e558553670a397b3946a8fa02b6d0593de24eace3c3571f3",
+          "geometrySha256": "a86eefd0b0bc678f489c2f0e912134af283d1f1c71548f751f9fbf257015de4d",
+          "boundsMin": [
+            0.18440505862236023,
+            0.9758642315864563,
+            -0.05287167429924011
+          ],
+          "boundsMax": [
+            0.3264421820640564,
+            1.3112841844558716,
+            0.17658373713493347
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 4142,
+      "vertices": 12426,
+      "geometrySha256": "a86eefd0b0bc678f489c2f0e912134af283d1f1c71548f751f9fbf257015de4d",
+      "boundsMin": [
+        0.18440505862236023,
+        0.9758642315864563,
+        -0.05287167429924011
+      ],
+      "boundsMax": [
+        0.3264421820640564,
+        1.3112841844558716,
+        0.17658373713493347
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "a86eefd0b0bc678f489c2f0e912134af283d1f1c71548f751f9fbf257015de4d",
+      "runtimeTriangles": 4142,
+      "runtimeBoundsMin": [
+        0.18440505862236023,
+        0.9758642315864563,
+        -0.05287167429924011
+      ],
+      "runtimeBoundsMax": [
+        0.3264421820640564,
+        1.3112841844558716,
+        0.17658373713493347
+      ],
+      "runtimeSignedCenterX": 0.2554236203432083
+    },
+    {
+      "structureId": "anatomy:muscle:pectoralis-minor:right",
+      "assetId": "m3-trunk:pectoralis-minor--right",
+      "nodeName": "pectoralis-minor--right",
+      "name": "Pectoralis minor",
+      "fma": "fma13109",
+      "laterality": "right",
+      "authorityRegion": "upper-girdle-interface",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Pectoralis_minor_muscler",
+          "nodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Pectoralis_minor_muscler",
+          "triangles": 4142,
+          "vertices": 12426,
+          "sourceGeometrySha256": "b6f71be2795dbe26c2e20b54cb93a6eaa41822739240120ac1349195dce3db02",
+          "geometrySha256": "a3fd4576319a91b77faab1f86c219f8a3c20b7e5b8ae348dd3b72f1036064b80",
+          "boundsMin": [
+            -0.32644253969192505,
+            0.9758646488189697,
+            -0.05287156626582146
+          ],
+          "boundsMax": [
+            -0.18440541625022888,
+            1.3112845420837402,
+            0.17658378183841705
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 4142,
+      "vertices": 12426,
+      "geometrySha256": "a3fd4576319a91b77faab1f86c219f8a3c20b7e5b8ae348dd3b72f1036064b80",
+      "boundsMin": [
+        -0.32644253969192505,
+        0.9758646488189697,
+        -0.05287156626582146
+      ],
+      "boundsMax": [
+        -0.18440541625022888,
+        1.3112845420837402,
+        0.17658378183841705
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "a3fd4576319a91b77faab1f86c219f8a3c20b7e5b8ae348dd3b72f1036064b80",
+      "runtimeTriangles": 4142,
+      "runtimeBoundsMin": [
+        -0.32644253969192505,
+        0.9758646488189697,
+        -0.05287156626582146
+      ],
+      "runtimeBoundsMax": [
+        -0.18440541625022888,
+        1.3112845420837402,
+        0.17658378183841705
+      ],
+      "runtimeSignedCenterX": 0.25542397797107697
+    },
+    {
+      "structureId": "anatomy:muscle:subclavius:left",
+      "assetId": "m3-trunk:subclavius--left",
+      "nodeName": "subclavius--left",
+      "name": "Subclavius",
+      "fma": "fma13410",
+      "laterality": "left",
+      "authorityRegion": "upper-girdle-interface",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Subclavius_musclel",
+          "nodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Subclavius_musclel",
+          "triangles": 794,
+          "vertices": 2382,
+          "sourceGeometrySha256": "dd4461cb4d1c85ee64da485d73c584147a38b85123f649091e38209841236120",
+          "geometrySha256": "fd8ac42809024372addb50a1b2d71ee834e60b9ed38e9f3c2f35dfbb359915d7",
+          "boundsMin": [
+            0.06511007249355316,
+            1.2740347385406494,
+            -0.03844738006591797
+          ],
+          "boundsMax": [
+            0.2452951818704605,
+            1.3409961462020874,
+            0.11020094156265259
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 794,
+      "vertices": 2382,
+      "geometrySha256": "fd8ac42809024372addb50a1b2d71ee834e60b9ed38e9f3c2f35dfbb359915d7",
+      "boundsMin": [
+        0.06511007249355316,
+        1.2740347385406494,
+        -0.03844738006591797
+      ],
+      "boundsMax": [
+        0.2452951818704605,
+        1.3409961462020874,
+        0.11020094156265259
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "fd8ac42809024372addb50a1b2d71ee834e60b9ed38e9f3c2f35dfbb359915d7",
+      "runtimeTriangles": 794,
+      "runtimeBoundsMin": [
+        0.06511007249355316,
+        1.2740347385406494,
+        -0.03844738006591797
+      ],
+      "runtimeBoundsMax": [
+        0.2452951818704605,
+        1.3409961462020874,
+        0.11020094156265259
+      ],
+      "runtimeSignedCenterX": 0.15520262718200684
+    },
+    {
+      "structureId": "anatomy:muscle:subclavius:right",
+      "assetId": "m3-trunk:subclavius--right",
+      "nodeName": "subclavius--right",
+      "name": "Subclavius",
+      "fma": "fma13410",
+      "laterality": "right",
+      "authorityRegion": "upper-girdle-interface",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Subclavius_muscler",
+          "nodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Subclavius_muscler",
+          "triangles": 794,
+          "vertices": 2382,
+          "sourceGeometrySha256": "881a694518d7cd74d8eecb398b79980da12756dc3957be99a9dad249c9e06678",
+          "geometrySha256": "70ca4ff493c76f8a72429a0af3a75de9e1eda46faceef8c7c50cbb3252314f05",
+          "boundsMin": [
+            -0.24529552459716797,
+            1.274035096168518,
+            -0.03844727948307991
+          ],
+          "boundsMax": [
+            -0.06511041522026062,
+            1.3409961462020874,
+            0.11020100116729736
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 794,
+      "vertices": 2382,
+      "geometrySha256": "70ca4ff493c76f8a72429a0af3a75de9e1eda46faceef8c7c50cbb3252314f05",
+      "boundsMin": [
+        -0.24529552459716797,
+        1.274035096168518,
+        -0.03844727948307991
+      ],
+      "boundsMax": [
+        -0.06511041522026062,
+        1.3409961462020874,
+        0.11020100116729736
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "70ca4ff493c76f8a72429a0af3a75de9e1eda46faceef8c7c50cbb3252314f05",
+      "runtimeTriangles": 794,
+      "runtimeBoundsMin": [
+        -0.24529552459716797,
+        1.274035096168518,
+        -0.03844727948307991
+      ],
+      "runtimeBoundsMax": [
+        -0.06511041522026062,
+        1.3409961462020874,
+        0.11020100116729736
+      ],
+      "runtimeSignedCenterX": 0.1552029699087143
+    },
+    {
+      "structureId": "anatomy:muscle:rhomboid-major:left",
+      "assetId": "m3-trunk:rhomboid-major--left",
+      "nodeName": "rhomboid-major--left",
+      "name": "Rhomboid major",
+      "fma": "fma13379",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Rhomboid_major_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Rhomboid_major_musclel",
+          "triangles": 4800,
+          "vertices": 14400,
+          "sourceGeometrySha256": "68d938ea24cc1e108af0f47c9bf2ed4701256345c7f471b73a023b2ec10fbd67",
+          "geometrySha256": "7f9770f8dba77e1c86207f3155ca1381c79f3832c9c20eaf621215fd8006dd80",
+          "boundsMin": [
+            -0.0024517448619008064,
+            0.9706794619560242,
+            -0.2811548709869385
+          ],
+          "boundsMax": [
+            0.21121880412101746,
+            1.4052884578704834,
+            -0.20648470520973206
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 4800,
+      "vertices": 14400,
+      "geometrySha256": "7f9770f8dba77e1c86207f3155ca1381c79f3832c9c20eaf621215fd8006dd80",
+      "boundsMin": [
+        -0.0024517448619008064,
+        0.9706794619560242,
+        -0.2811548709869385
+      ],
+      "boundsMax": [
+        0.21121880412101746,
+        1.4052884578704834,
+        -0.20648470520973206
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "7f9770f8dba77e1c86207f3155ca1381c79f3832c9c20eaf621215fd8006dd80",
+      "runtimeTriangles": 4800,
+      "runtimeBoundsMin": [
+        -0.0024517448619008064,
+        0.9706794619560242,
+        -0.2811548709869385
+      ],
+      "runtimeBoundsMax": [
+        0.21121880412101746,
+        1.4052884578704834,
+        -0.20648470520973206
+      ],
+      "runtimeSignedCenterX": 0.10438352962955832
+    },
+    {
+      "structureId": "anatomy:muscle:rhomboid-major:right",
+      "assetId": "m3-trunk:rhomboid-major--right",
+      "nodeName": "rhomboid-major--right",
+      "name": "Rhomboid major",
+      "fma": "fma13379",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Rhomboid_major_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Rhomboid_major_muscler",
+          "triangles": 4800,
+          "vertices": 14400,
+          "sourceGeometrySha256": "e6218bfef30920798f142d17ecb6c200f1b5821453af9d1abec3197e05c29dad",
+          "geometrySha256": "68b39d729b657934353fd7f72f324c0176588ac63a806930f7f08e27bd9773f8",
+          "boundsMin": [
+            -0.21121907234191895,
+            0.9706794619560242,
+            -0.2811548709869385
+          ],
+          "boundsMax": [
+            0.002451468724757433,
+            1.4052884578704834,
+            -0.2064846307039261
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 4800,
+      "vertices": 14400,
+      "geometrySha256": "68b39d729b657934353fd7f72f324c0176588ac63a806930f7f08e27bd9773f8",
+      "boundsMin": [
+        -0.21121907234191895,
+        0.9706794619560242,
+        -0.2811548709869385
+      ],
+      "boundsMax": [
+        0.002451468724757433,
+        1.4052884578704834,
+        -0.2064846307039261
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "68b39d729b657934353fd7f72f324c0176588ac63a806930f7f08e27bd9773f8",
+      "runtimeTriangles": 4800,
+      "runtimeBoundsMin": [
+        -0.21121907234191895,
+        0.9706794619560242,
+        -0.2811548709869385
+      ],
+      "runtimeBoundsMax": [
+        0.002451468724757433,
+        1.4052884578704834,
+        -0.2064846307039261
+      ],
+      "runtimeSignedCenterX": 0.10438380180858076
+    },
+    {
+      "structureId": "anatomy:muscle:rhomboid-minor:left",
+      "assetId": "m3-trunk:rhomboid-minor--left",
+      "nodeName": "rhomboid-minor--left",
+      "name": "Rhomboid minor",
+      "fma": "fma13380",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Rhomboid_minor_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Rhomboid_minor_musclel",
+          "triangles": 1494,
+          "vertices": 4482,
+          "sourceGeometrySha256": "4ddd5d7d514914ee63a2493dcdbd000aed2d1e2e3e801548a119a1d35ca3e07f",
+          "geometrySha256": "2593fbba687d07dbae43b2caf78979a264e7919ddb645ea3d9d57bc43a411c91",
+          "boundsMin": [
+            -0.0026878812350332737,
+            1.213020920753479,
+            -0.2547577917575836
+          ],
+          "boundsMax": [
+            0.15509049594402313,
+            1.4569748640060425,
+            -0.17112396657466888
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 1494,
+      "vertices": 4482,
+      "geometrySha256": "2593fbba687d07dbae43b2caf78979a264e7919ddb645ea3d9d57bc43a411c91",
+      "boundsMin": [
+        -0.0026878812350332737,
+        1.213020920753479,
+        -0.2547577917575836
+      ],
+      "boundsMax": [
+        0.15509049594402313,
+        1.4569748640060425,
+        -0.17112396657466888
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "2593fbba687d07dbae43b2caf78979a264e7919ddb645ea3d9d57bc43a411c91",
+      "runtimeTriangles": 1494,
+      "runtimeBoundsMin": [
+        -0.0026878812350332737,
+        1.213020920753479,
+        -0.2547577917575836
+      ],
+      "runtimeBoundsMax": [
+        0.15509049594402313,
+        1.4569748640060425,
+        -0.17112396657466888
+      ],
+      "runtimeSignedCenterX": 0.07620130735449493
+    },
+    {
+      "structureId": "anatomy:muscle:rhomboid-minor:right",
+      "assetId": "m3-trunk:rhomboid-minor--right",
+      "nodeName": "rhomboid-minor--right",
+      "name": "Rhomboid minor",
+      "fma": "fma13380",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Rhomboid_minor_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Rhomboid_minor_muscler",
+          "triangles": 1494,
+          "vertices": 4482,
+          "sourceGeometrySha256": "bc47762137c6ecfa17e06bd4dce1126c149c8ec49bd8d5a7bdb29a8e9c4249a8",
+          "geometrySha256": "9783a9475351f20ed8b17f7ab53ef33599dafbc131e6722bc6e9d18c76006ecf",
+          "boundsMin": [
+            -0.15509077906608582,
+            1.213020920753479,
+            -0.2547577917575836
+          ],
+          "boundsMax": [
+            0.0026876130141317844,
+            1.4569748640060425,
+            -0.1711239367723465
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 1494,
+      "vertices": 4482,
+      "geometrySha256": "9783a9475351f20ed8b17f7ab53ef33599dafbc131e6722bc6e9d18c76006ecf",
+      "boundsMin": [
+        -0.15509077906608582,
+        1.213020920753479,
+        -0.2547577917575836
+      ],
+      "boundsMax": [
+        0.0026876130141317844,
+        1.4569748640060425,
+        -0.1711239367723465
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "9783a9475351f20ed8b17f7ab53ef33599dafbc131e6722bc6e9d18c76006ecf",
+      "runtimeTriangles": 1494,
+      "runtimeBoundsMin": [
+        -0.15509077906608582,
+        1.213020920753479,
+        -0.2547577917575836
+      ],
+      "runtimeBoundsMax": [
+        0.0026876130141317844,
+        1.4569748640060425,
+        -0.1711239367723465
+      ],
+      "runtimeSignedCenterX": 0.07620158302597702
+    },
+    {
+      "structureId": "anatomy:muscle:serratus-posterior-superior:left",
+      "assetId": "m3-trunk:serratus-posterior-superior--left",
+      "nodeName": "serratus-posterior-superior--left",
+      "name": "Serratus posterior superior",
+      "fma": null,
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist. FMA identifier not established by the pinned Bot1 reference inventory; do not invent one in runtime.",
+      "sourceNodes": [
+        {
+          "name": "Serratus_posterior_superior_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Serratus_posterior_superior_musclel",
+          "triangles": 5518,
+          "vertices": 16554,
+          "sourceGeometrySha256": "125f20a8899f2c5ddcce7cb6eb04c3034e74cb6d0fb70971c2cf57f9b6cee5b3",
+          "geometrySha256": "f030aad775825b4f493c179a21da9be45fa5ed5700b9dfe226ec043b9cd85df3",
+          "boundsMin": [
+            -0.0036289887502789497,
+            1.1611580848693848,
+            -0.23384951055049896
+          ],
+          "boundsMax": [
+            0.250911146402359,
+            1.4646505117416382,
+            -0.0735965147614479
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 5518,
+      "vertices": 16554,
+      "geometrySha256": "f030aad775825b4f493c179a21da9be45fa5ed5700b9dfe226ec043b9cd85df3",
+      "boundsMin": [
+        -0.0036289887502789497,
+        1.1611580848693848,
+        -0.23384951055049896
+      ],
+      "boundsMax": [
+        0.250911146402359,
+        1.4646505117416382,
+        -0.0735965147614479
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "f030aad775825b4f493c179a21da9be45fa5ed5700b9dfe226ec043b9cd85df3",
+      "runtimeTriangles": 5518,
+      "runtimeBoundsMin": [
+        -0.0036289887502789497,
+        1.1611580848693848,
+        -0.23384951055049896
+      ],
+      "runtimeBoundsMax": [
+        0.250911146402359,
+        1.4646505117416382,
+        -0.0735965147614479
+      ],
+      "runtimeSignedCenterX": 0.12364107882604003
+    },
+    {
+      "structureId": "anatomy:muscle:serratus-posterior-superior:right",
+      "assetId": "m3-trunk:serratus-posterior-superior--right",
+      "nodeName": "serratus-posterior-superior--right",
+      "name": "Serratus posterior superior",
+      "fma": null,
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist. FMA identifier not established by the pinned Bot1 reference inventory; do not invent one in runtime.",
+      "sourceNodes": [
+        {
+          "name": "Serratus_posterior_superior_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Serratus_posterior_superior_muscler",
+          "triangles": 5518,
+          "vertices": 16554,
+          "sourceGeometrySha256": "14364f4780cdbac7ed3ce7bf39d96918e2be5136b5ccb5130ed83e19f708c3d7",
+          "geometrySha256": "580df82919e216d364956b6387039e71ff68a9feed89ade2fc3b4ad15a312fa9",
+          "boundsMin": [
+            -0.2509113848209381,
+            1.1611580848693848,
+            -0.23384954035282135
+          ],
+          "boundsMax": [
+            0.003628718201071024,
+            1.4646505117416382,
+            -0.0735965296626091
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 5518,
+      "vertices": 16554,
+      "geometrySha256": "580df82919e216d364956b6387039e71ff68a9feed89ade2fc3b4ad15a312fa9",
+      "boundsMin": [
+        -0.2509113848209381,
+        1.1611580848693848,
+        -0.23384954035282135
+      ],
+      "boundsMax": [
+        0.003628718201071024,
+        1.4646505117416382,
+        -0.0735965296626091
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "580df82919e216d364956b6387039e71ff68a9feed89ade2fc3b4ad15a312fa9",
+      "runtimeTriangles": 5518,
+      "runtimeBoundsMin": [
+        -0.2509113848209381,
+        1.1611580848693848,
+        -0.23384954035282135
+      ],
+      "runtimeBoundsMax": [
+        0.003628718201071024,
+        1.4646505117416382,
+        -0.0735965296626091
+      ],
+      "runtimeSignedCenterX": 0.12364133330993354
+    },
+    {
+      "structureId": "anatomy:muscle:serratus-posterior-inferior:left",
+      "assetId": "m3-trunk:serratus-posterior-inferior--left",
+      "nodeName": "serratus-posterior-inferior--left",
+      "name": "Serratus posterior inferior",
+      "fma": null,
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist. FMA identifier not established by the pinned Bot1 reference inventory; do not invent one in runtime.",
+      "sourceNodes": [
+        {
+          "name": "Serratus_posterior_inferior_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Serratus_posterior_inferior_musclel",
+          "triangles": 8958,
+          "vertices": 26874,
+          "sourceGeometrySha256": "5608288a52f40d3bf72551e5f19fc4a739d7222d8be9de4be56642d22eb200e0",
+          "geometrySha256": "e63f02fd774946376e548044a359dc4b11725c5a1284e3eb64e74def4c88e55c",
+          "boundsMin": [
+            -0.006242480129003525,
+            0.39716652035713196,
+            -0.2363845407962799
+          ],
+          "boundsMax": [
+            0.26813623309135437,
+            0.8282274603843689,
+            -0.14677566289901733
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 8958,
+      "vertices": 26874,
+      "geometrySha256": "e63f02fd774946376e548044a359dc4b11725c5a1284e3eb64e74def4c88e55c",
+      "boundsMin": [
+        -0.006242480129003525,
+        0.39716652035713196,
+        -0.2363845407962799
+      ],
+      "boundsMax": [
+        0.26813623309135437,
+        0.8282274603843689,
+        -0.14677566289901733
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "e63f02fd774946376e548044a359dc4b11725c5a1284e3eb64e74def4c88e55c",
+      "runtimeTriangles": 8958,
+      "runtimeBoundsMin": [
+        -0.006242480129003525,
+        0.39716652035713196,
+        -0.2363845407962799
+      ],
+      "runtimeBoundsMax": [
+        0.26813623309135437,
+        0.8282274603843689,
+        -0.14677566289901733
+      ],
+      "runtimeSignedCenterX": 0.13094687648117542
+    },
+    {
+      "structureId": "anatomy:muscle:serratus-posterior-inferior:right",
+      "assetId": "m3-trunk:serratus-posterior-inferior--right",
+      "nodeName": "serratus-posterior-inferior--right",
+      "name": "Serratus posterior inferior",
+      "fma": null,
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right FBX meshes exist. FMA identifier not established by the pinned Bot1 reference inventory; do not invent one in runtime.",
+      "sourceNodes": [
+        {
+          "name": "Serratus_posterior_inferior_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Serratus_posterior_inferior_muscler",
+          "triangles": 8958,
+          "vertices": 26874,
+          "sourceGeometrySha256": "b1a9a4e0bbdbd23371b9a9b3316d83f0650d2e84f8bbd8b27c678900a2da444a",
+          "geometrySha256": "2d3945c2c0a5a27475fb8d0fc4e561d949f726f619308ee3c9fce96679d7dc0e",
+          "boundsMin": [
+            -0.26813650131225586,
+            0.39716652035713196,
+            -0.23638451099395752
+          ],
+          "boundsMax": [
+            0.00624220771715045,
+            0.8282274603843689,
+            -0.14677564799785614
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 8958,
+      "vertices": 26874,
+      "geometrySha256": "2d3945c2c0a5a27475fb8d0fc4e561d949f726f619308ee3c9fce96679d7dc0e",
+      "boundsMin": [
+        -0.26813650131225586,
+        0.39716652035713196,
+        -0.23638451099395752
+      ],
+      "boundsMax": [
+        0.00624220771715045,
+        0.8282274603843689,
+        -0.14677564799785614
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "2d3945c2c0a5a27475fb8d0fc4e561d949f726f619308ee3c9fce96679d7dc0e",
+      "runtimeTriangles": 8958,
+      "runtimeBoundsMin": [
+        -0.26813650131225586,
+        0.39716652035713196,
+        -0.23638451099395752
+      ],
+      "runtimeBoundsMax": [
+        0.00624220771715045,
+        0.8282274603843689,
+        -0.14677564799785614
+      ],
+      "runtimeSignedCenterX": 0.1309471467975527
+    },
+    {
+      "structureId": "anatomy:muscle:iliocostalis-thoracis:left",
+      "assetId": "m3-trunk:iliocostalis-thoracis--left",
+      "nodeName": "iliocostalis-thoracis--left",
+      "name": "Iliocostalis thoracis",
+      "fma": "fma22703",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Iliocostalis_thoracis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_thoracis_musclel",
+          "triangles": 5772,
+          "vertices": 17316,
+          "sourceGeometrySha256": "0bfff829f7d08bdaa1a31af7e2bb522c8288b2f4fd9b003134951eb6fd1616fb",
+          "geometrySha256": "23268f6c75c7307cbb4aa5fdc0ee935f09c6268f7d357a4c89aa052d1eb34b5a",
+          "boundsMin": [
+            0.09361165016889572,
+            0.6430134177207947,
+            -0.2557011842727661
+          ],
+          "boundsMax": [
+            0.2255740910768509,
+            1.4068045616149902,
+            -0.06371480226516724
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 5772,
+      "vertices": 17316,
+      "geometrySha256": "23268f6c75c7307cbb4aa5fdc0ee935f09c6268f7d357a4c89aa052d1eb34b5a",
+      "boundsMin": [
+        0.09361165016889572,
+        0.6430134177207947,
+        -0.2557011842727661
+      ],
+      "boundsMax": [
+        0.2255740910768509,
+        1.4068045616149902,
+        -0.06371480226516724
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "23268f6c75c7307cbb4aa5fdc0ee935f09c6268f7d357a4c89aa052d1eb34b5a",
+      "runtimeTriangles": 5772,
+      "runtimeBoundsMin": [
+        0.09361165016889572,
+        0.6430134177207947,
+        -0.2557011842727661
+      ],
+      "runtimeBoundsMax": [
+        0.2255740910768509,
+        1.4068045616149902,
+        -0.06371480226516724
+      ],
+      "runtimeSignedCenterX": 0.1595928706228733
+    },
+    {
+      "structureId": "anatomy:muscle:iliocostalis-thoracis:right",
+      "assetId": "m3-trunk:iliocostalis-thoracis--right",
+      "nodeName": "iliocostalis-thoracis--right",
+      "name": "Iliocostalis thoracis",
+      "fma": "fma22703",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Iliocostalis_thoracis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_thoracis_muscler",
+          "triangles": 5772,
+          "vertices": 17316,
+          "sourceGeometrySha256": "56b802c22b49006d09d8722e47fe94d202367dca62475f40c424a77c7164dbda",
+          "geometrySha256": "d02e4421b7fcb3c840cfd41150b3d48860c6579a5826ca6c610bed5ca0b6db5e",
+          "boundsMin": [
+            -0.22557446360588074,
+            0.6430132389068604,
+            -0.25570109486579895
+          ],
+          "boundsMax": [
+            -0.09361203014850616,
+            1.4068045616149902,
+            -0.06371455639600754
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 5772,
+      "vertices": 17316,
+      "geometrySha256": "d02e4421b7fcb3c840cfd41150b3d48860c6579a5826ca6c610bed5ca0b6db5e",
+      "boundsMin": [
+        -0.22557446360588074,
+        0.6430132389068604,
+        -0.25570109486579895
+      ],
+      "boundsMax": [
+        -0.09361203014850616,
+        1.4068045616149902,
+        -0.06371455639600754
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "d02e4421b7fcb3c840cfd41150b3d48860c6579a5826ca6c610bed5ca0b6db5e",
+      "runtimeTriangles": 5772,
+      "runtimeBoundsMin": [
+        -0.22557446360588074,
+        0.6430132389068604,
+        -0.25570109486579895
+      ],
+      "runtimeBoundsMax": [
+        -0.09361203014850616,
+        1.4068045616149902,
+        -0.06371455639600754
+      ],
+      "runtimeSignedCenterX": 0.15959324687719345
+    },
+    {
+      "structureId": "anatomy:muscle:iliocostalis-lumborum:left",
+      "assetId": "m3-trunk:iliocostalis-lumborum--left",
+      "nodeName": "iliocostalis-lumborum--left",
+      "name": "Iliocostalis lumborum",
+      "fma": "fma22702",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Iliocostalis_lumborum_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_lumborum_musclel",
+          "triangles": 10038,
+          "vertices": 30114,
+          "sourceGeometrySha256": "82e0e5e27704c9eb9c29f238605297a77509a0b482a54d8dc352042edd67d6b0",
+          "geometrySha256": "dff351c22cfb6b5d3536c6364b7ae7bfa37872d688e62e51f9341469596a93ce",
+          "boundsMin": [
+            0.02431494928896427,
+            0.06416837126016617,
+            -0.23682492971420288
+          ],
+          "boundsMax": [
+            0.25253966450691223,
+            1.0061542987823486,
+            -0.12215369939804077
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 10038,
+      "vertices": 30114,
+      "geometrySha256": "dff351c22cfb6b5d3536c6364b7ae7bfa37872d688e62e51f9341469596a93ce",
+      "boundsMin": [
+        0.02431494928896427,
+        0.06416837126016617,
+        -0.23682492971420288
+      ],
+      "boundsMax": [
+        0.25253966450691223,
+        1.0061542987823486,
+        -0.12215369939804077
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "dff351c22cfb6b5d3536c6364b7ae7bfa37872d688e62e51f9341469596a93ce",
+      "runtimeTriangles": 10038,
+      "runtimeBoundsMin": [
+        0.02431494928896427,
+        0.06416837126016617,
+        -0.23682492971420288
+      ],
+      "runtimeBoundsMax": [
+        0.25253966450691223,
+        1.0061542987823486,
+        -0.12215369939804077
+      ],
+      "runtimeSignedCenterX": 0.13842730689793825
+    },
+    {
+      "structureId": "anatomy:muscle:iliocostalis-lumborum:right",
+      "assetId": "m3-trunk:iliocostalis-lumborum--right",
+      "nodeName": "iliocostalis-lumborum--right",
+      "name": "Iliocostalis lumborum",
+      "fma": "fma22702",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Iliocostalis_lumborum_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_lumborum_muscler",
+          "triangles": 10038,
+          "vertices": 30114,
+          "sourceGeometrySha256": "89e486e62fdb1ea0ab935f5f9bb997540e221b9cb6c47d3f4b13fa6486b982ac",
+          "geometrySha256": "b678a8d9037de1351b9cf00de4ab05fb9ab9914f8e908328dde49db87bcfe20c",
+          "boundsMin": [
+            -0.2525399625301361,
+            0.06416837126016617,
+            -0.23682467639446259
+          ],
+          "boundsMax": [
+            -0.02431531995534897,
+            1.0061542987823486,
+            -0.1221536323428154
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 10038,
+      "vertices": 30114,
+      "geometrySha256": "b678a8d9037de1351b9cf00de4ab05fb9ab9914f8e908328dde49db87bcfe20c",
+      "boundsMin": [
+        -0.2525399625301361,
+        0.06416837126016617,
+        -0.23682467639446259
+      ],
+      "boundsMax": [
+        -0.02431531995534897,
+        1.0061542987823486,
+        -0.1221536323428154
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "b678a8d9037de1351b9cf00de4ab05fb9ab9914f8e908328dde49db87bcfe20c",
+      "runtimeTriangles": 10038,
+      "runtimeBoundsMin": [
+        -0.2525399625301361,
+        0.06416837126016617,
+        -0.23682467639446259
+      ],
+      "runtimeBoundsMax": [
+        -0.02431531995534897,
+        1.0061542987823486,
+        -0.1221536323428154
+      ],
+      "runtimeSignedCenterX": 0.13842764124274254
+    },
+    {
+      "structureId": "anatomy:muscle:longissimus-thoracis:left",
+      "assetId": "m3-trunk:longissimus-thoracis--left",
+      "nodeName": "longissimus-thoracis--left",
+      "name": "Longissimus thoracis",
+      "fma": "fma22709",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Longissimus_thoracis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_thoracis_musclel",
+          "triangles": 9652,
+          "vertices": 28956,
+          "sourceGeometrySha256": "0a7966a13715199a997f01618cda075115d92068ee0fa9d12763af018140551b",
+          "geometrySha256": "64c7c1655bd1e69b70d08d8afd89ab0e887f76cdef9a6fcecc41ea70b92c9128",
+          "boundsMin": [
+            -0.004017793573439121,
+            0.10563357919454575,
+            -0.253181129693985
+          ],
+          "boundsMax": [
+            0.1699654757976532,
+            1.4288251399993896,
+            -0.07518447935581207
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 9652,
+      "vertices": 28956,
+      "geometrySha256": "64c7c1655bd1e69b70d08d8afd89ab0e887f76cdef9a6fcecc41ea70b92c9128",
+      "boundsMin": [
+        -0.004017793573439121,
+        0.10563357919454575,
+        -0.253181129693985
+      ],
+      "boundsMax": [
+        0.1699654757976532,
+        1.4288251399993896,
+        -0.07518447935581207
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "64c7c1655bd1e69b70d08d8afd89ab0e887f76cdef9a6fcecc41ea70b92c9128",
+      "runtimeTriangles": 9652,
+      "runtimeBoundsMin": [
+        -0.004017793573439121,
+        0.10563357919454575,
+        -0.253181129693985
+      ],
+      "runtimeBoundsMax": [
+        0.1699654757976532,
+        1.4288251399993896,
+        -0.07518447935581207
+      ],
+      "runtimeSignedCenterX": 0.08297384111210704
+    },
+    {
+      "structureId": "anatomy:muscle:longissimus-thoracis:right",
+      "assetId": "m3-trunk:longissimus-thoracis--right",
+      "nodeName": "longissimus-thoracis--right",
+      "name": "Longissimus thoracis",
+      "fma": "fma22709",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Longissimus_thoracis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_thoracis_muscler",
+          "triangles": 9652,
+          "vertices": 28956,
+          "sourceGeometrySha256": "9d3c2b5689df428d4e2ef9a220593ec39a4f7a14f19cf0038d8dabf1b38671d5",
+          "geometrySha256": "a4cd42744eb81acfd6a273456dbab4b089556574cb2a9e2f4d90bf544cd76a15",
+          "boundsMin": [
+            -0.16996580362319946,
+            0.10563357919454575,
+            -0.2531810402870178
+          ],
+          "boundsMax": [
+            0.004017470870167017,
+            1.4288251399993896,
+            -0.07518427073955536
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 9652,
+      "vertices": 28956,
+      "geometrySha256": "a4cd42744eb81acfd6a273456dbab4b089556574cb2a9e2f4d90bf544cd76a15",
+      "boundsMin": [
+        -0.16996580362319946,
+        0.10563357919454575,
+        -0.2531810402870178
+      ],
+      "boundsMax": [
+        0.004017470870167017,
+        1.4288251399993896,
+        -0.07518427073955536
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "a4cd42744eb81acfd6a273456dbab4b089556574cb2a9e2f4d90bf544cd76a15",
+      "runtimeTriangles": 9652,
+      "runtimeBoundsMin": [
+        -0.16996580362319946,
+        0.10563357919454575,
+        -0.2531810402870178
+      ],
+      "runtimeBoundsMax": [
+        0.004017470870167017,
+        1.4288251399993896,
+        -0.07518427073955536
+      ],
+      "runtimeSignedCenterX": 0.08297416637651622
+    },
+    {
+      "structureId": "anatomy:muscle:spinalis-thoracis:left",
+      "assetId": "m3-trunk:spinalis-thoracis--left",
+      "nodeName": "spinalis-thoracis--left",
+      "name": "Spinalis thoracis",
+      "fma": "fma22765",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Spinalis_thoracis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_thoracis_musclel",
+          "triangles": 5532,
+          "vertices": 16596,
+          "sourceGeometrySha256": "5143151d8bf75f564548d45ab1e43aa5cbcb0769432660f21dbc564da8046651",
+          "geometrySha256": "bc62969ac6e3d2452a3d9f211ba7bd2f81a0581110e280f8c68c1193dbf4d050",
+          "boundsMin": [
+            -0.0023270179517567158,
+            0.425955593585968,
+            -0.2556667923927307
+          ],
+          "boundsMax": [
+            0.028206367045640945,
+            1.3370379209518433,
+            -0.1363639086484909
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 5532,
+      "vertices": 16596,
+      "geometrySha256": "bc62969ac6e3d2452a3d9f211ba7bd2f81a0581110e280f8c68c1193dbf4d050",
+      "boundsMin": [
+        -0.0023270179517567158,
+        0.425955593585968,
+        -0.2556667923927307
+      ],
+      "boundsMax": [
+        0.028206367045640945,
+        1.3370379209518433,
+        -0.1363639086484909
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "bc62969ac6e3d2452a3d9f211ba7bd2f81a0581110e280f8c68c1193dbf4d050",
+      "runtimeTriangles": 5532,
+      "runtimeBoundsMin": [
+        -0.0023270179517567158,
+        0.425955593585968,
+        -0.2556667923927307
+      ],
+      "runtimeBoundsMax": [
+        0.028206367045640945,
+        1.3370379209518433,
+        -0.1363639086484909
+      ],
+      "runtimeSignedCenterX": 0.012939674546942115
+    },
+    {
+      "structureId": "anatomy:muscle:spinalis-thoracis:right",
+      "assetId": "m3-trunk:spinalis-thoracis--right",
+      "nodeName": "spinalis-thoracis--right",
+      "name": "Spinalis thoracis",
+      "fma": "fma22765",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Spinalis_thoracis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_thoracis_muscler",
+          "triangles": 5532,
+          "vertices": 16596,
+          "sourceGeometrySha256": "7ec4f70781bc178066a5b8a8538a3fb13e86549f03921112ed2665cd6466bea3",
+          "geometrySha256": "c78f3125d5d90b48b76526c3d18fd48fa82226e702af85082d87a8fb6d04e76c",
+          "boundsMin": [
+            -0.02820664271712303,
+            0.425955593585968,
+            -0.25566673278808594
+          ],
+          "boundsMax": [
+            0.002326744142919779,
+            1.3370379209518433,
+            -0.13636407256126404
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 5532,
+      "vertices": 16596,
+      "geometrySha256": "c78f3125d5d90b48b76526c3d18fd48fa82226e702af85082d87a8fb6d04e76c",
+      "boundsMin": [
+        -0.02820664271712303,
+        0.425955593585968,
+        -0.25566673278808594
+      ],
+      "boundsMax": [
+        0.002326744142919779,
+        1.3370379209518433,
+        -0.13636407256126404
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "c78f3125d5d90b48b76526c3d18fd48fa82226e702af85082d87a8fb6d04e76c",
+      "runtimeTriangles": 5532,
+      "runtimeBoundsMin": [
+        -0.02820664271712303,
+        0.425955593585968,
+        -0.25566673278808594
+      ],
+      "runtimeBoundsMax": [
+        0.002326744142919779,
+        1.3370379209518433,
+        -0.13636407256126404
+      ],
+      "runtimeSignedCenterX": 0.012939949287101626
+    },
+    {
+      "structureId": "anatomy:muscle:semispinalis-thoracis:left",
+      "assetId": "m3-trunk:semispinalis-thoracis--left",
+      "nodeName": "semispinalis-thoracis--left",
+      "name": "Semispinalis thoracis",
+      "fma": "fma22828",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/transversospinales",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right authored transversospinales meshes.",
+      "sourceNodes": [
+        {
+          "name": "Semispinalis_thoracis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_thoracis_musclel",
+          "triangles": 4972,
+          "vertices": 14916,
+          "sourceGeometrySha256": "f8456ed18f6a8645a3c67ec78907ed48965ec9bf279f0caafd71967ebca75dd8",
+          "geometrySha256": "ab695fd98aca35283db25890a4d0036cd9dfdf9b6213c4f6784cf1a9ec044d6a",
+          "boundsMin": [
+            -0.0030289411079138517,
+            0.7060112953186035,
+            -0.24695256352424622
+          ],
+          "boundsMax": [
+            0.08238566666841507,
+            1.3850091695785522,
+            -0.14838135242462158
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 4972,
+      "vertices": 14916,
+      "geometrySha256": "ab695fd98aca35283db25890a4d0036cd9dfdf9b6213c4f6784cf1a9ec044d6a",
+      "boundsMin": [
+        -0.0030289411079138517,
+        0.7060112953186035,
+        -0.24695256352424622
+      ],
+      "boundsMax": [
+        0.08238566666841507,
+        1.3850091695785522,
+        -0.14838135242462158
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "ab695fd98aca35283db25890a4d0036cd9dfdf9b6213c4f6784cf1a9ec044d6a",
+      "runtimeTriangles": 4972,
+      "runtimeBoundsMin": [
+        -0.0030289411079138517,
+        0.7060112953186035,
+        -0.24695256352424622
+      ],
+      "runtimeBoundsMax": [
+        0.08238566666841507,
+        1.3850091695785522,
+        -0.14838135242462158
+      ],
+      "runtimeSignedCenterX": 0.03967836278025061
+    },
+    {
+      "structureId": "anatomy:muscle:semispinalis-thoracis:right",
+      "assetId": "m3-trunk:semispinalis-thoracis--right",
+      "nodeName": "semispinalis-thoracis--right",
+      "name": "Semispinalis thoracis",
+      "fma": "fma22828",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/transversospinales",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact left/right authored transversospinales meshes.",
+      "sourceNodes": [
+        {
+          "name": "Semispinalis_thoracis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_thoracis_muscler",
+          "triangles": 4972,
+          "vertices": 14916,
+          "sourceGeometrySha256": "e2ae54a58d4488ef8ef2f8742adedc4bcf3f9da8f37aa3777fb458a408ef714e",
+          "geometrySha256": "f74d6911febaaf4941d8f22fc17752f1e84acb1c646c431390969a8ac76489b0",
+          "boundsMin": [
+            -0.08238594979047775,
+            0.7060109376907349,
+            -0.24695247411727905
+          ],
+          "boundsMax": [
+            0.003028683830052614,
+            1.3850088119506836,
+            -0.14838138222694397
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 4972,
+      "vertices": 14916,
+      "geometrySha256": "f74d6911febaaf4941d8f22fc17752f1e84acb1c646c431390969a8ac76489b0",
+      "boundsMin": [
+        -0.08238594979047775,
+        0.7060109376907349,
+        -0.24695247411727905
+      ],
+      "boundsMax": [
+        0.003028683830052614,
+        1.3850088119506836,
+        -0.14838138222694397
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "f74d6911febaaf4941d8f22fc17752f1e84acb1c646c431390969a8ac76489b0",
+      "runtimeTriangles": 4972,
+      "runtimeBoundsMin": [
+        -0.08238594979047775,
+        0.7060109376907349,
+        -0.24695247411727905
+      ],
+      "runtimeBoundsMax": [
+        0.003028683830052614,
+        1.3850088119506836,
+        -0.14838138222694397
+      ],
+      "runtimeSignedCenterX": 0.03967863298021257
+    },
+    {
+      "structureId": "anatomy:muscle:multifidus:left",
+      "assetId": "m3-trunk:multifidus--left",
+      "nodeName": "multifidus--left",
+      "name": "Multifidus",
+      "fma": "fma22827",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/transversospinales",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Whole-muscle identity requires both authored regional nodes per side. Do not promote thoracis or lumborum alone as the whole.",
+      "sourceNodes": [
+        {
+          "name": "Multifidus_thoracis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Multifidus_musclesg/Multifidus_thoracis_musclel",
+          "triangles": 3902,
+          "vertices": 11706,
+          "sourceGeometrySha256": "c64e010f072a2c44446e54916e01f44d6d8c225ee3148ba26ac0971a7fd61d69",
+          "geometrySha256": "ee9d329c7221802ffa2f2ef932a364d73c74d7cb91f1563caa7b98b0fb4ab76b",
+          "boundsMin": [
+            0.0050675696693360806,
+            0.6934533715248108,
+            -0.23559100925922394
+          ],
+          "boundsMax": [
+            0.06831347942352295,
+            1.4364745616912842,
+            -0.10914731025695801
+          ],
+          "overlapsAcceptedM2Source": false
+        },
+        {
+          "name": "Multifidus_lumborum_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Multifidus_musclesg/Multifidus_lumborum_musclel",
+          "triangles": 2820,
+          "vertices": 8460,
+          "sourceGeometrySha256": "085a23e8f4872698391da85705bbef2139f27214af1a3147f504255d8514c780",
+          "geometrySha256": "6308235a3633ce9be6143fd7047ff414a0094486f5f3ee46faa6bb864117cb69",
+          "boundsMin": [
+            0.00832687970250845,
+            0.32822534441947937,
+            -0.17106997966766357
+          ],
+          "boundsMax": [
+            0.11123763769865036,
+            0.7178972959518433,
+            -0.07558504492044449
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 6722,
+      "vertices": 20166,
+      "geometrySha256": "bcd70a92c2a39d5ca4137d421b84add7ba76312161475b03c5306c894ad2b23d",
+      "boundsMin": [
+        0.0050675696693360806,
+        0.32822534441947937,
+        -0.23559100925922394
+      ],
+      "boundsMax": [
+        0.11123763769865036,
+        1.4364745616912842,
+        -0.07558504492044449
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "bcd70a92c2a39d5ca4137d421b84add7ba76312161475b03c5306c894ad2b23d",
+      "runtimeTriangles": 6722,
+      "runtimeBoundsMin": [
+        0.0050675696693360806,
+        0.32822534441947937,
+        -0.23559100925922394
+      ],
+      "runtimeBoundsMax": [
+        0.11123763769865036,
+        1.4364745616912842,
+        -0.07558504492044449
+      ],
+      "runtimeSignedCenterX": 0.05815260368399322
+    },
+    {
+      "structureId": "anatomy:muscle:multifidus:right",
+      "assetId": "m3-trunk:multifidus--right",
+      "nodeName": "multifidus--right",
+      "name": "Multifidus",
+      "fma": "fma22827",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/transversospinales",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Whole-muscle identity requires both authored regional nodes per side. Do not promote thoracis or lumborum alone as the whole.",
+      "sourceNodes": [
+        {
+          "name": "Multifidus_thoracis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Multifidus_musclesg/Multifidus_thoracis_muscler",
+          "triangles": 3902,
+          "vertices": 11706,
+          "sourceGeometrySha256": "62a50ea8edae01016d766aec8d52044bb7e1d89e2ccdd2e7565cb71d7dea7518",
+          "geometrySha256": "160090193a29164d41af9c4c8b7cd434d5f5954168658dc63a8628a47843b14d",
+          "boundsMin": [
+            -0.06831374764442444,
+            0.6934533715248108,
+            -0.23559099435806274
+          ],
+          "boundsMax": [
+            -0.00506784301251173,
+            1.4364742040634155,
+            -0.10914719849824905
+          ],
+          "overlapsAcceptedM2Source": false
+        },
+        {
+          "name": "Multifidus_lumborum_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Multifidus_musclesg/Multifidus_lumborum_muscler",
+          "triangles": 2820,
+          "vertices": 8460,
+          "sourceGeometrySha256": "c21d232c22588ab98bf1985a152d27984034ac5b7d67cff76fb5af9ab15985ce",
+          "geometrySha256": "e064bf180677bf060a14c9f0c21871aadf95a5e7999bac836212ee205fec1ecf",
+          "boundsMin": [
+            -0.11123789846897125,
+            0.32822534441947937,
+            -0.1710699051618576
+          ],
+          "boundsMax": [
+            -0.008327149786055088,
+            0.7178972959518433,
+            -0.07558506727218628
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 6722,
+      "vertices": 20166,
+      "geometrySha256": "09ce759c6ba0875777831383eff536dca7e1ffabf1f27ffdc0e732d6db9c9abb",
+      "boundsMin": [
+        -0.11123789846897125,
+        0.32822534441947937,
+        -0.23559099435806274
+      ],
+      "boundsMax": [
+        -0.00506784301251173,
+        1.4364742040634155,
+        -0.07558506727218628
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "09ce759c6ba0875777831383eff536dca7e1ffabf1f27ffdc0e732d6db9c9abb",
+      "runtimeTriangles": 6722,
+      "runtimeBoundsMin": [
+        -0.11123789846897125,
+        0.32822534441947937,
+        -0.23559099435806274
+      ],
+      "runtimeBoundsMax": [
+        -0.00506784301251173,
+        1.4364742040634155,
+        -0.07558506727218628
+      ],
+      "runtimeSignedCenterX": 0.05815287074074149
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed; M3 transverse-arytenoid bundle 1.0.0",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original transverse arytenoid muscle separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+  "readiness": "runtime-ready",
+  "coverage": {
+    "required": 1,
+    "available": 1,
+    "planned": 0
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "bytes": 132344,
+    "sha256": "e657313e26c4925da7dfaae385671a1b2abc9bbae8e12704d9959c1c619519c3"
+  },
+  "meshes": [
+    {
+      "assetId": "m3-muscular:transverse-arytenoid:unpaired",
+      "structureId": "anatomy:muscle:transverse-arytenoid:unpaired",
+      "sourceMeshId": "z-anatomy:muscular:transverse-arytenoid:unpaired",
+      "sourceNodePaths": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Transverse_arytenoid_muscle"
+      ],
+      "nodePath": "transverse-arytenoid-unpaired",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/transverse-arytenoid.glb",
+      "laterality": "unpaired",
+      "triangles": 1822,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "e657313e26c4925da7dfaae385671a1b2abc9bbae8e12704d9959c1c619519c3"
+    }
+  ]
+}

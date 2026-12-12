@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Organ category icon</title>
+  <desc id="asset-desc">Original AN-ATOMIZED organ category icon.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M18 16 38 14 48 25 44 44 27 50 15 39Z"/>
+  <path d="M24 28 34 24 40 30 36 42 26 44Z" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="m20 36 8 2 8-6" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </g>
+</svg>

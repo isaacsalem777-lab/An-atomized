@@ -1,0 +1,163 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed; M3 eyelid-muscles bundle 1.0.0",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original eyelid muscle and parts separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+  "readiness": "runtime-ready",
+  "coverage": {
+    "required": 6,
+    "available": 6,
+    "planned": 0
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "bytes": 466928,
+    "sha256": "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786"
+  },
+  "meshes": [
+    {
+      "assetId": "m3-muscular:orbicularis-oculi:orbital:left",
+      "structureId": "anatomy:muscle:orbicularis-oculi:orbital:left",
+      "sourceMeshId": "z-anatomy:muscular:orbicularis-oculi:orbital:left",
+      "subdivisionOf": "anatomy:muscle:orbicularis-oculi:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Orbital_part_of_orbicularis_oculil",
+      "nodePath": "orbicularis-oculi-orbital-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eyelid-muscles.glb",
+      "laterality": "left",
+      "triangles": 2390,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786",
+      "sourceNode": "Orbital_part_of_orbicularis_oculil"
+    },
+    {
+      "assetId": "m3-muscular:orbicularis-oculi:orbital:right",
+      "structureId": "anatomy:muscle:orbicularis-oculi:orbital:right",
+      "sourceMeshId": "z-anatomy:muscular:orbicularis-oculi:orbital:right",
+      "subdivisionOf": "anatomy:muscle:orbicularis-oculi:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Orbital_part_of_orbicularis_oculir",
+      "nodePath": "orbicularis-oculi-orbital-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eyelid-muscles.glb",
+      "laterality": "right",
+      "triangles": 2390,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786",
+      "sourceNode": "Orbital_part_of_orbicularis_oculir"
+    },
+    {
+      "assetId": "m3-muscular:orbicularis-oculi:palpebral:left",
+      "structureId": "anatomy:muscle:orbicularis-oculi:palpebral:left",
+      "sourceMeshId": "z-anatomy:muscular:orbicularis-oculi:palpebral:left",
+      "subdivisionOf": "anatomy:muscle:orbicularis-oculi:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Palpebral_part_of_orbicularis_oculil",
+      "nodePath": "orbicularis-oculi-palpebral-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eyelid-muscles.glb",
+      "laterality": "left",
+      "triangles": 830,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786",
+      "sourceNode": "Palpebral_part_of_orbicularis_oculil"
+    },
+    {
+      "assetId": "m3-muscular:orbicularis-oculi:palpebral:right",
+      "structureId": "anatomy:muscle:orbicularis-oculi:palpebral:right",
+      "sourceMeshId": "z-anatomy:muscular:orbicularis-oculi:palpebral:right",
+      "subdivisionOf": "anatomy:muscle:orbicularis-oculi:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Palpebral_part_of_orbicularis_oculir",
+      "nodePath": "orbicularis-oculi-palpebral-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eyelid-muscles.glb",
+      "laterality": "right",
+      "triangles": 830,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786",
+      "sourceNode": "Palpebral_part_of_orbicularis_oculir"
+    },
+    {
+      "assetId": "m3-muscular:orbicularis-oculi:whole:orbital:left",
+      "structureId": "anatomy:muscle:orbicularis-oculi:left",
+      "sourceMeshId": "z-anatomy:muscular:orbicularis-oculi:whole:orbital:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Orbital_part_of_orbicularis_oculil",
+      "nodePath": "orbicularis-oculi-orbital-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eyelid-muscles.glb",
+      "laterality": "left",
+      "triangles": 2390,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "aggregateMember": "anatomy:muscle:orbicularis-oculi:orbital:left",
+      "sha256": "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786",
+      "sourceNode": "Orbital_part_of_orbicularis_oculil"
+    },
+    {
+      "assetId": "m3-muscular:orbicularis-oculi:whole:orbital:right",
+      "structureId": "anatomy:muscle:orbicularis-oculi:right",
+      "sourceMeshId": "z-anatomy:muscular:orbicularis-oculi:whole:orbital:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Orbital_part_of_orbicularis_oculir",
+      "nodePath": "orbicularis-oculi-orbital-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eyelid-muscles.glb",
+      "laterality": "right",
+      "triangles": 2390,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "aggregateMember": "anatomy:muscle:orbicularis-oculi:orbital:right",
+      "sha256": "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786",
+      "sourceNode": "Orbital_part_of_orbicularis_oculir"
+    },
+    {
+      "assetId": "m3-muscular:orbicularis-oculi:whole:palpebral:left",
+      "structureId": "anatomy:muscle:orbicularis-oculi:left",
+      "sourceMeshId": "z-anatomy:muscular:orbicularis-oculi:whole:palpebral:left",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Palpebral_part_of_orbicularis_oculil",
+      "nodePath": "orbicularis-oculi-palpebral-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eyelid-muscles.glb",
+      "laterality": "left",
+      "triangles": 830,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "aggregateMember": "anatomy:muscle:orbicularis-oculi:palpebral:left",
+      "sha256": "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786",
+      "sourceNode": "Palpebral_part_of_orbicularis_oculil"
+    },
+    {
+      "assetId": "m3-muscular:orbicularis-oculi:whole:palpebral:right",
+      "structureId": "anatomy:muscle:orbicularis-oculi:right",
+      "sourceMeshId": "z-anatomy:muscular:orbicularis-oculi:whole:palpebral:right",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Palpebral_part_of_orbicularis_oculir",
+      "nodePath": "orbicularis-oculi-palpebral-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/eyelid-muscles.glb",
+      "laterality": "right",
+      "triangles": 830,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "aggregateMember": "anatomy:muscle:orbicularis-oculi:palpebral:right",
+      "sha256": "e8be734e3d40e91043ef397a0d224960d263263f4e974dac0ee7db2b34560786",
+      "sourceNode": "Palpebral_part_of_orbicularis_oculir"
+    }
+  ]
+}

@@ -1,0 +1,1473 @@
+{
+  "id": "axiom-trunk-muscular-package",
+  "version": "1.0.0",
+  "acknowledgment": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "generated": "2026-11-27",
+  "owner": "Bot 7 / AXIOM",
+  "basisSha": "6b4114e439f5afe0b8e941ffa504b0e7b4ded9dd",
+  "bot1EvidenceSha256": "5fdb8a9f00a2a5e693f832136c7db3a91060734668541bfd343d7512876da6f1",
+  "packageRegion": "Trunk",
+  "lessonIds": [
+    "muscular-upper-torso",
+    "muscular-abdominal-wall"
+  ],
+  "deliveryStatus": "ready-for-Bot10-staging",
+  "runtimeContract": {
+    "challengeType": "identification",
+    "learnAndTestOnly": true,
+    "noAdvancedAssessment": true,
+    "noAlternateMasteryMechanic": true,
+    "factsAreFeedbackOnly": true
+  },
+  "contentRules": [
+    "A structure enters Learn/Test only when canonical identity, sourced facts and registered geometry all resolve.",
+    "Unresolved or unsourced identities remain in the canonical ledger and are not added as targets.",
+    "One canonical identity has exactly one lesson home; cross-region muscles are facts references only.",
+    "Left and right identities remain distinct; no alias collapse; no invented synonyms."
+  ],
+  "learningOrder": [
+    {
+      "lessonId": "muscular-intro",
+      "prerequisite": null
+    },
+    {
+      "lessonId": "muscular-upper-torso",
+      "prerequisite": [
+        "muscular-intro"
+      ]
+    },
+    {
+      "lessonId": "muscular-rotator-cuff",
+      "prerequisite": [
+        "muscular-intro"
+      ]
+    },
+    {
+      "lessonId": "muscular-arm",
+      "prerequisite": [
+        "muscular-rotator-cuff"
+      ]
+    },
+    {
+      "lessonId": "muscular-abdominal-wall",
+      "prerequisite": [
+        "muscular-intro"
+      ]
+    },
+    {
+      "lessonId": "muscular-leg",
+      "prerequisite": [
+        "muscular-intro"
+      ],
+      "gated": true
+    }
+  ],
+  "counts": {
+    "canonicalGroups": 8,
+    "structures": 13,
+    "sourcedFacts": 65
+  },
+  "structures": [
+    {
+      "canonicalId": "axiom:muscle:pectoralis-major",
+      "bot1Key": "pectoralis-major",
+      "name": "Pectoralis major",
+      "synonyms": [
+        "Pectoralis major muscle",
+        "Musculus pectoralis major"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma9627",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma13374",
+          "right": "fma13373"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:pectoralis-major:left",
+        "anatomy:muscle:pectoralis-major:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:pectoralis-major:left",
+        "right": "anatomy:muscle:pectoralis-major:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-upper-torso",
+      "lessonOrder": 1,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Thick fan-shaped muscle of the superior anterior thorax and anterior axillary wall.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S3"
+          ]
+        },
+        "origin": {
+          "text": "Medial half of the clavicle, sternum, upper costal cartilages 1–7, and external oblique aponeurosis.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S3"
+          ]
+        },
+        "insertion": {
+          "text": "Lateral lip of the intertubercular sulcus of the humerus.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S3"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Arm flexion",
+            "Arm adduction",
+            "Medial rotation of the arm",
+            "Clavicular head flexes the extended arm",
+            "Sternocostal portion extends the flexed arm"
+          ],
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S3"
+          ]
+        },
+        "innervation": {
+          "text": "Lateral pectoral nerve to the clavicular head; medial pectoral nerve to the sternocostal head.",
+          "sourceIds": [
+            "ANATOMY-S3"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:pectoralis-major:left",
+          "targetId": "anatomy:muscle:pectoralis-major:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:pectoralis-major:right",
+          "targetId": "anatomy:muscle:pectoralis-major:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S2",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+        },
+        {
+          "id": "ANATOMY-S3",
+          "title": "StatPearls, Anatomy, Thorax, Pectoralis Major",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK525991/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:pectoralis-major:clavicular",
+      "bot1Key": "pectoralis-major",
+      "name": "Clavicular part of pectoralis major",
+      "synonyms": [
+        "Pectoralis major clavicular part",
+        "Clavicular head of pectoralis major"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2302,
+        "fmaInstanceIds": {
+          "left": "FMA:34691",
+          "right": "FMA:34690"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:pectoralis-major:clavicular:left",
+        "anatomy:muscle:pectoralis-major:clavicular:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:pectoralis-major:clavicular:left",
+        "right": "anatomy:muscle:pectoralis-major:clavicular:right"
+      },
+      "parentId": "axiom:muscle:pectoralis-major",
+      "subdivisionRole": "selectable-part",
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-upper-torso",
+      "lessonOrder": 1,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Upper anterior chest, immediately below the clavicle.",
+          "sourceIds": [
+            "PMC6466946"
+          ]
+        },
+        "origin": {
+          "text": "Anterior surface of the medial portion of the clavicle.",
+          "sourceIds": [
+            "PMC6466946"
+          ]
+        },
+        "insertion": {
+          "text": "Lateral lip of the intertubercular groove of the humerus, through the pectoralis major tendon.",
+          "sourceIds": [
+            "PMC6466946",
+            "PUBMED-36157089"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Assists shoulder flexion",
+            "Assists horizontal adduction at the shoulder"
+          ],
+          "sourceIds": [
+            "PUBMED-35093733"
+          ]
+        },
+        "innervation": {
+          "text": "Lateral pectoral nerve.",
+          "sourceIds": [
+            "PMC6466946"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:pectoralis-major:clavicular:left",
+          "targetId": "anatomy:muscle:pectoralis-major:clavicular:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:pectoralis-major:clavicular:right",
+          "targetId": "anatomy:muscle:pectoralis-major:clavicular:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:pectoralis-major:clavicular:left",
+          "targetId": "axiom:muscle:pectoralis-major"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:pectoralis-major:clavicular:right",
+          "targetId": "axiom:muscle:pectoralis-major"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PMC6466946",
+          "title": "PubMed Central record 6466946",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6466946/"
+        },
+        {
+          "id": "PUBMED-36157089",
+          "title": "PubMed record 36157089",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36157089/"
+        },
+        {
+          "id": "PUBMED-35093733",
+          "title": "PubMed record 35093733",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35093733/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:pectoralis-major:sternocostal",
+      "bot1Key": "pectoralis-major",
+      "name": "Sternocostal part of pectoralis major",
+      "synonyms": [
+        "Pectoralis major sternocostal part",
+        "Sternocostal head of pectoralis major",
+        "Sternal head of pectoralis major"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2303,
+        "fmaInstanceIds": {
+          "left": "FMA:79980",
+          "right": "FMA:79979"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:pectoralis-major:sternocostal:left",
+        "anatomy:muscle:pectoralis-major:sternocostal:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:pectoralis-major:sternocostal:left",
+        "right": "anatomy:muscle:pectoralis-major:sternocostal:right"
+      },
+      "parentId": "axiom:muscle:pectoralis-major",
+      "subdivisionRole": "selectable-part",
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-upper-torso",
+      "lessonOrder": 1,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Anterior chest, below the clavicular part and in front of the sternum and upper ribs.",
+          "sourceIds": [
+            "PMC6466946"
+          ]
+        },
+        "origin": {
+          "text": "Front of the sternum and upper costal cartilages. The exact cartilage levels vary.",
+          "sourceIds": [
+            "PMC6466946"
+          ]
+        },
+        "insertion": {
+          "text": "Lateral lip of the intertubercular groove of the humerus, through the pectoralis major tendon.",
+          "sourceIds": [
+            "PMC6466946",
+            "PUBMED-36157089"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Assists adduction and horizontal adduction at the shoulder",
+            "Assists shoulder extension from a flexed position"
+          ],
+          "sourceIds": [
+            "PUBMED-35093733"
+          ]
+        },
+        "innervation": {
+          "text": "Lateral and medial pectoral nerves, with the lateral nerve generally supplying the upper region and the medial nerve the lower region.",
+          "sourceIds": [
+            "PMC6466946"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:pectoralis-major:sternocostal:left",
+          "targetId": "anatomy:muscle:pectoralis-major:sternocostal:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:pectoralis-major:sternocostal:right",
+          "targetId": "anatomy:muscle:pectoralis-major:sternocostal:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:pectoralis-major:sternocostal:left",
+          "targetId": "axiom:muscle:pectoralis-major"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:pectoralis-major:sternocostal:right",
+          "targetId": "axiom:muscle:pectoralis-major"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PMC6466946",
+          "title": "PubMed Central record 6466946",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6466946/"
+        },
+        {
+          "id": "PUBMED-36157089",
+          "title": "PubMed record 36157089",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36157089/"
+        },
+        {
+          "id": "PUBMED-35093733",
+          "title": "PubMed record 35093733",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35093733/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:latissimus-dorsi",
+      "bot1Key": "latissimus-dorsi",
+      "name": "Latissimus dorsi",
+      "synonyms": [
+        "Latissimus dorsi muscle",
+        "Musculus latissimus dorsi"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma13357",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma13359",
+          "right": "fma13358"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:latissimus-dorsi:left",
+        "anatomy:muscle:latissimus-dorsi:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:latissimus-dorsi:left",
+        "right": "anatomy:muscle:latissimus-dorsi:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-upper-torso",
+      "lessonOrder": 1,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Broad triangular superficial muscle of the inferior and mid back; forms the posterior axillary fold with teres major.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S4"
+          ]
+        },
+        "origin": {
+          "text": "Spinous processes T7–T12, thoracolumbar fascia to lower thoracic, lumbar, and sacral spinous processes, posterior iliac crest, lower 3–4 ribs, and (variably) the inferior angle of the scapula.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S4"
+          ]
+        },
+        "insertion": {
+          "text": "Floor of the intertubercular sulcus of the humerus.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S4"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Humeral extension",
+            "Humeral adduction",
+            "Medial rotation of the humerus",
+            "Trunk elevation in climbing",
+            "Assistance in forced expiration"
+          ],
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S4"
+          ]
+        },
+        "innervation": {
+          "text": "Thoracodorsal nerve, posterior cord, C6–C8 with C7 predominant.",
+          "sourceIds": [
+            "ANATOMY-S4"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:latissimus-dorsi:left",
+          "targetId": "anatomy:muscle:latissimus-dorsi:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:latissimus-dorsi:right",
+          "targetId": "anatomy:muscle:latissimus-dorsi:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S2",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+        },
+        {
+          "id": "ANATOMY-S4",
+          "title": "StatPearls, Anatomy, Back, Latissimus Dorsi",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK448120/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:trapezius",
+      "bot1Key": "trapezius",
+      "name": "Trapezius",
+      "synonyms": [
+        "Trapezius muscle",
+        "Musculus trapezius"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma9626",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma13420",
+          "right": "fma13419"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:trapezius:left",
+        "anatomy:muscle:trapezius:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:trapezius:left",
+        "right": "anatomy:muscle:trapezius:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-upper-torso",
+      "lessonOrder": 1,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Broad superficial triangular muscle of the upper back and neck, extending from the occiput and nuchal ligament to the scapula and clavicle.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S6"
+          ]
+        },
+        "origin": {
+          "text": "External occipital protuberance, superior nuchal line, ligamentum nuchae, and spinous processes C7–T12.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S6"
+          ]
+        },
+        "insertion": {
+          "text": "Lateral third of the clavicle, acromion, and spine of the scapula.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S6"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Scapular elevation",
+            "Scapular retraction",
+            "Scapular depression",
+            "Upward rotation of the scapula",
+            "Upper fibers extend the neck",
+            "Scapular stabilization"
+          ],
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S6"
+          ]
+        },
+        "innervation": {
+          "text": "Motor: spinal accessory nerve (CN XI). Sensory/proprioception: ventral rami C3–C4.",
+          "sourceIds": [
+            "ANATOMY-S6"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:trapezius:left",
+          "targetId": "anatomy:muscle:trapezius:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:trapezius:right",
+          "targetId": "anatomy:muscle:trapezius:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S2",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+        },
+        {
+          "id": "ANATOMY-S6",
+          "title": "StatPearls, Anatomy, Back, Trapezius",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK518994/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:trapezius:descending",
+      "bot1Key": "trapezius",
+      "name": "Descending part of trapezius",
+      "synonyms": [
+        "Upper trapezius",
+        "Superior trapezius"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2227,
+        "fmaInstanceIds": {
+          "left": "FMA:33587",
+          "right": "FMA:33586"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:trapezius:descending:left",
+        "anatomy:muscle:trapezius:descending:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:trapezius:descending:left",
+        "right": "anatomy:muscle:trapezius:descending:right"
+      },
+      "parentId": "axiom:muscle:trapezius",
+      "subdivisionRole": "selectable-part",
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-upper-torso",
+      "lessonOrder": 1,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Superficial back of the neck and top of the shoulder.",
+          "sourceIds": [
+            "PUBMED-23916077"
+          ]
+        },
+        "origin": {
+          "text": "Back of the occipital bone and the nuchal ligament.",
+          "sourceIds": [
+            "PUBMED-23916077"
+          ]
+        },
+        "insertion": {
+          "text": "Lateral third of the clavicle.",
+          "sourceIds": [
+            "PUBMED-23916077"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Raises the lateral clavicle through rotation at the sternoclavicular joint",
+            "Helps draw the clavicle backward"
+          ],
+          "sourceIds": [
+            "PUBMED-23916077"
+          ]
+        },
+        "innervation": {
+          "text": "Spinal accessory nerve (cranial nerve XI). Cervical plexus motor contributions vary.",
+          "sourceIds": [
+            "PUBMED-26957148"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:trapezius:descending:left",
+          "targetId": "anatomy:muscle:trapezius:descending:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:trapezius:descending:right",
+          "targetId": "anatomy:muscle:trapezius:descending:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:trapezius:descending:left",
+          "targetId": "axiom:muscle:trapezius"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:trapezius:descending:right",
+          "targetId": "axiom:muscle:trapezius"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PUBMED-23916077",
+          "title": "PubMed record 23916077",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23916077/"
+        },
+        {
+          "id": "PUBMED-26957148",
+          "title": "PubMed record 26957148",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26957148/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:trapezius:transverse",
+      "bot1Key": "trapezius",
+      "name": "Transverse part of trapezius",
+      "synonyms": [
+        "Middle trapezius"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2228,
+        "fmaInstanceIds": {
+          "left": "FMA:33585",
+          "right": "FMA:33584"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:trapezius:transverse:left",
+        "anatomy:muscle:trapezius:transverse:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:trapezius:transverse:left",
+        "right": "anatomy:muscle:trapezius:transverse:right"
+      },
+      "parentId": "axiom:muscle:trapezius",
+      "subdivisionRole": "selectable-part",
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-upper-torso",
+      "lessonOrder": 1,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Superficial upper back, with fibers extending across toward the scapula.",
+          "sourceIds": [
+            "PUBMED-23916077"
+          ]
+        },
+        "origin": {
+          "text": "Lower cervical and upper thoracic spinous processes, including C7 and T1.",
+          "sourceIds": [
+            "PUBMED-23916077"
+          ]
+        },
+        "insertion": {
+          "text": "Acromion and the spine of the scapula.",
+          "sourceIds": [
+            "PUBMED-23916077"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Retracts the scapula toward the spine"
+          ],
+          "sourceIds": [
+            "PUBMED-23916077"
+          ]
+        },
+        "innervation": {
+          "text": "Spinal accessory nerve (cranial nerve XI). Cervical plexus motor contributions vary.",
+          "sourceIds": [
+            "PUBMED-26957148"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:trapezius:transverse:left",
+          "targetId": "anatomy:muscle:trapezius:transverse:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:trapezius:transverse:right",
+          "targetId": "anatomy:muscle:trapezius:transverse:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:trapezius:transverse:left",
+          "targetId": "axiom:muscle:trapezius"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:trapezius:transverse:right",
+          "targetId": "axiom:muscle:trapezius"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PUBMED-23916077",
+          "title": "PubMed record 23916077",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23916077/"
+        },
+        {
+          "id": "PUBMED-26957148",
+          "title": "PubMed record 26957148",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26957148/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:trapezius:ascending",
+      "bot1Key": "trapezius",
+      "name": "Ascending part of trapezius",
+      "synonyms": [
+        "Lower trapezius",
+        "Inferior trapezius"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2229,
+        "fmaInstanceIds": {
+          "left": "FMA:33583",
+          "right": "FMA:33581"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:trapezius:ascending:left",
+        "anatomy:muscle:trapezius:ascending:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:trapezius:ascending:left",
+        "right": "anatomy:muscle:trapezius:ascending:right"
+      },
+      "parentId": "axiom:muscle:trapezius",
+      "subdivisionRole": "selectable-part",
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-upper-torso",
+      "lessonOrder": 1,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Lower portion of the superficial upper back muscle, with fibers running up toward the scapula.",
+          "sourceIds": [
+            "PUBMED-23916077"
+          ]
+        },
+        "origin": {
+          "text": "Thoracic spinous processes below the upper thoracic attachment of the transverse part.",
+          "sourceIds": [
+            "PUBMED-23916077"
+          ]
+        },
+        "insertion": {
+          "text": "Medial end of the scapular spine.",
+          "sourceIds": [
+            "PUBMED-23916077"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Helps stabilize the scapula",
+            "Assists upward rotation of the scapula during arm elevation"
+          ],
+          "sourceIds": [
+            "PUBMED-23916077",
+            "PUBMED-38876672"
+          ]
+        },
+        "innervation": {
+          "text": "Spinal accessory nerve (cranial nerve XI). Cervical plexus motor contributions vary.",
+          "sourceIds": [
+            "PUBMED-26957148"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:trapezius:ascending:left",
+          "targetId": "anatomy:muscle:trapezius:ascending:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:trapezius:ascending:right",
+          "targetId": "anatomy:muscle:trapezius:ascending:left"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:trapezius:ascending:left",
+          "targetId": "axiom:muscle:trapezius"
+        },
+        {
+          "type": "subdivision-of",
+          "sourceId": "anatomy:muscle:trapezius:ascending:right",
+          "targetId": "axiom:muscle:trapezius"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "PUBMED-23916077",
+          "title": "PubMed record 23916077",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23916077/"
+        },
+        {
+          "id": "PUBMED-38876672",
+          "title": "PubMed record 38876672",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38876672/"
+        },
+        {
+          "id": "PUBMED-26957148",
+          "title": "PubMed record 26957148",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26957148/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:serratus-anterior",
+      "bot1Key": "serratus-anterior",
+      "name": "Serratus anterior",
+      "synonyms": [
+        "Serratus anterior muscle",
+        "Boxer’s muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma13397",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma13399",
+          "right": "fma13398"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:serratus-anterior:left",
+        "anatomy:muscle:serratus-anterior:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:serratus-anterior:left",
+        "right": "anatomy:muscle:serratus-anterior:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-upper-torso",
+      "lessonOrder": 1,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Lateral thoracic wall, deep to the scapula and subscapularis and superficial to the ribs; digitated.",
+          "sourceIds": [
+            "ANATOMY-S1",
+            "ANATOMY-S2",
+            "ANATOMY-S8"
+          ]
+        },
+        "origin": {
+          "text": "Muscle slips from ribs 1–8 or 1–9.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S8"
+          ]
+        },
+        "insertion": {
+          "text": "Anterior and costal surface of the medial (vertebral) border of the scapula, especially the inferior angle.",
+          "sourceIds": [
+            "ANATOMY-S2",
+            "ANATOMY-S8"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Scapular protraction",
+            "Upward rotation of the scapula",
+            "Holding the scapula to the thorax",
+            "Rib elevation and assistance in inspiration when the shoulder girdle is fixed"
+          ],
+          "sourceIds": [
+            "ANATOMY-S1",
+            "ANATOMY-S2",
+            "ANATOMY-S8"
+          ]
+        },
+        "innervation": {
+          "text": "Long thoracic nerve, C5–C7.",
+          "sourceIds": [
+            "ANATOMY-S8"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:serratus-anterior:left",
+          "targetId": "anatomy:muscle:serratus-anterior:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:serratus-anterior:right",
+          "targetId": "anatomy:muscle:serratus-anterior:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S1",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.4 Axial Muscles of the Abdominal Wall and Thorax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax"
+        },
+        {
+          "id": "ANATOMY-S2",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.5 Muscles of the Pectoral Girdle and Upper Limbs",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs"
+        },
+        {
+          "id": "ANATOMY-S8",
+          "title": "StatPearls, Anatomy, Thorax, Serratus Anterior Muscles",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK531457/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:rectus-abdominis",
+      "bot1Key": "rectus-abdominis",
+      "name": "Rectus abdominis",
+      "synonyms": [
+        "Rectus abdominis muscle"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma9628",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma13378",
+          "right": "fma13377"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:rectus-abdominis:left",
+        "anatomy:muscle:rectus-abdominis:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:rectus-abdominis:left",
+        "right": "anatomy:muscle:rectus-abdominis:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-abdominal-wall",
+      "lessonOrder": 4,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Paired vertical muscles of the anterior abdominal wall within the rectus sheath, on either side of the linea alba; the linea alba itself is not a muscle.",
+          "sourceIds": [
+            "ANATOMY-S11"
+          ]
+        },
+        "origin": {
+          "text": "Pubic crest and pubic symphysis.",
+          "sourceIds": [
+            "ANATOMY-S1"
+          ]
+        },
+        "insertion": {
+          "text": "Xiphoid process/sternum and costal cartilages 5–7.",
+          "sourceIds": [
+            "ANATOMY-S1"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Trunk and lumbar flexion",
+            "Abdominal compression",
+            "Increased intra-abdominal pressure",
+            "Pelvic stabilization"
+          ],
+          "sourceIds": [
+            "ANATOMY-S1",
+            "ANATOMY-S11"
+          ]
+        },
+        "innervation": {
+          "text": "Thoracoabdominal nerves T7–T11 and subcostal nerve T12.",
+          "sourceIds": [
+            "ANATOMY-S11"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:rectus-abdominis:left",
+          "targetId": "anatomy:muscle:rectus-abdominis:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:rectus-abdominis:right",
+          "targetId": "anatomy:muscle:rectus-abdominis:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S11",
+          "title": "StatPearls, Anatomy, Abdomen and Pelvis, Rectus Sheath",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537153/"
+        },
+        {
+          "id": "ANATOMY-S1",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.4 Axial Muscles of the Abdominal Wall and Thorax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:external-oblique",
+      "bot1Key": "external-oblique",
+      "name": "External oblique",
+      "synonyms": [
+        "External abdominal oblique muscle",
+        "obliquus externus abdominis"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma13335",
+        "ta2Id": null,
+        "fmaInstanceIds": {
+          "left": "fma13337",
+          "right": "fma13336"
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:external-oblique:left",
+        "anatomy:muscle:external-oblique:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:external-oblique:left",
+        "right": "anatomy:muscle:external-oblique:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-abdominal-wall",
+      "lessonOrder": 4,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Most superficial and largest anterolateral abdominal wall muscle; fibers run inferomedially.",
+          "sourceIds": [
+            "ANATOMY-S1",
+            "ANATOMY-S12"
+          ]
+        },
+        "origin": {
+          "text": "External surfaces of ribs 5–12.",
+          "sourceIds": [
+            "ANATOMY-S1",
+            "ANATOMY-S12"
+          ]
+        },
+        "insertion": {
+          "text": "Anterior half of the iliac crest; aponeurosis to the linea alba and anterior rectus sheath, with inguinal ligament contribution.",
+          "sourceIds": [
+            "ANATOMY-S1",
+            "ANATOMY-S12"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Bilateral trunk flexion",
+            "Abdominal compression",
+            "Unilateral ipsilateral lateral flexion",
+            "Unilateral contralateral trunk rotation"
+          ],
+          "sourceIds": [
+            "ANATOMY-S1",
+            "ANATOMY-S12"
+          ]
+        },
+        "innervation": {
+          "text": "Anterior rami T7–T12; lower wall also via iliohypogastric and ilioinguinal nerves from T12–L1.",
+          "sourceIds": [
+            "ANATOMY-S12"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:external-oblique:left",
+          "targetId": "anatomy:muscle:external-oblique:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:external-oblique:right",
+          "targetId": "anatomy:muscle:external-oblique:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "ANATOMY-S1",
+          "title": "OpenStax Anatomy and Physiology 2e, 11.4 Axial Muscles of the Abdominal Wall and Thorax",
+          "publisher": "OpenStax, Rice University",
+          "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-4-axial-muscles-of-the-abdominal-wall-and-thorax"
+        },
+        {
+          "id": "ANATOMY-S12",
+          "title": "StatPearls, Anatomy, Abdomen and Pelvis: Anterolateral Abdominal Wall",
+          "publisher": "StatPearls, NCBI Bookshelf",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK525975/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:diaphragm",
+      "bot1Key": "diaphragm",
+      "name": "Diaphragm",
+      "synonyms": [
+        "Thoracic diaphragm",
+        "Respiratory diaphragm",
+        "Thoracoabdominal diaphragm"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": "fma13295",
+        "ta2Id": 2327,
+        "fmaInstanceIds": null,
+        "laterality": "unpaired"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:diaphragm:unpaired"
+      ],
+      "sideIds": {
+        "unpaired": "anatomy:muscle:diaphragm:unpaired"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-upper-torso",
+      "lessonOrder": 1,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Dome-shaped sheet separating the chest and abdominal cavities.",
+          "sourceIds": [
+            "PMC3731110"
+          ]
+        },
+        "origin": {
+          "text": "Xiphoid process, inner surfaces of the lower ribs and their cartilages, and lumbar crura and arcuate ligaments.",
+          "sourceIds": [
+            "PMC3731110"
+          ]
+        },
+        "insertion": {
+          "text": "Central tendon of the diaphragm.",
+          "sourceIds": [
+            "PMC3731110"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Contracts and descends to expand the chest cavity during inhalation"
+          ],
+          "sourceIds": [
+            "PUBMED-39982928"
+          ]
+        },
+        "innervation": {
+          "text": "Right and left phrenic nerves, typically from spinal levels C3 to C5.",
+          "sourceIds": [
+            "PUBMED-35077891",
+            "PUBMED-38597949"
+          ]
+        }
+      },
+      "relationships": [],
+      "sourceReferences": [
+        {
+          "id": "PMC3731110",
+          "title": "PubMed Central record 3731110",
+          "publisher": "NCBI PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3731110/"
+        },
+        {
+          "id": "PUBMED-39982928",
+          "title": "PubMed record 39982928",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39982928/"
+        },
+        {
+          "id": "PUBMED-35077891",
+          "title": "PubMed record 35077891",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35077891/"
+        },
+        {
+          "id": "PUBMED-38597949",
+          "title": "PubMed record 38597949",
+          "publisher": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38597949/"
+        },
+        {
+          "id": "FMA-OLS4",
+          "title": "FMA terms via EBI OLS4",
+          "publisher": "FMA via EBI OLS4",
+          "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma9627"
+        }
+      ]
+    },
+    {
+      "canonicalId": "axiom:muscle:transversus-thoracis",
+      "bot1Key": "transversus-thoracis",
+      "name": "Transversus thoracis",
+      "synonyms": [
+        "Transverse thoracic muscle",
+        "Sternocostalis"
+      ],
+      "canonicalIdentity": {
+        "fmaTermId": null,
+        "ta2Id": 2315,
+        "fmaInstanceIds": {
+          "left": null,
+          "right": null
+        },
+        "laterality": "bilateral"
+      },
+      "anatomyIds": [
+        "anatomy:muscle:transversus-thoracis:left",
+        "anatomy:muscle:transversus-thoracis:right"
+      ],
+      "sideIds": {
+        "left": "anatomy:muscle:transversus-thoracis:left",
+        "right": "anatomy:muscle:transversus-thoracis:right"
+      },
+      "parentId": null,
+      "subdivisionRole": null,
+      "curriculumRegion": "Trunk",
+      "lessonId": "muscular-upper-torso",
+      "lessonOrder": 1,
+      "readiness": "sourced-runtime-integrated",
+      "facts": {
+        "location": {
+          "text": "Deep surface of the front chest wall.",
+          "sourceIds": [
+            "JSTAGE-OFAJ-48"
+          ]
+        },
+        "origin": {
+          "text": "Back of the lower sternum and xiphoid region.",
+          "sourceIds": [
+            "JSTAGE-OFAJ-48"
+          ]
+        },
+        "insertion": {
+          "text": "Inner surfaces of the upper costal cartilages, typically ribs 2–6.",
+          "sourceIds": [
+            "JSTAGE-OFAJ-48"
+          ]
+        },
+        "actions": {
+          "items": [
+            "Helps depress the costal cartilages"
+          ],
+          "sourceIds": [
+            "JSTAGE-OFAJ-40"
+          ]
+        },
+        "innervation": {
+          "text": "Intercostal nerves.",
+          "sourceIds": [
+            "JSTAGE-OFAJ-48"
+          ]
+        }
+      },
+      "relationships": [
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:transversus-thoracis:left",
+          "targetId": "anatomy:muscle:transversus-thoracis:right"
+        },
+        {
+          "type": "paired-with",
+          "sourceId": "anatomy:muscle:transversus-thoracis:right",
+          "targetId": "anatomy:muscle:transversus-thoracis:left"
+        }
+      ],
+      "sourceReferences": [
+        {
+          "id": "JSTAGE-OFAJ-48",
+          "title": "J-STAGE Okajimas Folia Anatomica Japonica 48(2-3)",
+          "publisher": "J-STAGE",
+          "url": "https://www.jstage.jst.go.jp/article/ofaj1936/48/2-3/48_103/_pdf"
+        },
+        {
+          "id": "JSTAGE-OFAJ-40",
+          "title": "J-STAGE Okajimas Folia Anatomica Japonica 40(3)",
+          "publisher": "J-STAGE",
+          "url": "https://www.jstage.jst.go.jp/article/ofaj1936/40/3/40_195/_pdf"
+        }
+      ]
+    }
+  ],
+  "preservedOutsidePackages": [
+    {
+      "key": "levator-scapulae",
+      "reason": "Bot1 lists it under torso, but it is already a target in the singular head-neck lesson. Do not duplicate it into a trunk lesson.",
+      "canonicalIds": [
+        "anatomy:muscle:levator-scapulae:left",
+        "anatomy:muscle:levator-scapulae:right"
+      ]
+    }
+  ]
+}

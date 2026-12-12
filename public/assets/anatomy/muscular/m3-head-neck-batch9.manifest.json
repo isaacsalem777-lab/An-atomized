@@ -1,0 +1,482 @@
+{
+  "dataset": "lucgrn3/anatomy-models",
+  "assetId": "m3-head-neck-batch9",
+  "version": "1.0.0",
+  "generatedBy": "scripts/build-head-neck-batch9.mjs",
+  "purpose": "Bot2 licensed external belly-subdivision geometry contribution for Bot10/Bot4 review; not an approved runtime manifest.",
+  "readiness": "geometry-candidate-batch-9",
+  "retrieved": "2026-11-27",
+  "license": "CC-BY-SA-4.0",
+  "licenseId": "lucgrn3-cc-by-sa-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "licenseFile": "LUCGRN3-LICENSE.txt",
+  "creditsFile": "LUCGRN3-BATCH9-CREDITS.md",
+  "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 9 extracts eight exact independently named licensed whole-node belly subdivisions (ta2-2056.l/r, ta2-2057.l/r, ta2-2161.l/r, ta2-2163.l/r), bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. Source identity/provenance follows CYBERPSYCO ACOLYTE handoff a1210ceafe95d343de137eedde9500010b61ca8f; anatomy nomenclature, placement, and independent selection remain separate gates. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH9-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+  "upstreamProject": "https://github.com/lucgrn3/anatomy-models",
+  "source": {
+    "url": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/muscles.glb",
+    "sha256": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981",
+    "bytes": 3951324,
+    "indexUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/index.json",
+    "indexSha256": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19",
+    "creditsUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/credits.json",
+    "creditsSha256": "eae07727e53559ff4584bb10aa1955af78ebf11b8530edaaca21c28178a3116a",
+    "licenseUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/LICENSE",
+    "licenseSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69"
+  },
+  "evidence": {
+    "sourceMappingSha256": "8bb5b1781f4764ba856afdd25d5756ac174eaa2d10e95a1165f6b3d29301f0a6",
+    "coverageSha256": "9b4ff718374f70829f488238d4657d6d2670714548f73a8b7a0cd57a288a644c",
+    "licenseFileSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69",
+    "creditsFileSha256": "d73339550080d0bcc964c7b83b8ed356c1937b2f6932035be3d66114818b4316",
+    "handoffCommit": "a1210ceafe95d343de137eedde9500010b61ca8f",
+    "handoffWorktree": "research-inputs/worktrees/m3-hn-bot1-facial"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full muscles.glb mesh bounds to BodyParts3D skeleton bounds",
+    "orientation": "source +Y up/+Z anterior maps to target +Y up/+Z anterior; no axis swap or rotation",
+    "sourceAxes": [
+      "+Y up",
+      "+Z anterior",
+      "metres"
+    ],
+    "targetAxes": [
+      "+Y up",
+      "+Z anterior",
+      "BodyParts3D skeleton metres"
+    ],
+    "scale": 2.4143591570303786,
+    "sourceCenter": [
+      0,
+      0.85724162993,
+      -0.0007934570000000113
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "translation": [
+      0,
+      -2.0698017125784784,
+      0.0019636868138652635
+    ],
+    "matrixRowMajor": [
+      [
+        2.4143591570303786,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2.4143591570303786,
+        0,
+        -2.0698017125784784
+      ],
+      [
+        0,
+        0,
+        2.4143591570303786,
+        0.0019636868138652635
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "reviewGates": {
+    "anatomyNomenclatureOwner": "CYBERPSYCO ACOLYTE / independent anatomy review",
+    "placementAndSelectionOwner": "SIX-SIDED-PRISM",
+    "integrationOwner": "SOVERIGNSPUNISHMENT (Bot10)",
+    "status": "pending-independent-review",
+    "notes": [
+      "TA2 2056/2057 FMA nomenclature equivalence to adopted occipitofrontalis frontal/occipital identities requires anatomy review.",
+      "Frontal belly nodes have tiny medial crossing (0.0000644703468424268 in source audit); do not partition-correct.",
+      "No runtime registration, lesson/registry/coverage edit, or coverage claim."
+    ]
+  },
+  "runtime": {
+    "url": "/assets/anatomy/muscular/m3-head-neck-batch9.glb",
+    "bytes": 102816,
+    "sha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e"
+  },
+  "validation": {
+    "expectedMeshes": 8,
+    "expectedTriangles": 5904,
+    "acceptedM2SourceOverlap": [],
+    "nonFinitePositions": 0,
+    "syntheticSubstitute": false,
+    "authoredWholeNodeSource": true,
+    "arbitraryPartition": false,
+    "mirroredSubstitute": false,
+    "duplicateDeliveredIds": [],
+    "sourceNodeCount": 8
+  },
+  "meshes": [
+    {
+      "structureId": "anatomy:muscle:occipitofrontalis:frontal:left",
+      "assetId": "m3-head-neck:occipitofrontalis--frontal--left",
+      "nodeName": "occipitofrontalis--frontal--left",
+      "sourceNodeName": "ta2-2056.l",
+      "sourceLoaderNodeName": "ta2-2056l",
+      "sourceTa2": "2056",
+      "sourceCredit": {
+        "source": "zanatomy",
+        "licence": "CC BY-SA 4.0",
+        "modified": "cleaned, decimated, AO baked"
+      },
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2056 frontal belly of occipitofrontalis. Exact licensed whole node ta2-2056.l; nomenclature equivalence to adopted occipitofrontalis:frontal identity requires independent anatomy review.",
+      "laterality": "left",
+      "triangles": 1598,
+      "vertices": 795,
+      "sourceGeometrySha256": "ab04ee7f3e1ec27d5bc74f6f10bae0c4997f46311ecf39d4b633747ec85758ed",
+      "geometrySha256": "a74b9983dd1b51354e16080e19d5d71b4b642249671f1deea88e87ca41ca8121",
+      "boundsMin": [
+        -0.0000644703468424268,
+        1.8040187358856201,
+        0.10472941398620605
+      ],
+      "boundsMax": [
+        0.1412269026041031,
+        1.9725993871688843,
+        0.21790249645709991
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "lucgrn3-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "a74b9983dd1b51354e16080e19d5d71b4b642249671f1deea88e87ca41ca8121",
+      "runtimeTriangles": 1598,
+      "runtimeBoundsMin": [
+        -0.0000644703468424268,
+        1.8040187358856201,
+        0.10472941398620605
+      ],
+      "runtimeBoundsMax": [
+        0.1412269026041031,
+        1.9725993871688843,
+        0.21790249645709991
+      ],
+      "runtimeSignedCenterX": 0.07058121612863033
+    },
+    {
+      "structureId": "anatomy:muscle:occipitofrontalis:frontal:right",
+      "assetId": "m3-head-neck:occipitofrontalis--frontal--right",
+      "nodeName": "occipitofrontalis--frontal--right",
+      "sourceNodeName": "ta2-2056.r",
+      "sourceLoaderNodeName": "ta2-2056r",
+      "sourceTa2": "2056",
+      "sourceCredit": {
+        "source": "zanatomy",
+        "licence": "CC BY-SA 4.0",
+        "modified": "cleaned, decimated, AO baked"
+      },
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2056 frontal belly of occipitofrontalis. Exact licensed whole node ta2-2056.r; nomenclature equivalence to adopted occipitofrontalis:frontal identity requires independent anatomy review.",
+      "laterality": "right",
+      "triangles": 1598,
+      "vertices": 795,
+      "sourceGeometrySha256": "014b2c811c75ced47ffe2e4cce7f7e0ab28164761be4c06a014395b739ba88b7",
+      "geometrySha256": "23c53518c6254ca102bb81e0da949f230358db30319dbf417972a2056f4343a4",
+      "boundsMin": [
+        -0.1412269026041031,
+        1.8040187358856201,
+        0.10472941398620605
+      ],
+      "boundsMax": [
+        0.0000644703468424268,
+        1.9725993871688843,
+        0.21790249645709991
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "lucgrn3-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "23c53518c6254ca102bb81e0da949f230358db30319dbf417972a2056f4343a4",
+      "runtimeTriangles": 1598,
+      "runtimeBoundsMin": [
+        -0.1412269026041031,
+        1.8040187358856201,
+        0.10472941398620605
+      ],
+      "runtimeBoundsMax": [
+        0.0000644703468424268,
+        1.9725993871688843,
+        0.21790249645709991
+      ],
+      "runtimeSignedCenterX": 0.07058121612863033
+    },
+    {
+      "structureId": "anatomy:muscle:occipitofrontalis:occipital:left",
+      "assetId": "m3-head-neck:occipitofrontalis--occipital--left",
+      "nodeName": "occipitofrontalis--occipital--left",
+      "sourceNodeName": "ta2-2057.l",
+      "sourceLoaderNodeName": "ta2-2057l",
+      "sourceTa2": "2057",
+      "sourceCredit": {
+        "source": "zanatomy",
+        "licence": "CC BY-SA 4.0",
+        "modified": "cleaned, decimated, AO baked"
+      },
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2057 occipital belly of occipitofrontalis. Exact licensed whole node ta2-2057.l; nomenclature equivalence to adopted occipitofrontalis:occipital identity requires independent anatomy review.",
+      "laterality": "left",
+      "triangles": 708,
+      "vertices": 350,
+      "sourceGeometrySha256": "b2817c0db8336f98163f2520238fd6ee503fb26f87779821c7ff367813b60e76",
+      "geometrySha256": "10b1f4a3c2b3c79d11235e1c9d5ed2e0481442646dcbd81cc92318ff9d6c0b8e",
+      "boundsMin": [
+        0.0359191931784153,
+        1.7568632364273071,
+        -0.2507416307926178
+      ],
+      "boundsMax": [
+        0.1482449471950531,
+        1.8370275497436523,
+        -0.13889481127262115
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "lucgrn3-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "10b1f4a3c2b3c79d11235e1c9d5ed2e0481442646dcbd81cc92318ff9d6c0b8e",
+      "runtimeTriangles": 708,
+      "runtimeBoundsMin": [
+        0.0359191931784153,
+        1.7568632364273071,
+        -0.2507416307926178
+      ],
+      "runtimeBoundsMax": [
+        0.1482449471950531,
+        1.8370275497436523,
+        -0.13889481127262115
+      ],
+      "runtimeSignedCenterX": 0.0920820701867342
+    },
+    {
+      "structureId": "anatomy:muscle:occipitofrontalis:occipital:right",
+      "assetId": "m3-head-neck:occipitofrontalis--occipital--right",
+      "nodeName": "occipitofrontalis--occipital--right",
+      "sourceNodeName": "ta2-2057.r",
+      "sourceLoaderNodeName": "ta2-2057r",
+      "sourceTa2": "2057",
+      "sourceCredit": {
+        "source": "zanatomy",
+        "licence": "CC BY-SA 4.0",
+        "modified": "cleaned, decimated, AO baked"
+      },
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2057 occipital belly of occipitofrontalis. Exact licensed whole node ta2-2057.r; nomenclature equivalence to adopted occipitofrontalis:occipital identity requires independent anatomy review.",
+      "laterality": "right",
+      "triangles": 708,
+      "vertices": 350,
+      "sourceGeometrySha256": "f89abf71c1a097a5f704d05e368df6d1fd1b4dde90d2ef5735bd104a2962647a",
+      "geometrySha256": "0ae01c76e763271b126487ac52ab2a89ef3fdda67d198b02985b4d8c29711e0d",
+      "boundsMin": [
+        -0.1482449471950531,
+        1.7568632364273071,
+        -0.2507416307926178
+      ],
+      "boundsMax": [
+        -0.0359191931784153,
+        1.8370275497436523,
+        -0.13889481127262115
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "lucgrn3-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "0ae01c76e763271b126487ac52ab2a89ef3fdda67d198b02985b4d8c29711e0d",
+      "runtimeTriangles": 708,
+      "runtimeBoundsMin": [
+        -0.1482449471950531,
+        1.7568632364273071,
+        -0.2507416307926178
+      ],
+      "runtimeBoundsMax": [
+        -0.0359191931784153,
+        1.8370275497436523,
+        -0.13889481127262115
+      ],
+      "runtimeSignedCenterX": 0.0920820701867342
+    },
+    {
+      "structureId": "anatomy:muscle:digastric:anterior:left",
+      "assetId": "m3-head-neck:digastric--anterior--left",
+      "nodeName": "digastric--anterior--left",
+      "sourceNodeName": "ta2-2161.l",
+      "sourceLoaderNodeName": "ta2-2161l",
+      "sourceTa2": "2161",
+      "sourceCredit": {
+        "source": "zanatomy",
+        "licence": "CC BY-SA 4.0",
+        "modified": "cleaned, decimated, AO baked"
+      },
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2161 anterior belly of digastric. Exact licensed whole node ta2-2161.l.",
+      "laterality": "left",
+      "triangles": 300,
+      "vertices": 152,
+      "sourceGeometrySha256": "881f694444597e7f0b7723044093008f2598bd3579763c3cd2cd8a90681530cc",
+      "geometrySha256": "df4488d3913d1a4e4a5af4da27e270ae2eeec4dfa8e2e5714f0e40eca15379f9",
+      "boundsMin": [
+        0.007925247773528099,
+        1.5496739149093628,
+        0.0834541991353035
+      ],
+      "boundsMax": [
+        0.036844801157712936,
+        1.5649994611740112,
+        0.16989973187446594
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "lucgrn3-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "df4488d3913d1a4e4a5af4da27e270ae2eeec4dfa8e2e5714f0e40eca15379f9",
+      "runtimeTriangles": 300,
+      "runtimeBoundsMin": [
+        0.007925247773528099,
+        1.5496739149093628,
+        0.0834541991353035
+      ],
+      "runtimeBoundsMax": [
+        0.036844801157712936,
+        1.5649994611740112,
+        0.16989973187446594
+      ],
+      "runtimeSignedCenterX": 0.022385024465620518
+    },
+    {
+      "structureId": "anatomy:muscle:digastric:anterior:right",
+      "assetId": "m3-head-neck:digastric--anterior--right",
+      "nodeName": "digastric--anterior--right",
+      "sourceNodeName": "ta2-2161.r",
+      "sourceLoaderNodeName": "ta2-2161r",
+      "sourceTa2": "2161",
+      "sourceCredit": {
+        "source": "zanatomy",
+        "licence": "CC BY-SA 4.0",
+        "modified": "cleaned, decimated, AO baked"
+      },
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2161 anterior belly of digastric. Exact licensed whole node ta2-2161.r.",
+      "laterality": "right",
+      "triangles": 300,
+      "vertices": 152,
+      "sourceGeometrySha256": "69a7e89d444183fcb1ad605bbda30e19f1db42db0f0ac4968fce166d5e22e343",
+      "geometrySha256": "f8dab00b3cca69b4267b800694be4223c02eed4fbb7347c4e42cc1dcb3d8187f",
+      "boundsMin": [
+        -0.036844801157712936,
+        1.5496739149093628,
+        0.0834541991353035
+      ],
+      "boundsMax": [
+        -0.007925247773528099,
+        1.5649994611740112,
+        0.16989973187446594
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "lucgrn3-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "f8dab00b3cca69b4267b800694be4223c02eed4fbb7347c4e42cc1dcb3d8187f",
+      "runtimeTriangles": 300,
+      "runtimeBoundsMin": [
+        -0.036844801157712936,
+        1.5496739149093628,
+        0.0834541991353035
+      ],
+      "runtimeBoundsMax": [
+        -0.007925247773528099,
+        1.5649994611740112,
+        0.16989973187446594
+      ],
+      "runtimeSignedCenterX": 0.022385024465620518
+    },
+    {
+      "structureId": "anatomy:muscle:digastric:posterior:left",
+      "assetId": "m3-head-neck:digastric--posterior--left",
+      "nodeName": "digastric--posterior--left",
+      "sourceNodeName": "ta2-2163.l",
+      "sourceLoaderNodeName": "ta2-2163l",
+      "sourceTa2": "2163",
+      "sourceCredit": {
+        "source": "zanatomy",
+        "licence": "CC BY-SA 4.0",
+        "modified": "cleaned, decimated, AO baked"
+      },
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2163 posterior belly of digastric. Exact licensed whole node ta2-2163.l.",
+      "laterality": "left",
+      "triangles": 346,
+      "vertices": 173,
+      "sourceGeometrySha256": "62e51b31abbed984cda426cb93efdca36135b617ab72ddc557459dfbd304c744",
+      "geometrySha256": "023f1843441a5eee4d32b6d2cd4af14b052ac8dab1459209421cd2323a48cb5b",
+      "boundsMin": [
+        0.02873535454273224,
+        1.5585156679153442,
+        -0.06047123670578003
+      ],
+      "boundsMax": [
+        0.14182554185390472,
+        1.7129497528076172,
+        0.09166956692934036
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "lucgrn3-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "023f1843441a5eee4d32b6d2cd4af14b052ac8dab1459209421cd2323a48cb5b",
+      "runtimeTriangles": 346,
+      "runtimeBoundsMin": [
+        0.02873535454273224,
+        1.5585156679153442,
+        -0.06047123670578003
+      ],
+      "runtimeBoundsMax": [
+        0.14182554185390472,
+        1.7129497528076172,
+        0.09166956692934036
+      ],
+      "runtimeSignedCenterX": 0.08528044819831848
+    },
+    {
+      "structureId": "anatomy:muscle:digastric:posterior:right",
+      "assetId": "m3-head-neck:digastric--posterior--right",
+      "nodeName": "digastric--posterior--right",
+      "sourceNodeName": "ta2-2163.r",
+      "sourceLoaderNodeName": "ta2-2163r",
+      "sourceTa2": "2163",
+      "sourceCredit": {
+        "source": "zanatomy",
+        "licence": "CC BY-SA 4.0",
+        "modified": "cleaned, decimated, AO baked"
+      },
+      "classification": "authored-whole-belly-node-terminology-id",
+      "anatomyBasis": "TA2 2163 posterior belly of digastric. Exact licensed whole node ta2-2163.r.",
+      "laterality": "right",
+      "triangles": 346,
+      "vertices": 173,
+      "sourceGeometrySha256": "902afa0918b6b60f02d640aedb26943d295b76d871ca6d095c0325e9ac8c9a8a",
+      "geometrySha256": "f47d7e9d147478449d7657cd8f82d93e1850791169e33f4b546d49a52af338bb",
+      "boundsMin": [
+        -0.14182554185390472,
+        1.5585156679153442,
+        -0.06047123670578003
+      ],
+      "boundsMax": [
+        -0.02873535454273224,
+        1.7129497528076172,
+        0.09166956692934036
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "lucgrn3-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "f47d7e9d147478449d7657cd8f82d93e1850791169e33f4b546d49a52af338bb",
+      "runtimeTriangles": 346,
+      "runtimeBoundsMin": [
+        -0.14182554185390472,
+        1.5585156679153442,
+        -0.06047123670578003
+      ],
+      "runtimeBoundsMax": [
+        -0.02873535454273224,
+        1.7129497528076172,
+        0.09166956692934036
+      ],
+      "runtimeSignedCenterX": 0.08528044819831848
+    }
+  ]
+}

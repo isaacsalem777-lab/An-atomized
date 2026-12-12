@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Complete progression element</title>
+  <desc id="asset-desc">Original AN-ATOMIZED complete progression element.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M32 8 52 18v28L32 56 12 46V18Z" stroke="#4ED7E5"/>
+  <path d="m20 32 8 8 17-18" stroke="#F2A33C" stroke-width="3"/>
+  <path d="M16 18h8m16 28h8" stroke="#4ED7E5" stroke-width="1.6"/>
+</g>
+  </g>
+</svg>

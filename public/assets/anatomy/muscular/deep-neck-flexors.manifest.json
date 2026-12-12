@@ -1,0 +1,99 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed; M3 deep-neck-flexors bundle 1.0.0",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original prevertebral neck muscle separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+  "readiness": "runtime-ready",
+  "coverage": {
+    "required": 4,
+    "available": 4,
+    "planned": 0
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "bytes": 1194680,
+    "sha256": "6b118cb4e20f81d7708a191e6998073cfa9ae19e1b677338a08a95c4e3828ff3"
+  },
+  "meshes": [
+    {
+      "assetId": "m3-muscular:longus-colli:left",
+      "structureId": "anatomy:muscle:longus-colli:left",
+      "sourceMeshId": "z-anatomy:muscular:longus-colli:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Longus_colli_musclel",
+      "nodePath": "longus-colli-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/deep-neck-flexors.glb",
+      "laterality": "left",
+      "triangles": 6294,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "6b118cb4e20f81d7708a191e6998073cfa9ae19e1b677338a08a95c4e3828ff3",
+      "sourceNode": "Longus_colli_musclel"
+    },
+    {
+      "assetId": "m3-muscular:longus-colli:right",
+      "structureId": "anatomy:muscle:longus-colli:right",
+      "sourceMeshId": "z-anatomy:muscular:longus-colli:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Longus_colli_muscler",
+      "nodePath": "longus-colli-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/deep-neck-flexors.glb",
+      "laterality": "right",
+      "triangles": 6294,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "6b118cb4e20f81d7708a191e6998073cfa9ae19e1b677338a08a95c4e3828ff3",
+      "sourceNode": "Longus_colli_muscler"
+    },
+    {
+      "assetId": "m3-muscular:longus-capitis:left",
+      "structureId": "anatomy:muscle:longus-capitis:left",
+      "sourceMeshId": "z-anatomy:muscular:longus-capitis:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Longus_capitis_musclel",
+      "nodePath": "longus-capitis-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/deep-neck-flexors.glb",
+      "laterality": "left",
+      "triangles": 1980,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "6b118cb4e20f81d7708a191e6998073cfa9ae19e1b677338a08a95c4e3828ff3",
+      "sourceNode": "Longus_capitis_musclel"
+    },
+    {
+      "assetId": "m3-muscular:longus-capitis:right",
+      "structureId": "anatomy:muscle:longus-capitis:right",
+      "sourceMeshId": "z-anatomy:muscular:longus-capitis:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Longus_capitis_muscler",
+      "nodePath": "longus-capitis-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/deep-neck-flexors.glb",
+      "laterality": "right",
+      "triangles": 1980,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "6b118cb4e20f81d7708a191e6998073cfa9ae19e1b677338a08a95c4e3828ff3",
+      "sourceNode": "Longus_capitis_muscler"
+    }
+  ]
+}

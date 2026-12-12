@@ -1,0 +1,81 @@
+{
+  "id": "axiom-regional-order",
+  "version": "1.0.0",
+  "acknowledgment": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "basisSha": "6b4114e439f5afe0b8e941ffa504b0e7b4ded9dd",
+  "owner": "Bot 7 / AXIOM",
+  "branch": "bot7/limb-trunk-order",
+  "scope": {
+    "browserUsed": false,
+    "sharedCandidateEdited": false,
+    "anatomyDataEdited": false,
+    "uiEdited": false,
+    "headNeckLessonPreserved": true,
+    "identityBasisPreserved": "240",
+    "runtimeScope": "direct-identification and facts-only; no advanced questions, two-score mastery, mixed quizzes or spaced-review queue"
+  },
+  "skeletalLessonOrder": {
+    "current": ["skull", "spine", "ribs", "arms", "legs", "pelvis", "hands", "feet"],
+    "proposed": ["skull", "spine", "ribs", "pelvis", "arms", "legs", "hands", "feet"],
+    "diff": "move pelvis ahead of arms and legs",
+    "source": "src/data/skeletalLessons.ts:4-13"
+  },
+  "muscularLessonOrder": {
+    "current": ["muscular-intro", "muscular-upper-torso", "muscular-rotator-cuff", "muscular-arm", "muscular-abdominal-wall"],
+    "proposed": ["muscular-intro", "muscular-upper-torso", "muscular-rotator-cuff", "muscular-arm", "muscular-abdominal-wall", "muscular-leg"],
+    "gatedAddition": "muscular-leg",
+    "source": "src/data/muscularCurriculum.ts:489-594"
+  },
+  "placement": [
+    { "group": "pectoralis-major", "currentLesson": "muscular-upper-torso", "proposedRegion": "Torso", "proposedLesson": "muscular-upper-torso", "action": "keep" },
+    { "group": "latissimus-dorsi", "currentLesson": "muscular-upper-torso", "proposedRegion": "Torso", "proposedLesson": "muscular-upper-torso", "action": "keep", "note": "arm lesson cross-references facts only" },
+    { "group": "deltoid", "currentLesson": "muscular-upper-torso", "proposedRegion": "Arm", "proposedLesson": "muscular-arm", "action": "move" },
+    { "group": "trapezius", "currentLesson": "muscular-upper-torso", "proposedRegion": "Torso", "proposedLesson": "muscular-upper-torso", "action": "keep", "note": "cervical fibers cross-reference only; not duplicated into head-neck" },
+    { "group": "supraspinatus", "currentLesson": "muscular-rotator-cuff", "proposedRegion": "Arm", "proposedLesson": "muscular-rotator-cuff", "action": "keep" },
+    { "group": "infraspinatus", "currentLesson": "muscular-rotator-cuff", "proposedRegion": "Arm", "proposedLesson": "muscular-rotator-cuff", "action": "keep" },
+    { "group": "teres-minor", "currentLesson": "muscular-rotator-cuff", "proposedRegion": "Arm", "proposedLesson": "muscular-rotator-cuff", "action": "keep" },
+    { "group": "subscapularis", "currentLesson": "muscular-rotator-cuff", "proposedRegion": "Arm", "proposedLesson": "muscular-rotator-cuff", "action": "keep" },
+    { "group": "serratus-anterior", "currentLesson": "muscular-arm", "proposedRegion": "Torso", "proposedLesson": "muscular-upper-torso", "action": "move" },
+    { "group": "biceps-brachii", "currentLesson": "muscular-arm", "proposedRegion": "Arm", "proposedLesson": "muscular-arm", "action": "keep" },
+    { "group": "triceps-brachii", "currentLesson": "muscular-arm", "proposedRegion": "Arm", "proposedLesson": "muscular-arm", "action": "keep" },
+    { "group": "rectus-abdominis", "currentLesson": "muscular-abdominal-wall", "proposedRegion": "Torso", "proposedLesson": "muscular-abdominal-wall", "action": "keep" },
+    { "group": "external-oblique", "currentLesson": "muscular-abdominal-wall", "proposedRegion": "Torso", "proposedLesson": "muscular-abdominal-wall", "action": "keep" },
+    { "group": "gastrocnemius", "currentLesson": null, "proposedRegion": "Leg", "proposedLesson": "muscular-leg", "action": "add-gated" },
+    { "group": "soleus", "currentLesson": null, "proposedRegion": "Leg", "proposedLesson": "muscular-leg", "action": "add-gated" },
+    { "group": "tibialis-anterior", "currentLesson": null, "proposedRegion": "Leg", "proposedLesson": "muscular-leg", "action": "add-gated" }
+  ],
+  "dedupe": {
+    "rule": "one selectable identity has exactly one lesson home; cross-region facts are references, not second targets; left/right stay distinct; no alias collapse",
+    "moves": ["deltoid: upper-torso to arm", "serratus-anterior: arm to upper-torso"],
+    "crossRegionReferences": ["latissimus-dorsi in arm facts", "trapezius cervical fibers in head-neck facts only"],
+    "headNeckOverlapFound": false
+  },
+  "prerequisites": [
+    { "before": "muscular-intro", "after": "every other muscular lesson" },
+    { "before": ["spine", "ribs"], "after": ["muscular-upper-torso", "muscular-abdominal-wall"] },
+    { "before": "pelvis", "after": ["legs", "muscular-leg"] },
+    { "before": "arms", "after": ["muscular-upper-torso", "muscular-rotator-cuff", "muscular-arm"] },
+    { "before": "muscular-rotator-cuff", "after": "muscular-arm" },
+    { "before": "hands", "after": "no eligible muscular successor in this slice" },
+    { "before": "feet", "after": "no eligible muscular successor in this slice" }
+  ],
+  "eligibilityGate": [
+    "stable anatomy: identity in adopted basis with distinct left/right records",
+    "sourced identity, location, origin, insertion, action and innervation facts",
+    "registered geometry or explicit open-row status; unresolved rows never increase playable counts",
+    "exactly one lesson home under dedupe rule"
+  ],
+  "bot10AssignmentDiff": [
+    { "id": 1, "file": "src/data/skeletalLessons.ts:4-13", "current": "ribs, arms, legs, pelvis, hands, feet", "proposed": "ribs, pelvis, arms, legs, hands, feet", "owner": "Bot10", "migration": "lesson IDs unchanged" },
+    { "id": 2, "file": "src/data/muscularCurriculum.ts:520-538", "target": "muscular-upper-torso", "proposed": "add serratus-anterior; remove deltoid", "owner": "Bot10" },
+    { "id": 3, "file": "src/data/muscularCurriculum.ts:558-577", "target": "muscular-arm", "proposed": "add deltoid; remove serratus-anterior", "owner": "Bot10", "migration": "coordinate checkpoint-key migration with GODSEEKER/Bot3" },
+    { "id": 4, "file": "src/data/muscularCurriculum.ts:540-557", "target": "muscular-rotator-cuff", "proposed": "unchanged", "owner": "none" },
+    { "id": 5, "file": "src/data/muscularCurriculum.ts:578-593", "target": "muscular-abdominal-wall", "proposed": "unchanged", "owner": "none" },
+    { "id": 6, "file": "new lesson muscular-leg", "proposed": "hold until Bot1 confirms IDs and Bot10 registers coverage", "owner": "Bot1 / Bot10", "held": true },
+    { "id": 7, "file": "src/data/headNeckCurriculum.ts", "proposed": "unchanged; singular lesson, 240 IDs, 64 open rows", "owner": "none" },
+    { "id": 8, "file": "coverage accounting", "proposed": "176 playable / 240 required unchanged by items 1-5", "owner": "Bot10" }
+  ],
+  "blockers": [],
+  "heldItems": ["muscular-leg pending Bot1 ID confirmation and Bot10 coverage registration"],
+  "proposedResolution": "stage items 1-5 first; evaluate muscular-leg as a separate batch against the adopted basis"
+}

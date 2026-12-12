@@ -1,0 +1,1856 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "assetId": "bot2-head-neck-batch-1",
+  "version": "1.0.0",
+  "batchId": "head-neck-batch-1",
+  "lessonId": "head-neck-identification",
+  "generatedBy": "scripts/build-head-neck-assets.mjs",
+  "purpose": "Bot2 scoped geometry batch 1: source-backed, independently selectable head/neck identities for Bot10 review; not a canonical runtime manifest.",
+  "readiness": "geometry-candidate-batch-1",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "licenseId": "z-anatomy-cc-by-sa-4.0",
+  "licenseFile": "UPSTREAM-LICENSE.txt",
+  "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt",
+  "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 exported each accepted source mesh separately, baked the reviewed M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, mirrored substitute, arbitrary partition, aggregated parent mesh, or runtime implementation is included in this batch.",
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180
+  },
+  "evidence": {
+    "assignments": {
+      "file": "head-neck-assignments.json",
+      "bytes": 69476,
+      "sha256": "3aa45713a463a8d113d5e76b9816388e17873af05ffed544a3ca379d1ac749c1"
+    },
+    "candidateEvidence": {
+      "file": "head-neck-current-candidate-evidence.json",
+      "bytes": 121257,
+      "sha256": "78a77b76e40f61c25c9ce13ea31286eb26c199e2ac6430233a8de80b44a45194"
+    },
+    "coverage": {
+      "file": "docs/m3/inventory/head-neck-coverage.json",
+      "bytes": 277648,
+      "sha256": "2d042cb8004e065134dfc576c4b19e8657d9ac2b8dadce912c3eb35733aa4eb8"
+    },
+    "fbxInventory": {
+      "file": "scripts/zanatomy-fbx-inventory.json",
+      "bytes": 688562,
+      "sha256": "43afce5d5ffee7f220e3ffecf139c5713412741410577157055a9738f029bc1d"
+    },
+    "kiloAvailability": {
+      "file": "docs/m3/inventory/head-neck-geometry-availability.json",
+      "bytes": 40502,
+      "sha256": "c3d0efa12f3e08de1b0e86a26fec030bce3ec7177839290252eb9a20a1cdea79"
+    },
+    "bot7PosteriorManifest": {
+      "file": "public/assets/anatomy/muscular/posterior-cervical-muscles.manifest.json",
+      "bytes": 11848,
+      "sha256": "ee073be7ff103799de165ec07035d0b571e56ef36fb162b81bcd1effbf3eab40"
+    },
+    "bot8Handoff": {
+      "file": "docs/m3/BOT8-HEAD-NECK-GEOMETRY-HANDOFF.md",
+      "bytes": 5212,
+      "sha256": "eaae5c2539bccb9222e47c388caa36b5c4ff5b9d681382523b571c567f7c8340"
+    },
+    "bot8DeepHeadNeckManifest": {
+      "file": "public/assets/anatomy/muscular/deep-head-neck.manifest.json",
+      "bytes": 13367,
+      "sha256": "2e2e773f1eef70f6fd41f53a778859571ea982550b0f2d9194a79d32ffd343b0"
+    },
+    "priorBatchPack": {
+      "file": "public/assets/anatomy/muscular/m3-head-neck-batch1.manifest.json",
+      "bytes": 32319,
+      "sha256": "fa26b2e22a27a007b8b9fc1e54b113a9ca286a342a7a80848b390d95ec645d0f"
+    },
+    "priorSuboccipitalPack": {
+      "file": "public/assets/anatomy/muscular/suboccipital-posterior-neck.manifest.json",
+      "bytes": 12391,
+      "sha256": "f057807771e4bffd5c766d9a5f98b07021632f55a51a535db71391627bb0b009"
+    }
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+    "bytes": 5979652,
+    "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c"
+  },
+  "coverage": {
+    "requiredTargets": 113,
+    "acceptedTargets": 34,
+    "deficientTargets": 79,
+    "acceptedIds": [
+      "anatomy:muscle:rectus-capitis-posterior-major:left",
+      "anatomy:muscle:rectus-capitis-posterior-major:right",
+      "anatomy:muscle:rectus-capitis-posterior-minor:left",
+      "anatomy:muscle:rectus-capitis-posterior-minor:right",
+      "anatomy:muscle:obliquus-capitis-superior:left",
+      "anatomy:muscle:obliquus-capitis-superior:right",
+      "anatomy:muscle:obliquus-capitis-inferior:left",
+      "anatomy:muscle:obliquus-capitis-inferior:right",
+      "anatomy:muscle:rectus-capitis-anterior:left",
+      "anatomy:muscle:rectus-capitis-anterior:right",
+      "anatomy:muscle:rectus-capitis-lateralis:left",
+      "anatomy:muscle:rectus-capitis-lateralis:right",
+      "anatomy:muscle:splenius-capitis:left",
+      "anatomy:muscle:splenius-capitis:right",
+      "anatomy:muscle:splenius-cervicis:left",
+      "anatomy:muscle:splenius-cervicis:right",
+      "anatomy:muscle:iliocostalis-cervicis:left",
+      "anatomy:muscle:iliocostalis-cervicis:right",
+      "anatomy:muscle:longissimus-cervicis:left",
+      "anatomy:muscle:longissimus-cervicis:right",
+      "anatomy:muscle:spinalis-capitis:left",
+      "anatomy:muscle:spinalis-capitis:right",
+      "anatomy:muscle:spinalis-cervicis:left",
+      "anatomy:muscle:spinalis-cervicis:right",
+      "anatomy:muscle:semispinalis-cervicis:left",
+      "anatomy:muscle:semispinalis-cervicis:right",
+      "anatomy:muscle:depressor-septi-nasi:left",
+      "anatomy:muscle:depressor-septi-nasi:right",
+      "anatomy:muscle:palatopharyngeus:left",
+      "anatomy:muscle:palatopharyngeus:right",
+      "anatomy:muscle:posterior-cricoarytenoid:left",
+      "anatomy:muscle:posterior-cricoarytenoid:right",
+      "anatomy:muscle:lateral-cricoarytenoid:left",
+      "anatomy:muscle:lateral-cricoarytenoid:right"
+    ],
+    "remainingIds": [
+      "anatomy:muscle:occipitofrontalis:left",
+      "anatomy:muscle:occipitofrontalis:right",
+      "anatomy:muscle:cricothyroid:left",
+      "anatomy:muscle:cricothyroid:right",
+      "anatomy:muscle:thyroarytenoid:left",
+      "anatomy:muscle:thyroarytenoid:right",
+      "anatomy:muscle:levator-labii-superioris-alaeque-nasi:left",
+      "anatomy:muscle:levator-labii-superioris-alaeque-nasi:right",
+      "anatomy:muscle:oblique-arytenoid:left",
+      "anatomy:muscle:oblique-arytenoid:right",
+      "anatomy:muscle:transverse-arytenoid:left",
+      "anatomy:muscle:transverse-arytenoid:right",
+      "anatomy:muscle:medial-pterygoid:deep:left",
+      "anatomy:muscle:medial-pterygoid:deep:right",
+      "anatomy:muscle:medial-pterygoid:superficial:left",
+      "anatomy:muscle:medial-pterygoid:superficial:right",
+      "anatomy:muscle:sternocleidomastoid:sternal:left",
+      "anatomy:muscle:sternocleidomastoid:sternal:right",
+      "anatomy:muscle:sternocleidomastoid:clavicular:left",
+      "anatomy:muscle:sternocleidomastoid:clavicular:right",
+      "anatomy:muscle:styloglossus:left",
+      "anatomy:muscle:styloglossus:right",
+      "anatomy:muscle:palatoglossus:left",
+      "anatomy:muscle:palatoglossus:right",
+      "anatomy:muscle:semispinalis-capitis:left",
+      "anatomy:muscle:semispinalis-capitis:right",
+      "anatomy:muscle:scalenus-minimus:left",
+      "anatomy:muscle:scalenus-minimus:right",
+      "anatomy:muscle:levator-glandulae-thyroideae:unpaired",
+      "anatomy:muscle:auricularis-anterior:left",
+      "anatomy:muscle:auricularis-anterior:right",
+      "anatomy:muscle:auricularis-superior:left",
+      "anatomy:muscle:auricularis-superior:right",
+      "anatomy:muscle:auricularis-posterior:left",
+      "anatomy:muscle:auricularis-posterior:right",
+      "anatomy:muscle:helicis-major:left",
+      "anatomy:muscle:helicis-major:right",
+      "anatomy:muscle:helicis-minor:left",
+      "anatomy:muscle:helicis-minor:right",
+      "anatomy:muscle:tragicus:left",
+      "anatomy:muscle:tragicus:right",
+      "anatomy:muscle:muscle-of-terminal-notch-of-auricle:left",
+      "anatomy:muscle:muscle-of-terminal-notch-of-auricle:right",
+      "anatomy:muscle:pyramidal-muscle-of-auricle:left",
+      "anatomy:muscle:pyramidal-muscle-of-auricle:right",
+      "anatomy:muscle:antitragicus:left",
+      "anatomy:muscle:antitragicus:right",
+      "anatomy:muscle:transverse-muscle-of-auricle:left",
+      "anatomy:muscle:transverse-muscle-of-auricle:right",
+      "anatomy:muscle:oblique-muscle-of-auricle:left",
+      "anatomy:muscle:oblique-muscle-of-auricle:right",
+      "anatomy:muscle:tensor-tympani:left",
+      "anatomy:muscle:tensor-tympani:right",
+      "anatomy:muscle:stapedius:left",
+      "anatomy:muscle:stapedius:right",
+      "anatomy:muscle:depressor-supercilii:left",
+      "anatomy:muscle:depressor-supercilii:right",
+      "anatomy:muscle:transversus-menti:left",
+      "anatomy:muscle:transversus-menti:right",
+      "anatomy:muscle:superior-longitudinal-muscle-of-tongue:left",
+      "anatomy:muscle:superior-longitudinal-muscle-of-tongue:right",
+      "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:left",
+      "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:right",
+      "anatomy:muscle:transverse-muscle-of-tongue:left",
+      "anatomy:muscle:transverse-muscle-of-tongue:right",
+      "anatomy:muscle:vertical-muscle-of-tongue:left",
+      "anatomy:muscle:vertical-muscle-of-tongue:right",
+      "anatomy:muscle:levator-veli-palatini:left",
+      "anatomy:muscle:levator-veli-palatini:right",
+      "anatomy:muscle:tensor-veli-palatini:left",
+      "anatomy:muscle:tensor-veli-palatini:right",
+      "anatomy:muscle:uvular-muscle:left",
+      "anatomy:muscle:uvular-muscle:right",
+      "anatomy:muscle:salpingopharyngeus:left",
+      "anatomy:muscle:salpingopharyngeus:right",
+      "anatomy:muscle:ceratocricoid:left",
+      "anatomy:muscle:ceratocricoid:right",
+      "anatomy:muscle:transversus-nuchae:left",
+      "anatomy:muscle:transversus-nuchae:right"
+    ]
+  },
+  "validation": {
+    "expectedMeshes": 34,
+    "expectedTriangles": 82712,
+    "acceptedM2SourceOverlap": [],
+    "priorCandidatePackOverlap": [
+      {
+        "packId": "m3-head-neck-batch1",
+        "url": "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+        "sha256": "95635b3414b5f388dce4e38a5fb1874d04da0636f2cf1d69b75f137b676d4c7d",
+        "overlapIds": [
+          "anatomy:muscle:splenius-capitis:left",
+          "anatomy:muscle:splenius-capitis:right",
+          "anatomy:muscle:splenius-cervicis:left",
+          "anatomy:muscle:splenius-cervicis:right",
+          "anatomy:muscle:depressor-septi-nasi:left",
+          "anatomy:muscle:depressor-septi-nasi:right",
+          "anatomy:muscle:palatopharyngeus:left",
+          "anatomy:muscle:palatopharyngeus:right",
+          "anatomy:muscle:posterior-cricoarytenoid:left",
+          "anatomy:muscle:posterior-cricoarytenoid:right",
+          "anatomy:muscle:lateral-cricoarytenoid:left",
+          "anatomy:muscle:lateral-cricoarytenoid:right",
+          "anatomy:muscle:iliocostalis-cervicis:left",
+          "anatomy:muscle:iliocostalis-cervicis:right",
+          "anatomy:muscle:longissimus-cervicis:left",
+          "anatomy:muscle:longissimus-cervicis:right",
+          "anatomy:muscle:spinalis-capitis:left",
+          "anatomy:muscle:spinalis-capitis:right",
+          "anatomy:muscle:spinalis-cervicis:left",
+          "anatomy:muscle:spinalis-cervicis:right",
+          "anatomy:muscle:semispinalis-cervicis:left",
+          "anatomy:muscle:semispinalis-cervicis:right"
+        ],
+        "overlapCount": 22
+      },
+      {
+        "packId": "suboccipital-posterior-neck",
+        "url": null,
+        "sha256": "49f244d12c73a770c3e3e678ebcfb6376d9e6be2b8374f70f4d2781777801d62",
+        "overlapIds": [
+          "anatomy:muscle:spinalis-capitis:left",
+          "anatomy:muscle:spinalis-capitis:right",
+          "anatomy:muscle:rectus-capitis-anterior:left",
+          "anatomy:muscle:rectus-capitis-anterior:right",
+          "anatomy:muscle:rectus-capitis-lateralis:left",
+          "anatomy:muscle:rectus-capitis-lateralis:right",
+          "anatomy:muscle:rectus-capitis-posterior-major:left",
+          "anatomy:muscle:rectus-capitis-posterior-major:right",
+          "anatomy:muscle:rectus-capitis-posterior-minor:left",
+          "anatomy:muscle:rectus-capitis-posterior-minor:right",
+          "anatomy:muscle:obliquus-capitis-superior:left",
+          "anatomy:muscle:obliquus-capitis-superior:right",
+          "anatomy:muscle:obliquus-capitis-inferior:left",
+          "anatomy:muscle:obliquus-capitis-inferior:right"
+        ],
+        "overlapCount": 14
+      }
+    ],
+    "nonFinitePositions": 0,
+    "syntheticGeometry": false,
+    "mirroredSubstitute": false,
+    "arbitraryPartition": false,
+    "aggregatedParentMesh": false
+  },
+  "deficiencies": [
+    {
+      "reason": "composite-parts-require-owner-approval",
+      "ids": [
+        "anatomy:muscle:occipitofrontalis:left",
+        "anatomy:muscle:occipitofrontalis:right",
+        "anatomy:muscle:cricothyroid:left",
+        "anatomy:muscle:cricothyroid:right",
+        "anatomy:muscle:thyroarytenoid:left",
+        "anatomy:muscle:thyroarytenoid:right"
+      ]
+    },
+    {
+      "reason": "synonym-source-requires-owner-approval",
+      "ids": [
+        "anatomy:muscle:levator-labii-superioris-alaeque-nasi:left",
+        "anatomy:muscle:levator-labii-superioris-alaeque-nasi:right"
+      ]
+    },
+    {
+      "reason": "partial-named-part-only",
+      "ids": [
+        "anatomy:muscle:oblique-arytenoid:left",
+        "anatomy:muscle:oblique-arytenoid:right"
+      ]
+    },
+    {
+      "reason": "single-midline-source-cannot-satisfy-bilateral-ids",
+      "ids": [
+        "anatomy:muscle:transverse-arytenoid:left",
+        "anatomy:muscle:transverse-arytenoid:right"
+      ]
+    },
+    {
+      "reason": "whole-muscle-node-only-no-source-backed-head",
+      "ids": [
+        "anatomy:muscle:medial-pterygoid:deep:left",
+        "anatomy:muscle:medial-pterygoid:deep:right",
+        "anatomy:muscle:medial-pterygoid:superficial:left",
+        "anatomy:muscle:medial-pterygoid:superficial:right",
+        "anatomy:muscle:sternocleidomastoid:sternal:left",
+        "anatomy:muscle:sternocleidomastoid:sternal:right",
+        "anatomy:muscle:sternocleidomastoid:clavicular:left",
+        "anatomy:muscle:sternocleidomastoid:clavicular:right"
+      ]
+    },
+    {
+      "reason": "no-acceptable-independent-source-node",
+      "ids": [
+        "anatomy:muscle:styloglossus:left",
+        "anatomy:muscle:styloglossus:right",
+        "anatomy:muscle:palatoglossus:left",
+        "anatomy:muscle:palatoglossus:right",
+        "anatomy:muscle:semispinalis-capitis:left",
+        "anatomy:muscle:semispinalis-capitis:right",
+        "anatomy:muscle:scalenus-minimus:left",
+        "anatomy:muscle:scalenus-minimus:right",
+        "anatomy:muscle:levator-glandulae-thyroideae:unpaired",
+        "anatomy:muscle:auricularis-anterior:left",
+        "anatomy:muscle:auricularis-anterior:right",
+        "anatomy:muscle:auricularis-superior:left",
+        "anatomy:muscle:auricularis-superior:right",
+        "anatomy:muscle:auricularis-posterior:left",
+        "anatomy:muscle:auricularis-posterior:right",
+        "anatomy:muscle:helicis-major:left",
+        "anatomy:muscle:helicis-major:right",
+        "anatomy:muscle:helicis-minor:left",
+        "anatomy:muscle:helicis-minor:right",
+        "anatomy:muscle:tragicus:left",
+        "anatomy:muscle:tragicus:right",
+        "anatomy:muscle:muscle-of-terminal-notch-of-auricle:left",
+        "anatomy:muscle:muscle-of-terminal-notch-of-auricle:right",
+        "anatomy:muscle:pyramidal-muscle-of-auricle:left",
+        "anatomy:muscle:pyramidal-muscle-of-auricle:right",
+        "anatomy:muscle:antitragicus:left",
+        "anatomy:muscle:antitragicus:right",
+        "anatomy:muscle:transverse-muscle-of-auricle:left",
+        "anatomy:muscle:transverse-muscle-of-auricle:right",
+        "anatomy:muscle:oblique-muscle-of-auricle:left",
+        "anatomy:muscle:oblique-muscle-of-auricle:right",
+        "anatomy:muscle:tensor-tympani:left",
+        "anatomy:muscle:tensor-tympani:right",
+        "anatomy:muscle:stapedius:left",
+        "anatomy:muscle:stapedius:right",
+        "anatomy:muscle:depressor-supercilii:left",
+        "anatomy:muscle:depressor-supercilii:right",
+        "anatomy:muscle:transversus-menti:left",
+        "anatomy:muscle:transversus-menti:right",
+        "anatomy:muscle:superior-longitudinal-muscle-of-tongue:left",
+        "anatomy:muscle:superior-longitudinal-muscle-of-tongue:right",
+        "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:left",
+        "anatomy:muscle:inferior-longitudinal-muscle-of-tongue:right",
+        "anatomy:muscle:transverse-muscle-of-tongue:left",
+        "anatomy:muscle:transverse-muscle-of-tongue:right",
+        "anatomy:muscle:vertical-muscle-of-tongue:left",
+        "anatomy:muscle:vertical-muscle-of-tongue:right",
+        "anatomy:muscle:levator-veli-palatini:left",
+        "anatomy:muscle:levator-veli-palatini:right",
+        "anatomy:muscle:tensor-veli-palatini:left",
+        "anatomy:muscle:tensor-veli-palatini:right",
+        "anatomy:muscle:uvular-muscle:left",
+        "anatomy:muscle:uvular-muscle:right",
+        "anatomy:muscle:salpingopharyngeus:left",
+        "anatomy:muscle:salpingopharyngeus:right",
+        "anatomy:muscle:ceratocricoid:left",
+        "anatomy:muscle:ceratocricoid:right",
+        "anatomy:muscle:transversus-nuchae:left",
+        "anatomy:muscle:transversus-nuchae:right"
+      ]
+    }
+  ],
+  "meshes": [
+    {
+      "assetId": "bot2-head-neck-batch1:rectus-capitis-posterior-major--left",
+      "structureId": "anatomy:muscle:rectus-capitis-posterior-major:left",
+      "sourceMeshId": "z-anatomy:muscular:rectus-capitis-posterior-major:left",
+      "sourceNodeName": "Rectus_posterior_major_capitis_musclel",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Rectus_posterior_major_capitis_musclel",
+      "nodePath": "rectus-capitis-posterior-major--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 788,
+      "vertices": 2364,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable suboccipital muscle.",
+      "sourceGeometrySha256": "013375b2d77fa8b1d3cb6ee383173d7356bb493367f4787472d520a0042a3646",
+      "geometrySha256": "34e72ef4c566fdf04832833d2857070761b0caf2973ba71d8267a1a61ac637a1",
+      "boundsMin": [
+        0.000622255785856396,
+        1.586683988571167,
+        -0.15612681210041046
+      ],
+      "boundsMax": [
+        0.085810087621212,
+        1.6991922855377197,
+        -0.09506908059120178
+      ],
+      "runtimeGeometrySha256": "34e72ef4c566fdf04832833d2857070761b0caf2973ba71d8267a1a61ac637a1",
+      "runtimeTriangles": 788,
+      "runtimeBoundsMin": [
+        0.000622255785856396,
+        1.586683988571167,
+        -0.15612681210041046
+      ],
+      "runtimeBoundsMax": [
+        0.085810087621212,
+        1.6991922855377197,
+        -0.09506908059120178
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:rectus-capitis-posterior-major--right",
+      "structureId": "anatomy:muscle:rectus-capitis-posterior-major:right",
+      "sourceMeshId": "z-anatomy:muscular:rectus-capitis-posterior-major:right",
+      "sourceNodeName": "Rectus_posterior_major_capitis_muscler",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Rectus_posterior_major_capitis_muscler",
+      "nodePath": "rectus-capitis-posterior-major--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 788,
+      "vertices": 2364,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable suboccipital muscle.",
+      "sourceGeometrySha256": "013375b2d77fa8b1d3cb6ee383173d7356bb493367f4787472d520a0042a3646",
+      "geometrySha256": "692ccc688eb1289f8460833d984482bc4bb03c1fc121b4076ddb90904941b8c7",
+      "boundsMin": [
+        -0.0858103409409523,
+        1.586683988571167,
+        -0.15612679719924927
+      ],
+      "boundsMax": [
+        -0.0006225112010724843,
+        1.6991922855377197,
+        -0.09506905823945999
+      ],
+      "runtimeGeometrySha256": "692ccc688eb1289f8460833d984482bc4bb03c1fc121b4076ddb90904941b8c7",
+      "runtimeTriangles": 788,
+      "runtimeBoundsMin": [
+        -0.0858103409409523,
+        1.586683988571167,
+        -0.15612679719924927
+      ],
+      "runtimeBoundsMax": [
+        -0.0006225112010724843,
+        1.6991922855377197,
+        -0.09506905823945999
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:rectus-capitis-posterior-minor--left",
+      "structureId": "anatomy:muscle:rectus-capitis-posterior-minor:left",
+      "sourceMeshId": "z-anatomy:muscular:rectus-capitis-posterior-minor:left",
+      "sourceNodeName": "Rectus_posterior_minor_capitis_musclel",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Rectus_posterior_minor_capitis_musclel",
+      "nodePath": "rectus-capitis-posterior-minor--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 432,
+      "vertices": 1296,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable suboccipital muscle.",
+      "sourceGeometrySha256": "6b4a476597487273cb43e25f8c847fa52388d868d0bba0a8d30dab6577a22915",
+      "geometrySha256": "fa3c0e9d2b86ba9ea1ecd2f1027f881c9246e4c1eb8389eb2be77f4bb7c27dd9",
+      "boundsMin": [
+        0.00009780508116818964,
+        1.6447312831878662,
+        -0.17308259010314941
+      ],
+      "boundsMax": [
+        0.05715155974030495,
+        1.7074414491653442,
+        -0.11203241348266602
+      ],
+      "runtimeGeometrySha256": "fa3c0e9d2b86ba9ea1ecd2f1027f881c9246e4c1eb8389eb2be77f4bb7c27dd9",
+      "runtimeTriangles": 432,
+      "runtimeBoundsMin": [
+        0.00009780508116818964,
+        1.6447312831878662,
+        -0.17308259010314941
+      ],
+      "runtimeBoundsMax": [
+        0.05715155974030495,
+        1.7074414491653442,
+        -0.11203241348266602
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:rectus-capitis-posterior-minor--right",
+      "structureId": "anatomy:muscle:rectus-capitis-posterior-minor:right",
+      "sourceMeshId": "z-anatomy:muscular:rectus-capitis-posterior-minor:right",
+      "sourceNodeName": "Rectus_posterior_minor_capitis_muscler",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Rectus_posterior_minor_capitis_muscler",
+      "nodePath": "rectus-capitis-posterior-minor--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 432,
+      "vertices": 1296,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable suboccipital muscle.",
+      "sourceGeometrySha256": "6b4a476597487273cb43e25f8c847fa52388d868d0bba0a8d30dab6577a22915",
+      "geometrySha256": "146a536128343d63bbde18a9197b171f118d89919224332ca55fcb2458341777",
+      "boundsMin": [
+        -0.05715181678533554,
+        1.6447312831878662,
+        -0.17308257520198822
+      ],
+      "boundsMax": [
+        -0.00009805869922274724,
+        1.7074414491653442,
+        -0.11203242838382721
+      ],
+      "runtimeGeometrySha256": "146a536128343d63bbde18a9197b171f118d89919224332ca55fcb2458341777",
+      "runtimeTriangles": 432,
+      "runtimeBoundsMin": [
+        -0.05715181678533554,
+        1.6447312831878662,
+        -0.17308257520198822
+      ],
+      "runtimeBoundsMax": [
+        -0.00009805869922274724,
+        1.7074414491653442,
+        -0.11203242838382721
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:obliquus-capitis-superior--left",
+      "structureId": "anatomy:muscle:obliquus-capitis-superior:left",
+      "sourceMeshId": "z-anatomy:muscular:obliquus-capitis-superior:left",
+      "sourceNodeName": "Obliquus_superior_capitis_musclel",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Obliquus_superior_capitis_musclel",
+      "nodePath": "obliquus-capitis-superior--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 654,
+      "vertices": 1962,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable suboccipital muscle.",
+      "sourceGeometrySha256": "40fd7a198d74e7e478f52db39ed5854e3e103e30523d4939983c126d0b787f0a",
+      "geometrySha256": "3ff3dc169ce9f121429a82def22ac057bf505c9825d5267f7cb3b2a6d29a9074",
+      "boundsMin": [
+        0.06864337623119354,
+        1.6511157751083374,
+        -0.16564027965068817
+      ],
+      "boundsMax": [
+        0.10322940349578857,
+        1.7064794301986694,
+        -0.045373525470495224
+      ],
+      "runtimeGeometrySha256": "3ff3dc169ce9f121429a82def22ac057bf505c9825d5267f7cb3b2a6d29a9074",
+      "runtimeTriangles": 654,
+      "runtimeBoundsMin": [
+        0.06864337623119354,
+        1.6511157751083374,
+        -0.16564027965068817
+      ],
+      "runtimeBoundsMax": [
+        0.10322940349578857,
+        1.7064794301986694,
+        -0.045373525470495224
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:obliquus-capitis-superior--right",
+      "structureId": "anatomy:muscle:obliquus-capitis-superior:right",
+      "sourceMeshId": "z-anatomy:muscular:obliquus-capitis-superior:right",
+      "sourceNodeName": "Obliquus_superior_capitis_muscler",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Obliquus_superior_capitis_muscler",
+      "nodePath": "obliquus-capitis-superior--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 654,
+      "vertices": 1962,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable suboccipital muscle.",
+      "sourceGeometrySha256": "40fd7a198d74e7e478f52db39ed5854e3e103e30523d4939983c126d0b787f0a",
+      "geometrySha256": "73f7d62f255c302c149bcee6116dad3fefd2c10154d46614f1ee7984cf919f85",
+      "boundsMin": [
+        -0.10322965681552887,
+        1.6511157751083374,
+        -0.16564026474952698
+      ],
+      "boundsMax": [
+        -0.06864365190267563,
+        1.7064794301986694,
+        -0.045373521745204926
+      ],
+      "runtimeGeometrySha256": "73f7d62f255c302c149bcee6116dad3fefd2c10154d46614f1ee7984cf919f85",
+      "runtimeTriangles": 654,
+      "runtimeBoundsMin": [
+        -0.10322965681552887,
+        1.6511157751083374,
+        -0.16564026474952698
+      ],
+      "runtimeBoundsMax": [
+        -0.06864365190267563,
+        1.7064794301986694,
+        -0.045373521745204926
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:obliquus-capitis-inferior--left",
+      "structureId": "anatomy:muscle:obliquus-capitis-inferior:left",
+      "sourceMeshId": "z-anatomy:muscular:obliquus-capitis-inferior:left",
+      "sourceNodeName": "Obliquus_inferior_capitis_musclel",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Obliquus_inferior_capitis_musclel",
+      "nodePath": "obliquus-capitis-inferior--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 540,
+      "vertices": 1620,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable suboccipital muscle.",
+      "sourceGeometrySha256": "ca66abde7f4ef54399e12647084028c5601623749478c25c322c572a1d57029f",
+      "geometrySha256": "6c13c62fe2b5949fdbeb65461192d77ff2d15d164364791a0f093308a812c8c5",
+      "boundsMin": [
+        0.007041343953460455,
+        1.5766888856887817,
+        -0.13238152861595154
+      ],
+      "boundsMax": [
+        0.10038459300994873,
+        1.6526758670806885,
+        -0.0412173755466938
+      ],
+      "runtimeGeometrySha256": "6c13c62fe2b5949fdbeb65461192d77ff2d15d164364791a0f093308a812c8c5",
+      "runtimeTriangles": 540,
+      "runtimeBoundsMin": [
+        0.007041343953460455,
+        1.5766888856887817,
+        -0.13238152861595154
+      ],
+      "runtimeBoundsMax": [
+        0.10038459300994873,
+        1.6526758670806885,
+        -0.0412173755466938
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:obliquus-capitis-inferior--right",
+      "structureId": "anatomy:muscle:obliquus-capitis-inferior:right",
+      "sourceMeshId": "z-anatomy:muscular:obliquus-capitis-inferior:right",
+      "sourceNodeName": "Obliquus_inferior_capitis_muscler",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Suboccipital_musclesg/Obliquus_inferior_capitis_muscler",
+      "nodePath": "obliquus-capitis-inferior--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 540,
+      "vertices": 1620,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable suboccipital muscle.",
+      "sourceGeometrySha256": "ca66abde7f4ef54399e12647084028c5601623749478c25c322c572a1d57029f",
+      "geometrySha256": "40903e8cba5830f95c07e0c1ebee1b65dcc90079858d3fb311facad331b282bf",
+      "boundsMin": [
+        -0.10038484632968903,
+        1.5766888856887817,
+        -0.13238154351711273
+      ],
+      "boundsMax": [
+        -0.007041603792458773,
+        1.6526758670806885,
+        -0.04121735319495201
+      ],
+      "runtimeGeometrySha256": "40903e8cba5830f95c07e0c1ebee1b65dcc90079858d3fb311facad331b282bf",
+      "runtimeTriangles": 540,
+      "runtimeBoundsMin": [
+        -0.10038484632968903,
+        1.5766888856887817,
+        -0.13238154351711273
+      ],
+      "runtimeBoundsMax": [
+        -0.007041603792458773,
+        1.6526758670806885,
+        -0.04121735319495201
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:rectus-capitis-anterior--left",
+      "structureId": "anatomy:muscle:rectus-capitis-anterior:left",
+      "sourceMeshId": "z-anatomy:muscular:rectus-capitis-anterior:left",
+      "sourceNodeName": "Rectus_anterior_capitis_musclel",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Rectus_anterior_capitis_musclel",
+      "nodePath": "rectus-capitis-anterior--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 396,
+      "vertices": 1188,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable anterior cervical muscle.",
+      "sourceGeometrySha256": "e0b36d0f27f8ae90fd4a829e5b0e5467462fcc307fdb24cbc6284fa0f86ec1d9",
+      "geometrySha256": "3cd81534b36670d86a60582856d62f841159686f90007a477ae5dd9dbec31077",
+      "boundsMin": [
+        0.007730146870017052,
+        1.6616909503936768,
+        -0.022512877359986305
+      ],
+      "boundsMax": [
+        0.06800789386034012,
+        1.7108206748962402,
+        -0.006370429880917072
+      ],
+      "runtimeGeometrySha256": "3cd81534b36670d86a60582856d62f841159686f90007a477ae5dd9dbec31077",
+      "runtimeTriangles": 396,
+      "runtimeBoundsMin": [
+        0.007730146870017052,
+        1.6616909503936768,
+        -0.022512877359986305
+      ],
+      "runtimeBoundsMax": [
+        0.06800789386034012,
+        1.7108206748962402,
+        -0.006370429880917072
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:rectus-capitis-anterior--right",
+      "structureId": "anatomy:muscle:rectus-capitis-anterior:right",
+      "sourceMeshId": "z-anatomy:muscular:rectus-capitis-anterior:right",
+      "sourceNodeName": "Rectus_anterior_capitis_muscler",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Rectus_anterior_capitis_muscler",
+      "nodePath": "rectus-capitis-anterior--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 396,
+      "vertices": 1188,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable anterior cervical muscle.",
+      "sourceGeometrySha256": "e0b36d0f27f8ae90fd4a829e5b0e5467462fcc307fdb24cbc6284fa0f86ec1d9",
+      "geometrySha256": "02a71f5f681c4dbd1ec57775db88e87c82e6ec99a361659d4362b814ceea498a",
+      "boundsMin": [
+        -0.06800809502601624,
+        1.6616909503936768,
+        -0.022512877359986305
+      ],
+      "boundsMax": [
+        -0.007730347570031881,
+        1.7108206748962402,
+        -0.006370429880917072
+      ],
+      "runtimeGeometrySha256": "02a71f5f681c4dbd1ec57775db88e87c82e6ec99a361659d4362b814ceea498a",
+      "runtimeTriangles": 396,
+      "runtimeBoundsMin": [
+        -0.06800809502601624,
+        1.6616909503936768,
+        -0.022512877359986305
+      ],
+      "runtimeBoundsMax": [
+        -0.007730347570031881,
+        1.7108206748962402,
+        -0.006370429880917072
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:rectus-capitis-lateralis--left",
+      "structureId": "anatomy:muscle:rectus-capitis-lateralis:left",
+      "sourceMeshId": "z-anatomy:muscular:rectus-capitis-lateralis:left",
+      "sourceNodeName": "Rectus_lateralis_capitis_musclel",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Rectus_lateralis_capitis_musclel",
+      "nodePath": "rectus-capitis-lateralis--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 360,
+      "vertices": 1080,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable lateral cervical muscle.",
+      "sourceGeometrySha256": "097fb3a911988fc65a6b849330d6e8aa88ceefce864d8a4495cb497c4d353e55",
+      "geometrySha256": "cf4c6f9e40284a6ce39801d678d74cebb010f0632038000929025f32e446416f",
+      "boundsMin": [
+        0.07124238461256027,
+        1.650560736656189,
+        -0.06879033893346786
+      ],
+      "boundsMax": [
+        0.10081882029771805,
+        1.7019717693328857,
+        -0.026822231709957123
+      ],
+      "runtimeGeometrySha256": "cf4c6f9e40284a6ce39801d678d74cebb010f0632038000929025f32e446416f",
+      "runtimeTriangles": 360,
+      "runtimeBoundsMin": [
+        0.07124238461256027,
+        1.650560736656189,
+        -0.06879033893346786
+      ],
+      "runtimeBoundsMax": [
+        0.10081882029771805,
+        1.7019717693328857,
+        -0.026822231709957123
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:rectus-capitis-lateralis--right",
+      "structureId": "anatomy:muscle:rectus-capitis-lateralis:right",
+      "sourceMeshId": "z-anatomy:muscular:rectus-capitis-lateralis:right",
+      "sourceNodeName": "Rectus_lateralis_capitis_muscler",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Rectus_lateralis_capitis_muscler",
+      "nodePath": "rectus-capitis-lateralis--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 360,
+      "vertices": 1080,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact TA2 word-order alias and matching left/right source nodes; independently selectable lateral cervical muscle.",
+      "sourceGeometrySha256": "097fb3a911988fc65a6b849330d6e8aa88ceefce864d8a4495cb497c4d353e55",
+      "geometrySha256": "d4826fbee8294a90a202b9e22b0e8754eb3e8731e65ebdf51a8a3d3a5a20446f",
+      "boundsMin": [
+        -0.10081899166107178,
+        1.650560736656189,
+        -0.06879033893346786
+      ],
+      "boundsMax": [
+        -0.0712425634264946,
+        1.7019717693328857,
+        -0.026822231709957123
+      ],
+      "runtimeGeometrySha256": "d4826fbee8294a90a202b9e22b0e8754eb3e8731e65ebdf51a8a3d3a5a20446f",
+      "runtimeTriangles": 360,
+      "runtimeBoundsMin": [
+        -0.10081899166107178,
+        1.650560736656189,
+        -0.06879033893346786
+      ],
+      "runtimeBoundsMax": [
+        -0.0712425634264946,
+        1.7019717693328857,
+        -0.026822231709957123
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:splenius-capitis--left",
+      "structureId": "anatomy:muscle:splenius-capitis:left",
+      "sourceMeshId": "z-anatomy:muscular:splenius-capitis:left",
+      "sourceNodeName": "Splenius_capitis_musclel",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_musclel",
+      "nodePath": "splenius-capitis--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 5262,
+      "vertices": 15786,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0.005,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; the meshes touch the spinous midline slightly, with bounded centroid checks only.",
+      "sourceGeometrySha256": "708ef092bd97f433c76f72cc856746e398035c11607b8f065ee196ef1e0a5849",
+      "geometrySha256": "5440522cdbbc4779a37903a622fa7be6c69636559e5babbe6ac8625dd98995d7",
+      "boundsMin": [
+        -0.0017403420060873032,
+        1.2085334062576294,
+        -0.2568143904209137
+      ],
+      "boundsMax": [
+        0.1463111937046051,
+        1.7290011644363403,
+        -0.05332526937127113
+      ],
+      "runtimeGeometrySha256": "5440522cdbbc4779a37903a622fa7be6c69636559e5babbe6ac8625dd98995d7",
+      "runtimeTriangles": 5262,
+      "runtimeBoundsMin": [
+        -0.0017403420060873032,
+        1.2085334062576294,
+        -0.2568143904209137
+      ],
+      "runtimeBoundsMax": [
+        0.1463111937046051,
+        1.7290011644363403,
+        -0.05332526937127113
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:splenius-capitis--right",
+      "structureId": "anatomy:muscle:splenius-capitis:right",
+      "sourceMeshId": "z-anatomy:muscular:splenius-capitis:right",
+      "sourceNodeName": "Splenius_capitis_muscler",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_capitis_muscler",
+      "nodePath": "splenius-capitis--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 5262,
+      "vertices": 15786,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0.005,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; the meshes touch the spinous midline slightly, with bounded centroid checks only.",
+      "sourceGeometrySha256": "708ef092bd97f433c76f72cc856746e398035c11607b8f065ee196ef1e0a5849",
+      "geometrySha256": "e27a89a0083a6f268e6c5bca0b9a40a39270201b5095c9948b51246f16eb0454",
+      "boundsMin": [
+        -0.1463114470243454,
+        1.208533763885498,
+        -0.25681447982788086
+      ],
+      "boundsMax": [
+        0.0017400740180164576,
+        1.729001522064209,
+        -0.05332517996430397
+      ],
+      "runtimeGeometrySha256": "e27a89a0083a6f268e6c5bca0b9a40a39270201b5095c9948b51246f16eb0454",
+      "runtimeTriangles": 5262,
+      "runtimeBoundsMin": [
+        -0.1463114470243454,
+        1.208533763885498,
+        -0.25681447982788086
+      ],
+      "runtimeBoundsMax": [
+        0.0017400740180164576,
+        1.729001522064209,
+        -0.05332517996430397
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:splenius-cervicis--left",
+      "structureId": "anatomy:muscle:splenius-cervicis:left",
+      "sourceMeshId": "z-anatomy:muscular:splenius-cervicis:left",
+      "sourceNodeName": "Splenius_colli_musclel",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_colli_musclel",
+      "nodePath": "splenius-cervicis--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 4314,
+      "vertices": 12942,
+      "laterality": "left",
+      "classification": "terminology-alias",
+      "midlineTolerance": 0.005,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Source calls this muscle splenius colli; TA2 target calls it splenius cervicis. Accepted alias, not a fabricated identity.",
+      "sourceGeometrySha256": "140786a770d84d241a284fcb7e4c1b99cc5bab771bfa57d7eb84d5f69d2af9f1",
+      "geometrySha256": "c1e6c531dcefdb559a0126f6d6f3ddc8bfc7b7dde8df5524ffdab8efac6e88ce",
+      "boundsMin": [
+        -0.002617121208459139,
+        1.033766508102417,
+        -0.259525865316391
+      ],
+      "boundsMax": [
+        0.10288923233747482,
+        1.655443787574768,
+        -0.03687932714819908
+      ],
+      "runtimeGeometrySha256": "c1e6c531dcefdb559a0126f6d6f3ddc8bfc7b7dde8df5524ffdab8efac6e88ce",
+      "runtimeTriangles": 4314,
+      "runtimeBoundsMin": [
+        -0.002617121208459139,
+        1.033766508102417,
+        -0.259525865316391
+      ],
+      "runtimeBoundsMax": [
+        0.10288923233747482,
+        1.655443787574768,
+        -0.03687932714819908
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:splenius-cervicis--right",
+      "structureId": "anatomy:muscle:splenius-cervicis:right",
+      "sourceMeshId": "z-anatomy:muscular:splenius-cervicis:right",
+      "sourceNodeName": "Splenius_colli_muscler",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Spinotransversales_musclesg/Splenius_musclesg/Splenius_colli_muscler",
+      "nodePath": "splenius-cervicis--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 4314,
+      "vertices": 12942,
+      "laterality": "right",
+      "classification": "terminology-alias",
+      "midlineTolerance": 0.005,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Source calls this muscle splenius colli; TA2 target calls it splenius cervicis. Accepted alias, not a fabricated identity.",
+      "sourceGeometrySha256": "140786a770d84d241a284fcb7e4c1b99cc5bab771bfa57d7eb84d5f69d2af9f1",
+      "geometrySha256": "7da007a9f9639debeff0e15c8463e89cc72a5d49684a07f26cd743e90ed3446d",
+      "boundsMin": [
+        -0.10288948565721512,
+        1.0337668657302856,
+        -0.25952592492103577
+      ],
+      "boundsMax": [
+        0.002616853453218937,
+        1.6554441452026367,
+        -0.03687919303774834
+      ],
+      "runtimeGeometrySha256": "7da007a9f9639debeff0e15c8463e89cc72a5d49684a07f26cd743e90ed3446d",
+      "runtimeTriangles": 4314,
+      "runtimeBoundsMin": [
+        -0.10288948565721512,
+        1.0337668657302856,
+        -0.25952592492103577
+      ],
+      "runtimeBoundsMax": [
+        0.002616853453218937,
+        1.6554441452026367,
+        -0.03687919303774834
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:iliocostalis-cervicis--left",
+      "structureId": "anatomy:muscle:iliocostalis-cervicis:left",
+      "sourceMeshId": "z-anatomy:muscular:iliocostalis-cervicis:left",
+      "sourceNodeName": "Iliocostalis_colli_muscle",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_colli_muscle",
+      "nodePath": "iliocostalis-cervicis--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 2050,
+      "vertices": 6150,
+      "laterality": "left",
+      "classification": "terminology-alias",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Source calls this muscle iliocostalis colli. The left node lacks the usual l suffix; alignment confirms positive-X laterality.",
+      "sourceGeometrySha256": "a2a96ba9cad208b0fff8faeb4def3b0d1f403ddf55c7e064ff282a8ae8708328",
+      "geometrySha256": "ac56372799d8104fd2684d88041f0768b0fa32279ae78280f4216527c2303929",
+      "boundsMin": [
+        0.05912061035633087,
+        1.1065689325332642,
+        -0.24156683683395386
+      ],
+      "boundsMax": [
+        0.18088139593601227,
+        1.5323069095611572,
+        -0.03170948475599289
+      ],
+      "runtimeGeometrySha256": "ac56372799d8104fd2684d88041f0768b0fa32279ae78280f4216527c2303929",
+      "runtimeTriangles": 2050,
+      "runtimeBoundsMin": [
+        0.05912061035633087,
+        1.1065689325332642,
+        -0.24156683683395386
+      ],
+      "runtimeBoundsMax": [
+        0.18088139593601227,
+        1.5323069095611572,
+        -0.03170948475599289
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:iliocostalis-cervicis--right",
+      "structureId": "anatomy:muscle:iliocostalis-cervicis:right",
+      "sourceMeshId": "z-anatomy:muscular:iliocostalis-cervicis:right",
+      "sourceNodeName": "Iliocostalis_colli_muscler",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_colli_muscler",
+      "nodePath": "iliocostalis-cervicis--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 2050,
+      "vertices": 6150,
+      "laterality": "right",
+      "classification": "terminology-alias",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Source calls this muscle iliocostalis colli. The left node lacks the usual l suffix; alignment confirms positive-X laterality.",
+      "sourceGeometrySha256": "a2a96ba9cad208b0fff8faeb4def3b0d1f403ddf55c7e064ff282a8ae8708328",
+      "geometrySha256": "458b53fe8c787bc7e0310fff333b52d02f291843fb8841e26938921a6db76a67",
+      "boundsMin": [
+        -0.1808817982673645,
+        1.1065689325332642,
+        -0.24156682193279266
+      ],
+      "boundsMax": [
+        -0.05912087485194206,
+        1.5323065519332886,
+        -0.03170930594205856
+      ],
+      "runtimeGeometrySha256": "458b53fe8c787bc7e0310fff333b52d02f291843fb8841e26938921a6db76a67",
+      "runtimeTriangles": 2050,
+      "runtimeBoundsMin": [
+        -0.1808817982673645,
+        1.1065689325332642,
+        -0.24156682193279266
+      ],
+      "runtimeBoundsMax": [
+        -0.05912087485194206,
+        1.5323065519332886,
+        -0.03170930594205856
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:longissimus-cervicis--left",
+      "structureId": "anatomy:muscle:longissimus-cervicis:left",
+      "sourceMeshId": "z-anatomy:muscular:longissimus-cervicis:left",
+      "sourceNodeName": "Longissimus_colli_musclel",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_colli_musclel",
+      "nodePath": "longissimus-cervicis--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 1826,
+      "vertices": 5478,
+      "laterality": "left",
+      "classification": "terminology-alias",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Source calls this muscle longissimus colli; TA2 target calls it longissimus cervicis. Accepted alias.",
+      "sourceGeometrySha256": "dfe3af3a08690076053ad166838dac901d13cc7c13910c77e641930c6be84243",
+      "geometrySha256": "cfb48f16fe2a5335664270ca9518641d6ed2d8c492591d902f5e4f70986186ff",
+      "boundsMin": [
+        0.05574771389365196,
+        1.1418237686157227,
+        -0.23067201673984528
+      ],
+      "boundsMax": [
+        0.1019246056675911,
+        1.5990467071533203,
+        -0.034584466367959976
+      ],
+      "runtimeGeometrySha256": "cfb48f16fe2a5335664270ca9518641d6ed2d8c492591d902f5e4f70986186ff",
+      "runtimeTriangles": 1826,
+      "runtimeBoundsMin": [
+        0.05574771389365196,
+        1.1418237686157227,
+        -0.23067201673984528
+      ],
+      "runtimeBoundsMax": [
+        0.1019246056675911,
+        1.5990467071533203,
+        -0.034584466367959976
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:longissimus-cervicis--right",
+      "structureId": "anatomy:muscle:longissimus-cervicis:right",
+      "sourceMeshId": "z-anatomy:muscular:longissimus-cervicis:right",
+      "sourceNodeName": "Longissimus_colli_muscler",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_colli_muscler",
+      "nodePath": "longissimus-cervicis--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 1826,
+      "vertices": 5478,
+      "laterality": "right",
+      "classification": "terminology-alias",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Source calls this muscle longissimus colli; TA2 target calls it longissimus cervicis. Accepted alias.",
+      "sourceGeometrySha256": "dfe3af3a08690076053ad166838dac901d13cc7c13910c77e641930c6be84243",
+      "geometrySha256": "2a3913e5f8ef15f2a53563614e9b886185ec3831cc4bfa7b8d7296eae2684f28",
+      "boundsMin": [
+        -0.10192490369081497,
+        1.1418237686157227,
+        -0.23067207634449005
+      ],
+      "boundsMax": [
+        -0.05574800819158554,
+        1.5990463495254517,
+        -0.0345844067633152
+      ],
+      "runtimeGeometrySha256": "2a3913e5f8ef15f2a53563614e9b886185ec3831cc4bfa7b8d7296eae2684f28",
+      "runtimeTriangles": 1826,
+      "runtimeBoundsMin": [
+        -0.10192490369081497,
+        1.1418237686157227,
+        -0.23067207634449005
+      ],
+      "runtimeBoundsMax": [
+        -0.05574800819158554,
+        1.5990463495254517,
+        -0.0345844067633152
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:spinalis-capitis--left",
+      "structureId": "anatomy:muscle:spinalis-capitis:left",
+      "sourceMeshId": "z-anatomy:muscular:spinalis-capitis:left",
+      "sourceNodeName": "Spinalis_capitis_musclel",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_musclel",
+      "nodePath": "spinalis-capitis--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 2560,
+      "vertices": 7680,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; independently selectable epaxial muscle.",
+      "sourceGeometrySha256": "487d97d25815215aef72694a91131cb538165d465745261243610dd6e131b0ce",
+      "geometrySha256": "580f3db1610fe050f48149b4b0e95aad690c75604107ba466102dd5ecd829950",
+      "boundsMin": [
+        0.006790483836084604,
+        1.4288133382797241,
+        -0.1991702914237976
+      ],
+      "boundsMax": [
+        0.10694751143455505,
+        1.7283360958099365,
+        -0.06728839129209518
+      ],
+      "runtimeGeometrySha256": "580f3db1610fe050f48149b4b0e95aad690c75604107ba466102dd5ecd829950",
+      "runtimeTriangles": 2560,
+      "runtimeBoundsMin": [
+        0.006790483836084604,
+        1.4288133382797241,
+        -0.1991702914237976
+      ],
+      "runtimeBoundsMax": [
+        0.10694751143455505,
+        1.7283360958099365,
+        -0.06728839129209518
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:spinalis-capitis--right",
+      "structureId": "anatomy:muscle:spinalis-capitis:right",
+      "sourceMeshId": "z-anatomy:muscular:spinalis-capitis:right",
+      "sourceNodeName": "Spinalis_capitis_muscler",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_capitis_muscler",
+      "nodePath": "spinalis-capitis--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 2560,
+      "vertices": 7680,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; independently selectable epaxial muscle.",
+      "sourceGeometrySha256": "487d97d25815215aef72694a91131cb538165d465745261243610dd6e131b0ce",
+      "geometrySha256": "899fd3a8e8e3ec26db762e856e21cbefee65904a3f9a9b64436df5af24143311",
+      "boundsMin": [
+        -0.10694778710603714,
+        1.4288133382797241,
+        -0.19917023181915283
+      ],
+      "boundsMax": [
+        -0.006790754850953817,
+        1.7283360958099365,
+        -0.06728840619325638
+      ],
+      "runtimeGeometrySha256": "899fd3a8e8e3ec26db762e856e21cbefee65904a3f9a9b64436df5af24143311",
+      "runtimeTriangles": 2560,
+      "runtimeBoundsMin": [
+        -0.10694778710603714,
+        1.4288133382797241,
+        -0.19917023181915283
+      ],
+      "runtimeBoundsMax": [
+        -0.006790754850953817,
+        1.7283360958099365,
+        -0.06728840619325638
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:spinalis-cervicis--left",
+      "structureId": "anatomy:muscle:spinalis-cervicis:left",
+      "sourceMeshId": "z-anatomy:muscular:spinalis-cervicis:left",
+      "sourceNodeName": "Spinalis_colli_musclel",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_colli_musclel",
+      "nodePath": "spinalis-cervicis--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 596,
+      "vertices": 1788,
+      "laterality": "left",
+      "classification": "terminology-alias",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Source calls this muscle spinalis colli; TA2 target calls it spinalis cervicis. Accepted alias.",
+      "sourceGeometrySha256": "1fc5a05400a9f90b48cd68809084ef35381e375360f5646b6d4ce1465f742d96",
+      "geometrySha256": "a509c1b9173588253f9921a3278e82173496f5c6262e09add4d507c21ac88089",
+      "boundsMin": [
+        0.003128650365397334,
+        1.3264727592468262,
+        -0.21939663589000702
+      ],
+      "boundsMax": [
+        0.022247593849897385,
+        1.581748366355896,
+        -0.11365040391683578
+      ],
+      "runtimeGeometrySha256": "a509c1b9173588253f9921a3278e82173496f5c6262e09add4d507c21ac88089",
+      "runtimeTriangles": 596,
+      "runtimeBoundsMin": [
+        0.003128650365397334,
+        1.3264727592468262,
+        -0.21939663589000702
+      ],
+      "runtimeBoundsMax": [
+        0.022247593849897385,
+        1.581748366355896,
+        -0.11365040391683578
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:spinalis-cervicis--right",
+      "structureId": "anatomy:muscle:spinalis-cervicis:right",
+      "sourceMeshId": "z-anatomy:muscular:spinalis-cervicis:right",
+      "sourceNodeName": "Spinalis_colli_muscler",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_colli_muscler",
+      "nodePath": "spinalis-cervicis--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 596,
+      "vertices": 1788,
+      "laterality": "right",
+      "classification": "terminology-alias",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Source calls this muscle spinalis colli; TA2 target calls it spinalis cervicis. Accepted alias.",
+      "sourceGeometrySha256": "1fc5a05400a9f90b48cd68809084ef35381e375360f5646b6d4ce1465f742d96",
+      "geometrySha256": "6c0f9be7f86780c97078b39fa895a004cfc9ff22e4e87e86298e4cd0a1246c7f",
+      "boundsMin": [
+        -0.022247860208153725,
+        1.3264727592468262,
+        -0.2193966805934906
+      ],
+      "boundsMax": [
+        -0.0031289085745811462,
+        1.581748366355896,
+        -0.1136503517627716
+      ],
+      "runtimeGeometrySha256": "6c0f9be7f86780c97078b39fa895a004cfc9ff22e4e87e86298e4cd0a1246c7f",
+      "runtimeTriangles": 596,
+      "runtimeBoundsMin": [
+        -0.022247860208153725,
+        1.3264727592468262,
+        -0.2193966805934906
+      ],
+      "runtimeBoundsMax": [
+        -0.0031289085745811462,
+        1.581748366355896,
+        -0.1136503517627716
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:semispinalis-cervicis--left",
+      "structureId": "anatomy:muscle:semispinalis-cervicis:left",
+      "sourceMeshId": "z-anatomy:muscular:semispinalis-cervicis:left",
+      "sourceNodeName": "Semispinalis_colli_musclel",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_colli_musclel",
+      "nodePath": "semispinalis-cervicis--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 2584,
+      "vertices": 7752,
+      "laterality": "left",
+      "classification": "terminology-alias",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Source calls this muscle semispinalis colli; TA2 target calls it semispinalis cervicis. Accepted alias.",
+      "sourceGeometrySha256": "5c0490db15cb581d26df526c654d66738f44b3091659f937a180e98f402347f9",
+      "geometrySha256": "d9873283f24beeae011ab7ce98d9da26638d61f7aafaa0eb6fd1dfe57348e611",
+      "boundsMin": [
+        0.00024387975281570107,
+        1.2154220342636108,
+        -0.2096622735261917
+      ],
+      "boundsMax": [
+        0.08219938725233078,
+        1.5592530965805054,
+        -0.08244843780994415
+      ],
+      "runtimeGeometrySha256": "d9873283f24beeae011ab7ce98d9da26638d61f7aafaa0eb6fd1dfe57348e611",
+      "runtimeTriangles": 2584,
+      "runtimeBoundsMin": [
+        0.00024387975281570107,
+        1.2154220342636108,
+        -0.2096622735261917
+      ],
+      "runtimeBoundsMax": [
+        0.08219938725233078,
+        1.5592530965805054,
+        -0.08244843780994415
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:semispinalis-cervicis--right",
+      "structureId": "anatomy:muscle:semispinalis-cervicis:right",
+      "sourceMeshId": "z-anatomy:muscular:semispinalis-cervicis:right",
+      "sourceNodeName": "Semispinalis_colli_muscler",
+      "sourceNodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_colli_muscler",
+      "nodePath": "semispinalis-cervicis--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 2584,
+      "vertices": 7752,
+      "laterality": "right",
+      "classification": "terminology-alias",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Source calls this muscle semispinalis colli; TA2 target calls it semispinalis cervicis. Accepted alias.",
+      "sourceGeometrySha256": "5c0490db15cb581d26df526c654d66738f44b3091659f937a180e98f402347f9",
+      "geometrySha256": "5a11801b9fe2e88b05819c041ee51a9f883bf785fe23f2f2dc91d545a8f3077d",
+      "boundsMin": [
+        -0.08219967037439346,
+        1.2154216766357422,
+        -0.20966225862503052
+      ],
+      "boundsMax": [
+        -0.00024411597405560315,
+        1.5592527389526367,
+        -0.0824483186006546
+      ],
+      "runtimeGeometrySha256": "5a11801b9fe2e88b05819c041ee51a9f883bf785fe23f2f2dc91d545a8f3077d",
+      "runtimeTriangles": 2584,
+      "runtimeBoundsMin": [
+        -0.08219967037439346,
+        1.2154216766357422,
+        -0.20966225862503052
+      ],
+      "runtimeBoundsMax": [
+        -0.00024411597405560315,
+        1.5592527389526367,
+        -0.0824483186006546
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:depressor-septi-nasi--left",
+      "structureId": "anatomy:muscle:depressor-septi-nasi:left",
+      "sourceMeshId": "z-anatomy:muscular:depressor-septi-nasi:left",
+      "sourceNodeName": "Depressor_septi_nasil",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasil",
+      "nodePath": "depressor-septi-nasi--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 276,
+      "vertices": 828,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; independently selectable facial muscle.",
+      "sourceGeometrySha256": "9bff2552e8be09294ad8efaae600c1f26c66a9528b958c1955f25509dff4b1fe",
+      "geometrySha256": "58258ffb6c4c207e1815efe968871ba814172a2bcdb8dacb67553c159c950e01",
+      "boundsMin": [
+        0.00011711433035088703,
+        1.6524434089660645,
+        0.18954089283943176
+      ],
+      "boundsMax": [
+        0.04029620438814163,
+        1.6913763284683228,
+        0.20782044529914856
+      ],
+      "runtimeGeometrySha256": "58258ffb6c4c207e1815efe968871ba814172a2bcdb8dacb67553c159c950e01",
+      "runtimeTriangles": 276,
+      "runtimeBoundsMin": [
+        0.00011711433035088703,
+        1.6524434089660645,
+        0.18954089283943176
+      ],
+      "runtimeBoundsMax": [
+        0.04029620438814163,
+        1.6913763284683228,
+        0.20782044529914856
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:depressor-septi-nasi--right",
+      "structureId": "anatomy:muscle:depressor-septi-nasi:right",
+      "sourceMeshId": "z-anatomy:muscular:depressor-septi-nasi:right",
+      "sourceNodeName": "Depressor_septi_nasir",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Depressor_septi_nasir",
+      "nodePath": "depressor-septi-nasi--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 276,
+      "vertices": 828,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; independently selectable facial muscle.",
+      "sourceGeometrySha256": "9bff2552e8be09294ad8efaae600c1f26c66a9528b958c1955f25509dff4b1fe",
+      "geometrySha256": "e94c8ec585f17610a011b11b7a321fbbe7c2ac9bdb4960bf1ea129a6764916a9",
+      "boundsMin": [
+        -0.04029664769768715,
+        1.6524434089660645,
+        0.18954089283943176
+      ],
+      "boundsMax": [
+        -0.00011755716695915908,
+        1.6913763284683228,
+        0.20782041549682617
+      ],
+      "runtimeGeometrySha256": "e94c8ec585f17610a011b11b7a321fbbe7c2ac9bdb4960bf1ea129a6764916a9",
+      "runtimeTriangles": 276,
+      "runtimeBoundsMin": [
+        -0.04029664769768715,
+        1.6524434089660645,
+        0.18954089283943176
+      ],
+      "runtimeBoundsMax": [
+        -0.00011755716695915908,
+        1.6913763284683228,
+        0.20782041549682617
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:palatopharyngeus--left",
+      "structureId": "anatomy:muscle:palatopharyngeus:left",
+      "sourceMeshId": "z-anatomy:muscular:palatopharyngeus:left",
+      "sourceNodeName": "Palatopharyngeus_musclel",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_musclel",
+      "nodePath": "palatopharyngeus--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 15282,
+      "vertices": 45846,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; independently selectable soft-palate muscle.",
+      "sourceGeometrySha256": "aa9a0e22de19194e6bbcfb2014f524fbdab448410fe1762e32a50a7f3a533c45",
+      "geometrySha256": "1b301f76dbc10413b1eea2a52eb49b15006ea25bd8eb0f137d7baca7615fbcab",
+      "boundsMin": [
+        -0.0016028860118240118,
+        1.4625524282455444,
+        -0.007983407936990261
+      ],
+      "boundsMax": [
+        0.04781037196516991,
+        1.6749956607818604,
+        0.02887231484055519
+      ],
+      "runtimeGeometrySha256": "1b301f76dbc10413b1eea2a52eb49b15006ea25bd8eb0f137d7baca7615fbcab",
+      "runtimeTriangles": 15282,
+      "runtimeBoundsMin": [
+        -0.0016028860118240118,
+        1.4625524282455444,
+        -0.007983407936990261
+      ],
+      "runtimeBoundsMax": [
+        0.04781037196516991,
+        1.6749956607818604,
+        0.02887231484055519
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:palatopharyngeus--right",
+      "structureId": "anatomy:muscle:palatopharyngeus:right",
+      "sourceMeshId": "z-anatomy:muscular:palatopharyngeus:right",
+      "sourceNodeName": "Palatopharyngeus_muscler",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Muscles_of_soft_palateg/Palatopharyngeus_muscler",
+      "nodePath": "palatopharyngeus--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 15282,
+      "vertices": 45846,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; independently selectable soft-palate muscle.",
+      "sourceGeometrySha256": "aa9a0e22de19194e6bbcfb2014f524fbdab448410fe1762e32a50a7f3a533c45",
+      "geometrySha256": "595a9cb794d055a24b5500806ff019a2e250e57fd4b926d5383616e1b3777774",
+      "boundsMin": [
+        -0.047810643911361694,
+        1.4625524282455444,
+        -0.007983410730957985
+      ],
+      "boundsMax": [
+        0.0016026131343096495,
+        1.6749956607818604,
+        0.02887231670320034
+      ],
+      "runtimeGeometrySha256": "595a9cb794d055a24b5500806ff019a2e250e57fd4b926d5383616e1b3777774",
+      "runtimeTriangles": 15282,
+      "runtimeBoundsMin": [
+        -0.047810643911361694,
+        1.4625524282455444,
+        -0.007983410730957985
+      ],
+      "runtimeBoundsMax": [
+        0.0016026131343096495,
+        1.6749956607818604,
+        0.02887231670320034
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:posterior-cricoarytenoid--left",
+      "structureId": "anatomy:muscle:posterior-cricoarytenoid:left",
+      "sourceMeshId": "z-anatomy:muscular:posterior-cricoarytenoid:left",
+      "sourceNodeName": "Posterior_crico-arytenoid_musclel",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Posterior_crico-arytenoid_musclel",
+      "nodePath": "posterior-cricoarytenoid--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 1812,
+      "vertices": 5436,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; independently selectable laryngeal muscle.",
+      "sourceGeometrySha256": "026e7a74c450cba6fefcd68e12d131439ff64cb8f44de80e24576311beff0794",
+      "geometrySha256": "f9077325d75d0229c6070458e3e62e14d4923b65a92f8026f41a18e537628193",
+      "boundsMin": [
+        0.005525807850062847,
+        1.4680500030517578,
+        -0.02083824761211872
+      ],
+      "boundsMax": [
+        0.02745453454554081,
+        1.502710223197937,
+        -0.006996546871960163
+      ],
+      "runtimeGeometrySha256": "f9077325d75d0229c6070458e3e62e14d4923b65a92f8026f41a18e537628193",
+      "runtimeTriangles": 1812,
+      "runtimeBoundsMin": [
+        0.005525807850062847,
+        1.4680500030517578,
+        -0.02083824761211872
+      ],
+      "runtimeBoundsMax": [
+        0.02745453454554081,
+        1.502710223197937,
+        -0.006996546871960163
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:posterior-cricoarytenoid--right",
+      "structureId": "anatomy:muscle:posterior-cricoarytenoid:right",
+      "sourceMeshId": "z-anatomy:muscular:posterior-cricoarytenoid:right",
+      "sourceNodeName": "Posterior_crico-arytenoid_muscler",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Posterior_crico-arytenoid_muscler",
+      "nodePath": "posterior-cricoarytenoid--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 1812,
+      "vertices": 5436,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; independently selectable laryngeal muscle.",
+      "sourceGeometrySha256": "026e7a74c450cba6fefcd68e12d131439ff64cb8f44de80e24576311beff0794",
+      "geometrySha256": "ccaacc336c44d0c31763790976a1b7f026980fe280c566bf23597f986c180232",
+      "boundsMin": [
+        -0.027454717084765434,
+        1.4680496454238892,
+        -0.02083824761211872
+      ],
+      "boundsMax": [
+        -0.0055259899236261845,
+        1.5027098655700684,
+        -0.006996546406298876
+      ],
+      "runtimeGeometrySha256": "ccaacc336c44d0c31763790976a1b7f026980fe280c566bf23597f986c180232",
+      "runtimeTriangles": 1812,
+      "runtimeBoundsMin": [
+        -0.027454717084765434,
+        1.4680496454238892,
+        -0.02083824761211872
+      ],
+      "runtimeBoundsMax": [
+        -0.0055259899236261845,
+        1.5027098655700684,
+        -0.006996546406298876
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:lateral-cricoarytenoid--left",
+      "structureId": "anatomy:muscle:lateral-cricoarytenoid:left",
+      "sourceMeshId": "z-anatomy:muscular:lateral-cricoarytenoid:left",
+      "sourceNodeName": "Lateral_crico-arytenoid_musclel",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Lateral_crico-arytenoid_musclel",
+      "nodePath": "lateral-cricoarytenoid--left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 1624,
+      "vertices": 4872,
+      "laterality": "left",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; independently selectable laryngeal muscle.",
+      "sourceGeometrySha256": "f5ea75b532694482b33d41be88434de0b9dce6171a7d8fa0a69709cfead502fc",
+      "geometrySha256": "7cefe246dd5b36db219f82f77583d9c18ea9eeb91b5b4e5dcb67aad0979b20bb",
+      "boundsMin": [
+        0.0176104586571455,
+        1.477597713470459,
+        -0.009610138833522797
+      ],
+      "boundsMax": [
+        0.028333023190498352,
+        1.5035344362258911,
+        0.014392951503396034
+      ],
+      "runtimeGeometrySha256": "7cefe246dd5b36db219f82f77583d9c18ea9eeb91b5b4e5dcb67aad0979b20bb",
+      "runtimeTriangles": 1624,
+      "runtimeBoundsMin": [
+        0.0176104586571455,
+        1.477597713470459,
+        -0.009610138833522797
+      ],
+      "runtimeBoundsMax": [
+        0.028333023190498352,
+        1.5035344362258911,
+        0.014392951503396034
+      ]
+    },
+    {
+      "assetId": "bot2-head-neck-batch1:lateral-cricoarytenoid--right",
+      "structureId": "anatomy:muscle:lateral-cricoarytenoid:right",
+      "sourceMeshId": "z-anatomy:muscular:lateral-cricoarytenoid:right",
+      "sourceNodeName": "Lateral_crico-arytenoid_muscler",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Lateral_crico-arytenoid_muscler",
+      "nodePath": "lateral-cricoarytenoid--right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/head-neck-batch-1.glb",
+      "sha256": "b98600e87e62755edbadab41ca1b805cfc6aff8d97ecb29f3c198c8388ac5c4c",
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "triangles": 1624,
+      "vertices": 4872,
+      "laterality": "right",
+      "classification": "exact-name",
+      "midlineTolerance": 0,
+      "alignmentMethod": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "note": "Exact source name and laterality; independently selectable laryngeal muscle.",
+      "sourceGeometrySha256": "f5ea75b532694482b33d41be88434de0b9dce6171a7d8fa0a69709cfead502fc",
+      "geometrySha256": "e7ef596861601b73a0bb14f6177b472a6b4e17788345ab55b162030d38e13a8e",
+      "boundsMin": [
+        -0.028333207592368126,
+        1.477597713470459,
+        -0.009610138833522797
+      ],
+      "boundsMax": [
+        -0.017610641196370125,
+        1.5035340785980225,
+        0.014392951503396034
+      ],
+      "runtimeGeometrySha256": "e7ef596861601b73a0bb14f6177b472a6b4e17788345ab55b162030d38e13a8e",
+      "runtimeTriangles": 1624,
+      "runtimeBoundsMin": [
+        -0.028333207592368126,
+        1.477597713470459,
+        -0.009610138833522797
+      ],
+      "runtimeBoundsMax": [
+        -0.017610641196370125,
+        1.5035340785980225,
+        0.014392951503396034
+      ]
+    }
+  ]
+}

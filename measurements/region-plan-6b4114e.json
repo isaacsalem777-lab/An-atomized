@@ -1,0 +1,208 @@
+{
+  "tool": "plan-muscular-regions",
+  "targetHeadSha": "6b4114e439f5afe0b8e941ffa504b0e7b4ded9dd",
+  "catalogRecords": 255,
+  "catalogGroups": 31,
+  "auditedGlbFiles": 32,
+  "auditedGlbBytes": 70249616,
+  "auditedGlbTriangles": 1006798,
+  "fullCatalogPlan": {
+    "groups": 31,
+    "records": 255,
+    "urls": [
+      "/assets/anatomy/muscular/breathing-muscles.glb",
+      "/assets/anatomy/muscular/deep-chest-wall.glb",
+      "/assets/anatomy/muscular/deep-neck-flexors.glb",
+      "/assets/anatomy/muscular/eye-movement.glb",
+      "/assets/anatomy/muscular/eyelid-muscles.glb",
+      "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+      "/assets/anatomy/muscular/facial-expression.glb",
+      "/assets/anatomy/muscular/gastrocnemius.glb",
+      "/assets/anatomy/muscular/gluteal-muscles.glb",
+      "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "/assets/anatomy/muscular/jaw-muscles.glb",
+      "/assets/anatomy/muscular/lateral-neck-muscles.glb",
+      "/assets/anatomy/muscular/lip-closure.glb",
+      "/assets/anatomy/muscular/lower-face-expression.glb",
+      "/assets/anatomy/muscular/lower-leg-muscles.glb",
+      "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+      "/assets/anatomy/muscular/m3-head-neck-batch2.glb",
+      "/assets/anatomy/muscular/m3-head-neck-batch3.glb",
+      "/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+      "/assets/anatomy/muscular/m3-head-neck-batch5.glb",
+      "/assets/anatomy/muscular/m3-head-neck-batch6.glb",
+      "/assets/anatomy/muscular/muscular.glb",
+      "/assets/anatomy/muscular/pectoralis-parts.glb",
+      "/assets/anatomy/muscular/shoulder-back-parts.glb",
+      "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+      "/assets/anatomy/muscular/superficial-face-and-neck.glb",
+      "/assets/anatomy/muscular/swallowing-muscles.glb",
+      "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+      "/assets/anatomy/muscular/transverse-arytenoid.glb",
+      "/assets/anatomy/muscular/upper-arm-heads.glb",
+      "/assets/anatomy/muscular/upper-eyelid-elevation.glb"
+    ],
+    "files": 31,
+    "bytes": 64269964,
+    "triangles": 924086,
+    "includesMonolithicMuscularGlb": true
+  },
+  "regions": [
+    {
+      "region": "Abdomen",
+      "groups": 1,
+      "records": 26,
+      "urls": [
+        "/assets/anatomy/muscular/muscular.glb"
+      ],
+      "files": 1,
+      "bytes": 21973952,
+      "triangles": 304936,
+      "includesMonolithicMuscularGlb": true
+    },
+    {
+      "region": "Arm",
+      "groups": 1,
+      "records": 10,
+      "urls": [
+        "/assets/anatomy/muscular/upper-arm-heads.glb"
+      ],
+      "files": 1,
+      "bytes": 2337064,
+      "triangles": 32356,
+      "includesMonolithicMuscularGlb": false
+    },
+    {
+      "region": "Back",
+      "groups": 2,
+      "records": 38,
+      "urls": [
+        "/assets/anatomy/muscular/muscular.glb",
+        "/assets/anatomy/muscular/shoulder-back-parts.glb"
+      ],
+      "files": 2,
+      "bytes": 25524056,
+      "triangles": 354120,
+      "includesMonolithicMuscularGlb": true
+    },
+    {
+      "region": "Head",
+      "groups": 14,
+      "records": 129,
+      "urls": [
+        "/assets/anatomy/muscular/eye-movement.glb",
+        "/assets/anatomy/muscular/eyelid-muscles.glb",
+        "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+        "/assets/anatomy/muscular/facial-expression.glb",
+        "/assets/anatomy/muscular/jaw-muscles.glb",
+        "/assets/anatomy/muscular/lip-closure.glb",
+        "/assets/anatomy/muscular/lower-face-expression.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch3.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch4.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch5.glb",
+        "/assets/anatomy/muscular/superficial-face-and-neck.glb",
+        "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+        "/assets/anatomy/muscular/upper-eyelid-elevation.glb"
+      ],
+      "files": 14,
+      "bytes": 16586540,
+      "triangles": 266876,
+      "includesMonolithicMuscularGlb": false
+    },
+    {
+      "region": "Hip",
+      "groups": 1,
+      "records": 6,
+      "urls": [
+        "/assets/anatomy/muscular/gluteal-muscles.glb"
+      ],
+      "files": 1,
+      "bytes": 2128912,
+      "triangles": 29504,
+      "includesMonolithicMuscularGlb": false
+    },
+    {
+      "region": "Leg",
+      "groups": 2,
+      "records": 12,
+      "urls": [
+        "/assets/anatomy/muscular/gastrocnemius.glb",
+        "/assets/anatomy/muscular/lower-leg-muscles.glb"
+      ],
+      "files": 2,
+      "bytes": 3126956,
+      "triangles": 43340,
+      "includesMonolithicMuscularGlb": false
+    },
+    {
+      "region": "Neck",
+      "groups": 13,
+      "records": 117,
+      "urls": [
+        "/assets/anatomy/muscular/deep-neck-flexors.glb",
+        "/assets/anatomy/muscular/face-and-posterior-neck.glb",
+        "/assets/anatomy/muscular/hyoid-muscles.glb",
+        "/assets/anatomy/muscular/lateral-neck-muscles.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch1.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch2.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch5.glb",
+        "/assets/anatomy/muscular/m3-head-neck-batch6.glb",
+        "/assets/anatomy/muscular/suboccipital-posterior-neck.glb",
+        "/assets/anatomy/muscular/superficial-face-and-neck.glb",
+        "/assets/anatomy/muscular/swallowing-muscles.glb",
+        "/assets/anatomy/muscular/tongue-and-pharynx.glb",
+        "/assets/anatomy/muscular/transverse-arytenoid.glb"
+      ],
+      "files": 13,
+      "bytes": 21105592,
+      "triangles": 324314,
+      "includesMonolithicMuscularGlb": false
+    },
+    {
+      "region": "Shoulder",
+      "groups": 2,
+      "records": 38,
+      "urls": [
+        "/assets/anatomy/muscular/muscular.glb",
+        "/assets/anatomy/muscular/shoulder-back-parts.glb"
+      ],
+      "files": 2,
+      "bytes": 25524056,
+      "triangles": 354120,
+      "includesMonolithicMuscularGlb": true
+    },
+    {
+      "region": "Thorax",
+      "groups": 4,
+      "records": 33,
+      "urls": [
+        "/assets/anatomy/muscular/breathing-muscles.glb",
+        "/assets/anatomy/muscular/deep-chest-wall.glb",
+        "/assets/anatomy/muscular/muscular.glb",
+        "/assets/anatomy/muscular/pectoralis-parts.glb"
+      ],
+      "files": 4,
+      "bytes": 25824104,
+      "triangles": 358304,
+      "includesMonolithicMuscularGlb": true
+    },
+    {
+      "region": "Upper limb",
+      "groups": 1,
+      "records": 26,
+      "urls": [
+        "/assets/anatomy/muscular/muscular.glb"
+      ],
+      "files": 1,
+      "bytes": 21973952,
+      "triangles": 304936,
+      "includesMonolithicMuscularGlb": true
+    }
+  ],
+  "interpretation": [
+    "Region bytes are the union of GLB files referenced by that region, not per-mesh bytes.",
+    "A shared bundle is counted once per region; overlapping regions are not additive.",
+    "No asset is split, decimated, mirrored or synthesized by this planner."
+  ]
+}

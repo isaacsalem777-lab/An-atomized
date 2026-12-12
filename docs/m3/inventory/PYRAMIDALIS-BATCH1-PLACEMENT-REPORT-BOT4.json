@@ -1,0 +1,96 @@
+{
+  "generated": "2026-11-27T20:16:49.722Z",
+  "skeleton": "research-inputs/worktrees/m3-head-neck-integration/public/assets/anatomy/bodyparts3d/skeleton-3.0/skeleton.glb",
+  "mapping": "research-inputs/worktrees/m3-hn-bot2-new-sources/docs/m3/inventory/pyramidalis-batch1-source-mapping.json",
+  "count": 2,
+  "results": [
+    {
+      "id": "anatomy:muscle:pyramidalis:left",
+      "slug": "pyramidalis",
+      "laterality": "left",
+      "evidenceType": "source-fbx-bounds-proxy",
+      "bounds": {
+        "min": [
+          0.007614577545142773,
+          -0.01616092077060646,
+          0.10805282460259023
+        ],
+        "max": [
+          0.07494538123807837,
+          0.15691957514034444,
+          0.17305213901827826
+        ],
+        "size": [
+          0.06733080369293559,
+          0.1730804959109509,
+          0.06499931441568803
+        ],
+        "center": [
+          0.04127997939161057,
+          0.07037932718486899,
+          0.14055248181043425
+        ]
+      },
+      "centroid": [
+        0.04127997939161057,
+        0.07037932718486899,
+        0.14055248181043425
+      ],
+      "lateralityOk": true,
+      "crossesMidline": false,
+      "nearest": [],
+      "expectedBones": {
+        "present": [],
+        "missing": []
+      },
+      "holds": [
+        "No surface mesh evidence: AABB/proxy only; no true surface contact or penetration proof."
+      ],
+      "recommendation": "hold"
+    },
+    {
+      "id": "anatomy:muscle:pyramidalis:right",
+      "slug": "pyramidalis",
+      "laterality": "right",
+      "evidenceType": "source-fbx-bounds-proxy",
+      "bounds": {
+        "min": [
+          -0.07494572649917196,
+          -0.01616092077060646,
+          0.10805282460259023
+        ],
+        "max": [
+          -0.007614922806236358,
+          0.15692198869032095,
+          0.17305213901827826
+        ],
+        "size": [
+          0.0673308036929356,
+          0.17308290946092741,
+          0.06499931441568803
+        ],
+        "center": [
+          -0.041280324652704155,
+          0.07038053395985724,
+          0.14055248181043425
+        ]
+      },
+      "centroid": [
+        -0.041280324652704155,
+        0.07038053395985724,
+        0.14055248181043425
+      ],
+      "lateralityOk": true,
+      "crossesMidline": false,
+      "nearest": [],
+      "expectedBones": {
+        "present": [],
+        "missing": []
+      },
+      "holds": [
+        "No surface mesh evidence: AABB/proxy only; no true surface contact or penetration proof."
+      ],
+      "recommendation": "hold"
+    }
+  ]
+}

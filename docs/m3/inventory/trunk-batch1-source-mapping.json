@@ -1,0 +1,1369 @@
+{
+  "schemaVersion": "m3.bot2.trunk-batch1-source-mapping/1.0",
+  "generated": "2026-11-27",
+  "directiveAcknowledgement": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "author": "HEPHESTUS / Bot2",
+  "sourceEvidence": {
+    "worktree": "research-inputs/worktrees/m3-hn-bot1-facial",
+    "commit": "81e3394e3a4d8936f9f4f00ec3788b80c3789d1a",
+    "file": "docs/m3/inventory/TRUNK-GEOMETRY-EVIDENCE.json",
+    "sha256": "a80102a8b3987d406131bc0371c2f449acc491ae3daaa1251bc8c9c7096d1447",
+    "generated": "2026-11-27"
+  },
+  "sourceGeometry": {
+    "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+    "sourceUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sourceSha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "sourceBytes": 37343180,
+    "localFbxSha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "localFbxMatchesAcceptedSource": true,
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "localLicenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "localLicenseMatchesAcceptedHash": true,
+    "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original transversus thoracis muscle separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+    "alignment": {
+      "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+      "scale": 0.02413549976446772,
+      "sourceCenter": [
+        0.000007152557373046875,
+        85.7012287297915,
+        0.3159635364348432
+      ],
+      "targetCenter": [
+        0,
+        -0.0001125335693359375,
+        0.0000479966402053833
+      ],
+      "bakedIntoVertexPositions": true
+    }
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "targets": [
+    {
+      "id": "anatomy:muscle:internal-oblique:left",
+      "name": "Internal oblique",
+      "fma": "fma13891",
+      "laterality": "left",
+      "authorityRegion": "abdomen",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Internal_abdominal_oblique_musclel",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Internal_abdominal_oblique_musclel",
+          "triangles": 28869,
+          "vertices": 86607,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            0.2881,
+            84.9906,
+            -5.3271
+          ],
+          "worldMax": [
+            12.742,
+            124.1615,
+            12.2145
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:internal-oblique:right",
+      "name": "Internal oblique",
+      "fma": "fma13891",
+      "laterality": "right",
+      "authorityRegion": "abdomen",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Internal_abdominal_oblique_muscler",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Internal_abdominal_oblique_muscler",
+          "triangles": 28869,
+          "vertices": 86607,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            -12.742,
+            84.9906,
+            -5.3271
+          ],
+          "worldMax": [
+            -0.2881,
+            124.1615,
+            12.2145
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transversus-abdominis:left",
+      "name": "Transversus abdominis",
+      "fma": "fma15570",
+      "laterality": "left",
+      "authorityRegion": "abdomen",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Transversus_abdominis_musclel",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Transversus_abdominis_musclel",
+          "triangles": 34328,
+          "vertices": 102984,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Orbicularis/Constrictor"
+          ],
+          "worldMin": [
+            0.3542,
+            84.1103,
+            -6.3347
+          ],
+          "worldMax": [
+            13.3016,
+            126.222,
+            10.4086
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:transversus-abdominis:right",
+      "name": "Transversus abdominis",
+      "fma": "fma15570",
+      "laterality": "right",
+      "authorityRegion": "abdomen",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Transversus_abdominis_muscler",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Transversus_abdominis_muscler",
+          "triangles": 34328,
+          "vertices": 102984,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Orbicularis/Constrictor"
+          ],
+          "worldMin": [
+            -13.3016,
+            84.1103,
+            -6.3347
+          ],
+          "worldMax": [
+            -0.3542,
+            126.222,
+            10.4086
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:quadratus-lumborum:left",
+      "name": "Quadratus lumborum",
+      "fma": "fma15569",
+      "laterality": "left",
+      "authorityRegion": "abdomen",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Quadratus_lumborum_musclel",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Quadratus_lumborum_musclel",
+          "triangles": 2832,
+          "vertices": 8496,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            1.7697,
+            94.0414,
+            -7.3831
+          ],
+          "worldMax": [
+            6.9128,
+            114.6801,
+            -2.8612
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:quadratus-lumborum:right",
+      "name": "Quadratus lumborum",
+      "fma": "fma15569",
+      "laterality": "right",
+      "authorityRegion": "abdomen",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Quadratus_lumborum_muscler",
+          "nodePath": "Abdominal_part_of_muscular_systemg/Muscles_of_abdomeng/Quadratus_lumborum_muscler",
+          "triangles": 2832,
+          "vertices": 8496,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            -6.9128,
+            94.0414,
+            -7.3831
+          ],
+          "worldMax": [
+            -1.7697,
+            114.6801,
+            -2.8612
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:psoas-major:left",
+      "name": "Psoas major",
+      "fma": "fma18060",
+      "laterality": "left",
+      "authorityRegion": "abdomen/posterior-wall",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Iliopsoas grouping member; exact left/right FBX meshes are independently selectable. Keep iliacus separate.",
+      "sourceNodes": [
+        {
+          "name": "Psoas_majorl",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Iliopsoas_muscleg/Psoas_majorl",
+          "triangles": 5474,
+          "vertices": 16422,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            0.8165,
+            77.5542,
+            -4.105
+          ],
+          "worldMax": [
+            10.8,
+            115.5484,
+            3.7033
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:psoas-major:right",
+      "name": "Psoas major",
+      "fma": "fma18060",
+      "laterality": "right",
+      "authorityRegion": "abdomen/posterior-wall",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Iliopsoas grouping member; exact left/right FBX meshes are independently selectable. Keep iliacus separate.",
+      "sourceNodes": [
+        {
+          "name": "Psoas_majorr",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Iliopsoas_muscleg/Psoas_majorr",
+          "triangles": 5474,
+          "vertices": 16422,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            -10.8,
+            77.5542,
+            -4.105
+          ],
+          "worldMax": [
+            -0.8165,
+            115.5484,
+            3.7033
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:iliacus:left",
+      "name": "Iliacus",
+      "fma": "fma22310",
+      "laterality": "left",
+      "authorityRegion": "abdomen/posterior-wall",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Iliopsoas grouping member; exact left/right FBX meshes are independently selectable. Keep psoas major separate.",
+      "sourceNodes": [
+        {
+          "name": "Iliacus_musclel",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Iliopsoas_muscleg/Iliacus_musclel",
+          "triangles": 4354,
+          "vertices": 13062,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            6.2592,
+            77.2177,
+            -3.7421
+          ],
+          "worldMax": [
+            11.8733,
+            100.376,
+            4.88
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:iliacus:right",
+      "name": "Iliacus",
+      "fma": "fma22310",
+      "laterality": "right",
+      "authorityRegion": "abdomen/posterior-wall",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Iliopsoas grouping member; exact left/right FBX meshes are independently selectable. Keep psoas major separate.",
+      "sourceNodes": [
+        {
+          "name": "Iliacus_muscler",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Iliopsoas_muscleg/Iliacus_muscler",
+          "triangles": 4354,
+          "vertices": 13062,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Flexion"
+          ],
+          "worldMin": [
+            -11.8733,
+            77.2177,
+            -3.7421
+          ],
+          "worldMax": [
+            -6.2592,
+            100.376,
+            4.88
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:pectoralis-minor:left",
+      "name": "Pectoralis minor",
+      "fma": "fma13109",
+      "laterality": "left",
+      "authorityRegion": "upper-girdle-interface",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Pectoralis_minor_musclel",
+          "nodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Pectoralis_minor_musclel",
+          "triangles": 4142,
+          "vertices": 12426,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Abductor"
+          ],
+          "worldMin": [
+            7.6404,
+            126.1386,
+            -1.8766
+          ],
+          "worldMax": [
+            13.5254,
+            140.036,
+            7.6303
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:pectoralis-minor:right",
+      "name": "Pectoralis minor",
+      "fma": "fma13109",
+      "laterality": "right",
+      "authorityRegion": "upper-girdle-interface",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Pectoralis_minor_muscler",
+          "nodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Pectoralis_minor_muscler",
+          "triangles": 4142,
+          "vertices": 12426,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Abductor"
+          ],
+          "worldMin": [
+            -13.5254,
+            126.1386,
+            -1.8766
+          ],
+          "worldMax": [
+            -7.6404,
+            140.036,
+            7.6303
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:subclavius:left",
+      "name": "Subclavius",
+      "fma": "fma13410",
+      "laterality": "left",
+      "authorityRegion": "upper-girdle-interface",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Subclavius_musclel",
+          "nodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Subclavius_musclel",
+          "triangles": 794,
+          "vertices": 2382,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Depressor"
+          ],
+          "worldMin": [
+            2.6977,
+            138.4926,
+            -1.279
+          ],
+          "worldMax": [
+            10.1633,
+            141.267,
+            4.8799
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:subclavius:right",
+      "name": "Subclavius",
+      "fma": "fma13410",
+      "laterality": "right",
+      "authorityRegion": "upper-girdle-interface",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Subclavius_muscler",
+          "nodePath": "Thoracic_part_of_muscular_systemg/Muscles_of_thoraxg/Subclavius_muscler",
+          "triangles": 794,
+          "vertices": 2382,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Depressor"
+          ],
+          "worldMin": [
+            -10.1633,
+            138.4927,
+            -1.279
+          ],
+          "worldMax": [
+            -2.6977,
+            141.267,
+            4.8799
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rhomboid-major:left",
+      "name": "Rhomboid major",
+      "fma": "fma13379",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Rhomboid_major_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Rhomboid_major_musclel",
+          "triangles": 4800,
+          "vertices": 14400,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Adductor"
+          ],
+          "worldMin": [
+            -0.1016,
+            125.9238,
+            -11.335
+          ],
+          "worldMax": [
+            8.7514,
+            143.9308,
+            -8.2413
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rhomboid-major:right",
+      "name": "Rhomboid major",
+      "fma": "fma13379",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Rhomboid_major_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Rhomboid_major_muscler",
+          "triangles": 4800,
+          "vertices": 14400,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Adductor"
+          ],
+          "worldMin": [
+            -8.7514,
+            125.9238,
+            -11.335
+          ],
+          "worldMax": [
+            0.1016,
+            143.9308,
+            -8.2413
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rhomboid-minor:left",
+      "name": "Rhomboid minor",
+      "fma": "fma13380",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Rhomboid_minor_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Rhomboid_minor_musclel",
+          "triangles": 1494,
+          "vertices": 4482,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Adductor"
+          ],
+          "worldMin": [
+            -0.1114,
+            135.9647,
+            -10.2413
+          ],
+          "worldMax": [
+            6.4258,
+            146.0724,
+            -6.7762
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:rhomboid-minor:right",
+      "name": "Rhomboid minor",
+      "fma": "fma13380",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist and are independently selectable.",
+      "sourceNodes": [
+        {
+          "name": "Rhomboid_minor_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Rhomboid_minor_muscler",
+          "triangles": 1494,
+          "vertices": 4482,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Adductor"
+          ],
+          "worldMin": [
+            -6.4258,
+            135.9647,
+            -10.2413
+          ],
+          "worldMax": [
+            0.1114,
+            146.0724,
+            -6.7762
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:serratus-posterior-superior:left",
+      "name": "Serratus posterior superior",
+      "fma": null,
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist. FMA identifier not established by the pinned Bot1 reference inventory; do not invent one in runtime.",
+      "sourceNodes": [
+        {
+          "name": "Serratus_posterior_superior_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Serratus_posterior_superior_musclel",
+          "triangles": 5518,
+          "vertices": 16554,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            -0.1504,
+            133.8158,
+            -9.3751
+          ],
+          "worldMax": [
+            10.3959,
+            146.3904,
+            -2.7353
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:serratus-posterior-superior:right",
+      "name": "Serratus posterior superior",
+      "fma": null,
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist. FMA identifier not established by the pinned Bot1 reference inventory; do not invent one in runtime.",
+      "sourceNodes": [
+        {
+          "name": "Serratus_posterior_superior_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Serratus_posterior_superior_muscler",
+          "triangles": 5518,
+          "vertices": 16554,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            -10.3959,
+            133.8158,
+            -9.3751
+          ],
+          "worldMax": [
+            0.1504,
+            146.3904,
+            -2.7353
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:serratus-posterior-inferior:left",
+      "name": "Serratus posterior inferior",
+      "fma": null,
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist. FMA identifier not established by the pinned Bot1 reference inventory; do not invent one in runtime.",
+      "sourceNodes": [
+        {
+          "name": "Serratus_posterior_inferior_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Serratus_posterior_inferior_musclel",
+          "triangles": 8958,
+          "vertices": 26874,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            -0.2586,
+            102.1616,
+            -9.4801
+          ],
+          "worldMax": [
+            11.1096,
+            120.0216,
+            -5.7673
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:serratus-posterior-inferior:right",
+      "name": "Serratus posterior inferior",
+      "fma": null,
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right FBX meshes exist. FMA identifier not established by the pinned Bot1 reference inventory; do not invent one in runtime.",
+      "sourceNodes": [
+        {
+          "name": "Serratus_posterior_inferior_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Hypaxial_muscles_of_backg/Serratus_posterior_inferior_muscler",
+          "triangles": 8958,
+          "vertices": 26874,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            -11.1096,
+            102.1616,
+            -9.4801
+          ],
+          "worldMax": [
+            0.2586,
+            120.0216,
+            -5.7673
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:iliocostalis-thoracis:left",
+      "name": "Iliocostalis thoracis",
+      "fma": "fma22703",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Iliocostalis_thoracis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_thoracis_musclel",
+          "triangles": 5772,
+          "vertices": 17316,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            3.8786,
+            112.3477,
+            -10.2804
+          ],
+          "worldMax": [
+            9.3462,
+            143.9937,
+            -2.3259
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:iliocostalis-thoracis:right",
+      "name": "Iliocostalis thoracis",
+      "fma": "fma22703",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Iliocostalis_thoracis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_thoracis_muscler",
+          "triangles": 5772,
+          "vertices": 17316,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            -9.3462,
+            112.3477,
+            -10.2804
+          ],
+          "worldMax": [
+            -3.8786,
+            143.9937,
+            -2.3259
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:iliocostalis-lumborum:left",
+      "name": "Iliocostalis lumborum",
+      "fma": "fma22702",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Iliocostalis_lumborum_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_lumborum_musclel",
+          "triangles": 10038,
+          "vertices": 30114,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            1.0074,
+            88.3646,
+            -9.4983
+          ],
+          "worldMax": [
+            10.4634,
+            127.3936,
+            -4.7472
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:iliocostalis-lumborum:right",
+      "name": "Iliocostalis lumborum",
+      "fma": "fma22702",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Iliocostalis_lumborum_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Iliocostalis_musclesg/Iliocostalis_lumborum_muscler",
+          "triangles": 10038,
+          "vertices": 30114,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            -10.4634,
+            88.3646,
+            -9.4983
+          ],
+          "worldMax": [
+            -1.0074,
+            127.3936,
+            -4.7472
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:longissimus-thoracis:left",
+      "name": "Longissimus thoracis",
+      "fma": "fma22709",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Longissimus_thoracis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_thoracis_musclel",
+          "triangles": 9652,
+          "vertices": 28956,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            -0.1665,
+            90.0826,
+            -10.176
+          ],
+          "worldMax": [
+            7.0421,
+            144.906,
+            -2.8011
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:longissimus-thoracis:right",
+      "name": "Longissimus thoracis",
+      "fma": "fma22709",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Longissimus_thoracis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Longissimus_musclesg/Longissimus_thoracis_muscler",
+          "triangles": 9652,
+          "vertices": 28956,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            -7.0421,
+            90.0826,
+            -10.176
+          ],
+          "worldMax": [
+            0.1665,
+            144.906,
+            -2.8011
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:spinalis-thoracis:left",
+      "name": "Spinalis thoracis",
+      "fma": "fma22765",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Spinalis_thoracis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_thoracis_musclel",
+          "triangles": 5532,
+          "vertices": 16596,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            -0.0964,
+            103.3544,
+            -10.279
+          ],
+          "worldMax": [
+            1.1687,
+            141.103,
+            -5.336
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:spinalis-thoracis:right",
+      "name": "Spinalis thoracis",
+      "fma": "fma22765",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/erector-spinae",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Regional erector spinae column; exact left/right authored meshes.",
+      "sourceNodes": [
+        {
+          "name": "Spinalis_thoracis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Erector_spinaeg/Spinalis_musclesg/Spinalis_thoracis_muscler",
+          "triangles": 5532,
+          "vertices": 16596,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            -1.1687,
+            103.3544,
+            -10.279
+          ],
+          "worldMax": [
+            0.0964,
+            141.103,
+            -5.336
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-thoracis:left",
+      "name": "Semispinalis thoracis",
+      "fma": "fma22828",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/transversospinales",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right authored transversospinales meshes.",
+      "sourceNodes": [
+        {
+          "name": "Semispinalis_thoracis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_thoracis_musclel",
+          "triangles": 4972,
+          "vertices": 14916,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            -0.1255,
+            114.9579,
+            -9.9179
+          ],
+          "worldMax": [
+            3.4135,
+            143.0906,
+            -5.8339
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:semispinalis-thoracis:right",
+      "name": "Semispinalis thoracis",
+      "fma": "fma22828",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/transversospinales",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Exact left/right authored transversospinales meshes.",
+      "sourceNodes": [
+        {
+          "name": "Semispinalis_thoracis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Semispinalis_musclesg/Semispinalis_thoracis_muscler",
+          "triangles": 4972,
+          "vertices": 14916,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "Tendon",
+            "Extension"
+          ],
+          "worldMin": [
+            -3.4135,
+            114.9579,
+            -9.9179
+          ],
+          "worldMax": [
+            0.1255,
+            143.0906,
+            -5.8339
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:multifidus:left",
+      "name": "Multifidus",
+      "fma": "fma22827",
+      "laterality": "left",
+      "authorityRegion": "posterior-trunk/transversospinales",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Whole-muscle identity requires both authored regional nodes per side. Do not promote thoracis or lumborum alone as the whole.",
+      "sourceNodes": [
+        {
+          "name": "Multifidus_thoracis_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Multifidus_musclesg/Multifidus_thoracis_musclel",
+          "triangles": 3902,
+          "vertices": 11706,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            0.21,
+            114.4376,
+            -9.4472
+          ],
+          "worldMax": [
+            2.8304,
+            145.223,
+            -4.2083
+          ]
+        },
+        {
+          "name": "Multifidus_lumborum_musclel",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Multifidus_musclesg/Multifidus_lumborum_musclel",
+          "triangles": 2820,
+          "vertices": 8460,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            0.345,
+            99.3052,
+            -6.7739
+          ],
+          "worldMax": [
+            4.6089,
+            115.4503,
+            -2.8177
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anatomy:muscle:multifidus:right",
+      "name": "Multifidus",
+      "fma": "fma22827",
+      "laterality": "right",
+      "authorityRegion": "posterior-trunk/transversospinales",
+      "readiness": "geometry-ready-for-extraction",
+      "note": "Whole-muscle identity requires both authored regional nodes per side. Do not promote thoracis or lumborum alone as the whole.",
+      "sourceNodes": [
+        {
+          "name": "Multifidus_thoracis_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Multifidus_musclesg/Multifidus_thoracis_muscler",
+          "triangles": 3902,
+          "vertices": 11706,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            -2.8304,
+            114.4376,
+            -9.4472
+          ],
+          "worldMax": [
+            -0.21,
+            145.223,
+            -4.2083
+          ]
+        },
+        {
+          "name": "Multifidus_lumborum_muscler",
+          "nodePath": "Dorsal_part_of_muscular_systemg/Epaxial_musclesg/Transversospinal_musclesg/Multifidus_musclesg/Multifidus_lumborum_muscler",
+          "triangles": 2820,
+          "vertices": 8460,
+          "type": "Mesh",
+          "indexed": false,
+          "attributes": [
+            "position",
+            "normal"
+          ],
+          "materials": [
+            "External rotation",
+            "Tendon"
+          ],
+          "worldMin": [
+            -4.6089,
+            99.3052,
+            -6.7739
+          ],
+          "worldMax": [
+            -0.345,
+            115.4503,
+            -2.8177
+          ]
+        }
+      ]
+    }
+  ]
+}

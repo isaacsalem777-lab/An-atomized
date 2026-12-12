@@ -1,0 +1,282 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AN-ATOMIZED Workforce</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/renderer.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to workspace</a>
+  <aside class="rail">
+    <div class="brand"><span class="mark" aria-hidden="true"></span><div><strong>AN-ATOMIZED</strong><small>Workforce</small></div></div>
+    <nav id="navigation" aria-label="Workforce"></nav>
+    <div class="rail-status"><span class="status" id="setup-state">Checking workspace</span><small>D: drive · Local execution</small></div>
+  </aside>
+  <main id="workspace" tabindex="-1">
+    <header class="topbar">
+      <div class="top-summary"><strong id="top-objective">No objective yet</strong><small id="top-context">Loading local state</small></div>
+      <div class="toolbar" aria-label="Shift controls">
+        <span class="status" id="shift-state" role="status">Loading</span>
+        <button class="button" id="pause" disabled>Pause</button><button class="button" id="resume" disabled>Resume</button>
+        <button class="button danger" id="stop" disabled>Stop</button><button class="button danger" id="emergency-stop" disabled>Emergency stop</button><button class="button primary" id="new-objective">New objective</button>
+      </div>
+    </header>
+    <div class="groupbar" id="groupbar" hidden></div>
+    <div class="shell-body" id="shell-body">
+      <div class="page">
+        <div id="notice" class="notice" role="alert" hidden></div>
+
+        <section id="home-view" class="view">
+          <div id="home-attention" class="attention" role="alert" hidden>
+            <span class="attention-mark" aria-hidden="true">!</span>
+            <div class="attention-copy"><h2 id="home-attention-title">Needs your attention</h2><p id="home-attention-detail"></p></div>
+            <div class="attention-actions" id="home-attention-actions"></div>
+          </div>
+
+          <section class="composer">
+            <h1 id="home-greeting">What would you like the workforce to do?</h1>
+            <p class="composer-sub">Describe the work in your own words. The team plans it, does it, and checks it. You stay in control.</p>
+            <div class="composer-box">
+              <label class="visually-hidden" for="home-objective">Describe the work</label>
+              <textarea id="home-objective" rows="3" placeholder="For example: Add a keyboard shortcut hint to the 3D viewport"></textarea>
+              <div class="composer-foot">
+                <span class="hint" id="home-form-status" role="status"></span>
+                <button class="button primary big" id="home-start">Put the workforce to work</button>
+              </div>
+            </div>
+          </section>
+
+          <section id="home-live" class="live" hidden>
+            <div class="banner" id="home-banner">
+              <div class="banner-copy"><h2 id="home-banner-title">Working on it</h2><p id="home-banner-detail"></p></div>
+              <div class="banner-actions">
+                <button class="button" id="home-pause">Pause</button>
+                <button class="button" id="home-resume" hidden>Resume</button>
+                <button class="button danger" id="home-stop">Stop</button>
+              </div>
+            </div>
+            <div class="panel progress-card">
+              <div class="progress-top"><strong id="home-progress-label">Getting started…</strong><span class="hint" id="home-time"></span></div>
+              <progress id="home-progress" max="1" value="0" aria-label="Overall progress"></progress>
+              <ul class="task-list" id="home-task-list"></ul>
+            </div>
+          </section>
+
+          <section class="team">
+            <h2>What the team is doing</h2>
+            <div class="agent-grid" id="home-agents"></div>
+          </section>
+
+          <section class="done">
+            <h2>Completed</h2>
+            <div id="home-done"></div>
+          </section>
+        </section>
+
+        <section id="command-view" class="view" hidden>
+          <header class="page-title"><div><h1>Overview</h1><p>Direct objectives and review what the engine delivered.</p></div><span id="baseline" class="tag"></span></header>
+          <div class="metrics">
+            <div class="metric"><span>Specialists</span><strong id="agent-count">—</strong><small id="agent-caption">Registered specialists</small></div>
+            <div class="metric"><span>Recorded checks</span><strong id="check-count">—</strong><small id="check-caption">Latest shift</small></div>
+            <div class="metric"><span>Local inference</span><strong id="provider-state">—</strong><small id="provider-caption">Ollama</small></div>
+            <div class="metric"><span>System resources</span><strong id="memory-state">—</strong><small id="cpu-state">Measuring utilization</small></div>
+          </div>
+          <div class="overview-grid">
+            <section class="panel objective-summary"><header class="panel-head"><h2>Latest objective</h2><span id="shift-caption" class="tag"></span></header>
+              <div class="objective-copy"><h3 id="shift-title">Waiting for the workspace</h3><p id="shift-detail">Reading saved objectives and evidence.</p><progress id="shift-progress" aria-label="Verified task progress" hidden></progress><small id="progress-label"></small></div>
+              <footer class="panel-foot"><button class="button" data-go="tasks">Task board</button><button class="button" data-go="evidence">View evidence</button></footer>
+            </section>
+            <section class="panel overview-org"><header class="panel-head"><h2>Organization</h2><button class="text-button" data-go="hierarchy">Open chart ↗</button></header><div class="org-summary" id="org-summary"></div></section>
+            <section class="panel overview-activity"><header class="panel-head"><h2>Recent activity</h2><button class="text-button" data-go="activity">Open activity ↗</button></header><div class="feed" id="recent-feed"></div></section>
+          </div>
+        </section>
+
+        <section id="roster-view" class="view" hidden>
+          <header class="page-title"><div><h1>Agents</h1><p>Persistent specialist profiles from the workforce inventory.</p></div><span id="roster-count" class="tag"></span></header>
+          <div id="roster" class="roster"></div>
+        </section>
+
+        <section id="hierarchy-view" class="view" hidden>
+          <header class="page-title"><div><h1>Organization chart</h1><p>Explore specialists grouped by area of work.</p></div><span id="hierarchy-count" class="tag"></span></header>
+          <section class="panel">
+            <div class="panel-head wrap"><label class="inline-filter">Find specialist <input id="agent-search" type="search" placeholder="Name or specialization"></label><div class="toolbar" aria-label="Zoom"><button class="button square" id="zoom-out" aria-label="Zoom out">−</button><button class="button square" id="zoom-in" aria-label="Zoom in">+</button><button class="button" id="fit-chart">Fit chart</button></div></div>
+            <div id="chart" class="chart" aria-label="Organization chart"></div>
+            <p class="panel-note">Area groups organize the inventory. Live assignments appear in Objectives and Activity.</p>
+          </section>
+        </section>
+
+        <section id="tasks-view" class="view" hidden>
+          <header class="page-title"><div><h1>Objectives</h1><p>Engine-owned assignments and verification progress.</p></div><button class="button" id="new-objective-inline">New objective</button></header>
+          <div id="task-context" class="context-bar"></div>
+          <div class="toolbar" role="group" aria-label="Task layout"><button class="button" data-task-view="board" aria-pressed="true">Board</button><button class="button" data-task-view="dependencies" aria-pressed="false">Dependencies</button></div><div id="task-board"></div>
+        </section>
+
+        <section id="activity-view" class="view" hidden>
+          <header class="page-title"><div><h1>Activity</h1><p>Recorded engine events and retained worker turns.</p></div><span id="activity-source" class="tag"></span></header>
+          <section class="panel">
+            <div class="panel-head wrap"><div class="toolbar" role="group" aria-label="Activity type"><button class="button" data-activity-mode="events" aria-pressed="true">Events</button><button class="button" data-activity-mode="conversations" aria-pressed="false">Conversations</button></div><label class="inline-filter"><span class="visually-hidden">Filter activity</span><input type="search" id="activity-filter" placeholder="Filter by event, task or worker"></label></div>
+            <div class="panel-note activity-tools" id="activity-tools"><label><input id="follow-activity" type="checkbox" checked> Follow latest</label><button class="text-button" id="jump-latest">Jump to latest ↓</button></div>
+            <div id="activity-feed" class="feed full-feed" tabindex="0" aria-label="Recorded activity"></div>
+          </section>
+        </section>
+
+        <section id="history-view" class="view" hidden>
+          <header class="page-title"><div><h1>History</h1><p>Saved objectives and historical acceptance records.</p></div><button class="button" id="open-archive">Open archive folder</button></header>
+          <section class="panel"><header class="panel-head"><h2>Desktop shifts</h2></header><div id="history"></div></section>
+          <section class="panel stacked"><header class="panel-head"><h2>Previous acceptance records</h2></header><div id="archive-list"></div></section>
+        </section>
+
+        <section id="evidence-view" class="view" hidden>
+          <header class="page-title"><div><h1>Verification evidence</h1><p>Inspect check exits, output hashes, and accepted candidates.</p></div><button class="button" id="open-files">Open evidence folder</button></header>
+          <div id="evidence-context" class="context-bar"></div><div id="evidence-list" class="evidence-list"></div>
+        </section>
+
+        <section id="settings-view" class="view" hidden>
+          <header class="page-title"><div><h1>Settings</h1><p>Local inference and operating limits. Technical diagnostics are tucked under Advanced.</p></div></header>
+          <section class="panel mode-card">
+            <div class="mode-copy"><h2>Advanced Mode</h2><p>Turn this on to see technical settings, diagnostics, the organization chart, and raw activity. Most people never need it.</p></div>
+            <label class="switch"><input type="checkbox" id="advanced-mode"><span class="switch-track" aria-hidden="true"></span><span class="switch-label">Advanced Mode</span></label>
+          </section>
+          <div class="settings-grid">
+            <section class="panel"><header class="panel-head"><h2>Local inference</h2><span id="settings-inference" class="tag">—</span></header>
+              <div class="settings-body"><p id="settings-model" class="hint">Reading provider state.</p><p id="settings-shift" class="hint"></p>
+                <div class="provider-actions"><button class="button primary" data-go="providers">Add provider</button><button class="button settings-advanced-only" data-go="models">View models</button></div>
+              </div>
+            </section>
+            <section class="panel"><header class="panel-head"><h2>Operating limits</h2><button class="text-button settings-advanced-only" data-go="controls">Details ↗</button></header>
+              <div class="settings-body"><p class="hint">One owned shift at a time, a 15–480 minute window, and an emergency stop that latches until you clear it.</p>
+                <div class="provider-actions"><button class="button danger" id="clear-emergency-settings" disabled>Clear emergency stop</button></div>
+              </div>
+            </section>
+          </div>
+          <section class="panel stacked advanced-panel settings-advanced-only">
+            <details id="advanced-diagnostics">
+              <summary class="panel-head"><h2>Advanced diagnostics</h2><span class="tag">Hidden by default</span></summary>
+              <div class="advanced-body">
+                <div class="toolbar" role="group" aria-label="Diagnostics">
+                  <button class="button" data-go="models">Models</button>
+                  <button class="button" data-go="providers">Providers</button>
+                  <button class="button" data-go="controls">Controls</button>
+                </div>
+                <p class="panel-note">Raw inventory, credential storage, and operating facts. Everything here is optional and safe to ignore.</p>
+              </div>
+            </details>
+          </section>
+        </section>
+
+        <section id="models-view" class="view" hidden>
+          <header class="page-title"><div><h1>Models</h1><p>Availability and model selection for the next pilot.</p></div><span id="models-state" class="tag"></span></header>
+          <section class="panel"><header class="panel-head"><h2>Ollama inventory</h2><span id="model-probe" class="tag"></span></header><div id="model-list"></div><p class="panel-note">The selected model is saved with each shift. An active or interrupted shift keeps its original model.</p></section>
+          <section class="panel stacked"><header class="panel-head"><h2>Recorded model events</h2></header><div id="model-events" class="feed"></div></section>
+        </section>
+
+        <section id="providers-view" class="view" hidden>
+          <header class="page-title"><div><h1>Add provider</h1><p>Choose a preset to see its settings and connection status.</p></div><span id="providers-state" class="tag"></span></header>
+
+          <div class="panel provider-card">
+            <div class="provider-body">
+              <label class="provider-field" for="provider-preset">Select provider</label>
+              <select id="provider-preset">
+                <option value="">Choose a preset</option>
+                <option value="ollama">Ollama · Local</option>
+                <option value="copilot">GitHub Copilot · Locked</option>
+                <option value="cloudflare">Cloudflare Workers AI · Locked</option>
+                <optgroup id="saved-provider-options" label="Saved providers" hidden></optgroup>
+                <option value="new">+ Add new provider…</option>
+              </select>
+            </div>
+          </div>
+
+          <section class="panel provider-card" id="custom-provider-card" hidden>
+            <header class="panel-head"><div class="provider-title"><h2 id="custom-provider-title">New local provider</h2><p class="hint">Save and test a server on this computer. Workforce shifts use the built-in providers.</p></div></header>
+            <form id="custom-provider-form" class="provider-body">
+              <label class="provider-field" for="custom-provider-name">Provider name</label>
+              <input id="custom-provider-name" type="text" placeholder="My local server" maxlength="60" required autocomplete="off">
+              <label class="provider-field" for="custom-provider-api">API type</label>
+              <select id="custom-provider-api">
+                <option value="ollama">Ollama</option>
+                <option value="openai">OpenAI-compatible (local)</option>
+              </select>
+              <label class="provider-field" for="custom-provider-port">Local port</label>
+              <input id="custom-provider-port" type="text" value="11434" inputmode="numeric" pattern="[0-9]{1,5}" required autocomplete="off" aria-describedby="custom-provider-address">
+              <p class="hint" id="custom-provider-address"></p>
+              <label class="provider-field" for="custom-provider-model">Model</label>
+              <select id="custom-provider-model" required disabled><option value="">Check the connection to list models</option></select>
+              <div class="provider-actions">
+                <button class="button" id="custom-provider-check" type="button">Check connection</button>
+                <button class="button primary" id="custom-provider-save" type="submit" disabled>Save provider</button>
+              </div>
+              <p class="hint provider-message" id="custom-provider-status" role="status"></p>
+            </form>
+          </section>
+
+          <section class="panel provider-card" id="ollama-card" hidden>
+            <header class="panel-head"><div class="provider-title"><h2>Local AI (Ollama)</h2><p class="hint">Runs on this computer. Free, private, no account needed.</p></div><span id="ollama-badge" class="tag">—</span></header>
+            <div class="provider-body">
+              <label class="provider-toggle"><input type="checkbox" id="ollama-enabled"> Use local AI</label>
+              <label class="provider-field" for="ollama-model">Default model</label>
+              <select id="ollama-model"></select>
+              <p class="hint" id="local-fallback-detail"></p>
+              <div class="usage-line" id="ollama-usage">Free · unlimited local use</div>
+              <div class="provider-actions"><button class="button" id="ollama-probe">Check connection</button><button class="button primary" id="ollama-save">Save settings</button></div>
+              <p class="hint provider-message" id="ollama-status" role="status"></p>
+            </div>
+          </section>
+
+          <section class="panel provider-card" id="copilot-card" hidden>
+            <header class="panel-head"><div class="provider-title"><h2>GitHub Copilot (backup)</h2><p class="hint">Locked until included usage and billing settings can be verified.</p></div><span id="copilot-badge" class="tag">Locked</span></header>
+            <div class="provider-body">
+              <dl class="facts provider-facts">
+                <dt>Last locally recorded usage</dt><dd id="copilot-usage">Unrecorded</dd>
+                <dt>Account balance</dt><dd>Unverified</dd>
+              </dl>
+            </div>
+          </section>
+
+          <section class="panel provider-card locked" id="cloudflare-card" hidden>
+            <header class="panel-head"><div class="provider-title"><h2>Cloudflare (locked)</h2><p class="hint">Cloud AI is disabled until account eligibility is confirmed.</p></div><span class="tag">Locked</span></header>
+            <div class="provider-body">
+              <p class="hint">Any token you save is stored securely in Windows Credential Manager and is never shown here.</p>
+              <dl class="facts provider-facts">
+                <dt>Account balance</dt><dd id="cloudflare-account-balance">Unknown (not verified)</dd>
+                <dt>Cloud inference</dt><dd>Locked</dd>
+              </dl>
+              <label class="provider-field" for="cloudflare-account">Cloudflare account ID</label>
+              <input id="cloudflare-account" type="text" placeholder="32 hex characters" autocomplete="off">
+              <div class="provider-actions"><button class="button" id="cloudflare-status">Credential status</button><button class="button" id="cloudflare-store">Save token securely</button><button class="button danger" id="cloudflare-forget">Forget token</button></div>
+              <p class="hint provider-message" id="cloudflare-status-text" role="status"></p>
+            </div>
+          </section>
+        </section>
+
+        <section id="controls-view" class="view" hidden>
+          <header class="page-title"><div><h1>Shift controls</h1><p>Review operating limits and request a state change from the header.</p></div></header>
+          <section class="panel"><header class="panel-head"><h2>Current operating limits</h2></header><dl id="control-facts" class="facts"></dl><div class="panel-foot"><button class="button" id="clear-emergency" disabled>Clear emergency stop</button></div></section>
+        </section>
+
+      </div>
+      <aside class="inspector" id="inspector" aria-label="Inspector" hidden>
+        <header class="inspector-head"><span id="inspector-type">Inspector</span><button class="button square" id="inspector-close" aria-label="Close inspector">×</button></header><div id="inspector-content"></div>
+      </aside>
+    </div>
+  </main>
+  <dialog id="objective-dialog" aria-labelledby="objective-heading">
+    <header class="dialog-head"><div><h2 id="objective-heading">New objective</h2><p>Review the engine’s assignments before you start.</p></div><button class="button square" id="objective-close" aria-label="Close objective">×</button></header>
+    <form id="objective-form">
+      <fieldset><legend>Shift type</legend><label><input type="radio" value="verify" name="kind" checked> Verify baseline</label><label><input type="radio" value="pilot" name="kind"> Muscular pilot</label></fieldset>
+      <p class="hint" id="mode-help"></p><label for="objective">Objective</label>
+      <textarea id="objective" minlength="10" maxlength="1200" rows="4" required>Verify the muscular checkpoint rules and anatomy catalog on the pinned project baseline.</textarea>
+      <div class="form-options"><label>Operating minutes <input type="number" id="minutes" value="30" min="15" max="480" required></label><label id="model-field" hidden>Preferred local model<select id="pilot-model"></select></label><label id="concurrency-field" hidden>Concurrent reviewers<select id="concurrency"><option value="2">Up to two</option><option value="1">One</option></select></label></div>
+      <p class="hint" id="form-status" role="status"></p><section id="preview-panel" hidden><h3>Reviewed task plan</h3><ol id="plan-preview"></ol></section>
+      <footer class="dialog-actions"><button class="button" type="submit" id="preview">Preview plan</button><button class="button primary" type="button" id="start" disabled>Start shift</button></footer>
+    </form>
+  </dialog>
+  <dialog id="stop-dialog" aria-labelledby="stop-heading">
+    <header class="dialog-head"><div><h2 id="stop-heading">Stop this shift?</h2><p id="stop-objective"></p></div></header>
+    <p class="stop-note">The app stops its owned worker and keeps the isolated workspace, checkpoints, and evidence.</p>
+    <form method="dialog" class="dialog-actions"><button class="button" value="cancel">Keep shift</button><button class="button danger" value="stop" id="confirm-stop">Stop shift</button></form>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,871 @@
+{
+  "generatedAt": "2026-11-25T20:19:58.085Z",
+  "scope": "Automated budget comparison only; no final M2 acceptance claim.",
+  "sources": {
+    "baselineDir": "research-inputs/worktrees/foundation-bot9-integration-d3a3800\\measurements\\baseline-e03d321",
+    "baselineFiles": [
+      "run-01.json",
+      "run-02.json",
+      "run-03.json",
+      "run-04.json",
+      "run-05.json"
+    ],
+    "candidateDir": "research-inputs/worktrees/foundation-bot9-integration-d3a3800\\measurements\\candidate-d3a3800",
+    "candidateFiles": [
+      "run-01.json",
+      "run-02.json",
+      "run-03.json",
+      "run-04.json",
+      "run-05.json"
+    ],
+    "outputPath": "research-inputs/worktrees/foundation-bot9-integration-d3a3800\\measurements\\summary.json"
+  },
+  "harness": {
+    "file": "scripts/measure-performance.mjs",
+    "sha256": "f6f6635822633f9da6da1059a30573e3972474fd7ff53773d0d674edd2dbc0c9",
+    "allShas": [
+      "f6f6635822633f9da6da1059a30573e3972474fd7ff53773d0d674edd2dbc0c9"
+    ],
+    "exactMatch": true
+  },
+  "shas": {
+    "baselineHeads": [
+      "e03d321fff2f3ee2d2e0d6ee6566c6539b008556"
+    ],
+    "baselineExpected": [
+      "e03d321fff2f3ee2d2e0d6ee6566c6539b008556"
+    ],
+    "baselineShaMatches": true,
+    "candidateHeads": [
+      "d3a38005551237a913acb52160f0a87d053c6f08"
+    ],
+    "candidateExpected": [
+      "d3a38005551237a913acb52160f0a87d053c6f08"
+    ],
+    "candidateShaMatches": true
+  },
+  "ports": {
+    "baselineConfigured": [
+      4187
+    ],
+    "baselineActual": [
+      4187
+    ],
+    "candidateConfigured": [
+      4188
+    ],
+    "candidateActual": [
+      4188
+    ]
+  },
+  "runCounts": {
+    "baseline": 5,
+    "candidate": 5
+  },
+  "entryChunks": {
+    "baseline": [
+      "index-DyqAnhXC.js"
+    ],
+    "candidate": [
+      "index-2Klai02-.js"
+    ]
+  },
+  "baseline": {
+    "label": "baseline-e03d321",
+    "measuredAt": [
+      "2026-11-25T20:18:41.351Z",
+      "2026-11-25T20:18:53.792Z",
+      "2026-11-25T20:19:06.292Z",
+      "2026-11-25T20:19:18.768Z",
+      "2026-11-25T20:19:31.374Z"
+    ],
+    "metrics": {
+      "titleJsTransferredBytes": {
+        "median": 269714,
+        "range": {
+          "min": 269714,
+          "max": 269714
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          269714,
+          269714,
+          269714,
+          269714,
+          269714
+        ]
+      },
+      "titleJsResourceCount": {
+        "median": 1,
+        "range": {
+          "min": 1,
+          "max": 1
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "frameP50Ms": {
+        "median": 49.899999999999636,
+        "range": {
+          "min": 33.400000000000546,
+          "max": 49.899999999999636
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          33.400000000000546,
+          49.899999999999636,
+          49.899999999999636,
+          49.899999999999636,
+          49.899999999999636
+        ]
+      },
+      "frameP95Ms": {
+        "median": 50.09999999999991,
+        "range": {
+          "min": 50.09999999999991,
+          "max": 50.100000000000364
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          50.09999999999991,
+          50.09999999999991,
+          50.100000000000364,
+          50.09999999999991,
+          50.100000000000364
+        ]
+      },
+      "frameSampleCount": {
+        "median": 120,
+        "range": {
+          "min": 120,
+          "max": 120
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ]
+      },
+      "framesOver32Ms": {
+        "median": 119,
+        "range": {
+          "min": 118,
+          "max": 119
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          119,
+          119,
+          119,
+          118,
+          119
+        ]
+      },
+      "heapBeforeBytes": {
+        "median": 14730484,
+        "range": {
+          "min": 11516044,
+          "max": 14742900
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          14730484,
+          14732380,
+          12659920,
+          14742900,
+          11516044
+        ]
+      },
+      "heapAfterBytes": {
+        "median": 16296200,
+        "range": {
+          "min": 12654080,
+          "max": 18738356
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          12654080,
+          16296200,
+          18738356,
+          13403540,
+          17963080
+        ]
+      },
+      "heapGrowthBytes": {
+        "median": 1563820,
+        "range": {
+          "min": -2076404,
+          "max": 6447036
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          -2076404,
+          1563820,
+          6078436,
+          -1339360,
+          6447036
+        ]
+      },
+      "firstViewerReadyMs": {
+        "median": 333.19999998807907,
+        "range": {
+          "min": 305.5,
+          "max": 373.39999997615814
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          316.5,
+          333.19999998807907,
+          373.39999997615814,
+          344.60000002384186,
+          305.5
+        ]
+      },
+      "firstMuscularReadyMs": {
+        "median": null,
+        "range": null,
+        "sampleCount": 5,
+        "numericSampleCount": 0,
+        "nullCount": 5,
+        "status": "unavailable",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "remountMuscularReadyMs": {
+        "median": null,
+        "range": null,
+        "sampleCount": 15,
+        "numericSampleCount": 0,
+        "nullCount": 15,
+        "status": "unavailable",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "firstMuscularAssetResponses": {
+        "median": null,
+        "range": null,
+        "sampleCount": 5,
+        "numericSampleCount": 0,
+        "nullCount": 5,
+        "status": "unavailable",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "remountMuscularAssetResponsesTotal": {
+        "median": null,
+        "range": null,
+        "sampleCount": 5,
+        "numericSampleCount": 0,
+        "nullCount": 5,
+        "status": "unavailable",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "warmReloadMuscularAssetResponses": {
+        "median": null,
+        "range": null,
+        "sampleCount": 5,
+        "numericSampleCount": 0,
+        "nullCount": 5,
+        "status": "unavailable",
+        "values": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "firstLongTaskCount": {
+        "median": 0,
+        "range": {
+          "min": 0,
+          "max": 1
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "remountLongTaskCountTotal": {
+        "median": 0,
+        "range": {
+          "min": 0,
+          "max": 0
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "consoleErrorCount": {
+        "median": 0,
+        "range": {
+          "min": 0,
+          "max": 0
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "candidate": {
+    "label": "candidate-d3a3800",
+    "measuredAt": [
+      "2026-11-25T20:16:21.751Z",
+      "2026-11-25T20:16:53.541Z",
+      "2026-11-25T20:17:24.836Z",
+      "2026-11-25T20:17:56.910Z",
+      "2026-11-25T20:18:28.361Z"
+    ],
+    "metrics": {
+      "titleJsTransferredBytes": {
+        "median": 300608,
+        "range": {
+          "min": 300608,
+          "max": 300608
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          300608,
+          300608,
+          300608,
+          300608,
+          300608
+        ]
+      },
+      "titleJsResourceCount": {
+        "median": 1,
+        "range": {
+          "min": 1,
+          "max": 1
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "frameP50Ms": {
+        "median": 16.699999999999818,
+        "range": {
+          "min": 16.699999999999818,
+          "max": 16.699999999999818
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          16.699999999999818,
+          16.699999999999818,
+          16.699999999999818,
+          16.699999999999818,
+          16.699999999999818
+        ]
+      },
+      "frameP95Ms": {
+        "median": 16.700000000000728,
+        "range": {
+          "min": 16.700000000000273,
+          "max": 16.800000000000182
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          16.700000000000728,
+          16.800000000000182,
+          16.700000000000728,
+          16.700000000000273,
+          16.800000000000182
+        ]
+      },
+      "frameSampleCount": {
+        "median": 120,
+        "range": {
+          "min": 120,
+          "max": 120
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          120,
+          120,
+          120,
+          120,
+          120
+        ]
+      },
+      "framesOver32Ms": {
+        "median": 0,
+        "range": {
+          "min": 0,
+          "max": 0
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "heapBeforeBytes": {
+        "median": 14777008,
+        "range": {
+          "min": 14719644,
+          "max": 27927356
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          16046132,
+          14719644,
+          14729524,
+          27927356,
+          14777008
+        ]
+      },
+      "heapAfterBytes": {
+        "median": 94042788,
+        "range": {
+          "min": 93748152,
+          "max": 95632484
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          95085908,
+          93748152,
+          93753928,
+          95632484,
+          94042788
+        ]
+      },
+      "heapGrowthBytes": {
+        "median": 79028508,
+        "range": {
+          "min": 67705128,
+          "max": 79265780
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          79039776,
+          79028508,
+          79024404,
+          67705128,
+          79265780
+        ]
+      },
+      "firstViewerReadyMs": {
+        "median": 451.90000000596046,
+        "range": {
+          "min": 420.80000001192093,
+          "max": 465.90000000596046
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          465.90000000596046,
+          451.90000000596046,
+          457.5,
+          444.7999999821186,
+          420.80000001192093
+        ]
+      },
+      "firstMuscularReadyMs": {
+        "median": 451.90000000596046,
+        "range": {
+          "min": 420.80000001192093,
+          "max": 465.90000000596046
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          465.90000000596046,
+          451.90000000596046,
+          457.5,
+          444.7999999821186,
+          420.80000001192093
+        ]
+      },
+      "remountMuscularReadyMs": {
+        "median": 185.2999999821186,
+        "range": {
+          "min": 170.59999999403954,
+          "max": 282.59999999403954
+        },
+        "sampleCount": 15,
+        "numericSampleCount": 15,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          172.5,
+          203.09999999403954,
+          191.19999998807907,
+          182.5,
+          185.2999999821186,
+          201.7000000178814,
+          189.09999999403954,
+          174.90000000596046,
+          232.5,
+          174.59999999403954,
+          282.59999999403954,
+          179.30000001192093,
+          170.59999999403954,
+          225.09999999403954,
+          171.59999999403954
+        ]
+      },
+      "firstMuscularAssetResponses": {
+        "median": 1,
+        "range": {
+          "min": 1,
+          "max": 1
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "remountMuscularAssetResponsesTotal": {
+        "median": 0,
+        "range": {
+          "min": 0,
+          "max": 0
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "warmReloadMuscularAssetResponses": {
+        "median": 1,
+        "range": {
+          "min": 1,
+          "max": 1
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "firstLongTaskCount": {
+        "median": 0,
+        "range": {
+          "min": 0,
+          "max": 0
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "remountLongTaskCountTotal": {
+        "median": 1,
+        "range": {
+          "min": 1,
+          "max": 2
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          1,
+          1,
+          1,
+          2,
+          1
+        ]
+      },
+      "consoleErrorCount": {
+        "median": 0,
+        "range": {
+          "min": 0,
+          "max": 0
+        },
+        "sampleCount": 5,
+        "numericSampleCount": 5,
+        "nullCount": 0,
+        "status": "measured",
+        "values": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "budgets": [
+    {
+      "id": "title-js-transferred-bytes",
+      "name": "Title-screen initial JS transferred bytes",
+      "budget": "candidate <= baseline * 1.05",
+      "baseline": 269714,
+      "candidate": 300608,
+      "delta": 30894,
+      "relativeDelta": 0.11454355354189993,
+      "status": "FAIL",
+      "reason": "",
+      "note": "CDP Network.loadingFinished encodedDataLength; uncompressed harness server."
+    },
+    {
+      "id": "frame-p95",
+      "name": "120-frame p95",
+      "budget": "candidate - baseline <= 5 ms",
+      "baseline": 50.09999999999991,
+      "candidate": 16.700000000000728,
+      "delta": -33.39999999999918,
+      "relativeDelta": -0.6666666666666515,
+      "status": "PASS",
+      "reason": "",
+      "note": "Sample count is 120 baseline / 120 candidate per run; noisy, no standalone claim."
+    },
+    {
+      "id": "heap-growth",
+      "name": "JS heap growth across three remounts",
+      "budget": "candidate <= baseline * 1.05",
+      "baseline": 1563820,
+      "candidate": 79028508,
+      "delta": 77464688,
+      "relativeDelta": 49.53555268509164,
+      "status": "FAIL",
+      "reason": "",
+      "note": "Relative budget is not decidable when baseline growth is zero or negative; CDP counters are noisy."
+    },
+    {
+      "id": "warm-cache-duplicates-spa-remounts",
+      "name": "Duplicate muscular asset responses after warm cache in SPA remounts",
+      "budget": "0 across all three remount cycles in every run",
+      "baseline": null,
+      "candidate": 0,
+      "delta": null,
+      "relativeDelta": null,
+      "status": "PASS",
+      "reason": "",
+      "note": "Baseline muscular asset is unavailable (null), so this is a candidate-only absolute budget; no baseline delta is claimed."
+    },
+    {
+      "id": "warm-cache-duplicates-after-reload",
+      "name": "Duplicate muscular asset responses after warm reload",
+      "budget": "0 in every run",
+      "baseline": null,
+      "candidate": 1,
+      "delta": null,
+      "relativeDelta": null,
+      "status": "FAIL",
+      "reason": "",
+      "note": "Baseline muscular asset is unavailable (null), so this is a candidate-only absolute budget; no baseline delta is claimed."
+    },
+    {
+      "id": "three-out-of-title-entry",
+      "name": "Three.js remains out of the title-screen entry",
+      "budget": "false",
+      "baseline": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "candidate": [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "status": "PASS",
+      "reason": "",
+      "note": "Runtime token scan of the built entry chunk."
+    },
+    {
+      "id": "muscular-timing-delta",
+      "name": "First/remount time to data-muscular-ready=true delta",
+      "budget": "no numeric delta claim",
+      "baseline": {
+        "first": "unavailable",
+        "remount": "unavailable"
+      },
+      "candidate": {
+        "firstMedianMs": 451.90000000596046,
+        "remountMedianMs": 185.2999999821186
+      },
+      "delta": null,
+      "status": "NO-CLAIM",
+      "reason": "Approved baseline e03d321 has no chapter 2 or muscular asset; its timings are null and are not treated as zero.",
+      "note": ""
+    }
+  ],
+  "failedBudgets": [
+    "title-js-transferred-bytes",
+    "heap-growth",
+    "warm-cache-duplicates-after-reload"
+  ],
+  "noClaimBudgets": [
+    "muscular-timing-delta"
+  ],
+  "manualReview": {
+    "id": "p1-memory-resource-lifecycle",
+    "status": "not decidable from counters",
+    "evidence": "Counters record behavior only. No viewer/challenge runtime was changed by this Bot9 patch and no lifecycle verdict is inferred."
+  },
+  "noClaimItems": [
+    "Muscular timing deltas: baseline values are null and are not compared as zero.",
+    "Frame p50/p95, frames over 32 ms, long-task counts, and JS heap deltas are noisy; sample counts are recorded and no standalone cross-tree claim is made.",
+    "P1 memory/resource-lifecycle finding: not decidable from counters.",
+    "Final M2 acceptance: not decided by this comparison."
+  ],
+  "verdict": "AUTOMATED BUDGET FAIL: title-js-transferred-bytes, heap-growth, warm-cache-duplicates-after-reload. This is not an M2 acceptance decision."
+}

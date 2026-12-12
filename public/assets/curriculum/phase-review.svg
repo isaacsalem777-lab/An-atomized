@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Review phase symbol</title>
+  <desc id="asset-desc">Original AN-ATOMIZED review phase symbol.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M46 24A20 20 0 1 0 48 40"/>
+  <path d="M48 14v10H38" stroke="#4ED7E5"/>
+  <path d="m24 34 6 6 13-15" stroke="#F2A33C" stroke-width="3"/>
+</g>
+  </g>
+</svg>

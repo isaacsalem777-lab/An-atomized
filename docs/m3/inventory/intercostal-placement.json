@@ -1,0 +1,2822 @@
+{
+  "sourceSha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+  "skeletonSha256": "c68b05d97d70c4d33363bf71d9885c191eb25f61a82dbba935a726ddd8e60ac8",
+  "alignmentManifestSha256": "0806f526be6c4916706c2f502fd599a87bbfb2529f5a27b0e2673bf6088ebd97",
+  "catalogSha256": "2bc7ca6b43be1759ac266acb77d57dc47fa60bfc43c43b75775b2c77dab7bd06",
+  "textFingerprintLineEndings": "LF",
+  "catalogId": "axiom-canonical-muscular-identity-ledger",
+  "geometryReadinessByKey": {
+    "external-intercostal": "identity-granularity-required",
+    "internal-intercostal": "identity-granularity-required",
+    "innermost-intercostal": "identity-granularity-required"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "method": {
+    "coordinateSpace": "aligned scene world units",
+    "probeOrder": "all fragment triangle centroids, then distinct triangle vertex coordinates by first occurrence",
+    "triangleIndices": "zero-based triangle ordinal in each loaded mesh, before BVH ordering",
+    "componentIndices": "zero-based component ordinal in the proximity inventory",
+    "crossings": "[signed distance, triangle ordinal], ordered from inward or inferior to outward or superior",
+    "crossingTolerance": 1e-8,
+    "ribDirection": [
+      0,
+      1,
+      0
+    ],
+    "ribSections": {
+      "radial": "closest triangle-plane contour point in the vertical plane containing the outward radial direction",
+      "sagittal": "closest triangle-plane contour point in the vertical plane at the probe X coordinate, positive Z horizontal"
+    },
+    "layerDirection": "horizontal radial from alignment target center X/Z through probe, clipped to the outward half-line",
+    "comparisonInternal": "larger source component in the same candidate rib-pair group",
+    "interpretation": "Directional crossings are geometric proxies. Rib landmarks, muscle attachments and identity remain unverified."
+  },
+  "fragments": [
+    {
+      "side": "left",
+      "candidateRibLevels": [
+        4,
+        5
+      ],
+      "ribNodes": [
+        "left-fourth-rib",
+        "left-fifth-rib"
+      ],
+      "internalNode": "Internal_intercostal_musclesl",
+      "externalNode": "External_intercostal_musclesl",
+      "innermostNode": "Innermost_intercostal_musclesl",
+      "componentIndex": 11,
+      "comparisonComponentIndex": 2,
+      "triangleIndices": [
+        26554,
+        39245
+      ],
+      "probes": [
+        {
+          "kind": "centroid",
+          "triangleIndex": 26554,
+          "point": [
+            0.2220229791962775,
+            1.1935994232788711,
+            -0.1718645032378017
+          ],
+          "outward": [
+            0.7906827781889659,
+            0,
+            -0.6122260565145679
+          ],
+          "upperRib": [
+            [
+              0.03462101775392146,
+              1813
+            ],
+            [
+              0.06086182861728151,
+              1846
+            ]
+          ],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              {
+                "triangleIndex": 1910,
+                "point": [
+                  0.22948496394420262,
+                  1.2221305554343613,
+                  -0.1776423216271915
+                ],
+                "horizontalOffset": 0.009437393799086601,
+                "verticalOffset": 0.02853113215549019
+              },
+              {
+                "triangleIndex": 1540,
+                "point": [
+                  0.23795980717153703,
+                  1.1714996381215177,
+                  -0.18420439682571083
+                ],
+                "horizontalOffset": 0.020155779808132844,
+                "verticalOffset": -0.022099785157353447
+              }
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 1813,
+                "point": [
+                  0.2220229791962775,
+                  1.2282022105934436,
+                  -0.1710702589331615
+                ],
+                "horizontalOffset": 0.0007942443046402015,
+                "verticalOffset": 0.03460278731457245
+              },
+              {
+                "triangleIndex": 1673,
+                "point": [
+                  0.2220229791962775,
+                  1.180366691772034,
+                  -0.19576213028256373
+                ],
+                "horizontalOffset": -0.023897627044762032,
+                "verticalOffset": -0.013232731506837236
+              }
+            ]
+          },
+          "external": [
+            [
+              0.013094714373480143,
+              22073
+            ],
+            [
+              0.01897024222592701,
+              21006
+            ]
+          ],
+          "internalComparison": [
+            [
+              -0.005215956685403679,
+              27989
+            ],
+            [
+              0.0017535511295966514,
+              26553
+            ]
+          ],
+          "innermost": [
+            [
+              -0.01072730100487112,
+              31220
+            ],
+            [
+              -0.007663630947585095,
+              30569
+            ]
+          ],
+          "layerRelation": "between-layer-crossings"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 39245,
+          "point": [
+            0.2220229791962775,
+            1.1935994232788711,
+            -0.1718645032378017
+          ],
+          "outward": [
+            0.7906827781889659,
+            0,
+            -0.6122260565145679
+          ],
+          "upperRib": [
+            [
+              0.03462101775392146,
+              1813
+            ],
+            [
+              0.06086182861728151,
+              1846
+            ]
+          ],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              {
+                "triangleIndex": 1910,
+                "point": [
+                  0.22948496394420262,
+                  1.2221305554343613,
+                  -0.1776423216271915
+                ],
+                "horizontalOffset": 0.009437393799086601,
+                "verticalOffset": 0.02853113215549019
+              },
+              {
+                "triangleIndex": 1540,
+                "point": [
+                  0.23795980717153703,
+                  1.1714996381215177,
+                  -0.18420439682571083
+                ],
+                "horizontalOffset": 0.020155779808132844,
+                "verticalOffset": -0.022099785157353447
+              }
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 1813,
+                "point": [
+                  0.2220229791962775,
+                  1.2282022105934436,
+                  -0.1710702589331615
+                ],
+                "horizontalOffset": 0.0007942443046402015,
+                "verticalOffset": 0.03460278731457245
+              },
+              {
+                "triangleIndex": 1673,
+                "point": [
+                  0.2220229791962775,
+                  1.180366691772034,
+                  -0.19576213028256373
+                ],
+                "horizontalOffset": -0.023897627044762032,
+                "verticalOffset": -0.013232731506837236
+              }
+            ]
+          },
+          "external": [
+            [
+              0.013094714373480143,
+              22073
+            ],
+            [
+              0.01897024222592701,
+              21006
+            ]
+          ],
+          "internalComparison": [
+            [
+              -0.005215956685403679,
+              27989
+            ],
+            [
+              0.0017535511295966514,
+              26553
+            ]
+          ],
+          "innermost": [
+            [
+              -0.01072730100487112,
+              31220
+            ],
+            [
+              -0.007663630947585095,
+              30569
+            ]
+          ],
+          "layerRelation": "between-layer-crossings"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26554,
+          "corner": 0,
+          "point": [
+            0.22202327215871157,
+            1.1933332066254752,
+            -0.17171908597398663
+          ],
+          "outward": [
+            0.7909338706135985,
+            0,
+            -0.6119016361443983
+          ],
+          "upperRib": [
+            [
+              0.03488369723290896,
+              1813
+            ],
+            [
+              0.061081261072702064,
+              1846
+            ]
+          ],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              {
+                "triangleIndex": 1910,
+                "point": [
+                  0.2295724163740208,
+                  1.2220562731615698,
+                  -0.17755943984991068
+                ],
+                "horizontalOffset": 0.009544595946374983,
+                "verticalOffset": 0.028723066536094688
+              },
+              {
+                "triangleIndex": 1540,
+                "point": [
+                  0.2380567134199671,
+                  1.1714427297843122,
+                  -0.18412326956670114
+                ],
+                "horizontalOffset": 0.020271531991438115,
+                "verticalOffset": -0.021890476841162965
+              }
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 1813,
+                "point": [
+                  0.22202327215871157,
+                  1.228198535099522,
+                  -0.17091881551258792
+                ],
+                "horizontalOffset": 0.0008002704613987166,
+                "verticalOffset": 0.034865328474046775
+              },
+              {
+                "triangleIndex": 1643,
+                "point": [
+                  0.22202327215871157,
+                  1.180343253198594,
+                  -0.19574906627347058
+                ],
+                "horizontalOffset": -0.024029980299483944,
+                "verticalOffset": -0.01298995342688114
+              }
+            ]
+          },
+          "external": [
+            [
+              0.013269176526680615,
+              22073
+            ],
+            [
+              0.019132658310755425,
+              21005
+            ]
+          ],
+          "internalComparison": [
+            [
+              -0.0050590260858722255,
+              27989
+            ],
+            [
+              0.0020639205707434815,
+              26553
+            ]
+          ],
+          "innermost": [
+            [
+              -0.0104999728149625,
+              31220
+            ],
+            [
+              -0.007472129303602939,
+              30569
+            ]
+          ],
+          "layerRelation": "between-layer-crossings"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26554,
+          "corner": 1,
+          "point": [
+            0.22225352939289506,
+            1.1937283147545978,
+            -0.17178063957232118
+          ],
+          "outward": [
+            0.7911346730729132,
+            0,
+            -0.6116419941941648
+          ],
+          "upperRib": [
+            [
+              0.03433329337067237,
+              1813
+            ],
+            [
+              0.060625842652913375,
+              1846
+            ]
+          ],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              {
+                "triangleIndex": 1910,
+                "point": [
+                  0.2296423948144248,
+                  1.2219968333311337,
+                  -0.17749311879371948
+                ],
+                "horizontalOffset": 0.009339579812410483,
+                "verticalOffset": 0.028268518576535895
+              },
+              {
+                "triangleIndex": 1540,
+                "point": [
+                  0.23813426034852578,
+                  1.171397190236232,
+                  -0.18405834940045276
+                ],
+                "horizontalOffset": 0.020073359816157505,
+                "verticalOffset": -0.02233112451836594
+              }
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 1813,
+                "point": [
+                  0.22225352939289506,
+                  1.2280435291933651,
+                  -0.17099299598214618
+                ],
+                "horizontalOffset": 0.0007876435901749967,
+                "verticalOffset": 0.03431521443876728
+              },
+              {
+                "triangleIndex": 1644,
+                "point": [
+                  0.22225352939289506,
+                  1.1802785080656364,
+                  -0.19564604113708292
+                ],
+                "horizontalOffset": -0.023865401564761746,
+                "verticalOffset": -0.013449806688961452
+              }
+            ]
+          },
+          "external": [
+            [
+              0.012991186916797695,
+              22073
+            ],
+            [
+              0.018869224267267105,
+              21005
+            ]
+          ],
+          "internalComparison": [
+            [
+              -0.005334440608499216,
+              27989
+            ],
+            [
+              0.0015927520589942984,
+              26553
+            ]
+          ],
+          "innermost": [
+            [
+              -0.01084743300425741,
+              31220
+            ],
+            [
+              -0.007805320334814941,
+              30569
+            ]
+          ],
+          "layerRelation": "between-layer-crossings"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26554,
+          "corner": 2,
+          "point": [
+            0.22179213603722592,
+            1.1937367484565407,
+            -0.17209378416709734
+          ],
+          "outward": [
+            0.7899787500333025,
+            0,
+            -0.6131342222513934
+          ],
+          "upperRib": [
+            [
+              0.03464606265818304,
+              1813
+            ],
+            [
+              0.06087838212622909,
+              1846
+            ]
+          ],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              {
+                "triangleIndex": 1914,
+                "point": [
+                  0.2292400651311558,
+                  1.2223385729871603,
+                  -0.1778744209401722
+                ],
+                "horizontalOffset": 0.009428011947936455,
+                "verticalOffset": 0.028601824530619657
+              },
+              {
+                "triangleIndex": 1540,
+                "point": [
+                  0.23768846116882464,
+                  1.1716589864615048,
+                  -0.18443156027285612
+                ],
+                "horizontalOffset": 0.020122471814499568,
+                "verticalOffset": -0.02207776199503586
+              }
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 1813,
+                "point": [
+                  0.22179213603722592,
+                  1.228364567487443,
+                  -0.17129896530475044
+                ],
+                "horizontalOffset": 0.000794818862346891,
+                "verticalOffset": 0.034627819030902396
+              },
+              {
+                "triangleIndex": 1673,
+                "point": [
+                  0.22179213603722592,
+                  1.1805404183431654,
+                  -0.19592567218253837
+                ],
+                "horizontalOffset": -0.023831888015441033,
+                "verticalOffset": -0.013196330113375287
+              }
+            ]
+          },
+          "external": [
+            [
+              0.013023810825515611,
+              22073
+            ],
+            [
+              0.018706743367657746,
+              21006
+            ]
+          ],
+          "internalComparison": [
+            [
+              -0.00525440464927077,
+              27989
+            ],
+            [
+              0.0016040349722755442,
+              26553
+            ]
+          ],
+          "innermost": [
+            [
+              -0.010834467619716737,
+              31220
+            ],
+            [
+              -0.007713445854892625,
+              30569
+            ]
+          ],
+          "layerRelation": "between-layer-crossings"
+        }
+      ]
+    },
+    {
+      "side": "left",
+      "candidateRibLevels": [
+        6,
+        7
+      ],
+      "ribNodes": [
+        "left-sixth-rib",
+        "left-seventh-rib"
+      ],
+      "internalNode": "Internal_intercostal_musclesl",
+      "externalNode": "External_intercostal_musclesl",
+      "innermostNode": "Innermost_intercostal_musclesl",
+      "componentIndex": 10,
+      "comparisonComponentIndex": 3,
+      "triangleIndices": [
+        25957,
+        26813,
+        26814,
+        26815,
+        26816,
+        26817,
+        39240,
+        39241
+      ],
+      "probes": [
+        {
+          "kind": "centroid",
+          "triangleIndex": 25957,
+          "point": [
+            0.22084848006073377,
+            0.8121508906829562,
+            0.2173053660780549
+          ],
+          "outward": [
+            0.7128789175490011,
+            0,
+            0.701287137279848
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.22084848006073377,
+                  0.847498023953777,
+                  0.19160291976171365
+                ],
+                "horizontalOffset": -0.02570244631634125,
+                "verticalOffset": 0.03534713327082084
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.22084848006073377,
+                  1.0097860643572834,
+                  -0.22826277522841046
+                ],
+                "horizontalOffset": -0.4455681413064654,
+                "verticalOffset": 0.19763517367432715
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.001894902308294099,
+              26845
+            ],
+            [
+              0.005098920035037017,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 26813,
+          "point": [
+            0.22088639809116653,
+            0.8117503428588041,
+            0.2167869769910522
+          ],
+          "outward": [
+            0.7137760467584453,
+            0,
+            0.7003740108498357
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.22088639809116653,
+                  0.8474568346075365,
+                  0.19163449769978338
+                ],
+                "horizontalOffset": -0.02515247929126882,
+                "verticalOffset": 0.035706491748732416
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.22088639809116653,
+                  1.0097648616520043,
+                  -0.2282441470349103
+                ],
+                "horizontalOffset": -0.4450311240259625,
+                "verticalOffset": 0.1980145187932002
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0014925892498998795,
+              26845
+            ],
+            [
+              0.005523646955329623,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 26814,
+          "point": [
+            0.22111961492027188,
+            0.8109306445256502,
+            0.21663400121282744
+          ],
+          "outward": [
+            0.7143924403978525,
+            0,
+            0.6997452687245557
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.22111961492027188,
+                  0.8472034973794811,
+                  0.1918287194592539
+                ],
+                "horizontalOffset": -0.02480528175357355,
+                "verticalOffset": 0.03627285285383086
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.22111961492027188,
+                  1.0096344533043862,
+                  -0.2281295733566235
+                ],
+                "horizontalOffset": -0.4447635745694509,
+                "verticalOffset": 0.19870380877873595
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0016264334770370965,
+              26845
+            ],
+            [
+              0.005356255480484332,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 26815,
+          "point": [
+            0.22108169688983909,
+            0.8113311923498023,
+            0.21715239029983016
+          ],
+          "outward": [
+            0.7134956179619929,
+            0,
+            0.7006596913973528
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.22108169688983909,
+                  0.8472446867257217,
+                  0.19179714152118413
+                ],
+                "horizontalOffset": -0.025355248778646033,
+                "verticalOffset": 0.0359134943759194
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.22108169688983909,
+                  1.0096556560096654,
+                  -0.2281482015501237
+                ],
+                "horizontalOffset": -0.44530059184995385,
+                "verticalOffset": 0.19832446365986311
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.002028815738466236,
+              26845
+            ],
+            [
+              0.004931436412117519,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 26816,
+          "point": [
+            0.21983867301678361,
+            0.8123486245712888,
+            0.21727954341553238
+          ],
+          "outward": [
+            0.7113120224003104,
+            0,
+            0.7028763808727534
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.21983867301678361,
+                  0.8485949504421719,
+                  0.1907619577198486
+                ],
+                "horizontalOffset": -0.02651758569568377,
+                "verticalOffset": 0.03624632587088317
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.21983867301678361,
+                  1.010350720297936,
+                  -0.22875886853277924
+                ],
+                "horizontalOffset": -0.4460384119483116,
+                "verticalOffset": 0.1980020957266473
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0013089130552903267,
+              27586
+            ],
+            [
+              0.005583425032679709,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 26817,
+          "point": [
+            0.22007188984588893,
+            0.8115289262381349,
+            0.21712656763730764
+          ],
+          "outward": [
+            0.7119318937127583,
+            0,
+            0.7022485163491382
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.22007188984588893,
+                  0.8483416132141166,
+                  0.19095617947931912
+                ],
+                "horizontalOffset": -0.026170388157988528,
+                "verticalOffset": 0.03681268697598172
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.22007188984588893,
+                  1.0102203119503181,
+                  -0.22864429485449245
+                ],
+                "horizontalOffset": -0.4457708624918001,
+                "verticalOffset": 0.19869138571218325
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0014789789041023426,
+              27586
+            ],
+            [
+              0.005524478767772227,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 39240,
+          "point": [
+            0.22003397181545617,
+            0.811929474062287,
+            0.21764495672431033
+          ],
+          "outward": [
+            0.7110333841013036,
+            0,
+            0.703158251529091
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.22003397181545617,
+                  0.8483828025603571,
+                  0.19092460154124938
+                ],
+                "horizontalOffset": -0.026720355183060956,
+                "verticalOffset": 0.03645332849807015
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.22003397181545617,
+                  1.0102415146555972,
+                  -0.22866292304799263
+                ],
+                "horizontalOffset": -0.44630787977230296,
+                "verticalOffset": 0.1983120405933102
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0018257079298092463,
+              27586
+            ],
+            [
+              0.005161215416549932,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 39241,
+          "point": [
+            0.21980075498635082,
+            0.8127491723954409,
+            0.21779793250253504
+          ],
+          "outward": [
+            0.710413218163465,
+            0,
+            0.7037848104773425
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.21980075498635082,
+                  0.8486361397884126,
+                  0.19073037978177887
+                ],
+                "horizontalOffset": -0.02706755272075617,
+                "verticalOffset": 0.0358869673929717
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.21980075498635082,
+                  1.010371923003215,
+                  -0.22877749672627942
+                ],
+                "horizontalOffset": -0.44657542922881444,
+                "verticalOffset": 0.19762275060777423
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0016556224760220471,
+              27586
+            ],
+            [
+              0.005220192097978804,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 25957,
+          "corner": 0,
+          "point": [
+            0.2222717634946717,
+            0.8106551429485005,
+            0.21614180640404365
+          ],
+          "outward": [
+            0.7170009455145839,
+            0,
+            0.6970721943466062
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.2222717634946717,
+                  0.8459519490788456,
+                  0.19278822278562105
+                ],
+                "horizontalOffset": -0.023353583618422602,
+                "verticalOffset": 0.03529680613034514
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.2222717634946717,
+                  1.0089902039490792,
+                  -0.22756355116770918
+                ],
+                "horizontalOffset": -0.44370535757175283,
+                "verticalOffset": 0.19833506100057874
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.001712770177978178,
+              26845
+            ],
+            [
+              0.005416349484205284,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 25957,
+          "corner": 1,
+          "point": [
+            0.22017847422483103,
+            0.8124817988923481,
+            0.21818594961259308
+          ],
+          "outward": [
+            0.7103909207099597,
+            0,
+            0.703807317220314
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.22017847422483103,
+                  0.8482258334429107,
+                  0.1910449423944553
+                ],
+                "horizontalOffset": -0.02714100721813778,
+                "verticalOffset": 0.03574403455056263
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.22017847422483103,
+                  1.0101607129377037,
+                  -0.2285919325769066
+                ],
+                "horizontalOffset": -0.44677788218949965,
+                "verticalOffset": 0.19767891404535565
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0022575383390759478,
+              27586
+            ],
+            [
+              0.004668739919624496,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 25957,
+          "corner": 2,
+          "point": [
+            0.2200952024626986,
+            0.8133157302080201,
+            0.21758834221752796
+          ],
+          "outward": [
+            0.7112226551639259,
+            0,
+            0.7029668091606995
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.2200952024626986,
+                  0.8483162893395749,
+                  0.19097559410506462
+                ],
+                "horizontalOffset": -0.026612748112463336,
+                "verticalOffset": 0.035000559131554865
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.2200952024626986,
+                  1.0102072761850671,
+                  -0.22863284194061562
+                ],
+                "horizontalOffset": -0.4462211841581436,
+                "verticalOffset": 0.19689154597704706
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0015077352186338685,
+              27586
+            ],
+            [
+              0.005407573770661249,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26813,
+          "corner": 0,
+          "point": [
+            0.22029222831612935,
+            0.811280155419892,
+            0.21663078235158495
+          ],
+          "outward": [
+            0.7130850183351782,
+            0,
+            0.7010775681947885
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.22029222831612935,
+                  0.8481022654041888,
+                  0.1911396762086645
+                ],
+                "horizontalOffset": -0.02549110614292044,
+                "verticalOffset": 0.0368221099842968
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.22029222831612935,
+                  1.010097104821866,
+                  -0.22853604799640606
+                ],
+                "horizontalOffset": -0.445166830347991,
+                "verticalOffset": 0.19881694940197414
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0011820216245680285,
+              26845
+            ],
+            [
+              0.005758529193842083,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26814,
+          "corner": 2,
+          "point": [
+            0.22079485295001458,
+            0.8108566352085584,
+            0.21712941488285373
+          ],
+          "outward": [
+            0.7130777988363527,
+            0,
+            0.7010849112673173
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.22079485295001458,
+                  0.8475562776554089,
+                  0.19155825938347612
+                ],
+                "horizontalOffset": -0.025571155499377607,
+                "verticalOffset": 0.03669964244685042
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.22079485295001458,
+                  1.0098160511422132,
+                  -0.2282891209057553
+                ],
+                "horizontalOffset": -0.445418535788609,
+                "verticalOffset": 0.19895941593365474
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0019847093206917608,
+              26845
+            ],
+            [
+              0.005035836419154959,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26816,
+          "corner": 2,
+          "point": [
+            0.21912858827152287,
+            0.8124499880859544,
+            0.2176195056774842
+          ],
+          "outward": [
+            0.7096235001772777,
+            0,
+            0.704581072692241
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 414,
+                "point": [
+                  0.21912858827152287,
+                  0.8493662965827521,
+                  0.19017060284581672
+                ],
+                "horizontalOffset": -0.027448902831667482,
+                "verticalOffset": 0.03691630849679772
+              },
+              {
+                "triangleIndex": 1770,
+                "point": [
+                  0.21912858827152287,
+                  1.0107477798868747,
+                  -0.22910771566131605
+                ],
+                "horizontalOffset": -0.4467272213388003,
+                "verticalOffset": 0.19829779180092033
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0012016726502386615,
+              27586
+            ],
+            [
+              0.0058995207061326715,
+              25934
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        }
+      ]
+    },
+    {
+      "side": "right",
+      "candidateRibLevels": [
+        4,
+        5
+      ],
+      "ribNodes": [
+        "right-fourth-rib",
+        "right-fifth-rib"
+      ],
+      "internalNode": "Internal_intercostal_musclesr",
+      "externalNode": "External_intercostal_musclesr",
+      "innermostNode": "Innermost_intercostal_musclesr",
+      "componentIndex": 11,
+      "comparisonComponentIndex": 2,
+      "triangleIndices": [
+        26554,
+        39245
+      ],
+      "probes": [
+        {
+          "kind": "centroid",
+          "triangleIndex": 26554,
+          "point": [
+            -0.22202330650379687,
+            1.1935996486127216,
+            -0.17186434443022175
+          ],
+          "outward": [
+            -0.7906834888623503,
+            0,
+            -0.6122251386871184
+          ],
+          "upperRib": [
+            [
+              0.036323929916672215,
+              1544
+            ],
+            [
+              0.0612242145670614,
+              1577
+            ]
+          ],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              {
+                "triangleIndex": 1521,
+                "point": [
+                  -0.23234610570909267,
+                  1.2223964873550033,
+                  -0.17985727366691878
+                ],
+                "horizontalOffset": 0.013055539100921946,
+                "verticalOffset": 0.028796838742281672
+              },
+              {
+                "triangleIndex": 1946,
+                "point": [
+                  -0.2392274206919256,
+                  1.1721673238942267,
+                  -0.18518546640024153
+                ],
+                "horizontalOffset": 0.02175853477461926,
+                "verticalOffset": -0.021432324718494877
+              }
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 1544,
+                "point": [
+                  -0.22202330650379687,
+                  1.2299048325896198,
+                  -0.17103937485968387
+                ],
+                "horizontalOffset": 0.0008249695705378757,
+                "verticalOffset": 0.03630518397689819
+              },
+              {
+                "triangleIndex": 1768,
+                "point": [
+                  -0.22202330650379687,
+                  1.1827584141720877,
+                  -0.19755955340832287
+                ],
+                "horizontalOffset": -0.025695208978101125,
+                "verticalOffset": -0.010841234440633896
+              }
+            ]
+          },
+          "external": [
+            [
+              0.013094707902088441,
+              22073
+            ],
+            [
+              0.018970242406016073,
+              21006
+            ]
+          ],
+          "internalComparison": [
+            [
+              -0.005215957197327221,
+              27989
+            ],
+            [
+              0.0017535515329477839,
+              26553
+            ]
+          ],
+          "innermost": [
+            [
+              -0.010727324425629561,
+              31220
+            ],
+            [
+              -0.00766364946200303,
+              30569
+            ]
+          ],
+          "layerRelation": "between-layer-crossings"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 39245,
+          "point": [
+            -0.22202330650379687,
+            1.1935996486127216,
+            -0.17186434443022175
+          ],
+          "outward": [
+            -0.7906834888623503,
+            0,
+            -0.6122251386871184
+          ],
+          "upperRib": [
+            [
+              0.036323929916672215,
+              1544
+            ],
+            [
+              0.0612242145670614,
+              1577
+            ]
+          ],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              {
+                "triangleIndex": 1521,
+                "point": [
+                  -0.23234610570909267,
+                  1.2223964873550033,
+                  -0.17985727366691878
+                ],
+                "horizontalOffset": 0.013055539100921946,
+                "verticalOffset": 0.028796838742281672
+              },
+              {
+                "triangleIndex": 1946,
+                "point": [
+                  -0.2392274206919256,
+                  1.1721673238942267,
+                  -0.18518546640024153
+                ],
+                "horizontalOffset": 0.02175853477461926,
+                "verticalOffset": -0.021432324718494877
+              }
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 1544,
+                "point": [
+                  -0.22202330650379687,
+                  1.2299048325896198,
+                  -0.17103937485968387
+                ],
+                "horizontalOffset": 0.0008249695705378757,
+                "verticalOffset": 0.03630518397689819
+              },
+              {
+                "triangleIndex": 1768,
+                "point": [
+                  -0.22202330650379687,
+                  1.1827584141720877,
+                  -0.19755955340832287
+                ],
+                "horizontalOffset": -0.025695208978101125,
+                "verticalOffset": -0.010841234440633896
+              }
+            ]
+          },
+          "external": [
+            [
+              0.013094707902088441,
+              22073
+            ],
+            [
+              0.018970242406016073,
+              21006
+            ]
+          ],
+          "internalComparison": [
+            [
+              -0.005215957197327221,
+              27989
+            ],
+            [
+              0.0017535515329477839,
+              26553
+            ]
+          ],
+          "innermost": [
+            [
+              -0.010727324425629561,
+              31220
+            ],
+            [
+              -0.00766364946200303,
+              30569
+            ]
+          ],
+          "layerRelation": "between-layer-crossings"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26554,
+          "corner": 0,
+          "point": [
+            -0.2220235994662309,
+            1.1933334320181739,
+            -0.171718927209539
+          ],
+          "outward": [
+            -0.7909345809161127,
+            0,
+            -0.6119007180180895
+          ],
+          "upperRib": [
+            [
+              0.03658663949978469,
+              1544
+            ],
+            [
+              0.06140567366034033,
+              1577
+            ]
+          ],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              {
+                "triangleIndex": 1521,
+                "point": [
+                  -0.2324552427795416,
+                  1.2223112311351767,
+                  -0.17978929129215385
+                ],
+                "horizontalOffset": 0.013189009009099199,
+                "verticalOffset": 0.028977799117002823
+              },
+              {
+                "triangleIndex": 1946,
+                "point": [
+                  -0.23931210724856727,
+                  1.1720907093914203,
+                  -0.18509405402877585
+                ],
+                "horizontalOffset": 0.02185832836176121,
+                "verticalOffset": -0.02124272262675353
+              }
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 1544,
+                "point": [
+                  -0.2220235994662309,
+                  1.2299011899998473,
+                  -0.17088799112016712
+                ],
+                "horizontalOffset": 0.0008309360893718754,
+                "verticalOffset": 0.03656775798167344
+              },
+              {
+                "triangleIndex": 1777,
+                "point": [
+                  -0.2220235994662309,
+                  1.182612759001938,
+                  -0.19749889107167357
+                ],
+                "horizontalOffset": -0.025779963862134575,
+                "verticalOffset": -0.010720673016235915
+              }
+            ]
+          },
+          "external": [
+            [
+              0.013269170092514519,
+              22073
+            ],
+            [
+              0.019132651371476826,
+              21005
+            ]
+          ],
+          "internalComparison": [
+            [
+              -0.005059026585131711,
+              27989
+            ],
+            [
+              0.0020639210466511446,
+              26553
+            ]
+          ],
+          "innermost": [
+            [
+              -0.010499996189805037,
+              31220
+            ],
+            [
+              -0.007472147808568064,
+              30569
+            ]
+          ],
+          "layerRelation": "between-layer-crossings"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26554,
+          "corner": 1,
+          "point": [
+            -0.22225385670041442,
+            1.193728540055053,
+            -0.1717804807806389
+          ],
+          "outward": [
+            -0.7911353824498272,
+            0,
+            -0.6116410766421478
+          ],
+          "upperRib": [
+            [
+              0.03603364057508651,
+              1544
+            ],
+            [
+              0.06101167420277109,
+              1577
+            ]
+          ],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              {
+                "triangleIndex": 1521,
+                "point": [
+                  -0.2325425866797289,
+                  1.222242999408558,
+                  -0.17973488406158095
+                ],
+                "horizontalOffset": 0.013005018113909195,
+                "verticalOffset": 0.02851445935350494
+              },
+              {
+                "triangleIndex": 1946,
+                "point": [
+                  -0.2393798689542488,
+                  1.1720294065164896,
+                  -0.18502091068163146
+                ],
+                "horizontalOffset": 0.021647385054125654,
+                "verticalOffset": -0.021699133538563453
+              }
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 1544,
+                "point": [
+                  -0.22225385670041442,
+                  1.2297435845019782,
+                  -0.1709621041055839
+                ],
+                "horizontalOffset": 0.0008183766750549937,
+                "verticalOffset": 0.03601504444692516
+              },
+              {
+                "triangleIndex": 1768,
+                "point": [
+                  -0.22225385670041442,
+                  1.182637773781744,
+                  -0.19743760586370726
+                ],
+                "horizontalOffset": -0.02565712508306836,
+                "verticalOffset": -0.011090766273309072
+              }
+            ]
+          },
+          "external": [
+            [
+              0.012991180435224008,
+              22073
+            ],
+            [
+              0.01886921730576004,
+              21005
+            ]
+          ],
+          "internalComparison": [
+            [
+              -0.005334441136279633,
+              27989
+            ],
+            [
+              0.0015927524264968472,
+              26553
+            ]
+          ],
+          "innermost": [
+            [
+              -0.010847456466309129,
+              31220
+            ],
+            [
+              -0.007805338868341028,
+              30569
+            ]
+          ],
+          "layerRelation": "between-layer-crossings"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26554,
+          "corner": 2,
+          "point": [
+            -0.22179246334474526,
+            1.1937369737649381,
+            -0.1720936253004875
+          ],
+          "outward": [
+            -0.7899794623740989,
+            0,
+            -0.6131333044511037
+          ],
+          "upperRib": [
+            [
+              0.036351509675145,
+              1544
+            ],
+            [
+              0.06125529583807232,
+              1577
+            ]
+          ],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              {
+                "triangleIndex": 1521,
+                "point": [
+                  -0.23204058511453168,
+                  1.222635155397532,
+                  -0.18004758494678383
+                ],
+                "horizontalOffset": 0.012972643287444583,
+                "verticalOffset": 0.028898181632593944
+              },
+              {
+                "triangleIndex": 1946,
+                "point": [
+                  -0.23899024314805314,
+                  1.1723818944272753,
+                  -0.18544148060844132
+                ],
+                "horizontalOffset": 0.021769907475346233,
+                "verticalOffset": -0.021355079337662897
+              }
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 1544,
+                "point": [
+                  -0.22179246334474526,
+                  1.2300697232670341,
+                  -0.1712680293533007
+                ],
+                "horizontalOffset": 0.0008255959471867858,
+                "verticalOffset": 0.03633274950209597
+              },
+              {
+                "triangleIndex": 1768,
+                "point": [
+                  -0.22179246334474526,
+                  1.1828792078613786,
+                  -0.19768165591289957
+                ],
+                "horizontalOffset": -0.025588030612412077,
+                "verticalOffset": -0.01085776590355958
+              }
+            ]
+          },
+          "external": [
+            [
+              0.013023804327159265,
+              22073
+            ],
+            [
+              0.018706743342654243,
+              21006
+            ]
+          ],
+          "internalComparison": [
+            [
+              -0.005254405157947303,
+              27989
+            ],
+            [
+              0.001604035339179136,
+              26553
+            ]
+          ],
+          "innermost": [
+            [
+              -0.010834491044906865,
+              31220
+            ],
+            [
+              -0.007713464359600529,
+              30569
+            ]
+          ],
+          "layerRelation": "between-layer-crossings"
+        }
+      ]
+    },
+    {
+      "side": "right",
+      "candidateRibLevels": [
+        6,
+        7
+      ],
+      "ribNodes": [
+        "right-sixth-rib",
+        "right-seventh-rib"
+      ],
+      "internalNode": "Internal_intercostal_musclesr",
+      "externalNode": "External_intercostal_musclesr",
+      "innermostNode": "Innermost_intercostal_musclesr",
+      "componentIndex": 10,
+      "comparisonComponentIndex": 3,
+      "triangleIndices": [
+        25957,
+        26813,
+        26814,
+        26815,
+        26816,
+        26817,
+        39240,
+        39241
+      ],
+      "probes": [
+        {
+          "kind": "centroid",
+          "triangleIndex": 25957,
+          "point": [
+            -0.22084880736825313,
+            0.8121511945908539,
+            0.21730541997541555
+          ],
+          "outward": [
+            -0.712879350172205,
+            0,
+            0.7012866975054173
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 21,
+                "point": [
+                  -0.22084880736825313,
+                  0.8501421130502255,
+                  0.1895073077050479
+                ],
+                "horizontalOffset": -0.02779811227036766,
+                "verticalOffset": 0.037990918459371525
+              },
+              {
+                "triangleIndex": 1279,
+                "point": [
+                  -0.22084880736825313,
+                  1.0123639574572518,
+                  -0.22902552872294357
+                ],
+                "horizontalOffset": -0.4463309486983591,
+                "verticalOffset": 0.2002127628663979
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.001894902464267256,
+              26845
+            ],
+            [
+              0.005098920810463814,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 26813,
+          "point": [
+            -0.22088672539868592,
+            0.8117506468786777,
+            0.21678703099927438
+          ],
+          "outward": [
+            -0.7137764783228808,
+            0,
+            0.70037357102691
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 21,
+                "point": [
+                  -0.22088672539868592,
+                  0.8500935608069492,
+                  0.18953560110843684
+                ],
+                "horizontalOffset": -0.027251429890837536,
+                "verticalOffset": 0.038342913928271494
+              },
+              {
+                "triangleIndex": 1279,
+                "point": [
+                  -0.22088672539868592,
+                  1.0123220639012083,
+                  -0.22901481765445456
+                ],
+                "horizontalOffset": -0.44580184865372896,
+                "verticalOffset": 0.20057141702253056
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0014925893738929642,
+              26845
+            ],
+            [
+              0.005523647799458738,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 26814,
+          "point": [
+            -0.22111994222779124,
+            0.8109309487458176,
+            0.21663405523146656
+          ],
+          "outward": [
+            -0.7143928709347287,
+            0,
+            0.6997448291753473
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 21,
+                "point": [
+                  -0.22111994222779124,
+                  0.8497949376956325,
+                  0.18970962116558795
+                ],
+                "horizontalOffset": -0.026924434065878605,
+                "verticalOffset": 0.03886398894981491
+              },
+              {
+                "triangleIndex": 1279,
+                "point": [
+                  -0.22111994222779124,
+                  1.0120643953939337,
+                  -0.22894893866757612
+                ],
+                "horizontalOffset": -0.44558299389904266,
+                "verticalOffset": 0.20113344664811605
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0016264336127247516,
+              26845
+            ],
+            [
+              0.0053562563005564254,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 26815,
+          "point": [
+            -0.22108202419735845,
+            0.8113314964579939,
+            0.21715244420760774
+          ],
+          "outward": [
+            -0.7134960495593403,
+            0,
+            0.7006592518929693
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 21,
+                "point": [
+                  -0.22108202419735845,
+                  0.8498434899389088,
+                  0.189681327762199
+                ],
+                "horizontalOffset": -0.027471116445408728,
+                "verticalOffset": 0.03851199348091494
+              },
+              {
+                "triangleIndex": 1279,
+                "point": [
+                  -0.22108202419735845,
+                  1.0121062889499772,
+                  -0.22895964973606514
+                ],
+                "horizontalOffset": -0.4461120939436729,
+                "verticalOffset": 0.20077479249198338
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.00202881590618428,
+              26845
+            ],
+            [
+              0.004931437163488302,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 26816,
+          "point": [
+            -0.21983900032430295,
+            0.812348928432864,
+            0.2172795973253349
+          ],
+          "outward": [
+            -0.7113124583931256,
+            0,
+            0.7028759396470531
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 16,
+                "point": [
+                  -0.21983900032430295,
+                  0.8514603926927146,
+                  0.18876461029321467
+                ],
+                "horizontalOffset": -0.028514987032120215,
+                "verticalOffset": 0.03911146425985057
+              },
+              {
+                "triangleIndex": 1275,
+                "point": [
+                  -0.21983900032430295,
+                  1.0131868349977677,
+                  -0.22940223793779527
+                ],
+                "horizontalOffset": -0.44668183526313016,
+                "verticalOffset": 0.20083790656490375
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0013089130682757005,
+              27586
+            ],
+            [
+              0.0055834246536757585,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 26817,
+          "point": [
+            -0.2200722171534083,
+            0.8115292303000038,
+            0.21712662155752707
+          ],
+          "outward": [
+            -0.7119323286740682,
+            0,
+            0.7022480753898287
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 21,
+                "point": [
+                  -0.2200722171534083,
+                  0.8511365000636527,
+                  0.18892783720075912
+                ],
+                "horizontalOffset": -0.028198784356767953,
+                "verticalOffset": 0.03960726976364892
+              },
+              {
+                "triangleIndex": 1275,
+                "point": [
+                  -0.2200722171534083,
+                  1.013031008650812,
+                  -0.22930454773275066
+                ],
+                "horizontalOffset": -0.4464311692902777,
+                "verticalOffset": 0.2015017783508083
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.00147897891944269,
+              27586
+            ],
+            [
+              0.005524478395895937,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 39240,
+          "point": [
+            -0.2200342991229755,
+            0.8119297780121801,
+            0.21764501053366825
+          ],
+          "outward": [
+            -0.7110338201171679,
+            0,
+            0.7031578106297244
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 21,
+                "point": [
+                  -0.2200342991229755,
+                  0.851185052306929,
+                  0.18889954379737015
+                ],
+                "horizontalOffset": -0.028745466736298103,
+                "verticalOffset": 0.03925527429474884
+              },
+              {
+                "triangleIndex": 1275,
+                "point": [
+                  -0.2200342991229755,
+                  1.013056343992986,
+                  -0.22932043089256413
+                ],
+                "horizontalOffset": -0.4469654414262324,
+                "verticalOffset": 0.20112656598080592
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0018257079472705413,
+              27586
+            ],
+            [
+              0.005161215064575099,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "centroid",
+          "triangleIndex": 39241,
+          "point": [
+            -0.2198010822938702,
+            0.8127494761450402,
+            0.21779798630147607
+          ],
+          "outward": [
+            -0.7104136552090793,
+            0,
+            0.7037843693152579
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 16,
+                "point": [
+                  -0.2198010822938702,
+                  0.8515353693025666,
+                  0.18874760329998166
+                ],
+                "horizontalOffset": -0.0290503830014944,
+                "verticalOffset": 0.03878589315752634
+              },
+              {
+                "triangleIndex": 1275,
+                "point": [
+                  -0.2198010822938702,
+                  1.0132121703399415,
+                  -0.2294181210976087
+                ],
+                "horizontalOffset": -0.4472161073990848,
+                "verticalOffset": 0.20046269419490126
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0016556224911063425,
+              27586
+            ],
+            [
+              0.005220191739020408,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 25957,
+          "corner": 0,
+          "point": [
+            -0.22227209080219107,
+            0.8106554472499978,
+            0.21614186053127388
+          ],
+          "outward": [
+            -0.717001371282271,
+            0,
+            0.6970717564062848
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 21,
+                "point": [
+                  -0.22227209080219107,
+                  0.8483196659782947,
+                  0.1905693231070507
+                ],
+                "horizontalOffset": -0.02557253742422319,
+                "verticalOffset": 0.03766421872829684
+              },
+              {
+                "triangleIndex": 1279,
+                "point": [
+                  -0.22227209080219107,
+                  1.0107914495072101,
+                  -0.2286234802471607
+                ],
+                "horizontalOffset": -0.44476534077843455,
+                "verticalOffset": 0.2001360022572123
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0017127703230041343,
+              26845
+            ],
+            [
+              0.005416350318190825,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 25957,
+          "corner": 1,
+          "point": [
+            -0.2201788015323504,
+            0.8124821026933604,
+            0.21818600331052476
+          ],
+          "outward": [
+            -0.7103913571884699,
+            0,
+            0.7038068766585927
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 21,
+                "point": [
+                  -0.2201788015323504,
+                  0.8510000238111475,
+                  0.18900736756649675
+                ],
+                "horizontalOffset": -0.029178635744028014,
+                "verticalOffset": 0.03851792111778707
+              },
+              {
+                "triangleIndex": 1275,
+                "point": [
+                  -0.2201788015323504,
+                  1.0129597931451526,
+                  -0.22925990151286446
+                ],
+                "horizontalOffset": -0.4474459048233892,
+                "verticalOffset": 0.2004776904517922
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0022575383591350896,
+              27586
+            ],
+            [
+              0.00466873959810276,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 25957,
+          "corner": 2,
+          "point": [
+            -0.22009552977021793,
+            0.8133160338292037,
+            0.21758839608444802
+          ],
+          "outward": [
+            -0.7112230907973413,
+            0,
+            0.7029663684108057
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 21,
+                "point": [
+                  -0.22009552977021793,
+                  0.8511066493612341,
+                  0.18894523244159622
+                ],
+                "horizontalOffset": -0.0286431636428518,
+                "verticalOffset": 0.03779061553203045
+              },
+              {
+                "triangleIndex": 1275,
+                "point": [
+                  -0.22009552977021793,
+                  1.01301543207373,
+                  -0.22929478250986776
+                ],
+                "horizontalOffset": -0.4468831785943158,
+                "verticalOffset": 0.1996993982445262
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0015077352332264144,
+              27586
+            ],
+            [
+              0.005407574589863909,
+              25144
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26813,
+          "corner": 0,
+          "point": [
+            -0.22029255562364872,
+            0.8112804595568317,
+            0.21663083638210123
+          ],
+          "outward": [
+            -0.7130854516501718,
+            0,
+            0.7010771274580783
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 21,
+                "point": [
+                  -0.22029255562364872,
+                  0.8508543670813188,
+                  0.1890922477766636
+                ],
+                "horizontalOffset": -0.02753858860543762,
+                "verticalOffset": 0.039573907524487084
+              },
+              {
+                "triangleIndex": 1275,
+                "point": [
+                  -0.22029255562364872,
+                  1.012883787118631,
+                  -0.22921225203342413
+                ],
+                "horizontalOffset": -0.44584308841552533,
+                "verticalOffset": 0.20160332756179922
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0011820217226861198,
+              26845
+            ],
+            [
+              0.005758528812483239,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26814,
+          "corner": 2,
+          "point": [
+            -0.22079518025753395,
+            0.8108569394306235,
+            0.2171294687810246
+          ],
+          "outward": [
+            -0.7130782313850913,
+            0,
+            0.701084471319049
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 21,
+                "point": [
+                  -0.22079518025753395,
+                  0.8502107800272842,
+                  0.1894672926130496
+                ],
+                "horizontalOffset": -0.027662176167975006,
+                "verticalOffset": 0.039353840596660694
+              },
+              {
+                "triangleIndex": 1279,
+                "point": [
+                  -0.22079518025753395,
+                  1.0124232071161272,
+                  -0.22904067728549352
+                ],
+                "horizontalOffset": -0.4461701460665181,
+                "verticalOffset": 0.20156626768550368
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0019847094845692817,
+              26845
+            ],
+            [
+              0.005035836085060862,
+              25171
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        },
+        {
+          "kind": "vertex",
+          "triangleIndex": 26816,
+          "corner": 2,
+          "point": [
+            -0.2191289155790422,
+            0.8124502919125565,
+            0.2176195595094554
+          ],
+          "outward": [
+            -0.7096239392097466,
+            0,
+            0.704580630517503
+          ],
+          "upperRib": [],
+          "lowerRib": [],
+          "facingRibRelation": "missing-rib-crossing",
+          "nearestRibSectionPoints": {
+            "radial": [
+              null,
+              null
+            ],
+            "sagittal": [
+              {
+                "triangleIndex": 16,
+                "point": [
+                  -0.2191289155790422,
+                  0.8528644673848763,
+                  0.18844612311654177
+                ],
+                "horizontalOffset": -0.029173436392913643,
+                "verticalOffset": 0.040414175472319847
+              },
+              {
+                "triangleIndex": 1275,
+                "point": [
+                  -0.2191289155790422,
+                  1.013661285800942,
+                  -0.22969967927009394
+                ],
+                "horizontalOffset": -0.4473192387795494,
+                "verticalOffset": 0.20121099388838548
+              }
+            ]
+          },
+          "external": [],
+          "internalComparison": [
+            [
+              -0.0012016726607713604,
+              27586
+            ],
+            [
+              0.0058995188262028885,
+              25934
+            ]
+          ],
+          "innermost": [],
+          "layerRelation": "missing-layer-crossing"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+.kilo-muscular-lesson-list .lesson-grid-copy {
+  max-width: 720px;
+}
+
+.kilo-muscular-unavailable {
+  margin: 2rem auto;
+  max-width: 560px;
+  padding: 1.25rem;
+  border: 1px solid rgba(201, 201, 201, 0.28);
+  background: rgba(18, 18, 18, 0.72);
+  text-align: center;
+}
+
+.kilo-muscular-learn-sections {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.kilo-muscular-objectives,
+.kilo-muscular-concept,
+.kilo-muscular-diagrams,
+.kilo-muscular-sources {
+  padding: 0.75rem 0.9rem;
+  border-left: 2px solid rgba(201, 201, 201, 0.5);
+  background: rgba(22, 22, 22, 0.66);
+}
+
+.kilo-muscular-objectives h3,
+.kilo-muscular-concept h3,
+.kilo-muscular-diagrams h3,
+.kilo-muscular-sources h3 {
+  margin: 0 0 0.5rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.kilo-muscular-objectives ul,
+.kilo-muscular-concept p {
+  margin: 0.35rem 0;
+  line-height: 1.55;
+}
+
+.kilo-muscular-diagram {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.65rem;
+}
+
+.kilo-muscular-diagram img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  border: 1px solid rgba(201, 201, 201, 0.18);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.kilo-muscular-diagram span {
+  font-size: 0.72rem;
+  opacity: 0.7;
+}
+
+.kilo-muscular-source {
+  display: block;
+  margin: 0.3rem 0;
+  color: inherit;
+  line-height: 1.4;
+}
+
+.kilo-muscular-source small {
+  display: block;
+  opacity: 0.7;
+}
+
+.muscular-fact-panel {
+  margin-block: 1rem;
+}
+
+.muscular-fact-panel dl {
+  display: grid;
+  gap: .75rem;
+}
+
+.muscular-fact-panel dt {
+  font-weight: 650;
+  text-transform: capitalize;
+}
+
+.muscular-fact-panel dd {
+  margin-inline-start: 0;
+}
+
+.muscular-fact-panel p,
+.muscular-fact-sources {
+  margin-block: .25rem;
+}
+
+.muscular-fact-sources {
+  padding-inline-start: 1.15rem;
+  font-size: .85rem;
+}
+
+.muscular-results {
+  width: min(100%, 46rem);
+  margin-inline: auto;
+}
+
+.muscular-results fieldset {
+  border: 1px solid currentColor;
+  margin: 1rem 0;
+  padding: 1rem;
+}
+
+.muscular-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skull-challenge--immersive.muscular-challenge {
+  padding-top: clamp(260px, 54svh, 700px);
+}
+
+.muscular-challenge .challenge-scene-grid {
+  bottom: auto;
+  height: clamp(250px, 53svh, 690px);
+}
+
+.muscular-challenge .viewport {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.muscular-challenge .model-stage {
+  flex: 1;
+  height: auto;
+  min-height: 0;
+  background: transparent;
+}
+
+.muscular-challenge :is(.viewport-top, .viewport-footer:not(.viewport-footer-status), .viewport-caption, .bodyparts-label) {
+  display: none;
+}
+
+.muscular-challenge .challenge-back-button {
+  z-index: 6;
+}
+
+.muscular-challenge .challenge-side-column {
+  display: block;
+  max-height: none;
+  overflow: visible;
+}
+
+.muscular-review-screen {
+  min-height: 100svh;
+  background: radial-gradient(ellipse at 50% 15%, #2a2a2a, transparent 65%), #0c0c0c;
+}
+
+.muscular-lesson-status {
+  color: #bfbfbf;
+  font: .72rem var(--mono);
+  text-transform: uppercase;
+}
+
+.lesson-button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.muscular-challenge .challenge-feedback:empty,
+.muscular-challenge .atrium-environment,
+.muscular-challenge .challenge-keyboard-note {
+  display: none;
+}
+
+.muscular-side-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+  width: min(100%, 480px);
+  margin-top: .75rem;
+  order: 2;
+  z-index: 5;
+}
+
+.muscular-side-fact-card h3,
+.muscular-side-fact-card dl,
+.muscular-side-fact-card dd {
+  margin: 0;
+}
+
+.muscular-side-fact-card dt {
+  margin-top: .5rem;
+  color: #d7d7d7;
+  text-transform: capitalize;
+  font-weight: 650;
+}
+
+.muscular-side-fact-card dd {
+  font-size: .82rem;
+  line-height: 1.35;
+}
+
+.muscular-side-fact-card details {
+  margin-top: .55rem;
+  font-size: .76rem;
+}
+
+@media (min-width: 900px) {
+  .muscular-side-facts {
+    position: absolute;
+    top: 6rem;
+    inset-inline: 1rem;
+    width: auto;
+    grid-template-columns: repeat(2, minmax(0, 220px));
+    justify-content: space-between;
+    align-items: start;
+    pointer-events: none;
+  }
+
+  .muscular-side-facts .muscular-side-fact-card {
+    pointer-events: auto;
+  }
+}
+
+@media (max-width: 440px) {
+  .muscular-side-facts { grid-template-columns: minmax(0, 1fr); }
+}
+.muscular-challenge .view-controls[hidden] { display: none; }
+
+.muscular-typing-example {
+  color: #fff;
+  font-size: 1.1rem;
+  overflow-wrap: anywhere;
+}
+
+/* Learn vs Test: same layout, distinct accent so the mode is legible at a glance. */
+.muscular-challenge[data-mode="learn"] .challenge-answer-card { box-shadow: inset 0 2px 0 0 color-mix(in srgb, var(--signal) 35%, transparent); }
+.muscular-challenge[data-mode="test"] .challenge-answer-card { box-shadow: inset 0 2px 0 0 #e6cd6c55; }
+#root .muscular-challenge[data-mode="test"] .challenge-kicker { color: #e6cd6c; }
+
+/* Target-to-target transition cue (re-keyed per target in the view). */
+@keyframes muscular-target-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.muscular-challenge .challenge-kicker { animation: muscular-target-in .18s ease-out; }
+
+/* Cohesive correct-answer fact cards. */
+.muscular-side-fact-card { border-top: 2px solid var(--signal); }
+.muscular-side-fact-card h3 { color: var(--text); }
+
+@media (prefers-reduced-motion: reduce) {
+  .muscular-challenge .challenge-kicker { animation: none; }
+  .muscular-identification { animation: none; }
+}
+
+.muscular-identification {
+  animation: muscular-enter 0.2s ease-out;
+}
+
+@keyframes muscular-enter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.muscular-atlas-link {
+  margin-block: 1rem;
+}
+
+.muscular-atlas-controls {
+  display: grid;
+  gap: .75rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  margin-block: 1.25rem;
+}
+
+.muscular-atlas-controls label {
+  display: grid;
+  gap: .4rem;
+  min-width: 0;
+}
+
+.muscular-atlas-controls :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: .55rem .7rem;
+  border: 1px solid var(--structure);
+  background: #151111;
+  color: inherit;
+  font: inherit;
+}
+
+.muscular-atlas-controls input:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 3px;
+}
+
+.muscular-atlas .muscular-side-facts {
+  position: static;
+  width: 100%;
+  margin-block: 1rem;
+  pointer-events: auto;
+}

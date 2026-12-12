@@ -1,0 +1,113 @@
+import type { GastrocnemiusFact } from './gastrocnemiusFacts'
+
+const nomenclature = {
+  url: 'https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf',
+  fields: ['name'],
+} as const
+const rectusSources = [
+  nomenclature,
+  { url: 'https://pubmed.ncbi.nlm.nih.gov/35157253/', fields: ['location', 'origin'] },
+  { url: 'https://pubmed.ncbi.nlm.nih.gov/36355368/', fields: ['origin'] },
+  { url: 'https://pubmed.ncbi.nlm.nih.gov/38708857/', fields: ['insertion'] },
+  { url: 'https://pubmed.ncbi.nlm.nih.gov/17993897/', fields: ['innervation'] },
+] as const
+const verticalRectusAction = { url: 'https://journals.physiology.org/doi/10.1152/jn.00825.2015', fields: ['actions'] } as const
+const horizontalRectusAction = { url: 'https://pubmed.ncbi.nlm.nih.gov/22997285/', fields: ['actions'] } as const
+
+export const extraocularMuscleFacts: Readonly<Record<
+  'superior-rectus' | 'inferior-rectus' | 'medial-rectus' | 'lateral-rectus' | 'superior-oblique' | 'inferior-oblique',
+  GastrocnemiusFact
+>> = {
+  'superior-rectus': {
+    name: 'Superior rectus',
+    aliases: ['Superior rectus muscle'],
+    location: 'Above the eyeball, beneath levator palpebrae superioris.',
+    origin: 'Superior attachment of the common tendinous ring region at the orbital apex.',
+    insertion: 'Superior sclera, just behind the corneal margin.',
+    actions: ['Elevates the eye'],
+    innervation: 'Superior division of the oculomotor nerve (CN III).',
+    ta2Id: 2042,
+    fmaTermId: 'FMA:49035',
+    fmaInstanceIds: { left: 'FMA:49045', right: 'FMA:49044' },
+    inheritedFields: [],
+    sources: [...rectusSources, verticalRectusAction],
+  },
+  'inferior-rectus': {
+    name: 'Inferior rectus',
+    aliases: ['Inferior rectus muscle'],
+    location: 'Below the eyeball, near the orbital floor.',
+    origin: 'Inferior attachment of the common tendinous ring at the orbital apex.',
+    insertion: 'Inferior sclera, just behind the corneal margin.',
+    actions: ['Depresses the eye'],
+    innervation: 'Inferior division of the oculomotor nerve (CN III).',
+    ta2Id: 2043,
+    fmaTermId: 'FMA:49036',
+    fmaInstanceIds: { left: 'FMA:49047', right: 'FMA:49046' },
+    inheritedFields: [],
+    sources: [...rectusSources, verticalRectusAction],
+  },
+  'medial-rectus': {
+    name: 'Medial rectus',
+    aliases: ['Medial rectus muscle'],
+    location: 'Between the eyeball and medial orbital wall.',
+    origin: 'Medial attachment of the common tendinous ring at the orbital apex.',
+    insertion: 'Medial sclera, just behind the corneal margin.',
+    actions: ['Adducts the eye toward the nose'],
+    innervation: 'Inferior division of the oculomotor nerve (CN III).',
+    ta2Id: 2044,
+    fmaTermId: 'FMA:49037',
+    fmaInstanceIds: { left: 'FMA:49057', right: 'FMA:49056' },
+    inheritedFields: [],
+    sources: [...rectusSources, horizontalRectusAction],
+  },
+  'lateral-rectus': {
+    name: 'Lateral rectus',
+    aliases: ['Lateral rectus muscle'],
+    location: 'Between the eyeball and lateral orbital wall.',
+    origin: 'Lateral attachment of the common tendinous ring at the orbital apex.',
+    insertion: 'Lateral sclera, just behind the corneal margin.',
+    actions: ['Abducts the eye away from the nose'],
+    innervation: 'Abducens nerve (CN VI).',
+    ta2Id: 2045,
+    fmaTermId: 'FMA:49038',
+    fmaInstanceIds: { left: 'FMA:49055', right: 'FMA:49054' },
+    inheritedFields: [],
+    sources: [...rectusSources, horizontalRectusAction, { url: 'https://pubmed.ncbi.nlm.nih.gov/29447480/', fields: ['innervation'] }],
+  },
+  'superior-oblique': {
+    name: 'Superior oblique',
+    aliases: ['Superior oblique muscle'],
+    location: 'Upper medial orbit. Its tendon turns laterally through the trochlea near the front of the orbit.',
+    origin: 'Sphenoid region near the medial margin of the optic canal at the orbital apex.',
+    insertion: 'Upper outer sclera near and behind the equator of the eyeball, through a tendon redirected by the trochlea.',
+    actions: ['Intorts the eye', 'Assists depression, especially in adduction'],
+    innervation: 'Trochlear nerve (CN IV).',
+    ta2Id: 2048,
+    fmaTermId: 'FMA:49039',
+    fmaInstanceIds: { left: 'FMA:49053', right: 'FMA:49052' },
+    inheritedFields: [],
+    sources: [
+      nomenclature,
+      { url: 'https://pubmed.ncbi.nlm.nih.gov/35157253/', fields: ['origin'] },
+      { url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4594531/', fields: ['location', 'insertion', 'actions', 'innervation'] },
+    ],
+  },
+  'inferior-oblique': {
+    name: 'Inferior oblique',
+    aliases: ['Inferior oblique muscle'],
+    location: 'Crosses beneath the eyeball from the medial orbital floor toward the outer side of the eye.',
+    origin: 'Anterior orbital surface of the maxilla on the medial orbital floor.',
+    insertion: 'Posterior inferolateral sclera, deep to the lateral rectus tendon.',
+    actions: ['Extorts the eye', 'Assists elevation, especially in adduction'],
+    innervation: 'Inferior division of the oculomotor nerve (CN III).',
+    ta2Id: 2051,
+    fmaTermId: 'FMA:49040',
+    fmaInstanceIds: { left: 'FMA:49051', right: 'FMA:49050' },
+    inheritedFields: [],
+    sources: [
+      nomenclature,
+      { url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11430368/', fields: ['location', 'origin', 'insertion', 'actions', 'innervation'] },
+      { url: 'https://pubmed.ncbi.nlm.nih.gov/21282574/', fields: ['actions'] },
+    ],
+  },
+}

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img" aria-labelledby="asset-title asset-desc">
+  <title id="asset-title">Neuromuscular junction</title>
+  <desc id="asset-desc">Original AN-ATOMIZED diagram of an alpha motor neuron terminal, synaptic vesicles releasing acetylcholine, synaptic cleft, motor end plate with junctional folds, receptors, and muscle fiber.</desc>
+  <rect width="960" height="560" fill="#060A10"/>
+  <g opacity=".24" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960M0 540h960"/>
+    <path d="M80 0v560M160 0v560M240 0v560M320 0v560M400 0v560M480 0v560M560 0v560M640 0v560M720 0v560M800 0v560M880 0v560"/>
+  </g>
+  <path d="M40 34h880" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="70" font-family="Space Grotesk, Manrope, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#D8DCD5">NEUROMUSCULAR JUNCTION</text>
+  <text x="920" y="66" text-anchor="end" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#8CA7BE">AN-ATOMIZED / MUSCULAR SYSTEM</text>
+
+  <!-- motor axon with myelin -->
+  <path d="M60 112h230l80 66h60" fill="none" stroke="#D8DCD5" stroke-width="4"/>
+  <g fill="#101D2D" stroke="#8CA7BE" stroke-width="1.4">
+    <path d="M80 100h58l10 12-10 12H80l-10-12Z"/>
+    <path d="M158 100h58l10 12-10 12h-58l-10-12Z"/>
+    <path d="M236 100h44l18 22-18 22h-44l-10-22Z"/>
+  </g>
+  <g fill="#F2A33C">
+    <circle cx="148" cy="112" r="2.5"/><circle cx="226" cy="112" r="2.5"/>
+  </g>
+
+  <!-- nerve terminal -->
+  <path d="M430 178h150l30 22-12 48-42 16h-100l-34-18-8-40Z" fill="#101D2D" stroke="#4ED7E5" stroke-width="2"/>
+  <path d="M448 190h104l18 16-8 30-28 12h-78l-22-12-6-24Z" fill="none" stroke="#8CA7BE" stroke-width="1" stroke-dasharray="4 4"/>
+  <g fill="#F2A33C">
+    <circle cx="458" cy="206" r="6"/><circle cx="484" cy="204" r="6"/><circle cx="510" cy="206" r="6"/><circle cx="536" cy="204" r="6"/><circle cx="562" cy="206" r="6"/>
+    <circle cx="470" cy="226" r="6"/><circle cx="496" cy="228" r="6"/><circle cx="522" cy="226" r="6"/><circle cx="548" cy="228" r="6"/>
+  </g>
+  <g fill="none" stroke="#4ED7E5" stroke-width="1.4">
+    <path d="M448 236h24l6-8h18l6 8h22l6-8h18l6 8h18"/>
+  </g>
+
+  <!-- synaptic cleft -->
+  <path d="M360 286h270" stroke="#F2A33C" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <g fill="#F2A33C">
+    <circle cx="452" cy="296" r="2.6"/><circle cx="486" cy="302" r="2.6"/><circle cx="520" cy="294" r="2.6"/><circle cx="554" cy="300" r="2.6"/><circle cx="588" cy="296" r="2.6"/>
+  </g>
+  <g fill="none" stroke="#4ED7E5" stroke-width="1.4">
+    <path d="M432 282v10m32-10v10m32-10v10m32-10v10m32-10v10m32-10v10"/>
+  </g>
+
+  <!-- muscle fiber and motor end plate -->
+  <path d="M160 326h640v132H160Z" fill="#101D2D" stroke="#D8DCD5" stroke-width="2"/>
+  <path d="M160 326h640" stroke="#D8DCD5" stroke-width="3"/>
+  <path d="M410 326v18l18 14-18 14 18 14-18 14 18 14-18 14h196v-14l-18-14 18-14-18-14 18-14-18-14 18-14v-18" fill="#101D2D" stroke="#D8DCD5" stroke-width="1.6"/>
+  <g fill="#F2A33C">
+    <path d="M420 344l7 7-7 7-7-7Z"/><path d="M420 382l7 7-7 7-7-7Z"/>
+    <path d="M456 344l7 7-7 7-7-7Z"/><path d="M456 382l7 7-7 7-7-7Z"/>
+    <path d="M492 344l7 7-7 7-7-7Z"/><path d="M492 382l7 7-7 7-7-7Z"/>
+    <path d="M528 344l7 7-7 7-7-7Z"/><path d="M528 382l7 7-7 7-7-7Z"/>
+    <path d="M564 344l7 7-7 7-7-7Z"/><path d="M564 382l7 7-7 7-7-7Z"/>
+    <path d="M600 344l7 7-7 7-7-7Z"/><path d="M600 382l7 7-7 7-7-7Z"/>
+  </g>
+  <g fill="none" stroke="#4ED7E5" stroke-width="1.2">
+    <path d="M200 360h180m0 28h180m0 28h180"/>
+    <path d="M200 388h160m140 0h180"/>
+  </g>
+  <text x="190" y="444" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.2" fill="#8CA7BE">MUSCLE FIBER (SARCOLEMMA)</text>
+
+  <!-- right-side labels -->
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1" fill="#8CA7BE">
+    <text x="700" y="122">ALPHA MOTOR AXON</text>
+    <text x="700" y="166">MYELIN / NODE</text>
+    <text x="700" y="210">NERVE TERMINAL</text>
+    <text x="700" y="264">SYNAPTIC VESICLES (ACh)</text>
+    <text x="700" y="306">SYNAPTIC CLEFT + AChE</text>
+    <text x="700" y="350">MOTOR END PLATE</text>
+    <text x="700" y="396">JUNCTIONAL FOLDS</text>
+    <text x="700" y="440">MUSCLE-TYPE nAChR</text>
+  </g>
+  <g fill="none" stroke="#8CA7BE" stroke-width="1">
+    <path d="M690 118h-70l-90 12"/>
+    <path d="M690 162h-80l-100-30"/>
+    <path d="M690 206h-80l-50 12"/>
+    <path d="M690 260h-90l-50-22"/>
+    <path d="M690 302h-60"/>
+    <path d="M690 346h-80l-30 6"/>
+    <path d="M690 392h-80l-50 0"/>
+    <path d="M690 436h-80l-46-34"/>
+  </g>
+
+  <!-- sequence strip -->
+  <path d="M40 480h880" stroke="#1E3850" stroke-width="1"/>
+  <text x="40" y="504" font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1.2" fill="#4ED7E5">AP → Ca²⁺ IN TERMINAL → ACh RELEASE → MUSCLE nAChR OPENS → Na⁺ INFLUX → FIBER AP → AChE ENDS SIGNAL</text>
+  <text x="40" y="526" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1.1" fill="#8CA7BE">FIBER AP ENTERS T-TUBULE · ONE T-TUBULE + TWO SR TERMINAL CISTERNAE = TRIAD → SR Ca²⁺ RELEASE</text>
+  <text x="40" y="550" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.2" fill="#8CA7BE">SOURCES: S3, S8, S13 · Original AN-ATOMIZED artwork · Schematic, not to scale · Not for clinical use</text>
+</svg>

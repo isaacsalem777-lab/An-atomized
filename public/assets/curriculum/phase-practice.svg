@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Practice phase symbol</title>
+  <desc id="asset-desc">Original AN-ATOMIZED practice phase symbol.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M18 18h10M18 18v10M46 18H36M46 18v10M18 46h10M18 46V36M46 46H36M46 46V36" stroke="#4ED7E5"/>
+  <path d="M32 20 44 32 32 44 20 32Z"/>
+  <path d="M32 27 37 32 32 37 27 32Z" fill="#F2A33C" stroke="none"/>
+</g>
+  </g>
+</svg>

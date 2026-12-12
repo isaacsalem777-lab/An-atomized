@@ -1,0 +1,958 @@
+{
+  "bundle": "m3-head-neck-batch3",
+  "generatedBy": "scripts/build-head-neck-batch3-records.mjs",
+  "count": 4,
+  "geometrySha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+  "unsupportedFieldCount": 0,
+  "unsupportedFields": [],
+  "records": [
+    {
+      "id": "anatomy:muscle:occipitofrontalis:left",
+      "name": "Occipitofrontalis left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "verified-true-belly-merge",
+      "identifiers": {
+        "ta2": "2055",
+        "ta98": "A04.1.03.003",
+        "fma": "9624",
+        "latin": "m. occipitofrontalis",
+        "aliases": [
+          "epicranius",
+          "musculus occipitofrontalis",
+          "occipitofrontal muscle"
+        ],
+        "parts": [
+          {
+            "name": "Frontal belly",
+            "ta2": "2056",
+            "ta98": "A04.1.03.004"
+          },
+          {
+            "name": "Occipital belly",
+            "ta2": "2057",
+            "ta98": "A04.1.03.005"
+          }
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Bilateral scalp muscle superficial to the cranium, with frontal and occipital bellies."
+          ],
+          "references": [
+            {
+              "id": "ta2-2055",
+              "title": "TA2: musculus occipitofrontalis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2055",
+              "supports": [
+                "name",
+                "laterality",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.003",
+              "title": "IFAA TA98 entity A04.1.03.003: m. occipitofrontalis",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "occipitofrontalis-pmid-15927153",
+              "title": "Occipitofrontalis dissection and electromyography",
+              "publisher": "Journal of Plastic, Reconstructive & Aesthetic Surgery",
+              "url": "https://www.jprasurg.com/article/S0007122605000238/pdf",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "The occipital belly originates along the lateral part of the highest nuchal line. The frontal belly attaches superiorly to the epicranial aponeurosis."
+          ],
+          "references": [
+            {
+              "id": "occipitofrontalis-pmid-15927153",
+              "title": "Occipitofrontalis dissection and electromyography",
+              "publisher": "Journal of Plastic, Reconstructive & Aesthetic Surgery",
+              "url": "https://www.jprasurg.com/article/S0007122605000238/pdf",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "The occipital belly joins the epicranial aponeurosis. The frontal belly blends with orbicularis oculi and attaches near the eyebrow skin."
+          ],
+          "references": [
+            {
+              "id": "occipitofrontalis-pmid-15927153",
+              "title": "Occipitofrontalis dissection and electromyography",
+              "publisher": "Journal of Plastic, Reconstructive & Aesthetic Surgery",
+              "url": "https://www.jprasurg.com/article/S0007122605000238/pdf",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "frontalis-pmid-37768166",
+              "title": "The Anatomy of the Frontalis Muscle Revisited",
+              "publisher": "Aesthetic Surgery Journal",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37768166/",
+              "supports": [
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "The occipital belly helps draw the scalp backward. The frontal belly elevates the eyebrows."
+          ],
+          "references": [
+            {
+              "id": "occipitofrontalis-pmid-15927153",
+              "title": "Occipitofrontalis dissection and electromyography",
+              "publisher": "Journal of Plastic, Reconstructive & Aesthetic Surgery",
+              "url": "https://www.jprasurg.com/article/S0007122605000238/pdf",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "frontalis-pmid-37768166",
+              "title": "The Anatomy of the Frontalis Muscle Revisited",
+              "publisher": "Aesthetic Surgery Journal",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37768166/",
+              "supports": [
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "occipital-belly-pmid-25772517",
+              "title": "Morphological study of the occipital belly and its innervation",
+              "publisher": "Surgical and Radiologic Anatomy",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/25772517/",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "frontalis-innervation-pmc8932476",
+              "title": "Human Frontalis Muscle Innervation and Morphology",
+              "publisher": "Plastic and Reconstructive Surgery Global Open",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8932476/",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "geometry": {
+          "values": [
+            "The selectable mesh contains only the two verified occipitofrontalis bellies (Frontalis + Occipitalis). The epicranial aponeurosis (TA2 2059) and temporoparietalis (TA2 2058) are excluded from the occipitofrontalis target."
+          ],
+          "references": [
+            {
+              "id": "ta2-2059",
+              "title": "TA2: galea aponeurotica",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2059",
+              "supports": [
+                "relationship",
+                "exclusion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2058",
+              "title": "TA2: temporoparietalis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2058",
+              "supports": [
+                "relationship",
+                "exclusion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2056",
+              "title": "TA2: frontalis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2057",
+              "title": "TA2: occipitalis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Terminology and composition were independently verified; Bot10/owner review still controls registration. No coverage percentage is implied."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch3.glb",
+          "node": "occipitofrontalis--left",
+          "sha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "Frontalis_musclel",
+            "Occipitalis_musclel"
+          ],
+          "sourceNodePaths": [
+            "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_musclel",
+            "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_musclel"
+          ],
+          "sourceNodeRoles": [
+            "frontal belly",
+            "occipital belly"
+          ],
+          "triangles": 8476
+        }
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the exact Frontalis and Occipitalis bellies and the levator nasolabialis source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, mirrored substitute, arbitrary partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:right",
+      "name": "Occipitofrontalis right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "verified-true-belly-merge",
+      "identifiers": {
+        "ta2": "2055",
+        "ta98": "A04.1.03.003",
+        "fma": "9624",
+        "latin": "m. occipitofrontalis",
+        "aliases": [
+          "epicranius",
+          "musculus occipitofrontalis",
+          "occipitofrontal muscle"
+        ],
+        "parts": [
+          {
+            "name": "Frontal belly",
+            "ta2": "2056",
+            "ta98": "A04.1.03.004"
+          },
+          {
+            "name": "Occipital belly",
+            "ta2": "2057",
+            "ta98": "A04.1.03.005"
+          }
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Bilateral scalp muscle superficial to the cranium, with frontal and occipital bellies."
+          ],
+          "references": [
+            {
+              "id": "ta2-2055",
+              "title": "TA2: musculus occipitofrontalis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2055",
+              "supports": [
+                "name",
+                "laterality",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.003",
+              "title": "IFAA TA98 entity A04.1.03.003: m. occipitofrontalis",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "laterality",
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "occipitofrontalis-pmid-15927153",
+              "title": "Occipitofrontalis dissection and electromyography",
+              "publisher": "Journal of Plastic, Reconstructive & Aesthetic Surgery",
+              "url": "https://www.jprasurg.com/article/S0007122605000238/pdf",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "The occipital belly originates along the lateral part of the highest nuchal line. The frontal belly attaches superiorly to the epicranial aponeurosis."
+          ],
+          "references": [
+            {
+              "id": "occipitofrontalis-pmid-15927153",
+              "title": "Occipitofrontalis dissection and electromyography",
+              "publisher": "Journal of Plastic, Reconstructive & Aesthetic Surgery",
+              "url": "https://www.jprasurg.com/article/S0007122605000238/pdf",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "The occipital belly joins the epicranial aponeurosis. The frontal belly blends with orbicularis oculi and attaches near the eyebrow skin."
+          ],
+          "references": [
+            {
+              "id": "occipitofrontalis-pmid-15927153",
+              "title": "Occipitofrontalis dissection and electromyography",
+              "publisher": "Journal of Plastic, Reconstructive & Aesthetic Surgery",
+              "url": "https://www.jprasurg.com/article/S0007122605000238/pdf",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "frontalis-pmid-37768166",
+              "title": "The Anatomy of the Frontalis Muscle Revisited",
+              "publisher": "Aesthetic Surgery Journal",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37768166/",
+              "supports": [
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "The occipital belly helps draw the scalp backward. The frontal belly elevates the eyebrows."
+          ],
+          "references": [
+            {
+              "id": "occipitofrontalis-pmid-15927153",
+              "title": "Occipitofrontalis dissection and electromyography",
+              "publisher": "Journal of Plastic, Reconstructive & Aesthetic Surgery",
+              "url": "https://www.jprasurg.com/article/S0007122605000238/pdf",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "frontalis-pmid-37768166",
+              "title": "The Anatomy of the Frontalis Muscle Revisited",
+              "publisher": "Aesthetic Surgery Journal",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37768166/",
+              "supports": [
+                "insertion",
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "occipital-belly-pmid-25772517",
+              "title": "Morphological study of the occipital belly and its innervation",
+              "publisher": "Surgical and Radiologic Anatomy",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/25772517/",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "frontalis-innervation-pmc8932476",
+              "title": "Human Frontalis Muscle Innervation and Morphology",
+              "publisher": "Plastic and Reconstructive Surgery Global Open",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8932476/",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "geometry": {
+          "values": [
+            "The selectable mesh contains only the two verified occipitofrontalis bellies (Frontalis + Occipitalis). The epicranial aponeurosis (TA2 2059) and temporoparietalis (TA2 2058) are excluded from the occipitofrontalis target."
+          ],
+          "references": [
+            {
+              "id": "ta2-2059",
+              "title": "TA2: galea aponeurotica",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2059",
+              "supports": [
+                "relationship",
+                "exclusion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2058",
+              "title": "TA2: temporoparietalis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2058",
+              "supports": [
+                "relationship",
+                "exclusion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2056",
+              "title": "TA2: frontalis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2057",
+              "title": "TA2: occipitalis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Terminology and composition were independently verified; Bot10/owner review still controls registration. No coverage percentage is implied."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch3.glb",
+          "node": "occipitofrontalis--right",
+          "sha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "Frontalis_muscler",
+            "Occipitalis_muscler"
+          ],
+          "sourceNodePaths": [
+            "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_muscler",
+            "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_muscler"
+          ],
+          "sourceNodeRoles": [
+            "frontal belly",
+            "occipital belly"
+          ],
+          "triangles": 8476
+        }
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the exact Frontalis and Occipitalis bellies and the levator nasolabialis source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, mirrored substitute, arbitrary partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    },
+    {
+      "id": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:left",
+      "name": "Levator labii superioris alaeque nasi left",
+      "laterality": "left",
+      "designation": "required",
+      "classification": "verified-terminology-alias",
+      "identifiers": {
+        "ta2": "2082",
+        "ta98": "A04.1.03.032",
+        "fma": "46802",
+        "latin": "m. levator nasolabialis / musculus levator labii superioris alaeque nasi",
+        "aliases": [
+          "levator nasolabialis",
+          "alaeque nasi muscle",
+          "Otto muscle"
+        ],
+        "terminologyStatus": "verified-terminology-alias"
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Bilateral facial muscle of the midface beside the nose, between the nasal ala and upper lip."
+          ],
+          "references": [
+            {
+              "id": "ta2-2082",
+              "title": "TA2: levator nasolabialis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2082",
+              "supports": [
+                "name",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.032",
+              "title": "IFAA TA98 entity A04.1.03.032: m. levator nasolabialis",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.032%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "llsan-cadaver-plos-one",
+              "title": "Anatomical connections in the medial midface",
+              "publisher": "PLOS ONE",
+              "url": "https://doi.org/10.1371/journal.pone.0264148",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Upper part of the frontal process of the maxilla."
+          ],
+          "references": [
+            {
+              "id": "llsan-cadaver-plos-one",
+              "title": "Anatomical connections in the medial midface",
+              "publisher": "PLOS ONE",
+              "url": "https://doi.org/10.1371/journal.pone.0264148",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Ala of the nose and skin of the lateral upper lip."
+          ],
+          "references": [
+            {
+              "id": "llsan-cadaver-plos-one",
+              "title": "Anatomical connections in the medial midface",
+              "publisher": "PLOS ONE",
+              "url": "https://doi.org/10.1371/journal.pone.0264148",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Elevates the upper lip and the ala of the nose."
+          ],
+          "references": [
+            {
+              "id": "llsan-s0717-95022024000100035",
+              "title": "Anatomical and Ultrasonographic Analyses of the Levator Labii Superioris Alaeque Nasi",
+              "publisher": "International Journal of Morphology",
+              "url": "https://www.scielo.cl/article_plus.php?lng=en&pid=S0717-95022024000100035&tlng=en",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Facial nerve (CN VII). Midfacial branching patterns vary."
+          ],
+          "references": [
+            {
+              "id": "angular-nerve-pmid-20737954",
+              "title": "Angular nerve of facial nerve: anatomic research",
+              "publisher": "Chinese Journal of Plastic Surgery",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20737954/",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "alias": {
+          "values": [
+            "TA2 2082 preferred term is levator nasolabialis; accepted synonyms include levator labii superioris alaeque nasi. TA98 A04.1.03.032 English equivalent is levator labii superioris alaeque nasi (FMA:46802). This is a verified alias, not a literal label match."
+          ],
+          "references": [
+            {
+              "id": "ta2-2082",
+              "title": "TA2: levator nasolabialis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2082",
+              "supports": [
+                "name",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.032",
+              "title": "IFAA TA98 entity A04.1.03.032: m. levator nasolabialis",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.032%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Terminology and composition were independently verified; Bot10/owner review still controls registration. No coverage percentage is implied."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch3.glb",
+          "node": "levator-labii-superioris-alaeque-nasi--left",
+          "sha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "Levator_nasolabialisl"
+          ],
+          "sourceNodePaths": [
+            "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisl"
+          ],
+          "sourceNodeRoles": [
+            "whole muscle (source synonym)"
+          ],
+          "triangles": 172
+        }
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the exact Frontalis and Occipitalis bellies and the levator nasolabialis source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, mirrored substitute, arbitrary partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    },
+    {
+      "id": "anatomy:muscle:levator-labii-superioris-alaeque-nasi:right",
+      "name": "Levator labii superioris alaeque nasi right",
+      "laterality": "right",
+      "designation": "required",
+      "classification": "verified-terminology-alias",
+      "identifiers": {
+        "ta2": "2082",
+        "ta98": "A04.1.03.032",
+        "fma": "46802",
+        "latin": "m. levator nasolabialis / musculus levator labii superioris alaeque nasi",
+        "aliases": [
+          "levator nasolabialis",
+          "alaeque nasi muscle",
+          "Otto muscle"
+        ],
+        "terminologyStatus": "verified-terminology-alias"
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Bilateral facial muscle of the midface beside the nose, between the nasal ala and upper lip."
+          ],
+          "references": [
+            {
+              "id": "ta2-2082",
+              "title": "TA2: levator nasolabialis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2082",
+              "supports": [
+                "name",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.032",
+              "title": "IFAA TA98 entity A04.1.03.032: m. levator nasolabialis",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.032%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "llsan-cadaver-plos-one",
+              "title": "Anatomical connections in the medial midface",
+              "publisher": "PLOS ONE",
+              "url": "https://doi.org/10.1371/journal.pone.0264148",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Upper part of the frontal process of the maxilla."
+          ],
+          "references": [
+            {
+              "id": "llsan-cadaver-plos-one",
+              "title": "Anatomical connections in the medial midface",
+              "publisher": "PLOS ONE",
+              "url": "https://doi.org/10.1371/journal.pone.0264148",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Ala of the nose and skin of the lateral upper lip."
+          ],
+          "references": [
+            {
+              "id": "llsan-cadaver-plos-one",
+              "title": "Anatomical connections in the medial midface",
+              "publisher": "PLOS ONE",
+              "url": "https://doi.org/10.1371/journal.pone.0264148",
+              "supports": [
+                "location",
+                "origin",
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Elevates the upper lip and the ala of the nose."
+          ],
+          "references": [
+            {
+              "id": "llsan-s0717-95022024000100035",
+              "title": "Anatomical and Ultrasonographic Analyses of the Levator Labii Superioris Alaeque Nasi",
+              "publisher": "International Journal of Morphology",
+              "url": "https://www.scielo.cl/article_plus.php?lng=en&pid=S0717-95022024000100035&tlng=en",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Facial nerve (CN VII). Midfacial branching patterns vary."
+          ],
+          "references": [
+            {
+              "id": "angular-nerve-pmid-20737954",
+              "title": "Angular nerve of facial nerve: anatomic research",
+              "publisher": "Chinese Journal of Plastic Surgery",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/20737954/",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "alias": {
+          "values": [
+            "TA2 2082 preferred term is levator nasolabialis; accepted synonyms include levator labii superioris alaeque nasi. TA98 A04.1.03.032 English equivalent is levator labii superioris alaeque nasi (FMA:46802). This is a verified alias, not a literal label match."
+          ],
+          "references": [
+            {
+              "id": "ta2-2082",
+              "title": "TA2: levator nasolabialis",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://ta2viewer.openanatomy.org/?id=2082",
+              "supports": [
+                "name",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.032",
+              "title": "IFAA TA98 entity A04.1.03.032: m. levator nasolabialis",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04.1.03.032%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name",
+                "synonym",
+                "laterality"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-verified-geometry-pending-owner-review",
+        "note": "Terminology and composition were independently verified; Bot10/owner review still controls registration. No coverage percentage is implied."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch3.glb",
+          "node": "levator-labii-superioris-alaeque-nasi--right",
+          "sha256": "bd64b285be52b175a55e5139e29764507b3f155ea35cbd20427337af6f7a6af3",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "Levator_nasolabialisr"
+          ],
+          "sourceNodePaths": [
+            "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisr"
+          ],
+          "sourceNodeRoles": [
+            "whole muscle (source synonym)"
+          ],
+          "triangles": 172
+        }
+      ],
+      "license": {
+        "id": "z-anatomy-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the exact Frontalis and Occipitalis bellies and the levator nasolabialis source nodes, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, mirrored substitute, arbitrary partition, proprietary asset, or runtime implementation is included."
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "geometry-ready-pending-owner-review",
+        "note": "Singular Head and Neck lesson candidate only. No runtime, lesson registry, or coverage change was made."
+      }
+    }
+  ]
+}

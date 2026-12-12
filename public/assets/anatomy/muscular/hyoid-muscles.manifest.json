@@ -1,0 +1,211 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "version": "source-blob-2477e1b6caf97d7174762b5eec6cf1c80db64eed; M3 hyoid-muscles bundle 1.0.0",
+  "retrieved": "2026-11-25",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. AN-ATOMIZED exported each original hyoid muscle separately, baked the accepted skeleton alignment into the geometry, and assigned viewer-neutral material.",
+  "readiness": "runtime-ready",
+  "coverage": {
+    "required": 12,
+    "available": 12,
+    "planned": 0
+  },
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/License.txt"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "bytes": 804736,
+    "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720"
+  },
+  "meshes": [
+    {
+      "assetId": "m3-muscular:mylohyoid:left",
+      "structureId": "anatomy:muscle:mylohyoid:left",
+      "sourceMeshId": "z-anatomy:muscular:mylohyoid:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Mylohyoid_musclel",
+      "nodePath": "mylohyoid-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "left",
+      "triangles": 1122,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Mylohyoid_musclel"
+    },
+    {
+      "assetId": "m3-muscular:mylohyoid:right",
+      "structureId": "anatomy:muscle:mylohyoid:right",
+      "sourceMeshId": "z-anatomy:muscular:mylohyoid:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Mylohyoid_muscler",
+      "nodePath": "mylohyoid-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "right",
+      "triangles": 1122,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Mylohyoid_muscler"
+    },
+    {
+      "assetId": "m3-muscular:stylohyoid:left",
+      "structureId": "anatomy:muscle:stylohyoid:left",
+      "sourceMeshId": "z-anatomy:muscular:stylohyoid:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Stylohyoid_musclel",
+      "nodePath": "stylohyoid-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "left",
+      "triangles": 694,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Stylohyoid_musclel"
+    },
+    {
+      "assetId": "m3-muscular:stylohyoid:right",
+      "structureId": "anatomy:muscle:stylohyoid:right",
+      "sourceMeshId": "z-anatomy:muscular:stylohyoid:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Stylohyoid_muscler",
+      "nodePath": "stylohyoid-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "right",
+      "triangles": 694,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Stylohyoid_muscler"
+    },
+    {
+      "assetId": "m3-muscular:geniohyoid:left",
+      "structureId": "anatomy:muscle:geniohyoid:left",
+      "sourceMeshId": "z-anatomy:muscular:geniohyoid:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Geniohyoid_musclel",
+      "nodePath": "geniohyoid-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "left",
+      "triangles": 530,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Geniohyoid_musclel"
+    },
+    {
+      "assetId": "m3-muscular:geniohyoid:right",
+      "structureId": "anatomy:muscle:geniohyoid:right",
+      "sourceMeshId": "z-anatomy:muscular:geniohyoid:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Suprahyoid_musclesg/Geniohyoid_muscler",
+      "nodePath": "geniohyoid-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "right",
+      "triangles": 530,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Geniohyoid_muscler"
+    },
+    {
+      "assetId": "m3-muscular:sternohyoid:left",
+      "structureId": "anatomy:muscle:sternohyoid:left",
+      "sourceMeshId": "z-anatomy:muscular:sternohyoid:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Infrahyoid_musclesg/Sternohyoid_musclel",
+      "nodePath": "sternohyoid-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "left",
+      "triangles": 1394,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Sternohyoid_musclel"
+    },
+    {
+      "assetId": "m3-muscular:sternohyoid:right",
+      "structureId": "anatomy:muscle:sternohyoid:right",
+      "sourceMeshId": "z-anatomy:muscular:sternohyoid:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Infrahyoid_musclesg/Sternohyoid_muscler",
+      "nodePath": "sternohyoid-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "right",
+      "triangles": 1394,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Sternohyoid_muscler"
+    },
+    {
+      "assetId": "m3-muscular:sternothyroid:left",
+      "structureId": "anatomy:muscle:sternothyroid:left",
+      "sourceMeshId": "z-anatomy:muscular:sternothyroid:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Infrahyoid_musclesg/Sternothyroid_musclel",
+      "nodePath": "sternothyroid-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "left",
+      "triangles": 1088,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Sternothyroid_musclel"
+    },
+    {
+      "assetId": "m3-muscular:sternothyroid:right",
+      "structureId": "anatomy:muscle:sternothyroid:right",
+      "sourceMeshId": "z-anatomy:muscular:sternothyroid:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Infrahyoid_musclesg/Sternothyroid_muscler",
+      "nodePath": "sternothyroid-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "right",
+      "triangles": 1088,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Sternothyroid_muscler"
+    },
+    {
+      "assetId": "m3-muscular:thyrohyoid:left",
+      "structureId": "anatomy:muscle:thyrohyoid:left",
+      "sourceMeshId": "z-anatomy:muscular:thyrohyoid:left",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Infrahyoid_musclesg/Thyrohyoid_musclel",
+      "nodePath": "thyrohyoid-left",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "left",
+      "triangles": 700,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Thyrohyoid_musclel"
+    },
+    {
+      "assetId": "m3-muscular:thyrohyoid:right",
+      "structureId": "anatomy:muscle:thyrohyoid:right",
+      "sourceMeshId": "z-anatomy:muscular:thyrohyoid:right",
+      "sourceNodePath": "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Infrahyoid_musclesg/Thyrohyoid_muscler",
+      "nodePath": "thyrohyoid-right",
+      "format": "glb",
+      "url": "/assets/anatomy/muscular/hyoid-muscles.glb",
+      "laterality": "right",
+      "triangles": 700,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "sha256": "661d2d39d1082422fdc670dcad7d5918a40f41241a28a5f3554ba492a91a5720",
+      "sourceNode": "Thyrohyoid_muscler"
+    }
+  ]
+}

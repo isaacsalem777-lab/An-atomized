@@ -1,0 +1,119 @@
+{
+  "generatedBy": "scripts/validate-head-neck-batch6.mjs",
+  "bundle": "m3-head-neck-batch6",
+  "checks": [
+    {
+      "name": "glb bytes",
+      "pass": true,
+      "detail": "3476852 vs 3476852"
+    },
+    {
+      "name": "glb sha256",
+      "pass": true,
+      "detail": "77f3183d5eb4c2dececcd9f1f204d6399ac3c6059edd7bb85c09d8a007331877"
+    },
+    {
+      "name": "analysis evidence hash",
+      "pass": true,
+      "detail": "ec04505ec904dc94193e59b382ad119c4d47fb293ae0df5e85992720c5a29045"
+    },
+    {
+      "name": "analysis alignment scale",
+      "pass": true,
+      "detail": "0.002373622406 vs 0.002373622406"
+    },
+    {
+      "name": "ontology table hashes",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "license notice file",
+      "pass": true,
+      "detail": "BP3D4-LICENSE-NOTICE.md"
+    },
+    {
+      "name": "license notice hash",
+      "pass": true,
+      "detail": "41c801fda28141be17a193f52106caef35a779575bd0212a24b158ecdf0d9635"
+    },
+    {
+      "name": "license declaration",
+      "pass": true,
+      "detail": "CC BY 4.0"
+    },
+    {
+      "name": "reuse existing cache only",
+      "pass": true,
+      "detail": "true/true"
+    },
+    {
+      "name": "all meshes independently mesh-verified",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "no duplicate delivered structure IDs",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "source OBJ hashes",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "exported mesh count",
+      "pass": true,
+      "detail": "4 vs 4"
+    },
+    {
+      "name": "triangle total",
+      "pass": true,
+      "detail": "44512 vs 44512"
+    },
+    {
+      "name": "triangle counts per mesh",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "runtime geometry hashes",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "finite positions",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "skeleton bounds and head placement",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "laterality provenance",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "required-target provenance",
+      "pass": true,
+      "detail": "none"
+    },
+    {
+      "name": "manifest source declarations",
+      "pass": true,
+      "detail": "false/false/false"
+    },
+    {
+      "name": "crossing-midline exceptions declared",
+      "pass": true,
+      "detail": "anatomy:muscle:oblique-arytenoid:left, anatomy:muscle:oblique-arytenoid:right"
+    }
+  ],
+  "passed": 22,
+  "failed": 0,
+  "triangleTotal": 44512
+}

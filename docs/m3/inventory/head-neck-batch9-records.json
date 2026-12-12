@@ -1,0 +1,3068 @@
+{
+  "bundle": "m3-head-neck-batch9",
+  "generatedBy": "scripts/build-head-neck-batch9-records.mjs",
+  "count": 8,
+  "geometrySha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e",
+  "unsupportedFieldCount": 0,
+  "unsupportedFields": [],
+  "records": [
+    {
+      "id": "anatomy:muscle:occipitofrontalis:frontal:left",
+      "name": "Frontal belly of occipitofrontalis left",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "identifiers": {
+        "ta2": "2056",
+        "ta98": "A04.1.03.004",
+        "fma": "fma318358",
+        "sideSpecificFma": "fma318362",
+        "curriculumScopeFma": "FMA:46760",
+        "latin": "m. occipitofrontalis, venter frontalis",
+        "aliases": [
+          "frontalis",
+          "frontal belly",
+          "musculus frontalis"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Frontal belly of occipitofrontalis in the forehead and upper eyelid region."
+          ],
+          "references": [
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Epicranial aponeurosis (intermediate tendon), continuing with the occipital belly."
+          ],
+          "references": [
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Fascia of the facial muscles and skin above the eyes and nose."
+          ],
+          "references": [
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Raises the eyebrows and wrinkles the forehead."
+          ],
+          "references": [
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Facial nerve (CN VII), predominantly temporal and zygomatic branches."
+          ],
+          "references": [
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "parentStrategy": {
+          "values": [
+            "Selectable subdivision of anatomy:muscle:occipitofrontalis:left; the authored whole-parent mesh remains separately selectable. Child selection excludes the parent and the opposite side.",
+            "TA2 2056 frontal belly of occipitofrontalis. Exact licensed whole node ta2-2056.l; nomenclature equivalence to adopted occipitofrontalis:frontal identity requires independent anatomy review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "relationship",
+                "subdivision"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "identityCrosswalk": {
+          "values": [
+            "TA2 2056; TA98 A04.1.03.004; FMA general fma318358; left FMA fma318362.",
+            "Curriculum scope metadata records FMA:46760; the extracted-node crosswalk is retained separately pending independent anatomical review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "medialCrossing": {
+          "values": [
+            "The authored whole node crosses the midline by 0.0000644703468424268 in source coordinates. This is review evidence only; no partition correction was applied."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-identity-verified-runtime-registration-pending-independent-browser-acceptance",
+        "note": "Bot10 resolved the parent/subdivision strategy and carried forward the CYBERPSYCO FMA crosswalk. Placement and isolated child selection remain subject to SIX-SIDED-PRISM and JUDGEMAN acceptance."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch9.glb",
+          "node": "occipitofrontalis--frontal--left",
+          "sha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "ta2-2056.l"
+          ],
+          "sourceLoaderNodeName": "ta2-2056l",
+          "triangles": 1598,
+          "vertices": 795,
+          "runtimeGeometrySha256": "a74b9983dd1b51354e16080e19d5d71b4b642249671f1deea88e87ca41ca8121",
+          "sourceGeometrySha256": "ab04ee7f3e1ec27d5bc74f6f10bae0c4997f46311ecf39d4b633747ec85758ed",
+          "sourceCredit": {
+            "source": "zanatomy",
+            "licence": "CC BY-SA 4.0",
+            "modified": "cleaned, decimated, AO baked"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 9 extracts eight exact independently named licensed whole-node belly subdivisions (ta2-2056.l/r, ta2-2057.l/r, ta2-2161.l/r, ta2-2163.l/r), bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. Source identity/provenance follows CYBERPSYCO ACOLYTE handoff a1210ceafe95d343de137eedde9500010b61ca8f; anatomy nomenclature, placement, and independent selection remain separate gates. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH9-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-BATCH9-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head-neck-identification",
+        "status": "runtime-registration-candidate-pending-independent-browser-acceptance",
+        "note": "Separate child identity with an authored whole-node mesh; not a duplicated parent or mirrored substitute."
+      }
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:frontal:right",
+      "name": "Frontal belly of occipitofrontalis right",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "identifiers": {
+        "ta2": "2056",
+        "ta98": "A04.1.03.004",
+        "fma": "fma318358",
+        "sideSpecificFma": "fma318360",
+        "curriculumScopeFma": "FMA:46759",
+        "latin": "m. occipitofrontalis, venter frontalis",
+        "aliases": [
+          "frontalis",
+          "frontal belly",
+          "musculus frontalis"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Frontal belly of occipitofrontalis in the forehead and upper eyelid region."
+          ],
+          "references": [
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Epicranial aponeurosis (intermediate tendon), continuing with the occipital belly."
+          ],
+          "references": [
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Fascia of the facial muscles and skin above the eyes and nose."
+          ],
+          "references": [
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Raises the eyebrows and wrinkles the forehead."
+          ],
+          "references": [
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Facial nerve (CN VII), predominantly temporal and zygomatic branches."
+          ],
+          "references": [
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "parentStrategy": {
+          "values": [
+            "Selectable subdivision of anatomy:muscle:occipitofrontalis:right; the authored whole-parent mesh remains separately selectable. Child selection excludes the parent and the opposite side.",
+            "TA2 2056 frontal belly of occipitofrontalis. Exact licensed whole node ta2-2056.r; nomenclature equivalence to adopted occipitofrontalis:frontal identity requires independent anatomy review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "relationship",
+                "subdivision"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "identityCrosswalk": {
+          "values": [
+            "TA2 2056; TA98 A04.1.03.004; FMA general fma318358; right FMA fma318360.",
+            "Curriculum scope metadata records FMA:46759; the extracted-node crosswalk is retained separately pending independent anatomical review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2056",
+              "title": "FIPAT TA2 Part 2: TA2 2056",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2056",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.004",
+              "title": "IFAA TA98 entity A04.1.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318358",
+              "title": "FMA: fma318358 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318358",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "medialCrossing": {
+          "values": [
+            "The authored whole node crosses the midline by 0.0000644703468424268 in source coordinates. This is review evidence only; no partition correction was applied."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-identity-verified-runtime-registration-pending-independent-browser-acceptance",
+        "note": "Bot10 resolved the parent/subdivision strategy and carried forward the CYBERPSYCO FMA crosswalk. Placement and isolated child selection remain subject to SIX-SIDED-PRISM and JUDGEMAN acceptance."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch9.glb",
+          "node": "occipitofrontalis--frontal--right",
+          "sha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "ta2-2056.r"
+          ],
+          "sourceLoaderNodeName": "ta2-2056r",
+          "triangles": 1598,
+          "vertices": 795,
+          "runtimeGeometrySha256": "23c53518c6254ca102bb81e0da949f230358db30319dbf417972a2056f4343a4",
+          "sourceGeometrySha256": "014b2c811c75ced47ffe2e4cce7f7e0ab28164761be4c06a014395b739ba88b7",
+          "sourceCredit": {
+            "source": "zanatomy",
+            "licence": "CC BY-SA 4.0",
+            "modified": "cleaned, decimated, AO baked"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 9 extracts eight exact independently named licensed whole-node belly subdivisions (ta2-2056.l/r, ta2-2057.l/r, ta2-2161.l/r, ta2-2163.l/r), bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. Source identity/provenance follows CYBERPSYCO ACOLYTE handoff a1210ceafe95d343de137eedde9500010b61ca8f; anatomy nomenclature, placement, and independent selection remain separate gates. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH9-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-BATCH9-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head-neck-identification",
+        "status": "runtime-registration-candidate-pending-independent-browser-acceptance",
+        "note": "Separate child identity with an authored whole-node mesh; not a duplicated parent or mirrored substitute."
+      }
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:occipital:left",
+      "name": "Occipital belly of occipitofrontalis left",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "identifiers": {
+        "ta2": "2057",
+        "ta98": "A04.1.03.005",
+        "fma": "fma318364",
+        "sideSpecificFma": "fma318368",
+        "curriculumScopeFma": "FMA:46762",
+        "latin": "m. occipitofrontalis, venter occipitalis",
+        "aliases": [
+          "occipitalis",
+          "occipital belly",
+          "musculus occipitalis"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Occipital belly of occipitofrontalis over the posterior scalp."
+          ],
+          "references": [
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Lateral two-thirds of the highest nuchal line and the mastoid process."
+          ],
+          "references": [
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Epicranial aponeurosis (intermediate tendon)."
+          ],
+          "references": [
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Draws the scalp backward and tensions the epicranial aponeurosis."
+          ],
+          "references": [
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Posterior auricular branch of the facial nerve (CN VII); the greater occipital nerve is sensory only."
+          ],
+          "references": [
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "occipital-belly-innervation-pmid-25772517",
+              "title": "Anatomical study of the occipital belly of occipitofrontalis and facial nerve branching",
+              "publisher": "PubMed",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/25772517/",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "parentStrategy": {
+          "values": [
+            "Selectable subdivision of anatomy:muscle:occipitofrontalis:left; the authored whole-parent mesh remains separately selectable. Child selection excludes the parent and the opposite side.",
+            "TA2 2057 occipital belly of occipitofrontalis. Exact licensed whole node ta2-2057.l; nomenclature equivalence to adopted occipitofrontalis:occipital identity requires independent anatomy review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "relationship",
+                "subdivision"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "identityCrosswalk": {
+          "values": [
+            "TA2 2057; TA98 A04.1.03.005; FMA general fma318364; left FMA fma318368.",
+            "Curriculum scope metadata records FMA:46762; the extracted-node crosswalk is retained separately pending independent anatomical review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-identity-verified-runtime-registration-pending-independent-browser-acceptance",
+        "note": "Bot10 resolved the parent/subdivision strategy and carried forward the CYBERPSYCO FMA crosswalk. Placement and isolated child selection remain subject to SIX-SIDED-PRISM and JUDGEMAN acceptance."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch9.glb",
+          "node": "occipitofrontalis--occipital--left",
+          "sha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "ta2-2057.l"
+          ],
+          "sourceLoaderNodeName": "ta2-2057l",
+          "triangles": 708,
+          "vertices": 350,
+          "runtimeGeometrySha256": "10b1f4a3c2b3c79d11235e1c9d5ed2e0481442646dcbd81cc92318ff9d6c0b8e",
+          "sourceGeometrySha256": "b2817c0db8336f98163f2520238fd6ee503fb26f87779821c7ff367813b60e76",
+          "sourceCredit": {
+            "source": "zanatomy",
+            "licence": "CC BY-SA 4.0",
+            "modified": "cleaned, decimated, AO baked"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 9 extracts eight exact independently named licensed whole-node belly subdivisions (ta2-2056.l/r, ta2-2057.l/r, ta2-2161.l/r, ta2-2163.l/r), bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. Source identity/provenance follows CYBERPSYCO ACOLYTE handoff a1210ceafe95d343de137eedde9500010b61ca8f; anatomy nomenclature, placement, and independent selection remain separate gates. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH9-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-BATCH9-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head-neck-identification",
+        "status": "runtime-registration-candidate-pending-independent-browser-acceptance",
+        "note": "Separate child identity with an authored whole-node mesh; not a duplicated parent or mirrored substitute."
+      }
+    },
+    {
+      "id": "anatomy:muscle:occipitofrontalis:occipital:right",
+      "name": "Occipital belly of occipitofrontalis right",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "identifiers": {
+        "ta2": "2057",
+        "ta98": "A04.1.03.005",
+        "fma": "fma318364",
+        "sideSpecificFma": "fma318366",
+        "curriculumScopeFma": "FMA:46761",
+        "latin": "m. occipitofrontalis, venter occipitalis",
+        "aliases": [
+          "occipitalis",
+          "occipital belly",
+          "musculus occipitalis"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Occipital belly of occipitofrontalis over the posterior scalp."
+          ],
+          "references": [
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Lateral two-thirds of the highest nuchal line and the mastoid process."
+          ],
+          "references": [
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Epicranial aponeurosis (intermediate tendon)."
+          ],
+          "references": [
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Draws the scalp backward and tensions the epicranial aponeurosis."
+          ],
+          "references": [
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Posterior auricular branch of the facial nerve (CN VII); the greater occipital nerve is sensory only."
+          ],
+          "references": [
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "wikipedia-occipitofrontalis",
+              "title": "Occipitofrontalis muscle (CC BY-SA 4.0; summary anatomy source)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Occipitofrontalis_muscle",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "occipital-belly-innervation-pmid-25772517",
+              "title": "Anatomical study of the occipital belly of occipitofrontalis and facial nerve branching",
+              "publisher": "PubMed",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/25772517/",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "parentStrategy": {
+          "values": [
+            "Selectable subdivision of anatomy:muscle:occipitofrontalis:right; the authored whole-parent mesh remains separately selectable. Child selection excludes the parent and the opposite side.",
+            "TA2 2057 occipital belly of occipitofrontalis. Exact licensed whole node ta2-2057.r; nomenclature equivalence to adopted occipitofrontalis:occipital identity requires independent anatomy review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "relationship",
+                "subdivision"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "identityCrosswalk": {
+          "values": [
+            "TA2 2057; TA98 A04.1.03.005; FMA general fma318364; right FMA fma318366.",
+            "Curriculum scope metadata records FMA:46761; the extracted-node crosswalk is retained separately pending independent anatomical review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2057",
+              "title": "FIPAT TA2 Part 2: TA2 2057",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2057",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.1.03.005",
+              "title": "IFAA TA98 entity A04.1.03.005",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 1 03 005%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma318364",
+              "title": "FMA: fma318364 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma318364",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-identity-verified-runtime-registration-pending-independent-browser-acceptance",
+        "note": "Bot10 resolved the parent/subdivision strategy and carried forward the CYBERPSYCO FMA crosswalk. Placement and isolated child selection remain subject to SIX-SIDED-PRISM and JUDGEMAN acceptance."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch9.glb",
+          "node": "occipitofrontalis--occipital--right",
+          "sha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "ta2-2057.r"
+          ],
+          "sourceLoaderNodeName": "ta2-2057r",
+          "triangles": 708,
+          "vertices": 350,
+          "runtimeGeometrySha256": "0ae01c76e763271b126487ac52ab2a89ef3fdda67d198b02985b4d8c29711e0d",
+          "sourceGeometrySha256": "f89abf71c1a097a5f704d05e368df6d1fd1b4dde90d2ef5735bd104a2962647a",
+          "sourceCredit": {
+            "source": "zanatomy",
+            "licence": "CC BY-SA 4.0",
+            "modified": "cleaned, decimated, AO baked"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 9 extracts eight exact independently named licensed whole-node belly subdivisions (ta2-2056.l/r, ta2-2057.l/r, ta2-2161.l/r, ta2-2163.l/r), bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. Source identity/provenance follows CYBERPSYCO ACOLYTE handoff a1210ceafe95d343de137eedde9500010b61ca8f; anatomy nomenclature, placement, and independent selection remain separate gates. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH9-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-BATCH9-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head-neck-identification",
+        "status": "runtime-registration-candidate-pending-independent-browser-acceptance",
+        "note": "Separate child identity with an authored whole-node mesh; not a duplicated parent or mirrored substitute."
+      }
+    },
+    {
+      "id": "anatomy:muscle:digastric:anterior:left",
+      "name": "Anterior belly of digastric left",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "identifiers": {
+        "ta2": "2161",
+        "ta98": "A04.2.03.003",
+        "fma": "fma46302",
+        "sideSpecificFma": "fma46305",
+        "curriculumScopeFma": null,
+        "latin": "m. digastricus, venter anterior",
+        "aliases": [
+          "anterior belly of digastric",
+          "anterior digastric belly"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Anterior belly in the floor of the mouth, extending from the mandible toward the hyoid."
+          ],
+          "references": [
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Digastric fossa of the mandible near the midline."
+          ],
+          "references": [
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Intermediate tendon tethered to the hyoid bone."
+          ],
+          "references": [
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Raises the hyoid and assists opening the jaw."
+          ],
+          "references": [
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Nerve to mylohyoid, a branch of the mandibular division of the trigeminal nerve (CN V3)."
+          ],
+          "references": [
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "parentStrategy": {
+          "values": [
+            "Selectable subdivision of anatomy:muscle:digastric:left; the authored whole-parent mesh remains separately selectable. Child selection excludes the parent and the opposite side.",
+            "TA2 2161 anterior belly of digastric. Exact licensed whole node ta2-2161.l."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "relationship",
+                "subdivision"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "identityCrosswalk": {
+          "values": [
+            "TA2 2161; TA98 A04.2.03.003; FMA general fma46302; left FMA fma46305.",
+            "Curriculum scope metadata records no side-specific FMA; the extracted-node crosswalk is retained separately pending independent anatomical review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-identity-verified-runtime-registration-pending-independent-browser-acceptance",
+        "note": "Bot10 resolved the parent/subdivision strategy and carried forward the CYBERPSYCO FMA crosswalk. Placement and isolated child selection remain subject to SIX-SIDED-PRISM and JUDGEMAN acceptance."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch9.glb",
+          "node": "digastric--anterior--left",
+          "sha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "ta2-2161.l"
+          ],
+          "sourceLoaderNodeName": "ta2-2161l",
+          "triangles": 300,
+          "vertices": 152,
+          "runtimeGeometrySha256": "df4488d3913d1a4e4a5af4da27e270ae2eeec4dfa8e2e5714f0e40eca15379f9",
+          "sourceGeometrySha256": "881f694444597e7f0b7723044093008f2598bd3579763c3cd2cd8a90681530cc",
+          "sourceCredit": {
+            "source": "zanatomy",
+            "licence": "CC BY-SA 4.0",
+            "modified": "cleaned, decimated, AO baked"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 9 extracts eight exact independently named licensed whole-node belly subdivisions (ta2-2056.l/r, ta2-2057.l/r, ta2-2161.l/r, ta2-2163.l/r), bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. Source identity/provenance follows CYBERPSYCO ACOLYTE handoff a1210ceafe95d343de137eedde9500010b61ca8f; anatomy nomenclature, placement, and independent selection remain separate gates. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH9-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-BATCH9-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head-neck-identification",
+        "status": "runtime-registration-candidate-pending-independent-browser-acceptance",
+        "note": "Separate child identity with an authored whole-node mesh; not a duplicated parent or mirrored substitute."
+      }
+    },
+    {
+      "id": "anatomy:muscle:digastric:anterior:right",
+      "name": "Anterior belly of digastric right",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "identifiers": {
+        "ta2": "2161",
+        "ta98": "A04.2.03.003",
+        "fma": "fma46302",
+        "sideSpecificFma": "fma46304",
+        "curriculumScopeFma": null,
+        "latin": "m. digastricus, venter anterior",
+        "aliases": [
+          "anterior belly of digastric",
+          "anterior digastric belly"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Anterior belly in the floor of the mouth, extending from the mandible toward the hyoid."
+          ],
+          "references": [
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Digastric fossa of the mandible near the midline."
+          ],
+          "references": [
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Intermediate tendon tethered to the hyoid bone."
+          ],
+          "references": [
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Raises the hyoid and assists opening the jaw."
+          ],
+          "references": [
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Nerve to mylohyoid, a branch of the mandibular division of the trigeminal nerve (CN V3)."
+          ],
+          "references": [
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "parentStrategy": {
+          "values": [
+            "Selectable subdivision of anatomy:muscle:digastric:right; the authored whole-parent mesh remains separately selectable. Child selection excludes the parent and the opposite side.",
+            "TA2 2161 anterior belly of digastric. Exact licensed whole node ta2-2161.r."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "relationship",
+                "subdivision"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "identityCrosswalk": {
+          "values": [
+            "TA2 2161; TA98 A04.2.03.003; FMA general fma46302; right FMA fma46304.",
+            "Curriculum scope metadata records no side-specific FMA; the extracted-node crosswalk is retained separately pending independent anatomical review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2161",
+              "title": "FIPAT TA2 Part 2: TA2 2161",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2161",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.003",
+              "title": "IFAA TA98 entity A04.2.03.003",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 003%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46302",
+              "title": "FMA: fma46302 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46302",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-identity-verified-runtime-registration-pending-independent-browser-acceptance",
+        "note": "Bot10 resolved the parent/subdivision strategy and carried forward the CYBERPSYCO FMA crosswalk. Placement and isolated child selection remain subject to SIX-SIDED-PRISM and JUDGEMAN acceptance."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch9.glb",
+          "node": "digastric--anterior--right",
+          "sha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "ta2-2161.r"
+          ],
+          "sourceLoaderNodeName": "ta2-2161r",
+          "triangles": 300,
+          "vertices": 152,
+          "runtimeGeometrySha256": "f8dab00b3cca69b4267b800694be4223c02eed4fbb7347c4e42cc1dcb3d8187f",
+          "sourceGeometrySha256": "69a7e89d444183fcb1ad605bbda30e19f1db42db0f0ac4968fce166d5e22e343",
+          "sourceCredit": {
+            "source": "zanatomy",
+            "licence": "CC BY-SA 4.0",
+            "modified": "cleaned, decimated, AO baked"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 9 extracts eight exact independently named licensed whole-node belly subdivisions (ta2-2056.l/r, ta2-2057.l/r, ta2-2161.l/r, ta2-2163.l/r), bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. Source identity/provenance follows CYBERPSYCO ACOLYTE handoff a1210ceafe95d343de137eedde9500010b61ca8f; anatomy nomenclature, placement, and independent selection remain separate gates. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH9-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-BATCH9-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head-neck-identification",
+        "status": "runtime-registration-candidate-pending-independent-browser-acceptance",
+        "note": "Separate child identity with an authored whole-node mesh; not a duplicated parent or mirrored substitute."
+      }
+    },
+    {
+      "id": "anatomy:muscle:digastric:posterior:left",
+      "name": "Posterior belly of digastric left",
+      "laterality": "left",
+      "designation": "scope-review",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "identifiers": {
+        "ta2": "2163",
+        "ta98": "A04.2.03.004",
+        "fma": "fma46303",
+        "sideSpecificFma": "fma46307",
+        "curriculumScopeFma": null,
+        "latin": "m. digastricus, venter posterior",
+        "aliases": [
+          "posterior belly of digastric",
+          "posterior digastric belly"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Posterior belly extending from the mastoid region toward the hyoid in the lateral neck."
+          ],
+          "references": [
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Mastoid notch of the temporal bone."
+          ],
+          "references": [
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Intermediate tendon tethered to the hyoid bone."
+          ],
+          "references": [
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Raises the hyoid and assists opening the jaw."
+          ],
+          "references": [
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "parentStrategy": {
+          "values": [
+            "Selectable subdivision of anatomy:muscle:digastric:left; the authored whole-parent mesh remains separately selectable. Child selection excludes the parent and the opposite side.",
+            "TA2 2163 posterior belly of digastric. Exact licensed whole node ta2-2163.l."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "relationship",
+                "subdivision"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "identityCrosswalk": {
+          "values": [
+            "TA2 2163; TA98 A04.2.03.004; FMA general fma46303; left FMA fma46307.",
+            "Curriculum scope metadata records no side-specific FMA; the extracted-node crosswalk is retained separately pending independent anatomical review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-identity-verified-runtime-registration-pending-independent-browser-acceptance",
+        "note": "Bot10 resolved the parent/subdivision strategy and carried forward the CYBERPSYCO FMA crosswalk. Placement and isolated child selection remain subject to SIX-SIDED-PRISM and JUDGEMAN acceptance."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch9.glb",
+          "node": "digastric--posterior--left",
+          "sha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e",
+          "laterality": "left",
+          "sourceNodeNames": [
+            "ta2-2163.l"
+          ],
+          "sourceLoaderNodeName": "ta2-2163l",
+          "triangles": 346,
+          "vertices": 173,
+          "runtimeGeometrySha256": "023f1843441a5eee4d32b6d2cd4af14b052ac8dab1459209421cd2323a48cb5b",
+          "sourceGeometrySha256": "62e51b31abbed984cda426cb93efdca36135b617ab72ddc557459dfbd304c744",
+          "sourceCredit": {
+            "source": "zanatomy",
+            "licence": "CC BY-SA 4.0",
+            "modified": "cleaned, decimated, AO baked"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 9 extracts eight exact independently named licensed whole-node belly subdivisions (ta2-2056.l/r, ta2-2057.l/r, ta2-2161.l/r, ta2-2163.l/r), bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. Source identity/provenance follows CYBERPSYCO ACOLYTE handoff a1210ceafe95d343de137eedde9500010b61ca8f; anatomy nomenclature, placement, and independent selection remain separate gates. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH9-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-BATCH9-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head-neck-identification",
+        "status": "runtime-registration-candidate-pending-independent-browser-acceptance",
+        "note": "Separate child identity with an authored whole-node mesh; not a duplicated parent or mirrored substitute."
+      }
+    },
+    {
+      "id": "anatomy:muscle:digastric:posterior:right",
+      "name": "Posterior belly of digastric right",
+      "laterality": "right",
+      "designation": "scope-review",
+      "classification": "authored-whole-belly-node-terminology-id",
+      "identifiers": {
+        "ta2": "2163",
+        "ta98": "A04.2.03.004",
+        "fma": "fma46303",
+        "sideSpecificFma": "fma46306",
+        "curriculumScopeFma": null,
+        "latin": "m. digastricus, venter posterior",
+        "aliases": [
+          "posterior belly of digastric",
+          "posterior digastric belly"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "Posterior belly extending from the mastoid region toward the hyoid in the lateral neck."
+          ],
+          "references": [
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "location"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Mastoid notch of the temporal bone."
+          ],
+          "references": [
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "origin"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Intermediate tendon tethered to the hyoid bone."
+          ],
+          "references": [
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "insertion"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "Raises the hyoid and assists opening the jaw."
+          ],
+          "references": [
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "action"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Facial nerve (CN VII)."
+          ],
+          "references": [
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ttuhscep-antneck",
+              "title": "Head and Neck Muscle Tables: digastric",
+              "publisher": "Texas Tech University Health Sciences Center El Paso",
+              "url": "https://anatomy.ttuhscep.edu/nervous_system/antneck_tables.html",
+              "supports": [
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "parentStrategy": {
+          "values": [
+            "Selectable subdivision of anatomy:muscle:digastric:right; the authored whole-parent mesh remains separately selectable. Child selection excludes the parent and the opposite side.",
+            "TA2 2163 posterior belly of digastric. Exact licensed whole node ta2-2163.r."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "relationship",
+                "subdivision"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "relationship"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "identityCrosswalk": {
+          "values": [
+            "TA2 2163; TA98 A04.2.03.004; FMA general fma46303; right FMA fma46306.",
+            "Curriculum scope metadata records no side-specific FMA; the extracted-node crosswalk is retained separately pending independent anatomical review."
+          ],
+          "references": [
+            {
+              "id": "bot1-HEPHESTUS-extraction-handoff-a1210ce",
+              "title": "CYBERPSYCO ACOLYTE — HEPHESTUS extraction handoff, commit a1210ceafe95d343de137eedde9500010b61ca8f",
+              "publisher": "Bot1.2 / CYBERPSYCO ACOLYTE",
+              "url": "https://github.com/an-atomized/an-atomized/commit/a1210ceafe95d343de137eedde9500010b61ca8f",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2163",
+              "title": "FIPAT TA2 Part 2: TA2 2163",
+              "publisher": "FIPAT / Dalhousie University",
+              "url": "https://ta2viewer.openanatomy.org/?id=2163",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta98-A04.2.03.004",
+              "title": "IFAA TA98 entity A04.2.03.004",
+              "publisher": "IFAA / Universite de Fribourg",
+              "url": "https://ifaa.unifr.ch/Public/EntryPage/TA98%20Tree/Entity%20TA98%20EN/04 2 03 004%20Entity%20TA98%20EN.htm",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-fma46303",
+              "title": "FMA: fma46303 (OLS4)",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma46303",
+              "supports": [
+                "name"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "sourceVerification": {
+        "status": "anatomy-identity-verified-runtime-registration-pending-independent-browser-acceptance",
+        "note": "Bot10 resolved the parent/subdivision strategy and carried forward the CYBERPSYCO FMA crosswalk. Placement and isolated child selection remain subject to SIX-SIDED-PRISM and JUDGEMAN acceptance."
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch9.glb",
+          "node": "digastric--posterior--right",
+          "sha256": "9c0ee70d86eea6c7eb4aedeb32a34ed99d77e72d7589b4ecb3f251a7622da16e",
+          "laterality": "right",
+          "sourceNodeNames": [
+            "ta2-2163.r"
+          ],
+          "sourceLoaderNodeName": "ta2-2163r",
+          "triangles": 346,
+          "vertices": 173,
+          "runtimeGeometrySha256": "f47d7e9d147478449d7657cd8f82d93e1850791169e33f4b546d49a52af338bb",
+          "sourceGeometrySha256": "902afa0918b6b60f02d640aedb26943d295b76d871ca6d095c0325e9ac8c9a8a",
+          "sourceCredit": {
+            "source": "zanatomy",
+            "licence": "CC BY-SA 4.0",
+            "modified": "cleaned, decimated, AO baked"
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 9 extracts eight exact independently named licensed whole-node belly subdivisions (ta2-2056.l/r, ta2-2057.l/r, ta2-2161.l/r, ta2-2163.l/r), bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. Source identity/provenance follows CYBERPSYCO ACOLYTE handoff a1210ceafe95d343de137eedde9500010b61ca8f; anatomy nomenclature, placement, and independent selection remain separate gates. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH9-CREDITS.md. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-BATCH9-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head-neck-identification",
+        "status": "runtime-registration-candidate-pending-independent-browser-acceptance",
+        "note": "Separate child identity with an authored whole-node mesh; not a duplicated parent or mirrored substitute."
+      }
+    }
+  ]
+}

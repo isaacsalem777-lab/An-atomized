@@ -1,0 +1,370 @@
+{
+  "schemaVersion": "m3.bot2.biceps-femoris-heads-batch1.manifest/1.0",
+  "generated": "2026-11-27",
+  "directiveAcknowledgement": "ACCELERATION DIRECTIVE ACTIVE \u2014 Issued November 27, 2026, at 12:30 PM.",
+  "author": "HEPHESTUS / Bot2",
+  "assetId": "m3-biceps-femoris-heads-batch1",
+  "status": "geometry-candidate-independent-review-pending",
+  "runtimePath": "/assets/anatomy/muscular/m3-biceps-femoris-heads-batch1.glb",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Llu\u00eds Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream attribution also requires BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 biceps-femoris-heads-batch1 exports exact named FBX mesh nodes identified by CYBERPSYCO ACOLYTE evidence (0d2d918a58661b94aef11f14278b7ca9995f1243), bakes the accepted uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "bytes": 37343180,
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "license": "CC-BY-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693",
+    "projectUrl": "https://github.com/LluisV/Z-Anatomy",
+    "retrieved": "2026-11-25"
+  },
+  "sourceEvidence": {
+    "worktree": "local source worktree omitted",
+    "commit": "0d2d918a58661b94aef11f14278b7ca9995f1243",
+    "file": "docs/m3/inventory/LIMB-HAND-FOOT-TORSO-GEOMETRY-EVIDENCE.json",
+    "sha256": "5fdb8a9f00a2a5e693f832136c7db3a91060734668541bfd343d7512876da6f1",
+    "generated": "2026-11-27"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full Z-Anatomy FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceBoundsMin": [
+      -33.539038449525826,
+      0.6449318190969247,
+      -13.111310730363641
+    ],
+    "sourceBoundsMax": [
+      33.53905275464057,
+      170.75752564048608,
+      13.743237803233328
+    ],
+    "sourceCenter": [
+      7.152557373046875e-06,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetBoundsMin": [
+      -0.8099575042724609,
+      -2.0529887676239014,
+      -0.3026498854160309
+    ],
+    "targetBoundsMax": [
+      0.8099575042724609,
+      2.0527637004852295,
+      0.30274587869644165
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      4.79966402053833e-05
+    ],
+    "translation": [
+      -1.726305467925147e-07,
+      -2.068554519391813,
+      -0.007577941218998163
+    ],
+    "orientation": "source +Y up/+Z anterior maps to target +Y up/+Z anterior; no axis swap or rotation",
+    "matrixRowMajor": [
+      [
+        0.02413549976446772,
+        0,
+        0,
+        -1.726305467925147e-07
+      ],
+      [
+        0,
+        0.02413549976446772,
+        0,
+        -2.068554519391813
+      ],
+      [
+        0,
+        0,
+        0.02413549976446772,
+        -0.007577941218998163
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "bakedIntoVertexPositions": true,
+    "skeletonPath": "public/assets/anatomy/bodyparts3d/skeleton-3.0/skeleton.glb"
+  },
+  "runtime": {
+    "path": "/assets/anatomy/muscular/m3-biceps-femoris-heads-batch1.glb",
+    "bytes": 1404988,
+    "sha256": "a56bdf81f474b9ebafdaecb4040bfdf2a4b9041d1a25097340291d3759455fbd"
+  },
+  "validation": {
+    "meshCount": 4,
+    "triangleTotal": 19468,
+    "acceptedM2SourceOverlap": [],
+    "authoredWholeNodeSource": true,
+    "arbitraryPartition": false,
+    "mirroredSubstitute": false,
+    "syntheticSubstitute": false
+  },
+  "reviewGates": {
+    "status": "pending-independent-review",
+    "placementAndSelectionOwner": "SIX-SIDED-PRISM",
+    "integrationOwner": "SOVERIGNSPUNISHMENT (Bot10)",
+    "coverageOwner": "SOVERIGNSPUNISHMENT / coverage owner",
+    "blockers": [
+      "Independent anatomy, placement, and selection review required before runtime registration.",
+      "Runtime registration and playable coverage claims remain blocked until Bot10 integration and review gates pass.",
+      "No candidate modification, lesson wiring, or coverage inventory edit is included in this geometry-only contribution."
+    ]
+  },
+  "evidence": {
+    "sourceMappingPath": "docs/m3/inventory/biceps-femoris-heads-batch1-source-mapping.json",
+    "sourceMappingSha256": "8031f243569afd6b549e154bf8f4543e12c3f50646da029042bea8996a26142e",
+    "coveragePath": "docs/m3/inventory/head-neck-coverage.json",
+    "coverageSha256": "9b4ff718374f70829f488238d4657d6d2670714548f73a8b7a0cd57a288a644c",
+    "licenseFileSha256": "af62c06f620b9da20138e4c22a3f56565482dd058266540994ace97a4e24b693"
+  },
+  "meshes": [
+    {
+      "structureId": "anatomy:muscle:biceps-femoris:long:left",
+      "assetId": "m3-biceps-femoris-heads-batch1:biceps-femoris--long--left",
+      "nodeName": "biceps-femoris--long--left",
+      "name": "Long head of biceps femoris",
+      "fma": "fma22356",
+      "laterality": "left",
+      "region": "leg",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact authored head node exported as independent record; whole biceps femoris union remains a separate delivered identity.",
+      "sourceNodes": [
+        {
+          "name": "Long_head_of_biceps_femorisl",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Posterior_compartment_of_thighg/Long_head_of_biceps_femorisl",
+          "triangles": 7258,
+          "vertices": 21774,
+          "sourceGeometrySha256": "b6ea964d3342328772424a9963d1e064954e0e8fe7cd3ab1dffc4337eeb1e68b",
+          "geometrySha256": "11ca8f8d548e9aedf3cfb9898b05b37ad2d1772bc0dcd3edb782c558fdab2853",
+          "boundsMin": [
+            0.12080337107181549,
+            -1.1157549619674683,
+            -0.19250176846981049
+          ],
+          "boundsMax": [
+            0.30965179204940796,
+            -0.08901596814393997,
+            -0.05775966867804527
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 7258,
+      "vertices": 21774,
+      "geometrySha256": "11ca8f8d548e9aedf3cfb9898b05b37ad2d1772bc0dcd3edb782c558fdab2853",
+      "boundsMin": [
+        0.12080337107181549,
+        -1.1157549619674683,
+        -0.19250176846981049
+      ],
+      "boundsMax": [
+        0.30965179204940796,
+        -0.08901596814393997,
+        -0.05775966867804527
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "11ca8f8d548e9aedf3cfb9898b05b37ad2d1772bc0dcd3edb782c558fdab2853",
+      "runtimeTriangles": 7258,
+      "runtimeBoundsMin": [
+        0.12080337107181549,
+        -1.1157549619674683,
+        -0.19250176846981049
+      ],
+      "runtimeBoundsMax": [
+        0.30965179204940796,
+        -0.08901596814393997,
+        -0.05775966867804527
+      ],
+      "runtimeSignedCenterX": 0.21522758156061172
+    },
+    {
+      "structureId": "anatomy:muscle:biceps-femoris:short:left",
+      "assetId": "m3-biceps-femoris-heads-batch1:biceps-femoris--short--left",
+      "nodeName": "biceps-femoris--short--left",
+      "name": "Short head of biceps femoris",
+      "fma": "fma22356",
+      "laterality": "left",
+      "region": "leg",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact authored head node exported as independent record; whole biceps femoris union remains a separate delivered identity.",
+      "sourceNodes": [
+        {
+          "name": "Short_head_of_biceps_femorisl",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Posterior_compartment_of_thighg/Short_head_of_biceps_femorisl",
+          "triangles": 2476,
+          "vertices": 7428,
+          "sourceGeometrySha256": "eb8a56760f5036c342636d8fb024579adfac13008284a13e1aa414b7dfac46f9",
+          "geometrySha256": "8052a6615e1d98e24ee31fb3a35beb7b580a216a2e64625d539b203e36f88152",
+          "boundsMin": [
+            0.2091950625181198,
+            -1.0954025983810425,
+            -0.1429644376039505
+          ],
+          "boundsMax": [
+            0.2981254756450653,
+            -0.3680819571018219,
+            -0.0418846495449543
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 2476,
+      "vertices": 7428,
+      "geometrySha256": "8052a6615e1d98e24ee31fb3a35beb7b580a216a2e64625d539b203e36f88152",
+      "boundsMin": [
+        0.2091950625181198,
+        -1.0954025983810425,
+        -0.1429644376039505
+      ],
+      "boundsMax": [
+        0.2981254756450653,
+        -0.3680819571018219,
+        -0.0418846495449543
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "8052a6615e1d98e24ee31fb3a35beb7b580a216a2e64625d539b203e36f88152",
+      "runtimeTriangles": 2476,
+      "runtimeBoundsMin": [
+        0.2091950625181198,
+        -1.0954025983810425,
+        -0.1429644376039505
+      ],
+      "runtimeBoundsMax": [
+        0.2981254756450653,
+        -0.3680819571018219,
+        -0.0418846495449543
+      ],
+      "runtimeSignedCenterX": 0.25366026908159256
+    },
+    {
+      "structureId": "anatomy:muscle:biceps-femoris:long:right",
+      "assetId": "m3-biceps-femoris-heads-batch1:biceps-femoris--long--right",
+      "nodeName": "biceps-femoris--long--right",
+      "name": "Long head of biceps femoris",
+      "fma": "fma22356",
+      "laterality": "right",
+      "region": "leg",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact authored head node exported as independent record; whole biceps femoris union remains a separate delivered identity.",
+      "sourceNodes": [
+        {
+          "name": "Long_head_of_biceps_femorisr",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Posterior_compartment_of_thighg/Long_head_of_biceps_femorisr",
+          "triangles": 7258,
+          "vertices": 21774,
+          "sourceGeometrySha256": "a5ddadb82b6415420696b68b6b12d1e31301e15945ae165ce4b98ede7fcac11d",
+          "geometrySha256": "58c2e35287d74ed75d9e6f6c85406024fc4836d65ca902b8b84b2c80e63f212d",
+          "boundsMin": [
+            -0.3096519708633423,
+            -1.1157547235488892,
+            -0.19250176846981049
+          ],
+          "boundsMax": [
+            -0.12080356478691101,
+            -0.08901633322238922,
+            -0.05775972455739975
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 7258,
+      "vertices": 21774,
+      "geometrySha256": "58c2e35287d74ed75d9e6f6c85406024fc4836d65ca902b8b84b2c80e63f212d",
+      "boundsMin": [
+        -0.3096519708633423,
+        -1.1157547235488892,
+        -0.19250176846981049
+      ],
+      "boundsMax": [
+        -0.12080356478691101,
+        -0.08901633322238922,
+        -0.05775972455739975
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "58c2e35287d74ed75d9e6f6c85406024fc4836d65ca902b8b84b2c80e63f212d",
+      "runtimeTriangles": 7258,
+      "runtimeBoundsMin": [
+        -0.3096519708633423,
+        -1.1157547235488892,
+        -0.19250176846981049
+      ],
+      "runtimeBoundsMax": [
+        -0.12080356478691101,
+        -0.08901633322238922,
+        -0.05775972455739975
+      ],
+      "runtimeSignedCenterX": 0.21522776782512665
+    },
+    {
+      "structureId": "anatomy:muscle:biceps-femoris:short:right",
+      "assetId": "m3-biceps-femoris-heads-batch1:biceps-femoris--short--right",
+      "nodeName": "biceps-femoris--short--right",
+      "name": "Short head of biceps femoris",
+      "fma": "fma22356",
+      "laterality": "right",
+      "region": "leg",
+      "classification": "geometry-ready-for-extraction",
+      "anatomyBasis": "Exact authored head node exported as independent record; whole biceps femoris union remains a separate delivered identity.",
+      "sourceNodes": [
+        {
+          "name": "Short_head_of_biceps_femorisr",
+          "nodePath": "Muscular_system_of_lower_limbg/Muscles_of_lower_limbg/Posterior_compartment_of_thighg/Short_head_of_biceps_femorisr",
+          "triangles": 2476,
+          "vertices": 7428,
+          "sourceGeometrySha256": "6b1a026cb053678571228d4ce37eedef5d16f968a73ff87f9174eda672bccc1a",
+          "geometrySha256": "a9c92cd2957675a70797e8c795239b94f23cd107c0233713bdff5a4f9a03bf1c",
+          "boundsMin": [
+            -0.29812565445899963,
+            -1.0954022407531738,
+            -0.1429644674062729
+          ],
+          "boundsMax": [
+            -0.20919527113437653,
+            -0.3680819571018219,
+            -0.04188471660017967
+          ],
+          "overlapsAcceptedM2Source": false
+        }
+      ],
+      "triangles": 2476,
+      "vertices": 7428,
+      "geometrySha256": "a9c92cd2957675a70797e8c795239b94f23cd107c0233713bdff5a4f9a03bf1c",
+      "boundsMin": [
+        -0.29812565445899963,
+        -1.0954022407531738,
+        -0.1429644674062729
+      ],
+      "boundsMax": [
+        -0.20919527113437653,
+        -0.3680819571018219,
+        -0.04188471660017967
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "a9c92cd2957675a70797e8c795239b94f23cd107c0233713bdff5a4f9a03bf1c",
+      "runtimeTriangles": 2476,
+      "runtimeBoundsMin": [
+        -0.29812565445899963,
+        -1.0954022407531738,
+        -0.1429644674062729
+      ],
+      "runtimeBoundsMax": [
+        -0.20919527113437653,
+        -0.3680819571018219,
+        -0.04188471660017967
+      ],
+      "runtimeSignedCenterX": 0.2536604627966881
+    }
+  ]
+}

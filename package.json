@@ -1,0 +1,48 @@
+{
+  "name": "an-atomized",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b --pretty false",
+    "verify:m3-head-neck": "node scripts/verify-m3-head-neck-integration.mjs",
+    "verify:bot3-checkpoint-keys": "node scripts/verify-bot3-checkpoint-keys.mjs",
+    "build:muscular-assets": "node scripts/build-muscular-assets.mjs",
+    "validate:muscular-assets": "node scripts/validate-muscular-assets.mjs",
+    "audit:static-budget": "node scripts/audit-static-budget.mjs",
+    "test:budget": "node --test scripts/audit-static-budget.test.mjs",
+    "verify:bot8-render": "node scripts/verify-bot8-render-contract.mjs",
+    "verify:bot8-gesture": "node scripts/verify-bot8-gesture-compat.mjs",
+    "verify:bot8-eleven": "node scripts/verify-bot8-eleven-targets.mjs",
+    "verify:bot8-regional-limb": "node scripts/verify-bot8-regional-limb-selection.mjs",
+    "plan:muscular-regions": "node scripts/plan-muscular-regions.mjs",
+    "test:bot9-loading": "playwright test --config=playwright.bot9-loading.config.ts",
+    "test:e2e": "playwright test",
+    "test:gestures:unit": "playwright test --config=playwright.gestures-unit.config.ts --workers=1",
+    "test:gestures": "playwright test --config=playwright.gestures.config.ts --workers=1",
+    "test:gestures:webcam": "playwright test --config=playwright.gestures-webcam.config.ts --workers=1",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.2.3",
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.17.10",
+    "framer-motion": "^11.11.17",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/three": "^0.170.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.1"
+  }
+}

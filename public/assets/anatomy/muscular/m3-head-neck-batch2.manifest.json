@@ -1,0 +1,150 @@
+{
+  "dataset": "Z-Anatomy MuscularSystem100 (PC-Version)",
+  "assetId": "m3-head-neck-batch2",
+  "version": "1.0.0",
+  "generatedBy": "scripts/build-head-neck-batch2.mjs",
+  "purpose": "Bot2 geometry discovery batch 2: required whole-muscle cricothyroid instances for Bot10 review; not an approved runtime manifest.",
+  "readiness": "geometry-candidate-batch-2",
+  "retrieved": "2026-11-26",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "licenseId": "z-anatomy-cc-by-sa-4.0",
+  "credit": "Derived from Z-Anatomy MuscularSystem100 (PC-Version), created by Lluís Vinent Juanico and contributors, licensed CC BY-SA 4.0. Upstream also requires attribution to BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan. Bot2 extracted the named oblique and straight parts of cricothyroid, merged each true part pair into its whole bilateral muscle identity, baked the accepted M2 uniform center-scale alignment into BodyParts3D skeleton coordinates, and assigned a viewer-neutral material. No synthetic geometry, arbitrary mesh partition, proprietary asset, or runtime implementation is included.",
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279",
+    "bytes": 37343180,
+    "licenseFile": "UPSTREAM-LICENSE.txt",
+    "licenseFileUrl": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/license.txt"
+  },
+  "evidence": {
+    "availabilitySha256": "5e916ee293b052457554ff2dd11f8a1afbc3b273f15aebc5524247dca4672bd8",
+    "inventorySha256": "6fbd079b0e36c0dc051d33e8d11c4dc5561b941380005e16bd1bbd48fdbf1f7c",
+    "coverageSha256": "2d042cb8004e065134dfc576c4b19e8657d9ac2b8dadce912c3eb35733aa4eb8"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ],
+    "bakedIntoVertexPositions": true
+  },
+  "runtime": {
+    "url": "/assets/anatomy/muscular/m3-head-neck-batch2.glb",
+    "bytes": 468400,
+    "sha256": "cfed42dee30f0bea30adc827163cb2ea94eeed291adfff0ad230915c97d779f7"
+  },
+  "validation": {
+    "expectedMeshes": 2,
+    "expectedTriangles": 6480,
+    "acceptedM2SourceOverlap": [],
+    "nonFinitePositions": 0,
+    "syntheticGeometry": false,
+    "arbitraryPartition": false,
+    "subdivisionMerge": "oblique part + straight part = whole cricothyroid, per TA/FMA"
+  },
+  "meshes": [
+    {
+      "structureId": "anatomy:muscle:cricothyroid:left",
+      "assetId": "m3-head-neck:cricothyroid--left",
+      "nodeName": "cricothyroid--left",
+      "sourceNodeNames": [
+        "Oblique_part_of_cricothyroid_musclel",
+        "Straight_part_of_cricothyroid_musclel"
+      ],
+      "sourceNodePaths": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_musclel",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_musclel"
+      ],
+      "sourcePartTriangles": [
+        2060,
+        1180
+      ],
+      "classification": "whole-muscle-from-true-named-parts",
+      "laterality": "left",
+      "triangles": 3240,
+      "vertices": 9720,
+      "geometrySha256": "aabe87cc22e96b5843b4c69d7af311379d98c905de912ebf3050cc79ccae205e",
+      "boundsMin": [
+        0.005517981015145779,
+        1.4524998664855957,
+        0.003476622048765421
+      ],
+      "boundsMax": [
+        0.03314642608165741,
+        1.487414836883545,
+        0.04171767830848694
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "aabe87cc22e96b5843b4c69d7af311379d98c905de912ebf3050cc79ccae205e",
+      "runtimeTriangles": 3240,
+      "runtimeBoundsMin": [
+        0.005517981015145779,
+        1.4524998664855957,
+        0.003476622048765421
+      ],
+      "runtimeBoundsMax": [
+        0.03314642608165741,
+        1.487414836883545,
+        0.04171767830848694
+      ],
+      "runtimeSignedCenterX": 0.019332203548401594
+    },
+    {
+      "structureId": "anatomy:muscle:cricothyroid:right",
+      "assetId": "m3-head-neck:cricothyroid--right",
+      "nodeName": "cricothyroid--right",
+      "sourceNodeNames": [
+        "Oblique_part_of_cricothyroid_muscler",
+        "Straight_part_of_cricothyroid_muscler"
+      ],
+      "sourceNodePaths": [
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Oblique_part_of_cricothyroid_muscler",
+        "Cervical_part_of_muscular_systemg/Muscles_of_neckg/Laryngeal_musclesg/Straight_part_of_cricothyroid_muscler"
+      ],
+      "sourcePartTriangles": [
+        2060,
+        1180
+      ],
+      "classification": "whole-muscle-from-true-named-parts",
+      "laterality": "right",
+      "triangles": 3240,
+      "vertices": 9720,
+      "geometrySha256": "d3ceb6412564d3716431d427d546536f8aced0443558ad5d9e4427728032e38a",
+      "boundsMin": [
+        -0.033146608620882034,
+        1.452499508857727,
+        0.003476622747257352
+      ],
+      "boundsMax": [
+        -0.005518163554370403,
+        1.487414836883545,
+        0.04171767830848694
+      ],
+      "overlapsAcceptedM2Source": false,
+      "licenseId": "z-anatomy-cc-by-sa-4.0",
+      "runtimeGeometrySha256": "d3ceb6412564d3716431d427d546536f8aced0443558ad5d9e4427728032e38a",
+      "runtimeTriangles": 3240,
+      "runtimeBoundsMin": [
+        -0.033146608620882034,
+        1.452499508857727,
+        0.003476622747257352
+      ],
+      "runtimeBoundsMax": [
+        -0.005518163554370403,
+        1.487414836883545,
+        0.04171767830848694
+      ],
+      "runtimeSignedCenterX": 0.01933238608762622
+    }
+  ]
+}

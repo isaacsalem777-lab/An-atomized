@@ -1,0 +1,518 @@
+{
+  "bundle": "m3-head-neck-batch8",
+  "generatedBy": "scripts/build-head-neck-batch8-records.mjs",
+  "count": 1,
+  "geometrySha256": "0b0aeaebffb3f64b74a1479c81ba8e06b2015805fabeec7ef2e3d86f9767065f",
+  "unsupportedFieldCount": 0,
+  "unsupportedFields": [],
+  "records": [
+    {
+      "id": "anatomy:muscle:transversus-menti:unpaired",
+      "name": "Transversus menti",
+      "laterality": "unpaired",
+      "designation": "pending-owner-inventory-reconciliation",
+      "classification": "continuous-midline-authoured-whole-node-terminology-id",
+      "identifiers": {
+        "ta2": "2077",
+        "ta98": "A04.1.03.027",
+        "fma": "fma49080",
+        "latin": "m. transversus menti",
+        "sourceNotesOnlyFma": {
+          "right": "fma49083",
+          "left": "fma49084"
+        },
+        "retiredRequiredIds": [
+          "anatomy:muscle:transversus-menti:left",
+          "anatomy:muscle:transversus-menti:right"
+        ],
+        "aliases": [
+          "transverse muscle of the chin",
+          "m. transversus menti"
+        ]
+      },
+      "facts": {
+        "location": {
+          "values": [
+            "A variable superficial band under the chin, crossing between the paired depressor anguli oris muscles superficial to platysma."
+          ],
+          "references": [
+            {
+              "id": "transversus-menti-s0717-95022013000400040",
+              "title": "Transversus Menti Muscle in a Thai Cadaver",
+              "publisher": "International Journal of Morphology",
+              "url": "https://www.scielo.cl/scielo.php?pid=S0717-95022013000400040&script=sci_arttext",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "origin": {
+          "values": [
+            "Fibers connect with the depressor anguli oris along the mandibular oblique line on both sides."
+          ],
+          "references": [
+            {
+              "id": "transversus-menti-s0717-95022013000400040",
+              "title": "Transversus Menti Muscle in a Thai Cadaver",
+              "publisher": "International Journal of Morphology",
+              "url": "https://www.scielo.cl/scielo.php?pid=S0717-95022013000400040&script=sci_arttext",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "insertion": {
+          "values": [
+            "Continues across the midline into the contralateral depressor anguli oris region."
+          ],
+          "references": [
+            {
+              "id": "transversus-menti-s0717-95022013000400040",
+              "title": "Transversus Menti Muscle in a Thai Cadaver",
+              "publisher": "International Journal of Morphology",
+              "url": "https://www.scielo.cl/scielo.php?pid=S0717-95022013000400040&script=sci_arttext",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "action": {
+          "values": [
+            "May help draw the corners of the mouth downward and inward. This action is inferred from its connection with depressor anguli oris."
+          ],
+          "references": [
+            {
+              "id": "transversus-menti-s0717-95022013000400040",
+              "title": "Transversus Menti Muscle in a Thai Cadaver",
+              "publisher": "International Journal of Morphology",
+              "url": "https://www.scielo.cl/scielo.php?pid=S0717-95022013000400040&script=sci_arttext",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "innervation": {
+          "values": [
+            "Mandibular branches of the facial nerve (CN VII) supplied the band in the cited dissection."
+          ],
+          "references": [
+            {
+              "id": "transversus-menti-s0717-95022013000400040",
+              "title": "Transversus Menti Muscle in a Thai Cadaver",
+              "publisher": "International Journal of Morphology",
+              "url": "https://www.scielo.cl/scielo.php?pid=S0717-95022013000400040&script=sci_arttext",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "prevalence": {
+          "values": [
+            "Present in 9 of 16 cadaver specimens in Weaver 1978; this supports a variable but single named structure, not two independently variable muscles."
+          ],
+          "references": [
+            {
+              "id": "weaver-1978",
+              "title": "Weaver C. Frequency of occurrence of the transversus menti muscle. Plast Reconstr Surg. 1978;61(2):231-233. PMID 622414; doi:10.1097/00006534-197802000-00013",
+              "publisher": "PubMed / Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=622414&retmode=xml",
+              "supports": [
+                "prevalence",
+                "classification"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "bot1-transversus-classification",
+              "title": "CYBERPSYCO ACOLYTE — transversus menti final classification, commit ee6b70c2892c34428d71a43f3941d2b173ac93e8",
+              "publisher": "Bot1.2 / CYBERPSYCO with AXIOM coordination",
+              "url": "research-inputs/worktrees/m3-hn-bot1-facial/docs/m3/inventory/TRANSVERSUS-MENTI-CLASSIFICATION.md",
+              "supports": [
+                "classification",
+                "laterality",
+                "migration"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "anatomyNotes": {
+        "classification": {
+          "values": [
+            "One unpaired continuous midline identity is justified. The FMA side-specific classes are ontology instances retained only for migration/source notes."
+          ],
+          "references": [
+            {
+              "id": "bot1-transversus-classification",
+              "title": "CYBERPSYCO ACOLYTE — transversus menti final classification, commit ee6b70c2892c34428d71a43f3941d2b173ac93e8",
+              "publisher": "Bot1.2 / CYBERPSYCO with AXIOM coordination",
+              "url": "research-inputs/worktrees/m3-hn-bot1-facial/docs/m3/inventory/TRANSVERSUS-MENTI-CLASSIFICATION.md",
+              "supports": [
+                "classification",
+                "laterality",
+                "migration"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "fma-49080",
+              "title": "FMA: Transversus menti, preferred name and FMAID 49080 confirmed",
+              "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+              "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma49080",
+              "supports": [
+                "name",
+                "laterality",
+                "classification",
+                "identifiers"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "ta2-2077",
+              "title": "FIPAT TA2 Part 2: transversus menti muscle, TA2 2077",
+              "publisher": "FIPAT / TA2 Viewer",
+              "url": "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+              "supports": [
+                "name",
+                "laterality",
+                "classification"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "weaver-1978",
+              "title": "Weaver C. Frequency of occurrence of the transversus menti muscle. Plast Reconstr Surg. 1978;61(2):231-233. PMID 622414; doi:10.1097/00006534-197802000-00013",
+              "publisher": "PubMed / Plastic and Reconstructive Surgery",
+              "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=622414&retmode=xml",
+              "supports": [
+                "prevalence",
+                "classification"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "sripanidkulchai-2013-abstract",
+              "title": "Sripanidkulchai K, Chaisiwamongkol K, Iamsaard S. Transversus Menti Muscle in a Thai Cadaver. International Journal of Morphology. 2013;31(4):1399-1400. doi:10.4067/S0717-95022013000400040. Accessible Spanish abstract retrieved from Semantic Scholar.",
+              "publisher": "Semantic Scholar / SciELO / International Journal of Morphology",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.4067/S0717-95022013000400040?fields=title,abstract,openAccessPdf,externalIds",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation",
+                "classification"
+              ],
+              "reviewStatus": "reviewed",
+              "articleUrl": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-95022013000400040&lng=en&nrm=iso&tlng=en",
+              "fullTextStatus": "blocked-http-403-cloudflare",
+              "note": "Only the accessible abstract was used for field facts. The SciELO article and XML endpoints returned HTTP 403 Cloudflare challenges; no full-text-only claim is made."
+            }
+          ]
+        },
+        "sourceVariation": {
+          "values": [
+            "Wikipedia and Marur et al. describe the band as superficial depressor anguli oris fibres crossing to the opposite side; the Thai cadaver report describes a continuous band with bilateral origins. Neither supports two selectable muscles."
+          ],
+          "references": [
+            {
+              "id": "wikipedia-transverse-muscle-of-chin",
+              "title": "Transverse muscle of the chin (CC BY-SA 4.0; summary terminology and facial-nerve field)",
+              "publisher": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Transverse_muscle_of_the_chin",
+              "supports": [
+                "location",
+                "action",
+                "innervation"
+              ],
+              "reviewStatus": "reviewed"
+            },
+            {
+              "id": "sripanidkulchai-2013-abstract",
+              "title": "Sripanidkulchai K, Chaisiwamongkol K, Iamsaard S. Transversus Menti Muscle in a Thai Cadaver. International Journal of Morphology. 2013;31(4):1399-1400. doi:10.4067/S0717-95022013000400040. Accessible Spanish abstract retrieved from Semantic Scholar.",
+              "publisher": "Semantic Scholar / SciELO / International Journal of Morphology",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.4067/S0717-95022013000400040?fields=title,abstract,openAccessPdf,externalIds",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation",
+                "classification"
+              ],
+              "reviewStatus": "reviewed",
+              "articleUrl": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-95022013000400040&lng=en&nrm=iso&tlng=en",
+              "fullTextStatus": "blocked-http-403-cloudflare",
+              "note": "Only the accessible abstract was used for field facts. The SciELO article and XML endpoints returned HTTP 403 Cloudflare challenges; no full-text-only claim is made."
+            },
+            {
+              "id": "bot1-transversus-classification",
+              "title": "CYBERPSYCO ACOLYTE — transversus menti final classification, commit ee6b70c2892c34428d71a43f3941d2b173ac93e8",
+              "publisher": "Bot1.2 / CYBERPSYCO with AXIOM coordination",
+              "url": "research-inputs/worktrees/m3-hn-bot1-facial/docs/m3/inventory/TRANSVERSUS-MENTI-CLASSIFICATION.md",
+              "supports": [
+                "classification",
+                "laterality",
+                "migration"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        },
+        "continuityLandmarks": {
+          "values": [
+            "Source left endpoint [-0.01319369563349971,1.497246636284722,0.07271858497902199]; source right endpoint [0.013841911598488136,1.4980016637731481,0.0732574462890625].",
+            "Registered left endpoint [-0.03185431976561193,1.5450894170337253,0.17753246923287708]; registered right endpoint [0.033419345884963314,1.546912316922788,0.1788334725079713].",
+            "Method: mean of vertices within 15% of the mesh X range; lower X = left depressor anguli oris side, upper X = right depressor anguli oris side. The mesh crosses x=0 and was not partitioned."
+          ],
+          "references": [
+            {
+              "id": "sripanidkulchai-2013-abstract",
+              "title": "Sripanidkulchai K, Chaisiwamongkol K, Iamsaard S. Transversus Menti Muscle in a Thai Cadaver. International Journal of Morphology. 2013;31(4):1399-1400. doi:10.4067/S0717-95022013000400040. Accessible Spanish abstract retrieved from Semantic Scholar.",
+              "publisher": "Semantic Scholar / SciELO / International Journal of Morphology",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.4067/S0717-95022013000400040?fields=title,abstract,openAccessPdf,externalIds",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation",
+                "classification"
+              ],
+              "reviewStatus": "reviewed",
+              "articleUrl": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-95022013000400040&lng=en&nrm=iso&tlng=en",
+              "fullTextStatus": "blocked-http-403-cloudflare",
+              "note": "Only the accessible abstract was used for field facts. The SciELO article and XML endpoints returned HTTP 403 Cloudflare challenges; no full-text-only claim is made."
+            },
+            {
+              "id": "bot1-transversus-classification",
+              "title": "CYBERPSYCO ACOLYTE — transversus menti final classification, commit ee6b70c2892c34428d71a43f3941d2b173ac93e8",
+              "publisher": "Bot1.2 / CYBERPSYCO with AXIOM coordination",
+              "url": "research-inputs/worktrees/m3-hn-bot1-facial/docs/m3/inventory/TRANSVERSUS-MENTI-CLASSIFICATION.md",
+              "supports": [
+                "classification",
+                "laterality",
+                "migration"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "identifierVerification": {
+        "ta98": "A04.1.03.027",
+        "ta2": "2077",
+        "fma": "fma49080",
+        "status": "verified",
+        "note": "Wikidata Q2976828 explicitly records P1323=A04.1.03.027, P7173=2077 and P1402=49080; OLS4 confirms fma49080 preferred name \"Transversus menti\". The owner classification independently supplies TA2 2077 and FMA fma49080.",
+        "references": [
+          {
+            "id": "ta98-A04.1.03.027",
+            "title": "Wikidata Q2976828 P1323 TA98 A04.1.03.027, P7173 TA2 2077, and P1402 FMA 49080; checked against the English Wikipedia article",
+            "publisher": "Wikidata / Wikipedia",
+            "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2976828&props=claims&languages=en&format=json",
+            "supports": [
+              "identifiers",
+              "name",
+              "laterality",
+              "classification"
+            ],
+            "reviewStatus": "reviewed"
+          },
+          {
+            "id": "ta2-2077",
+            "title": "FIPAT TA2 Part 2: transversus menti muscle, TA2 2077",
+            "publisher": "FIPAT / TA2 Viewer",
+            "url": "https://fipat.library.dal.ca/wp-content/uploads/2020/09/FIPAT-TA2-Part-2.pdf",
+            "supports": [
+              "name",
+              "laterality",
+              "classification"
+            ],
+            "reviewStatus": "reviewed"
+          },
+          {
+            "id": "fma-49080",
+            "title": "FMA: Transversus menti, preferred name and FMAID 49080 confirmed",
+            "publisher": "EMBL-EBI OLS4 / Foundational Model of Anatomy",
+            "url": "https://www.ebi.ac.uk/ols4/api/ontologies/fma/terms/http%253A%252F%252Fpurl.org%252Fsig%252Font%252Ffma%252Ffma49080",
+            "supports": [
+              "name",
+              "laterality",
+              "classification",
+              "identifiers"
+            ],
+            "reviewStatus": "reviewed"
+          },
+          {
+            "id": "bot1-transversus-classification",
+            "title": "CYBERPSYCO ACOLYTE — transversus menti final classification, commit ee6b70c2892c34428d71a43f3941d2b173ac93e8",
+            "publisher": "Bot1.2 / CYBERPSYCO with AXIOM coordination",
+            "url": "research-inputs/worktrees/m3-hn-bot1-facial/docs/m3/inventory/TRANSVERSUS-MENTI-CLASSIFICATION.md",
+            "supports": [
+              "classification",
+              "laterality",
+              "migration"
+            ],
+            "reviewStatus": "reviewed"
+          }
+        ]
+      },
+      "sourceVerification": {
+        "status": "classification-inherited-geometry-verified",
+        "note": "The anatomical classification is inherited from Bot1.2/CYBERPSYCO with AXIOM coordination. Geometry, licence, provenance, midline continuity and hashes were independently verified by Bot2. Bot2 did not use the mesh to decide laterality.",
+        "fullTextAccess": {
+          "articleUrl": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-95022013000400040&lng=en&nrm=iso&tlng=en",
+          "status": "blocked-http-403-cloudflare",
+          "retrievedEvidence": "Accessible Spanish abstract from Semantic Scholar; Crossref citation metadata only",
+          "note": "The SciELO article and XML endpoints returned HTTP 403 Cloudflare challenges. No full-text-only location, origin, insertion, innervation, or function claim is made.",
+          "references": [
+            {
+              "id": "sripanidkulchai-2013-abstract",
+              "title": "Sripanidkulchai K, Chaisiwamongkol K, Iamsaard S. Transversus Menti Muscle in a Thai Cadaver. International Journal of Morphology. 2013;31(4):1399-1400. doi:10.4067/S0717-95022013000400040. Accessible Spanish abstract retrieved from Semantic Scholar.",
+              "publisher": "Semantic Scholar / SciELO / International Journal of Morphology",
+              "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.4067/S0717-95022013000400040?fields=title,abstract,openAccessPdf,externalIds",
+              "supports": [
+                "location",
+                "origin",
+                "insertion",
+                "innervation",
+                "classification"
+              ],
+              "reviewStatus": "reviewed",
+              "articleUrl": "https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-95022013000400040&lng=en&nrm=iso&tlng=en",
+              "fullTextStatus": "blocked-http-403-cloudflare",
+              "note": "Only the accessible abstract was used for field facts. The SciELO article and XML endpoints returned HTTP 403 Cloudflare challenges; no full-text-only claim is made."
+            },
+            {
+              "id": "crossref-10.4067-S0717-95022013000400040",
+              "title": "Crossref metadata for Transversus Menti Muscle in a Thai Cadaver, DOI 10.4067/S0717-95022013000400040",
+              "publisher": "Crossref",
+              "url": "https://api.crossref.org/works/10.4067/S0717-95022013000400040",
+              "supports": [
+                "citation"
+              ],
+              "reviewStatus": "reviewed"
+            }
+          ]
+        }
+      },
+      "geometry": [
+        {
+          "url": "/assets/anatomy/muscular/m3-head-neck-batch8.glb",
+          "node": "transversus-menti--unpaired",
+          "sha256": "0b0aeaebffb3f64b74a1479c81ba8e06b2015805fabeec7ef2e3d86f9767065f",
+          "laterality": "unpaired",
+          "sourceNodeNames": [
+            "ta2-2077.m"
+          ],
+          "sourceLoaderNodeName": "ta2-2077m",
+          "sourceNodePaths": [],
+          "triangles": 300,
+          "vertices": 152,
+          "runtimeGeometrySha256": "8e48812e9c7482e51d02fad601e1f6aa73dd1197d55dc3c7f3467a7cd484cea7",
+          "sourceCredit": {
+            "source": "ours",
+            "licence": "CC BY-SA 4.0",
+            "modified": "modelled: transverse band under the chin joining the depressores anguli oris; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+          },
+          "sourceAttachmentLandmarks": {
+            "method": "mean of vertices within 15% of the mesh X range; lower X = left depressor anguli oris side, upper X = right depressor anguli oris side",
+            "fraction": 0.15,
+            "axis": "X",
+            "xRange": [
+              -0.015207290649414062,
+              0.016035079956054688
+            ],
+            "cuts": [
+              -0.01052093505859375,
+              0.011348724365234375
+            ],
+            "crossesMidline": true,
+            "leftVertexCount": 27,
+            "rightVertexCount": 27,
+            "left": [
+              -0.01319369563349971,
+              1.497246636284722,
+              0.07271858497902199
+            ],
+            "right": [
+              0.013841911598488136,
+              1.4980016637731481,
+              0.0732574462890625
+            ]
+          },
+          "runtimeAttachmentLandmarks": {
+            "method": "mean of vertices within 15% of the mesh X range; lower X = left depressor anguli oris side, upper X = right depressor anguli oris side",
+            "fraction": 0.15,
+            "axis": "X",
+            "xRange": [
+              -0.03671586140990257,
+              0.038714442402124405
+            ],
+            "cuts": [
+              -0.02540131583809853,
+              0.02739989683032036
+            ],
+            "crossesMidline": true,
+            "leftVertexCount": 27,
+            "rightVertexCount": 27,
+            "left": [
+              -0.03185431976561193,
+              1.5450894170337253,
+              0.17753246923287708
+            ],
+            "right": [
+              0.033419345884963314,
+              1.546912316922788,
+              0.1788334725079713
+            ]
+          }
+        }
+      ],
+      "license": {
+        "id": "lucgrn3-cc-by-sa-4.0",
+        "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Derived from lucgrn3/anatomy-models muscles.glb, Copyright (c) 2026 Data Value Consulting and the original authors listed in README.md and credits.json, licensed CC BY-SA 4.0. Batch 8 extracts the exact independently named licensed whole node ta2-2077.m, bakes a uniform center-scale registration into BodyParts3D skeleton coordinates, and assigns a viewer-neutral material. The upstream per-node record credits this band as an authored model joining the depressores anguli oris; that notice is retained verbatim in LUCGRN3-BATCH8-CREDITS.md. Upstream notices and per-node modification credits are retained in LUCGRN3-LICENSE.txt and LUCGRN3-BATCH8-CREDITS.md. The single continuous node was not split into left/right halves. No arbitrary partition, mirrored substitute, synthetic placeholder, unlicensed asset, or runtime implementation is included.",
+        "files": [
+          "LUCGRN3-LICENSE.txt",
+          "LUCGRN3-BATCH8-CREDITS.md"
+        ]
+      },
+      "integration": {
+        "owner": "Bot10",
+        "lesson": "head",
+        "status": "technical-inspection-only-pending-bot10-reconciliation",
+        "note": "Do not register until Bot10 replaces the two retired required rows with the unpaired canonical ID and regenerates coverage/curriculum. Singularity of the Head and Neck lesson remains unchanged."
+      }
+    }
+  ]
+}

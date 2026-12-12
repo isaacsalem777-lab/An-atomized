@@ -1,0 +1,244 @@
+{
+  "purpose": "Geometry-only evidence for facial/scalp candidate laterality; anatomy mapping is decided separately.",
+  "source": {
+    "url": "https://raw.githubusercontent.com/LluisV/Z-Anatomy/PC-Version/Resources/Models/FBX/MuscularSystem100.fbx",
+    "bytes": 37343180,
+    "sha256": "4c19df534d5d84aabbce08604306aa0485b43e8a2483c72a95b569e1dfea2279"
+  },
+  "alignment": {
+    "method": "uniform-center-scale from full FBX mesh bounds to BodyParts3D skeleton bounds",
+    "scale": 0.02413549976446772,
+    "sourceCenter": [
+      0.000007152557373046875,
+      85.7012287297915,
+      0.3159635364348432
+    ],
+    "targetCenter": [
+      0,
+      -0.0001125335693359375,
+      0.0000479966402053833
+    ]
+  },
+  "measurements": [
+    {
+      "sourceNodeName": "Frontalis_musclel",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_musclel",
+      "laterality": "left",
+      "triangles": 5874,
+      "sourceWorldX": [
+        0.0042,
+        5.8486
+      ],
+      "alignedBoundsMin": [
+        0.00010105995897902176,
+        1.803307294845581,
+        0.09530526399612427
+      ],
+      "alignedBoundsMax": [
+        0.14115934073925018,
+        1.972559928894043,
+        0.20846205949783325
+      ],
+      "alignedSignedCenterX": 0.0706302003491146,
+      "alignedMedialCrossing": 0
+    },
+    {
+      "sourceNodeName": "Frontalis_muscler",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Frontalis_muscler",
+      "laterality": "right",
+      "triangles": 5874,
+      "sourceWorldX": [
+        -5.8486,
+        -0.0042
+      ],
+      "alignedBoundsMin": [
+        -0.14115966856479645,
+        1.803307294845581,
+        0.09530526399612427
+      ],
+      "alignedBoundsMax": [
+        -0.0001013793662423268,
+        1.972559928894043,
+        0.20846205949783325
+      ],
+      "alignedSignedCenterX": 0.07063052396551939,
+      "alignedMedialCrossing": 0
+    },
+    {
+      "sourceNodeName": "Occipitalis_musclel",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_musclel",
+      "laterality": "left",
+      "triangles": 2602,
+      "sourceWorldX": [
+        1.4849,
+        6.1436
+      ],
+      "alignedBoundsMin": [
+        0.03583745285868645,
+        1.7572993040084839,
+        -0.2602902948856354
+      ],
+      "alignedBoundsMax": [
+        0.1482788473367691,
+        1.8370555639266968,
+        -0.14788325130939484
+      ],
+      "alignedSignedCenterX": 0.09205815009772778,
+      "alignedMedialCrossing": 0
+    },
+    {
+      "sourceNodeName": "Occipitalis_muscler",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Occipitalis_muscler",
+      "laterality": "right",
+      "triangles": 2602,
+      "sourceWorldX": [
+        -6.1436,
+        -1.4849
+      ],
+      "alignedBoundsMin": [
+        -0.14827917516231537,
+        1.7572993040084839,
+        -0.2602902948856354
+      ],
+      "alignedBoundsMax": [
+        -0.03583778813481331,
+        1.8370555639266968,
+        -0.14788325130939484
+      ],
+      "alignedSignedCenterX": 0.09205848164856434,
+      "alignedMedialCrossing": 0
+    },
+    {
+      "sourceNodeName": "Epicranial_aponeurosisl",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Epicranial_aponeurosisl",
+      "laterality": "left",
+      "triangles": 20118,
+      "sourceWorldX": [
+        0.001,
+        6.6894
+      ],
+      "alignedBoundsMin": [
+        0.000023660364604438655,
+        1.7895572185516357,
+        -0.26146161556243896
+      ],
+      "alignedBoundsMax": [
+        0.16145159304141998,
+        2.0527637004852295,
+        0.1935051530599594
+      ],
+      "alignedSignedCenterX": 0.08073762670301221,
+      "alignedMedialCrossing": 0
+    },
+    {
+      "sourceNodeName": "Epicranial_aponeurosisr",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Epicranial_aponeurosisr",
+      "laterality": "right",
+      "triangles": 20118,
+      "sourceWorldX": [
+        -6.6894,
+        -0.001
+      ],
+      "alignedBoundsMin": [
+        -0.16145192086696625,
+        1.7895572185516357,
+        -0.26146164536476135
+      ],
+      "alignedBoundsMax": [
+        -0.0000239932669501286,
+        2.0527637004852295,
+        0.1935051530599594
+      ],
+      "alignedSignedCenterX": 0.08073795706695819,
+      "alignedMedialCrossing": 0
+    },
+    {
+      "sourceNodeName": "Temporoparietalis_musclel",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Temporoparietalis_musclel",
+      "laterality": "left",
+      "triangles": 11972,
+      "sourceWorldX": [
+        4.2203,
+        8.041
+      ],
+      "alignedBoundsMin": [
+        0.10185931622982025,
+        1.7323977947235107,
+        -0.18111181259155273
+      ],
+      "alignedBoundsMax": [
+        0.19407247006893158,
+        1.9806668758392334,
+        0.10084957629442215
+      ],
+      "alignedSignedCenterX": 0.14796589314937592,
+      "alignedMedialCrossing": 0
+    },
+    {
+      "sourceNodeName": "Temporoparietalis_muscler",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Epicranius_muscleg/Temporoparietalis_muscler",
+      "laterality": "right",
+      "triangles": 11972,
+      "sourceWorldX": [
+        -8.041,
+        -4.2203
+      ],
+      "alignedBoundsMin": [
+        -0.19407279789447784,
+        1.7323977947235107,
+        -0.18111181259155273
+      ],
+      "alignedBoundsMax": [
+        -0.10185965150594711,
+        1.9806668758392334,
+        0.10084957629442215
+      ],
+      "alignedSignedCenterX": 0.14796622470021248,
+      "alignedMedialCrossing": 0
+    },
+    {
+      "sourceNodeName": "Levator_nasolabialisl",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisl",
+      "laterality": "left",
+      "triangles": 172,
+      "sourceWorldX": [
+        1.0637,
+        1.6089
+      ],
+      "alignedBoundsMin": [
+        0.025672998279333115,
+        1.6906983852386475,
+        0.17862817645072937
+      ],
+      "alignedBoundsMax": [
+        0.038830820471048355,
+        1.7609467506408691,
+        0.19607305526733398
+      ],
+      "alignedSignedCenterX": 0.032251909375190735,
+      "alignedMedialCrossing": 0
+    },
+    {
+      "sourceNodeName": "Levator_nasolabialisr",
+      "sourceNodePath": "Cranial_part_of_muscular_systemg/Muscles_of_headg/Superficial_muscles_of_headg/Facial_musclesg/Levator_nasolabialisr",
+      "laterality": "right",
+      "triangles": 172,
+      "sourceWorldX": [
+        -1.6089,
+        -1.0637
+      ],
+      "alignedBoundsMin": [
+        -0.03883126378059387,
+        1.6906983852386475,
+        0.17862817645072937
+      ],
+      "alignedBoundsMax": [
+        -0.02567344158887863,
+        1.7609467506408691,
+        0.19607305526733398
+      ],
+      "alignedSignedCenterX": 0.03225235268473625,
+      "alignedMedialCrossing": 0
+    }
+  ]
+}

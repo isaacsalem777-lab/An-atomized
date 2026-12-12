@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Challenge phase symbol</title>
+  <desc id="asset-desc">Original AN-ATOMIZED challenge phase symbol.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M24 18 38 14 48 24 44 38 30 48 16 42 14 28Z"/>
+  <path d="M24 28 34 20 42 27 34 36 24 32Z" stroke="#4ED7E5" stroke-width="1.5"/>
+  <path d="M28 30h8v8h-8Z" fill="#F2A33C" stroke="none"/>
+  <path d="M18 18 12 12m34 34 6 6" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </g>
+</svg>

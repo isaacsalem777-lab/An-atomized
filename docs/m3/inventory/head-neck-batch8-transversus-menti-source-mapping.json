@@ -1,0 +1,56 @@
+{
+  "generatedBy": "manual review of lucgrn3/anatomy-models index.json, credits.json, LICENSE, Bot1.2 transversus menti classification, and docs/m3/inventory/head-neck-coverage.json at HEPHESTUS Bot2 e74940d; candidate reference 7b1228f",
+  "purpose": "Bot2 technical-inspection crosswalk for the licensed midline transversus menti node. It is not a completed anatomical identity registration, lesson change, or coverage claim.",
+  "source": {
+    "dataset": "lucgrn3/anatomy-models muscles.glb",
+    "url": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/muscles.glb",
+    "sha256": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981",
+    "bytes": 3951324,
+    "licenseId": "lucgrn3-cc-by-sa-4.0"
+  },
+  "classificationEvidence": {
+    "owner": "CYBERPSYCO ACOLYTE with AXIOM coordination",
+    "decisionCommit": "ee6b70c2892c34428d71a43f3941d2b173ac93e8",
+    "decisionDocument": "research-inputs/worktrees/m3-hn-bot1-facial/docs/m3/inventory/TRANSVERSUS-MENTI-CLASSIFICATION.md",
+    "workforceLines": "WORKFORCE.md:82, 89-95",
+    "canonicalId": "anatomy:muscle:transversus-menti:unpaired",
+    "retiredRequiredIds": [
+      "anatomy:muscle:transversus-menti:left",
+      "anatomy:muscle:transversus-menti:right"
+    ],
+    "basis": "One continuous superficial band runs between the left and right depressor anguli oris across the chin. FMA side-specific classes are ontology instances retained only for migration/source notes; they do not justify two selectable muscles.",
+    "denominatorEffectAt7b1228f": {
+      "before": 219,
+      "after": 218,
+      "delta": -1,
+      "integratedBefore": 176,
+      "integratedAfterInventoryCorrectionOnly": 176,
+      "openBefore": 43,
+      "openAfterInventoryCorrectionOnly": 42
+    },
+    "bot2Status": "classification accepted from owner evidence; runtime inventory reconciliation and asset registration are owned by SOVERIGNSPUNISHMENT/Bot10"
+  },
+  "selectionRules": [
+    "Only the exact independently named whole-node ta2-2077.m is accepted for TA2 2077 transversus menti.",
+    "The single continuous midline node is not split, duplicated, mirrored, or assigned to left/right lesson identities.",
+    "The upstream 'ours' credit and CC BY-SA 4.0 licence are retained verbatim.",
+    "The proposed unpaired canonical ID is pending Bot10 inventory/coverage reconciliation; Bot2 does not change the current coverage matrix.",
+    "The technical-inspection GLB is an authored whole-node model, not a cadaver-derived segmentation."
+  ],
+  "targets": [
+    {
+      "id": "anatomy:muscle:transversus-menti:unpaired",
+      "laterality": "unpaired",
+      "classification": "continuous-midline-authoured-whole-node-terminology-id",
+      "anatomyBasis": "TA2 2077 and the Bot1.2/AXIOM classification support one unpaired continuous midline band. The licensed dataset exposes one independently named whole node ta2-2077.m, credited as a transverse band under the chin joining the depressores anguli oris.",
+      "sourceNode": {
+        "indexName": "ta2-2077.m",
+        "loaderName": "ta2-2077m",
+        "triangles": 300,
+        "creditSource": "ours",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "modelled: transverse band under the chin joining the depressores anguli oris; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      }
+    }
+  ]
+}

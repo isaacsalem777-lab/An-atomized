@@ -1,0 +1,281 @@
+{
+  "id": "bot10-readiness-consolidation-7587190-verification",
+  "directiveAcknowledgement": "ACCELERATION DIRECTIVE ACTIVE — Issued November 27, 2026, at 12:30 PM.",
+  "generatedAt": "2026-11-27T20:45:47.140Z",
+  "basisSha": "75871902919183558bb65afa51e7fee4409f4e92",
+  "adoptedBot9LoaderFix": "65dd164122a973cb6795ce292f0b3070336e6d0e",
+  "adoptedBot8ViewportFix": "6db98b45d0b8bf5aae40408436e6cac661b9c01c",
+  "adoptedBot3MasteryFix": "12f645951de19c77a03ba2f400cb02d9a60fbf40",
+  "verifiedAtHead": "3698a88921c51d742d9d58a1a68dd7277b59c3ab",
+  "worktree": "research-inputs/worktrees/bot10-readiness-consolidation-7587190",
+  "branch": "bot10/readiness-candidate-bot8-viewport",
+  "pass": true,
+  "totals": {
+    "checks": 28,
+    "passed": 28,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "current branch descends from recovered candidate",
+      "pass": true,
+      "detail": "3698a88921c51d742d9d58a1a68dd7277b59c3ab"
+    },
+    {
+      "name": "only approved readiness and mastery fixes differ from the product basis",
+      "pass": true,
+      "detail": "approved=16 files"
+    },
+    {
+      "name": "Bot9 loader fix is blob-identical to the T-10INBOUND fix line",
+      "pass": true,
+      "detail": "src/components/muscularViewer.ts=c49b491751fd; tests/bot9-fullbody-loading.spec.ts=e84fe93e595b"
+    },
+    {
+      "name": "Bot8 Viewport generation-token fix is adopted exactly",
+      "pass": true,
+      "detail": "src/components/Viewport.tsx=cbd41f23fd675709cb751e9fff1ba4bdc8081205"
+    },
+    {
+      "name": "Bot3 identity-mastery fixes are blob-identical to the verified tip",
+      "pass": true,
+      "detail": "15 files; tip=12f645951de19c77a03ba2f400cb02d9a60fbf40"
+    },
+    {
+      "name": "scripts/verify-muscular-scaling.mjs passes",
+      "pass": true,
+      "detail": "25/25 checks passed"
+    },
+    {
+      "name": "scripts/verify-regional-gameplay.mjs passes",
+      "pass": true,
+      "detail": "18/18 checks passed"
+    },
+    {
+      "name": "scripts/verify-bot8-regional-limb-selection.mjs passes",
+      "pass": true,
+      "detail": "Bot8 regional limb selection passed: 60/60 checks."
+    },
+    {
+      "name": "scripts/verify-bot8-eleven-targets.mjs passes",
+      "pass": true,
+      "detail": "Bot8 eleven-target verification passed: 94/94 checks."
+    },
+    {
+      "name": "npm run test:bot9-loading passes",
+      "pass": true,
+      "detail": "6 passed (970ms)"
+    },
+    {
+      "name": "npm run typecheck passes",
+      "pass": true,
+      "detail": "> tsc -b --pretty false"
+    },
+    {
+      "name": "npm run test:budget passes",
+      "pass": true,
+      "detail": "ℹ duration_ms 143.2738"
+    },
+    {
+      "name": "npm run validate:muscular-assets passes",
+      "pass": true,
+      "detail": "license: CC-BY-SA-4.0 with preserved BodyParts3D attribution"
+    },
+    {
+      "name": "npm run verify:bot3-checkpoint-keys passes",
+      "pass": true,
+      "detail": "Bot3 checkpoint-key contract verified: 12/12 checks passed."
+    },
+    {
+      "name": "npm run verify:bot8-render passes",
+      "pass": true,
+      "detail": "Bot8 render contract verified: 6/6 checks passed."
+    },
+    {
+      "name": "npm run verify:bot8-gesture passes",
+      "pass": true,
+      "detail": "Gesture render compatibility verified at 99c2f95c77ef879346113d9ab5e8789719bd21a8: 9/9 checks passed."
+    },
+    {
+      "name": "regional move credit boundary module tests passes",
+      "pass": true,
+      "detail": "9 passed (682ms)"
+    },
+    {
+      "name": "Bot3 stable checkpoint-key module tests passes",
+      "pass": true,
+      "detail": "14 passed (710ms)"
+    },
+    {
+      "name": "Bot3 checkpoint serialization module tests passes",
+      "pass": true,
+      "detail": "5 passed (941ms)"
+    },
+    {
+      "name": "Bot3 resume and progress migration module tests passes",
+      "pass": true,
+      "detail": "23 passed (848ms)"
+    },
+    {
+      "name": "coverage basis preserved at 187/240",
+      "pass": true,
+      "detail": "187/240; 53 incomplete; 0 outside basis"
+    },
+    {
+      "name": "aborted cache entry is removed before replacement fetch",
+      "pass": true,
+      "detail": "muscularViewer.ts delete@13493 abort@13905"
+    },
+    {
+      "name": "result screen requires earned mastery",
+      "pass": true,
+      "detail": "MuscularLessonView.tsx mastery contract present; unearned-result initializer absent"
+    },
+    {
+      "name": "credited target identities are canonicalized before mastery",
+      "pass": true,
+      "detail": "muscularProgress.ts canonicalization and no-pending mastery contract present"
+    },
+    {
+      "name": "immediate-remount regression test is present",
+      "pass": true,
+      "detail": "bot9-fullbody-loading.spec.ts"
+    },
+    {
+      "name": "npm run build passes",
+      "pass": true,
+      "detail": "\u001b[32m✓ built in 9.23s\u001b[39m"
+    },
+    {
+      "name": "npm run audit:static-budget is clean",
+      "pass": true,
+      "detail": "status=unconstrained; warnings=0"
+    },
+    {
+      "name": "local build matches recorded product evidence",
+      "pass": true,
+      "detail": "index=2EDAAD7684E71F3A8F18E799D05218BE92D310FB98B0A8C070F8E8072A527785; entry=/assets/index-HHUaLsSn.js b4df9185a94fe9580c2ea602bcfcc763ce5e35d62658ef9409dc790a1e53ba80"
+    }
+  ],
+  "verifierResults": [
+    {
+      "script": "scripts/verify-muscular-scaling.mjs",
+      "pass": true,
+      "summary": "25/25 checks passed"
+    },
+    {
+      "script": "scripts/verify-regional-gameplay.mjs",
+      "pass": true,
+      "summary": "18/18 checks passed"
+    },
+    {
+      "script": "scripts/verify-bot8-regional-limb-selection.mjs",
+      "pass": true,
+      "summary": "Bot8 regional limb selection passed: 60/60 checks."
+    },
+    {
+      "script": "scripts/verify-bot8-eleven-targets.mjs",
+      "pass": true,
+      "summary": "Bot8 eleven-target verification passed: 94/94 checks."
+    }
+  ],
+  "npmResults": [
+    {
+      "command": "test:bot9-loading",
+      "pass": true,
+      "summary": "6 passed (970ms)"
+    },
+    {
+      "command": "typecheck",
+      "pass": true,
+      "summary": "> tsc -b --pretty false"
+    },
+    {
+      "command": "test:budget",
+      "pass": true,
+      "summary": "ℹ duration_ms 143.2738"
+    },
+    {
+      "command": "validate:muscular-assets",
+      "pass": true,
+      "summary": "license: CC-BY-SA-4.0 with preserved BodyParts3D attribution"
+    },
+    {
+      "command": "verify:bot3-checkpoint-keys",
+      "pass": true,
+      "summary": "Bot3 checkpoint-key contract verified: 12/12 checks passed."
+    },
+    {
+      "command": "verify:bot8-render",
+      "pass": true,
+      "summary": "Bot8 render contract verified: 6/6 checks passed."
+    },
+    {
+      "command": "verify:bot8-gesture",
+      "pass": true,
+      "summary": "Gesture render compatibility verified at 99c2f95c77ef879346113d9ab5e8789719bd21a8: 9/9 checks passed."
+    }
+  ],
+  "extraResults": [
+    {
+      "label": "regional move credit boundary module tests",
+      "command": "npx playwright test --config=playwright.review-regional-move.config.ts",
+      "pass": true,
+      "summary": "9 passed (682ms)"
+    },
+    {
+      "label": "Bot3 stable checkpoint-key module tests",
+      "command": "npx playwright test --config=playwright.bot3-checkpoint-keys.config.ts",
+      "pass": true,
+      "summary": "14 passed (710ms)"
+    },
+    {
+      "label": "Bot3 checkpoint serialization module tests",
+      "command": "npx playwright test --config=playwright.bot3-serialization.config.ts",
+      "pass": true,
+      "summary": "5 passed (941ms)"
+    },
+    {
+      "label": "Bot3 resume and progress migration module tests",
+      "command": "npx playwright test --config=playwright.bot3-resume.config.ts",
+      "pass": true,
+      "summary": "23 passed (848ms)"
+    }
+  ],
+  "buildEvidence": {
+    "withBuild": true,
+    "builtAtHead": "3698a88921c51d742d9d58a1a68dd7277b59c3ab",
+    "indexHtmlSha256": "2EDAAD7684E71F3A8F18E799D05218BE92D310FB98B0A8C070F8E8072A527785",
+    "entryUrl": "/assets/index-HHUaLsSn.js",
+    "entryBytes": 1112994,
+    "entrySha256": "b4df9185a94fe9580c2ea602bcfcc763ce5e35d62658ef9409dc790a1e53ba80",
+    "audit": {
+      "status": "unconstrained",
+      "warnings": [],
+      "distBytes": 142576939,
+      "entryJsBytes": 1112994,
+      "muscularGlbBytes": 91167560,
+      "muscularGlbTriangles": 1302104
+    },
+    "served": false
+  },
+  "coverage": {
+    "denominator": 240,
+    "integrated": 187,
+    "incomplete": 53,
+    "runtimeOutsideBasis": []
+  },
+  "sourceHashes": {
+    "muscularViewer": "af7e676f3f80be09820d05254ac39133e2cedbaefd17535a1f3a4a64d8099186",
+    "muscularProgress": "8c4c4b50c26f130412d43339ad876d8ca7c57c6ac54aa87d63ad656768cae132",
+    "muscularLessonResume": "50dacf7619cd45aff322c8fcc6efcb92c01659a0ac8b2203a2e2879be36cbe91",
+    "muscularLessonView": "30877634f735d27517d1701272e6a48453ccc8be260022d4bf0dc14539532e87",
+    "remountSpec": "fc4251db41b03b4d236d8fce4ebc0493360acc486c37e46dc6bf70d851f033e5",
+    "bot3SerializationConfig": "3a5ef2ad6079356b4e8ec8ee0b6a05351c1a07b00d5253d51e58ffb00aa3c493"
+  },
+  "browserUsed": false,
+  "portBound": false,
+  "acceptanceClaimed": false,
+  "mergeOrPush": false,
+  "developmentChanged": false
+}

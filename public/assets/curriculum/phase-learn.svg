@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="asset-title asset-desc" style="color:#D8DCD5" >
+  <title id="asset-title">Learn phase symbol</title>
+  <desc id="asset-desc">Original AN-ATOMIZED learn phase symbol.</desc>
+  <g>
+<g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M16 14v36M20 20h18l8 8-8 8H20"/>
+  <path d="M24 28h12M24 34h8" stroke="#4ED7E5" stroke-width="1.6"/>
+  <path d="m46 18 4-4m-4 32 4 4" stroke="#F2A33C" stroke-width="1.6"/>
+</g>
+  </g>
+</svg>

@@ -1,0 +1,114 @@
+{
+  "generatedBy": "manual review of docs/m3/head-neck-lucgrn3-candidate-geometry.json, lucgrn3/anatomy-models index.json, credits.json, LICENSE and the current coverage matrix",
+  "purpose": "Bot2 licensed external geometry crosswalk for the three extrinsic auricular muscles that the pinned Z-Anatomy FBX exposes only as empty group nodes. Not an approval of lesson registration or curriculum coverage.",
+  "source": {
+    "dataset": "lucgrn3/anatomy-models muscles.glb",
+    "url": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/muscles.glb",
+    "sha256": "1ac17b6d91a8396f402d55817d36fc164aee743ab3ebd00ba67d7ba81f0d4981",
+    "bytes": 3951324,
+    "indexUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/index.json",
+    "indexSha256": "85f132824a342ca1bdf5db3a02b541754e0ceabe56dd354e4cfd3103f2f2ba19",
+    "creditsUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/credits.json",
+    "creditsSha256": "eae07727e53559ff4584bb10aa1955af78ebf11b8530edaaca21c28178a3116a",
+    "licenseUrl": "https://raw.githubusercontent.com/lucgrn3/anatomy-models/main/LICENSE",
+    "licenseSha256": "b6cd04a069fb79cda74d9ff6939bc8fdd73fbdebd8172ce7a5d2ae120859cf69",
+    "licenseId": "lucgrn3-cc-by-sa-4.0",
+    "frame": {
+      "up": "+Y",
+      "anterior": "+Z",
+      "units": "m"
+    }
+  },
+  "selectionRules": [
+    "Only exact whole-muscle nodes whose TA2 identifier matches the current coverage matrix are accepted.",
+    "Node laterality is verified after alignment by signed centroid X against the established runtime convention (left positive, right negative).",
+    "The modelled source credit is retained explicitly; these are licensed whole-muscle models, not synthetic placeholders, mirrored substitutes, or arbitrary mesh partitions.",
+    "No other layer, group, label-only structure, or intrinsic auricular muscle is included."
+  ],
+  "targets": [
+    {
+      "id": "anatomy:muscle:auricularis-anterior:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix DR-031 TA2 2089 identifies auricularis anterior muscle. The licensed dataset exposes one named whole-muscle node ta2-2089.l for the left side.",
+      "sourceNode": {
+        "indexName": "ta2-2089.l",
+        "loaderName": "ta2-2089l",
+        "triangles": 326,
+        "creditSource": "ours",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "modelled: fan from the temporal fascia to the spine of the helix; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      }
+    },
+    {
+      "id": "anatomy:muscle:auricularis-anterior:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix DR-031 TA2 2089 identifies auricularis anterior muscle. The licensed dataset exposes one named whole-muscle node ta2-2089.r for the right side.",
+      "sourceNode": {
+        "indexName": "ta2-2089.r",
+        "loaderName": "ta2-2089r",
+        "triangles": 326,
+        "creditSource": "ours",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "modelled: fan from the temporal fascia to the spine of the helix; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      }
+    },
+    {
+      "id": "anatomy:muscle:auricularis-superior:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix DR-031 TA2 2090 identifies auricularis superior muscle. The licensed dataset exposes one named whole-muscle node ta2-2090.l for the left side.",
+      "sourceNode": {
+        "indexName": "ta2-2090.l",
+        "loaderName": "ta2-2090l",
+        "triangles": 408,
+        "creditSource": "ours",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "modelled: fan from the epicranial aponeurosis to the cranial surface of the auricle; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      }
+    },
+    {
+      "id": "anatomy:muscle:auricularis-superior:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix DR-031 TA2 2090 identifies auricularis superior muscle. The licensed dataset exposes one named whole-muscle node ta2-2090.r for the right side.",
+      "sourceNode": {
+        "indexName": "ta2-2090.r",
+        "loaderName": "ta2-2090r",
+        "triangles": 408,
+        "creditSource": "ours",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "modelled: fan from the epicranial aponeurosis to the cranial surface of the auricle; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      }
+    },
+    {
+      "id": "anatomy:muscle:auricularis-posterior:left",
+      "laterality": "left",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix DR-031 TA2 2091 identifies auricularis posterior muscle. The licensed dataset exposes one named whole-muscle node ta2-2091.l for the left side.",
+      "sourceNode": {
+        "indexName": "ta2-2091.l",
+        "loaderName": "ta2-2091l",
+        "triangles": 300,
+        "creditSource": "ours",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "modelled: strap from the mastoid process to the ponticulus of the concha; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      }
+    },
+    {
+      "id": "anatomy:muscle:auricularis-posterior:right",
+      "laterality": "right",
+      "classification": "whole-muscle-node-terminology-id",
+      "anatomyBasis": "Current coverage matrix DR-031 TA2 2091 identifies auricularis posterior muscle. The licensed dataset exposes one named whole-muscle node ta2-2091.r for the right side.",
+      "sourceNode": {
+        "indexName": "ta2-2091.r",
+        "loaderName": "ta2-2091r",
+        "triangles": 300,
+        "creditSource": "ours",
+        "creditLicence": "CC BY-SA 4.0",
+        "creditModified": "modelled: strap from the mastoid process to the ponticulus of the concha; sculpt pass (voxel remesh 0.5 mm, smoothed)"
+      }
+    }
+  ]
+}

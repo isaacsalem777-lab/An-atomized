@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="asset-title asset-desc">
+  <title id="asset-title">Anatomical movement diagrams</title>
+  <desc id="asset-desc">Original AN-ATOMIZED diagrams of elbow flexion with biceps agonist and triceps antagonist, and shoulder abduction with deltoid and supraspinatus plus trapezius and serratus anterior scapular upward rotation.</desc>
+  <rect width="960" height="520" fill="#060A10"/>
+  <g opacity=".24" stroke="#1E3850" stroke-width="1">
+    <path d="M0 80h960M0 160h960M0 240h960M0 320h960M0 400h960M0 480h960"/>
+    <path d="M80 0v520M160 0v520M240 0v520M320 0v520M400 0v520M480 0v520M560 0v520M640 0v520M720 0v520M800 0v520M880 0v520"/>
+  </g>
+  <path d="M40 34h880" stroke="#4ED7E5" stroke-width="2"/>
+  <text x="40" y="70" font-family="Space Grotesk, Manrope, sans-serif" font-size="24" font-weight="700" letter-spacing="2" fill="#D8DCD5">ATTACHMENT + MOVEMENT</text>
+  <text x="920" y="66" text-anchor="end" font-family="DM Mono, monospace" font-size="10" letter-spacing="1.4" fill="#8CA7BE">AN-ATOMIZED / MUSCULAR SYSTEM</text>
+
+  <!-- panel 1: elbow flexion -->
+  <path d="M40 104h420v276H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="60" y="134" font-family="DM Mono, monospace" font-size="12" letter-spacing="1.6" fill="#D8DCD5">01 ELBOW FLEXION</text>
+  <g fill="none" stroke="#7E96AE" stroke-width="7">
+    <path d="M110 222h190"/>
+    <path d="M300 222 398 320" stroke-dasharray="7 6" opacity=".5"/>
+    <path d="M300 222 384 300"/>
+  </g>
+  <circle cx="300" cy="222" r="10" fill="#08111C" stroke="#D8DCD5" stroke-width="2"/>
+  <!-- biceps agonist -->
+  <path d="M138 188q66-18 132 0-66 30-132 0Z" fill="#122438" stroke="#F2A33C" stroke-width="2"/>
+  <path d="M268 196q44 18 84 76" fill="none" stroke="#F2A33C" stroke-width="3"/>
+  <!-- triceps antagonist -->
+  <path d="M138 252q66 18 132 0-66-30-132 0Z" fill="#101D2D" stroke="#8CA7BE" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <path d="M268 244q38-12 56-16" fill="none" stroke="#8CA7BE" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- movement arrow -->
+  <path d="M350 258q-34 30-58 8" fill="none" stroke="#4ED7E5" stroke-width="2"/>
+  <path d="m294 262 8-8 4 10" fill="none" stroke="#4ED7E5" stroke-width="2"/>
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1">
+    <text x="60" y="180" fill="#F2A33C">BICEPS · AGONIST</text>
+    <text x="60" y="290" fill="#8CA7BE">TRICEPS · ANTAGONIST</text>
+    <text x="60" y="354" fill="#4ED7E5">FLEXION DIRECTION</text>
+  </g>
+  <g fill="none" stroke="#8CA7BE" stroke-width="1">
+    <path d="M180 186v-8m0 92v12m40-100 20-14"/>
+  </g>
+  <text x="60" y="372" font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#D8DCD5">The agonist shortens while the antagonist lengthens under control.</text>
+
+  <!-- panel 2: shoulder abduction -->
+  <path d="M500 104h420v276H500Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+  <text x="520" y="134" font-family="DM Mono, monospace" font-size="12" letter-spacing="1.6" fill="#D8DCD5">02 SHOULDER ABDUCTION</text>
+  <g fill="#101D2D" stroke="#7E96AE" stroke-width="1.8">
+    <path d="M566 180 618 196l22 40-24 44-56 10-18-44Z"/>
+    <path d="M640 236 800 168" stroke="#7E96AE" stroke-width="7" fill="none"/>
+    <path d="M640 236 700 360" stroke="#7E96AE" stroke-width="6" fill="none" stroke-dasharray="7 6" opacity=".5"/>
+  </g>
+  <circle cx="640" cy="236" r="10" fill="#08111C" stroke="#D8DCD5" stroke-width="2"/>
+  <!-- deltoid -->
+  <path d="M600 186 644 200 744 186 780 178 752 200 660 238Z" fill="#122438" stroke="#F2A33C" stroke-width="2"/>
+  <!-- supraspinatus -->
+  <path d="M598 196 642 210 672 222 620 222Z" fill="#101D2D" stroke="#4ED7E5" stroke-width="1.8"/>
+  <!-- scapular rotation arrows -->
+  <path d="M578 256q-10-36 18-58" fill="none" stroke="#4ED7E5" stroke-width="2"/>
+  <path d="m590 196 8 8-10 6" fill="none" stroke="#4ED7E5" stroke-width="2"/>
+  <path d="M824 200q30-18 44-46" fill="none" stroke="#F2A33C" stroke-width="2"/>
+  <path d="m864 154-8-10 12-4" fill="none" stroke="#F2A33C" stroke-width="2"/>
+  <g font-family="DM Mono, monospace" font-size="10.5" letter-spacing="1">
+    <text x="520" y="180" fill="#F2A33C">DELTOID</text>
+    <text x="520" y="300" fill="#4ED7E5">SUPRASPINATUS</text>
+    <text x="520" y="336" fill="#8CA7BE">TRAPEZIUS + SERRATUS ANTERIOR</text>
+    <text x="520" y="356" fill="#D8DCD5">SCAPULAR UPWARD ROTATION</text>
+    <text x="520" y="372" font-family="Manrope, system-ui, sans-serif" font-size="9.5" letter-spacing="0" fill="#8CA7BE">Supraspinatus initiates; acromial deltoid abducts after ~15°.</text>
+  </g>
+  <g fill="none" stroke="#8CA7BE" stroke-width="1">
+    <path d="M620 176 656 190m-34 32 50 8m-70 84 34-38m224-90 46-22"/>
+  </g>
+
+  <!-- bottom key -->
+  <path d="M40 400h880" stroke="#1E3850" stroke-width="1"/>
+  <text x="40" y="426" font-family="DM Mono, monospace" font-size="12" letter-spacing="2.2" fill="#4ED7E5">MOVEMENT RULES</text>
+  <g>
+    <path d="M40 442h280v58H40Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M340 442h280v58H340Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <path d="M640 442h280v58H640Z" fill="#08111C" stroke="#1E3850" stroke-width="1.5"/>
+    <g font-family="DM Mono, monospace" font-size="11" letter-spacing="1" fill="#F2A33C">
+      <text x="56" y="464">AGONIST</text><text x="356" y="464">ANTAGONIST</text><text x="656" y="464">SCAPULOHUMERAL RHYTHM</text>
+    </g>
+    <g font-family="Manrope, system-ui, sans-serif" font-size="10.5" fill="#8CA7BE">
+      <text x="56" y="488">shortens to produce the action</text>
+      <text x="356" y="488">lengthens while the agonist works</text>
+      <text x="656" y="488">humerus + scapula move together</text>
+    </g>
+  </g>
+  <text x="40" y="516" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.1" fill="#8CA7BE">SOURCES: S2, S4, S15–S21 · Simplified movement schematics · Original AN-ATOMIZED artwork</text>
+</svg>
